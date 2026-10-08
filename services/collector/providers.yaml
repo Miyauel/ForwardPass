@@ -42,9 +42,10 @@ providers:
     models: [mistral-small-latest, mistral-medium-latest]
     json_mode: true
 
-  # 무료 계정은 DeepSeek-V3.1 만 열려 있고(그 외 모델은 402 결제 필요) 혼잡 시 429. 마지막 예비
-  - name: sambanova
-    base_url: https://api.sambanova.ai/v1
-    key_env: SAMBANOVA_API_KEY
-    models: [DeepSeek-V3.1]
-    json_mode: true
+  # SambaNova: 2026-10 확인 결과 무료 계정의 모든 모델이 402(결제 필요)라 제외.
+  # 무료가 다시 열리면 아래 주석을 풀면 된다.
+  # - name: sambanova
+  #   base_url: https://api.sambanova.ai/v1
+  #   key_env: SAMBANOVA_API_KEY
+  #   models: [DeepSeek-V3.1]
+  #   json_mode: true
