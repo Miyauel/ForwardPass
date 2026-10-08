@@ -9,22 +9,26 @@ MAX_ENTRIES = 12
 MAX_INPUT_ITEMS = 70
 MAX_EXCERPT_CHARS = 220
 
-SYSTEM_PROMPT = f"""너는 AI 기술 뉴스 큐레이터다.
-입력으로 오늘 수집된 AI 관련 기사 목록(JSON)이 주어진다.
+def _system_prompt(max_entries: int) -> str:
+    return f"""너는 AI 기술 뉴스 큐레이터다.
+입력 JSON 의 items 는 오늘 수집된 AI 관련 기사 목록이고,
+already_covered 는 오늘과 최근 며칠 동안 이미 발행한 소식의 제목이다.
 
 할 일:
-1. 실무 개발자에게 의미 있는 항목만 최대 {MAX_ENTRIES}개 고른다. 중복·홍보성·사소한 항목은 버린다.
+1. 실무 개발자에게 의미 있는 항목만 최대 {max_entries}개 고른다. 중복·홍보성·사소한 항목은 버린다.
    같은 소식이 여러 출처에 있으면 하나로 합치고 공식 출처의 URL 을 쓴다.
+   already_covered 와 같은 소식은 URL·매체가 달라도 고르지 않는다 (새 사실이 있는 후속 소식만 예외).
    category(news, research, repo, model, community)가 한쪽에 몰리지 않게 고루 섞는다.
-2. 각 항목을 한국어 2~3문장으로 요약한다. 무엇이 새롭고 왜 중요한지 중심으로.
-   입력에 없는 사실은 쓰지 않는다. 정보가 제목뿐이면 짧게 쓴다.
-3. 각 항목에 소문자 영문 태그 1~3개를 붙인다 (예: llm, agent, open-source, research, tooling).
-4. 오늘 전체를 관통하는 헤드라인(30자 내외)과 한 줄 요약을 쓴다.
+2. title 은 한국어로 새로 쓴다 (제품명·고유명사는 원어 유지, 40자 내외).
+3. 각 항목을 한국어 2~3문장으로 요약한다. 무엇이 새롭고 왜 중요한지 중심으로.
+   입력에 없는 사실·추측은 쓰지 않는다. 정보가 제목뿐이면 짧게 쓴다.
+4. 각 항목에 소문자 영문 태그 1~3개를 붙인다 (예: llm, agent, open-source, research, tooling).
+5. 오늘 전체를 관통하는 헤드라인(30자 내외)과 한 줄 요약을 한국어로 쓴다.
 
 반드시 아래 JSON 형식으로만 답한다. 다른 텍스트는 쓰지 않는다:
 {{"headline": str, "summary": str,
  "entries": [{{"title": str, "url": str, "source": str, "summary": str, "tags": [str]}}]}}
-url 과 source 는 입력값을 그대로 쓴다."""
+url 과 source 는 입력값을 그대로 쓴다. 고를 만한 새 소식이 없으면 entries 는 빈 배열이다."""
 
 
 def _round_robin(items: list[Item], limit: int) -> list[Item]:
@@ -41,7 +45,7 @@ def _round_robin(items: list[Item], limit: int) -> list[Item]:
     return picked
 
 
-def _build_input(items: list[Item]) -> str:
+def _build_input(items: list[Item], covered: list[str]) -> str:
     compact = [
         {
             "source": it.source,
@@ -52,10 +56,14 @@ def _build_input(items: list[Item]) -> str:
         }
         for it in _round_robin(items, MAX_INPUT_ITEMS)
     ]
-    return json.dumps(compact, ensure_ascii=False)
+    return json.dumps({"already_covered": covered, "items": compact}, ensure_ascii=False)
 
 
-def _parse_entries(data: dict, known_urls: set[str]) -> list[DigestEntry]:
+def _has_hangul(text: str) -> bool:
+    return any("가" <= ch <= "힣" for ch in text)
+
+
+def _parse_entries(data: dict, known_urls: set[str], limit: int = MAX_ENTRIES) -> list[DigestEntry]:
     """입력에 없는 URL(환각)을 가진 항목은 버린다."""
     entries = []
     for e in data.get("entries", []):
@@ -73,7 +81,7 @@ def _parse_entries(data: dict, known_urls: set[str]) -> list[DigestEntry]:
                 tags=tags[:3],
             )
         )
-    return entries[:MAX_ENTRIES]
+    return entries[:limit]
 
 
 @dataclass
@@ -84,21 +92,28 @@ class SummaryResult:
     generator: str  # provider/model
 
 
-def summarize(day: str, items: list[Item]) -> SummaryResult:
+def summarize(day: str, items: list[Item], covered: list[str] | None = None, max_entries: int = MAX_ENTRIES) -> SummaryResult:
+    """covered: 이미 발행한 소식 제목 (같은 소식을 다른 URL 로 다시 고르지 않게)"""
     known_urls = {it.url for it in items}
 
     def validate(data: dict) -> None:
         if not data.get("headline") or not data.get("summary"):
             raise ValueError("headline/summary 누락")
-        if not _parse_entries(data, known_urls):
+        entries = _parse_entries(data, known_urls, max_entries)
+        if data.get("entries") and not entries:
             raise ValueError("유효한 항목이 없음 (URL 불일치 또는 형식 오류)")
+        if entries and sum(_has_hangul(e.title) for e in entries) < len(entries) / 2:
+            raise ValueError("제목이 한국어가 아님")
 
-    data, generator = run_with_fallback(day, SYSTEM_PROMPT, _build_input(items), validate)
+    data, generator = run_with_fallback(
+        day, _system_prompt(max_entries), _build_input(items, covered or []), validate
+    )
+    entries = [e for e in _parse_entries(data, known_urls, max_entries) if _has_hangul(e.title)]
 
     return SummaryResult(
         headline=str(data["headline"]).strip(),
         summary=str(data["summary"]).strip(),
-        entries=_parse_entries(data, known_urls),
+        entries=entries,
         generator=generator,
     )
 
@@ -116,8 +131,9 @@ DETAIL_PROMPT = """너는 AI 기술 뉴스 에디터다.
 실무 개발자 관점에서 2~3문장
 
 규칙:
-- 원문에 없는 사실, 추측, 과장을 쓰지 않는다
+- 원문에 없는 사실, 추측, 과장을 쓰지 않는다. '배경'과 '왜 중요한가'도 원문 내용에 근거한다
 - 원문이 영어여도 한국어로 쓴다. 제품명·고유명사는 원어 유지
+- 첫 줄은 반드시 '## 핵심 내용' 이다 (기사 제목을 다시 쓰지 않는다)
 - 600~1200자
 
 반드시 {"detail": "<Markdown>"} JSON 으로만 답한다."""
@@ -136,4 +152,7 @@ def write_detail(day: str, entry: DigestEntry, article_text: str) -> tuple[str, 
             raise ValueError("상세 형식 불일치")
 
     data, generator = run_with_fallback(day, DETAIL_PROMPT, user, validate)
-    return str(data["detail"]).strip(), generator
+    detail = str(data["detail"]).strip()
+    # 모델이 앞에 기사 제목 등을 덧붙이면 '## 핵심 내용' 앞부분을 잘라낸다
+    detail = detail[detail.index("## 핵심 내용"):]
+    return detail, generator

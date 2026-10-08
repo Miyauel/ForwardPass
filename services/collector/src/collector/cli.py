@@ -58,6 +58,9 @@ def _print_merge(label: str, result) -> None:
           f"오늘 총 {len(result.digest.entries)}개 -> {store.news_path(result.digest.date).relative_to(config.ROOT)}")
 
 
+SUPPLEMENT_ENTRIES = 5  # 이미 다이제스트가 있을 때 크롤러가 보태는 최대 개수
+
+
 def cmd_summarize(day: str, force: bool = False) -> int:
     """자체 크롤링 결과를 무료 LLM 으로 요약해 오늘 다이제스트에 보탠다."""
     from .llm import LLMError
@@ -72,11 +75,15 @@ def cmd_summarize(day: str, force: bool = False) -> int:
     existing = store.load_digest(day)
     taken = {store.normalize_url(e.url) for e in existing.entries} if existing else set()
     items = [it for it in store.load_raw(day) if store.normalize_url(it.url) not in taken]
-    if not items:
-        print("[summarize] 새로 요약할 항목이 없어 건너뜁니다.")
+    # 다른 주체가 이미 쓴 날엔 빠진 소식만 조금 보탠다
+    room = config.MAX_DAILY_ENTRIES - (len(existing.entries) if existing else 0)
+    max_entries = min(SUPPLEMENT_ENTRIES, room) if existing else min(12, room)
+    if not items or max_entries <= 0:
+        print("[summarize] 새로 요약할 항목이 없거나 오늘 항목이 가득 차 건너뜁니다.")
         return 0
+    covered = [e.title for e in store.published_entries(day, include_today=True)]
     try:
-        result = summarize(day, items)
+        result = summarize(day, items, covered=covered, max_entries=max_entries)
     except LLMError as e:
         print(f"[summarize] 실패: {e}")
         return 1
