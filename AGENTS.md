@@ -25,9 +25,12 @@ summary: 오늘 전체를 한 줄로 요약
 tags: [llm, agent]           # 소문자 영문, 최대 10개
 generator: crawler/gemini/gemini-flash-latest, claude  # 항목 작성 주체 목록 (자동 계산)
 itemCount: 8                 # 아래 ## 항목 수
+image: https://...           # 대표 이미지 (이미지가 있는 첫 항목, 자동 계산)
 ---
 
 ## 기사 제목
+
+![](https://원문-대표-이미지)  # 있을 때만 (images 가 채움)
 
 한국어 2~3문장 요약. 무엇이 새롭고 왜 중요한지.
 
@@ -77,7 +80,9 @@ itemCount: 8                 # 아래 ## 항목 수
 
 5. **보태기**: `npm run merge -- --by <claude|codex> --file /tmp/<by>.json`
    중복(오늘 이미 있음, 최근 7일 발행)은 자동으로 빠지고 결과가 출력된다
-6. **검증**: `npm run validate` 통과 확인
+6. **이미지·검증**: `npm run images` 로 대표 이미지가 없는 항목에 원문 og:image 를 채우고,
+   `npm run validate` 통과를 확인한다. 원문이 막혀 이미지가 없으면 상세를 쓸 때 쓴 다른 출처의
+   이미지 주소를 JSON 의 `image` 로 넣어도 된다 (이미지는 내려받지 않고 주소만 쓴다)
 7. **커밋**: 사용자가 요청했거나 예약 실행일 때만.
    대상은 `content/raw/<오늘>.json`, `content/news/<오늘>.md`, `content/items/<오늘>/` 뿐이다.
    메시지: `content: digest <오늘> (<by>)` → `git pull --rebase` 후 push

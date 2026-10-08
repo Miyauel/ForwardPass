@@ -12,7 +12,8 @@ summarize 단계는 Claude/Codex 가 대신할 수 있다 (AGENTS.md 참고).
   check     : LLM 제공자 키·모델 동작 확인
 
   merge     : 에이전트(Claude/Codex)가 쓴 항목을 오늘 다이제스트에 보탠다 (상세 포함 가능)
-  article   : 원문 본문 추출 (상세를 쓸 때 참고)
+  article   : 원문 본문·대표 이미지 추출 (상세를 쓸 때 참고)
+  images    : 오늘 항목들의 대표 이미지(og:image) 주소 채우기
 
 다이제스트는 하루 하나이고, 자체 크롤링·Claude·Codex 가 차례로 항목을 보탠다.
 보탤 때마다 오늘 이미 있는 URL 과 최근 7일 발행 URL 은 자동으로 빠진다.
@@ -85,6 +86,30 @@ def cmd_summarize(day: str, force: bool = False) -> int:
     )
     _print_merge("summarize", merged)
     _write_details(day, merged.added)
+    cmd_images(day)
+    return 0
+
+
+def cmd_images(day: str) -> int:
+    """오늘 다이제스트에서 대표 이미지가 없는 항목에 원문 og:image 주소를 채운다."""
+    from .article import fetch_page
+
+    digest = store.load_digest(day)
+    if not digest:
+        print(f"[images] 다이제스트가 없습니다: {day}")
+        return 1
+    found = 0
+    for e in digest.entries:
+        if e.image:
+            continue
+        image = fetch_page(e.url).image
+        if image:
+            e.image = image
+            store.set_item_image(day, e)
+            found += 1
+    store.save_digest(digest)
+    missing = sum(1 for e in digest.entries if not e.image)
+    print(f"[images] 새로 찾음 {found}, 이미지 없음 {missing} (없으면 사이트가 기본 카드로 대체)")
     return 0
 
 
@@ -108,15 +133,16 @@ def _write_details(day: str, entries) -> None:
 
 
 def cmd_article(url: str | None) -> int:
-    """원문 본문 추출 결과를 출력한다 (에이전트가 상세를 쓸 때 참고용)."""
-    from .article import fetch_article
+    """원문 본문·대표 이미지 추출 결과를 출력한다 (에이전트가 상세를 쓸 때 참고용)."""
+    from .article import fetch_page
 
     if not url:
         print("[article] --url 이 필요합니다.")
         return 2
-    text = fetch_article(url)
-    print(text if text else "[article] 본문을 가져오지 못했습니다 (차단·짧은 페이지). 다른 출처를 찾아보세요.")
-    return 0 if text else 1
+    page = fetch_page(url)
+    print(f"[image] {page.image or '-'}\n")
+    print(page.text if page.text else "[article] 본문을 가져오지 못했습니다 (차단·짧은 페이지). 다른 출처를 찾아보세요.")
+    return 0 if page.text else 1
 
 
 def cmd_merge(day: str, file: str | None, by: str | None) -> int:
@@ -135,7 +161,7 @@ def cmd_merge(day: str, file: str | None, by: str | None) -> int:
         print("[merge] --file 과 --by 가 필요합니다. 예: collector merge --by claude --file /tmp/claude.json")
         return 2
     data = json.loads(Path(file).read_text("utf-8"))
-    fields = ("title", "url", "source", "summary", "tags", "detail")
+    fields = ("title", "url", "source", "summary", "tags", "detail", "image")
     entries = [DigestEntry(**{k: e[k] for k in fields if k in e}) for e in data.get("entries", [])]
     try:
         merged = store.merge_entries(day, entries, by=by, headline=data.get("headline"), summary=data.get("summary"))
@@ -189,7 +215,7 @@ def cmd_check(day: str) -> int:
 
 def main() -> None:
     parser = argparse.ArgumentParser(prog="collector")
-    parser.add_argument("command", choices=["collect", "summarize", "run", "merge", "article", "recent", "validate", "check"])
+    parser.add_argument("command", choices=["collect", "summarize", "run", "merge", "article", "images", "recent", "validate", "check"])
     parser.add_argument("--date", default=config.today_kst(), help="YYYY-MM-DD (기본: 오늘 KST)")
     parser.add_argument("--force", action="store_true", help="이미 있는 raw/news 를 덮어쓴다")
     parser.add_argument("--days", type=int, default=config.DEDUPE_DAYS, help="recent 조회 기간")
@@ -204,6 +230,7 @@ def main() -> None:
         "run": lambda: cmd_collect(args.date, args.force) or cmd_summarize(args.date, args.force),
         "merge": lambda: cmd_merge(args.date, args.file, args.by),
         "article": lambda: cmd_article(args.url),
+        "images": lambda: cmd_images(args.date),
         "recent": lambda: cmd_recent(args.date, args.days),
         "validate": lambda: cmd_validate(args.date),
         "check": lambda: cmd_check(args.date),

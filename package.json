@@ -18,6 +18,7 @@
     "recent": "uv run --package collector collector recent",
     "merge": "uv run --package collector collector merge",
     "article": "uv run --package collector collector article",
+    "images": "uv run --package collector collector images",
     "validate": "uv run --package collector collector validate"
   }
 }

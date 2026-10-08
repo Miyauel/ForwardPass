@@ -26,6 +26,7 @@ class DigestEntry:
     tags: list[str] = field(default_factory=list)
     by: str = ""  # 작성 주체: crawler/<provider>/<model> | claude | codex
     detail: str = ""  # 상세 페이지 본문 (Markdown). 없으면 상세 페이지를 만들지 않는다
+    image: str = ""  # 원문 대표 이미지 URL (og:image). 내려받지 않고 원본 주소를 그대로 쓴다
 
     @property
     def id(self) -> str:
@@ -51,6 +52,11 @@ class Digest:
             for t in e.tags:
                 seen.setdefault(t.lower(), None)
         return list(seen)[:10]
+
+    @property
+    def image(self) -> str:
+        """대표 이미지: 이미지가 있는 첫 항목 (목록 썸네일용)"""
+        return next((e.image for e in self.entries if e.image), "")
 
     @property
     def generator(self) -> str:

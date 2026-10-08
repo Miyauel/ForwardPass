@@ -21,6 +21,7 @@ _HEADING_RE = re.compile(r"^## (.+)$", re.M)
 _SOURCE_LINK_RE = re.compile(r"^- 출처: \[([^\]]*)\]\((\S+?)\)\s*$", re.M)
 _TAGS_RE = re.compile(r"^- 태그: (.*)$", re.M)
 _BY_RE = re.compile(r"^- 작성: (.*)$", re.M)
+_IMAGE_RE = re.compile(r"^!\[[^\]]*\]\((\S+?)\)\s*$", re.M)
 _FRONT_RE = re.compile(r"\A---\n(.*?)\n---\n", re.S)
 REQUIRED_FIELDS = {"title": str, "date": str, "summary": str, "tags": list, "generator": str, "itemCount": int}
 
@@ -95,6 +96,9 @@ def parse_digest(text: str) -> tuple[dict, list[DigestEntry]]:
         tags = _TAGS_RE.search(rest)
         by = _BY_RE.search(rest)
         summary = rest[: link.start()] if link else rest
+        image = _IMAGE_RE.search(summary)
+        if image:
+            summary = summary[: image.start()] + summary[image.end():]
         entries.append(
             DigestEntry(
                 title=h.group(1).strip(),
@@ -103,6 +107,7 @@ def parse_digest(text: str) -> tuple[dict, list[DigestEntry]]:
                 summary=summary.strip(),
                 tags=[t.strip() for t in tags.group(1).split(",") if t.strip()] if tags else [],
                 by=by.group(1).strip() if by else "",
+                image=image.group(1) if image else "",
             )
         )
     return front, entries
@@ -129,9 +134,14 @@ def save_digest(digest: Digest) -> None:
         "generator": digest.generator,
         "itemCount": len(digest.entries),
     }
+    if digest.image:
+        front["image"] = digest.image
     lines = ["---", yaml.safe_dump(front, allow_unicode=True, sort_keys=False).strip(), "---", ""]
     for e in digest.entries:
-        lines += [f"## {e.title}", "", e.summary, "", f"- 출처: [{e.source}]({e.url})"]
+        lines += [f"## {e.title}", ""]
+        if e.image:
+            lines += [f"![]({e.image})", ""]
+        lines += [e.summary, "", f"- 출처: [{e.source}]({e.url})"]
         if e.tags:
             lines.append(f"- 태그: {', '.join(e.tags)}")
         if e.by:
@@ -156,10 +166,26 @@ def save_item(day: str, entry: DigestEntry, detail: str, detail_by: str) -> None
         "by": entry.by,
         "detailBy": detail_by,
     }
+    if entry.image:
+        front["image"] = entry.image
     p = item_path(day, entry.id)
     p.parent.mkdir(parents=True, exist_ok=True)
     body = yaml.safe_dump(front, allow_unicode=True, sort_keys=False).strip()
     p.write_text(f"---\n{body}\n---\n\n{detail.strip()}\n", encoding="utf-8")
+
+
+def set_item_image(day: str, entry: DigestEntry) -> None:
+    """상세 파일이 있으면 frontmatter 의 대표 이미지를 갱신한다."""
+    p = item_path(day, entry.id)
+    if not p.exists() or not entry.image:
+        return
+    text = p.read_text("utf-8").replace("\r\n", "\n")
+    m = _FRONT_RE.match(text)
+    front = (yaml.safe_load(m.group(1)) if m else None) or {}
+    front["image"] = entry.image
+    body = yaml.safe_dump(front, allow_unicode=True, sort_keys=False).strip()
+    rest = text[m.end():] if m else text
+    p.write_text(f"---\n{body}\n---\n{rest}", encoding="utf-8")
 
 
 def attach_detail(day: str, url: str, detail: str, detail_by: str) -> bool:

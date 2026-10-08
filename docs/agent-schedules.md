@@ -27,7 +27,7 @@ AGENTS.md 의 "오늘 다이제스트에 보태줘" 절차를 그대로 따른�
 - 항목은 최대 6개. 이미 있는 항목에 없는 영역(연구, 오픈소스, 국내 소식 등)을 우선한다.
 - 각 항목에 AGENTS.md '상세 작성 기준'에 따라 detail 을 쓴다 (npm run article 로 원문 확인).
   오늘 이미 있지만 상세가 없는 항목에도 detail 을 붙인다.
-- npm run merge -- --by <by> --file /tmp/<by>.json 후 npm run validate 가 통과해야 한다.
+- npm run merge -- --by <by> --file /tmp/<by>.json → npm run images → npm run validate 가 통과해야 한다.
 - content/raw/<오늘>.json, content/news/<오늘>.md, content/items/<오늘>/ 만 커밋하고, git pull --rebase 후 main 에 push 한다.
   메시지: "content: digest <오늘> (<by>)"
 - 마지막에 추가 수, 중복으로 빠진 수, 실패한 소스를 한 줄씩 보고한다.
