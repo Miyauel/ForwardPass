@@ -3,11 +3,11 @@ import { defineAstroPaperConfig } from "./src/types/config";
 export default defineAstroPaperConfig({
   site: {
     // 배포 후 실제 도메인으로 교체
-    url: "https://forwardpass.vercel.app/",
+    url: "https://forward-pass-theta.vercel.app/",
     title: "ForwardPass",
     description: "매일 아침 정리하는 AI 신기술 소식",
     author: "ForwardPass",
-    profile: "https://forwardpass.vercel.app/",
+    profile: "https://forward-pass-theta.vercel.app/",
     ogImage: "default-og.jpg",
     lang: "ko",
     timezone: "Asia/Seoul",
