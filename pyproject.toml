@@ -1,0 +1,4 @@
+# uv workspace 루트 (가상 루트: 자체 패키지 없음)
+# 새 Python 서비스는 services/ 아래에 추가하면 자동으로 멤버가 된다.
+[tool.uv.workspace]
+members = ["services/*"]

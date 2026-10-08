@@ -1,0 +1,22 @@
+{
+  "name": "forwardpass",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w apps/web",
+    "build": "npm run build -w apps/web",
+    "preview": "npm run preview -w apps/web",
+    "collect": "uv run --package collector collector collect",
+    "summarize": "uv run --package collector collector summarize",
+    "daily": "uv run --package collector collector run",
+    "llm:check": "uv run --package collector collector check",
+    "recent": "uv run --package collector collector recent",
+    "merge": "uv run --package collector collector merge",
+    "validate": "uv run --package collector collector validate"
+  }
+}

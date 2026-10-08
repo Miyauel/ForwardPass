@@ -1,0 +1,129 @@
+# 수집 대상 목록
+#
+# type      : 수집 방식 (fetch.py 의 HANDLERS 참고). RSS 가 있으면 rss 가 가장 안정적이다
+# category  : news | research | repo | model | community  (요약 시 골고루 섞는 기준)
+# limit     : 소스당 최대 항목 수 (키워드 필터 후 적용)
+# keywords  : 제목·발췌에 하나라도 있어야 통과. [ai] 는 fetch.py 의 AI_KEYWORDS 로 대체
+# enabled   : false 로 두면 건너뜀
+#
+# 날짜가 없는 소스(트렌딩 등)는 최근 7일 중복 제거로 '새로 뜬 것'만 남는다.
+
+sources:
+  # ── 공식 발표 ──────────────────────────────────────────
+  - name: OpenAI News
+    type: rss
+    url: https://openai.com/news/rss.xml
+    category: news
+    limit: 8
+
+  - name: Anthropic News
+    type: anthropic
+    category: news
+    limit: 8
+
+  - name: Google AI Blog
+    type: rss
+    url: https://blog.google/technology/ai/rss/
+    category: news
+    limit: 6
+
+  - name: Google DeepMind
+    type: rss
+    url: https://deepmind.google/blog/rss.xml
+    category: news
+    limit: 6
+
+  - name: Meta AI Blog
+    type: meta_ai
+    category: news
+    limit: 5
+
+  # ── 해외 테크 미디어 ────────────────────────────────────
+  - name: TechCrunch AI
+    type: rss
+    url: https://techcrunch.com/category/artificial-intelligence/feed/
+    category: news
+    limit: 8
+
+  - name: The Verge AI
+    type: rss
+    url: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+    category: news
+    limit: 6
+
+  - name: MIT Technology Review AI
+    type: rss
+    url: https://www.technologyreview.com/topic/artificial-intelligence/feed
+    category: news
+    limit: 5
+
+  - name: Simon Willison
+    type: rss
+    url: https://simonwillison.net/atom/everything/
+    category: community
+    limit: 5
+
+  # ── 국내 ───────────────────────────────────────────────
+  - name: GeekNews
+    type: rss
+    url: https://news.hada.io/rss/news
+    category: community
+    limit: 10
+    keywords: [ai]
+
+  - name: AI타임스
+    type: rss
+    url: https://www.aitimes.com/rss/allArticle.xml
+    category: news
+    limit: 10
+
+  - name: ZDNet Korea
+    type: rss
+    url: https://feeds.feedburner.com/zdkorea
+    category: news
+    limit: 8
+    keywords: [ai]
+
+  # ── 커뮤니티 ───────────────────────────────────────────
+  - name: Hacker News
+    type: hn
+    category: community
+    limit: 10
+    min_points: 100
+    keywords: [ai]
+
+  - name: r/LocalLLaMA
+    type: rss
+    url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day
+    category: community
+    limit: 5
+
+  # ── 연구 ───────────────────────────────────────────────
+  - name: HF Daily Papers
+    type: hf_papers
+    category: research
+    limit: 10
+
+  - name: arXiv cs.AI
+    type: rss
+    url: https://rss.arxiv.org/rss/cs.AI
+    category: research
+    limit: 5
+
+  # ── 오픈소스·모델 ──────────────────────────────────────
+  - name: GitHub Trending
+    type: github_trending
+    url: https://github.com/trending?since=daily
+    category: repo
+    limit: 10
+    keywords: [ai]
+
+  - name: Trendshift
+    type: trendshift
+    category: repo
+    limit: 10
+
+  - name: HF Trending Models
+    type: hf_models
+    category: model
+    limit: 8

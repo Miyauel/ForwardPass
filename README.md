@@ -1,0 +1,88 @@
+# ForwardPass
+
+매일 AI 신기술 소식을 크롤링하고 LLM으로 요약해 공유하는 사이트. 전부 무료 티어로 운영한다.
+
+## 아키텍처
+
+```
+┌───────────────────────── GitHub Actions (매일 07:00 KST) ─────────────────────────┐
+│                                                                                   │
+│  services/collector (Python)                                                      │
+│    collect   ──▶ content/raw/2026-10-08.json                                      │
+│    summarize ──▶ content/news/2026-10-08.md   ◀── 또는 Claude / Codex 가 작성      │
+│                                                                                   │
+└──────────────────────────────┬────────────────────────────────────────────────────┘
+                               │ git push
+                               ▼
+                   Vercel ── apps/web (Astro) 빌드 ──▶ 정적 사이트
+```
+
+| 경로 | 역할 | 기술 |
+|---|---|---|
+| `apps/web` | 사이트 | Astro + [AstroPaper](https://github.com/satnaing/astro-paper) 테마 (npm workspace) |
+| `services/collector` | 수집·요약 | Python 3.12, uv, feedparser, httpx |
+| `content/` | 데이터 (Git = DB) | Markdown / JSON |
+| `.github/workflows` | 스케줄 실행 | GitHub Actions cron |
+
+**설계 원칙: 앱과 데이터를 분리한다.** 사이트는 `content/news/*.md`를 읽기만 한다.
+그래서 Astro를 Next.js로 바꾸거나, 요약 주체를 Gemini에서 Claude로 바꿔도 다른 쪽은 손대지 않는다.
+둘 사이의 약속은 [AGENTS.md](AGENTS.md)의 '콘텐츠 계약' 하나뿐이다.
+
+## 시작하기
+
+```bash
+npm install          # 사이트 의존성
+uv sync --all-packages  # Python 의존성
+cp .env.example .env    # API 키 입력 (하나 이상)
+npm run llm:check    # 키·모델 동작 확인
+
+npm run collect      # 1단계: 수집만
+npm run summarize    # 2단계: LLM 요약
+npm run daily        # 1+2단계
+npm run dev          # 사이트 로컬 실행 (http://localhost:4321)
+```
+
+## 작성 주체
+
+다이제스트는 하루 하나이고, 여러 주체가 차례로 **항목을 보탠다**. 중복은 자동으로 빠진다.
+
+| 시각 (KST) | 주체 | 필수 |
+|---|---|---|
+| 07:00 | 자체 크롤링 + 무료 LLM (GitHub Actions) | ✅ |
+| 08:07 | Claude 예약 실행 | 선택 |
+| 09:07 | Codex 예약 작업 | 선택 |
+
+- **자체 크롤링**: 무료 LLM 여러 개(Gemini, SambaNova, OpenRouter, Mistral, Groq)를 날짜별로 순환하고
+  실패하면 자동 폴백한다. 제공자·모델은 `services/collector/providers.yaml`에서 관리한다.
+- **Claude · Codex**: [AGENTS.md](AGENTS.md)의 절차대로 빠진 소식을 보탠다.
+  예약 설정은 [docs/agent-schedules.md](docs/agent-schedules.md) 참고.
+
+중복 판단은 저장소의 `content/` 기록을 공유하는 방식이라 별도 DB나 MCP가 필요 없다.
+
+```bash
+npm run recent     # 오늘 포함 최근 7일 발행 항목 (작성 주체 포함)
+npm run merge -- --by claude --file /tmp/claude.json   # 항목 보태기 (중복 자동 제외)
+npm run validate   # 오늘 다이제스트 형식·중복 검사
+```
+
+## 배포 설정
+
+1. GitHub 저장소 → Settings → Secrets and variables → Actions
+   - Secrets: `GEMINI_API_KEY`, `SAMBANOVA_API_KEY`, `OPENROUTER_API_KEY`, `MISTRAL_API_KEY`, `GROQ_API_KEY`
+     (있는 것만 등록하면 된다)
+2. Vercel → New Project → 이 저장소 Import
+   - Root Directory는 **저장소 루트 그대로** 둔다 (사이트가 루트의 `content/`를 읽음)
+   - 빌드 설정은 루트의 `vercel.json`이 지정한다 (빌드 `npm run build`, 출력 `apps/web/dist`)
+   - `content/raw`·`services`·`docs`만 바뀐 커밋은 빌드를 건너뛴다 (`ignoreCommand`)
+3. `apps/web/astro-paper.config.ts`의 `url`을 실제 도메인으로 수정
+   (링크 미리보기 이미지 주소가 이 값으로 만들어진다)
+
+## 소스 추가
+
+`services/collector/sources.yaml`에 추가한다. 현재 19개 소스(공식 발표, 해외·국내 미디어,
+커뮤니티, 논문, GitHub·HF 트렌딩)를 수집한다.
+
+- RSS가 있으면 `type: rss` 한 줄로 끝난다 (가장 안정적)
+- 없으면 `fetch.py`에 핸들러를 만들고 `HANDLERS`에 등록한다 (현재 HTML 스크래핑: GitHub Trending, Trendshift, Anthropic, Meta AI)
+- `keywords: [ai]`로 AI 관련 글만 거를 수 있다 (영문은 단어 단위 매칭)
+- 소스를 잠시 끄려면 `enabled: false`

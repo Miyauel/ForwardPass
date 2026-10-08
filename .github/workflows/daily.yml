@@ -1,0 +1,55 @@
+name: daily-digest
+
+on:
+  schedule:
+    - cron: "0 22 * * *" # 매일 07:00 KST
+  workflow_dispatch: {}  # 수동 실행 버튼
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Collect
+        run: uv run --package collector collector collect
+
+      # 키가 있는 제공자만 사용. 날짜별 순환 + 실패 시 자동 폴백
+      # 오늘 다이제스트에 항목을 보탠다 (이미 있으면 중복 제외하고 추가)
+      - name: Summarize
+        id: summarize
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SAMBANOVA_API_KEY: ${{ secrets.SAMBANOVA_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: uv run --package collector collector summarize
+
+      # 요약이 실패해도 수집 결과(raw)는 커밋해 둔다 → 나중에 Claude/Codex 로 요약 가능
+      - name: Commit content
+        run: |
+          git config user.name "forwardpass-bot"
+          git config user.email "forwardpass-bot@users.noreply.github.com"
+          git add content/
+          git diff --cached --quiet && echo "no changes" && exit 0
+          git commit -m "content: digest $(TZ=Asia/Seoul date +%F) (crawler)"
+          git pull --rebase
+          git push
+        # push 되면 Vercel 이 자동으로 apps/web 을 다시 빌드·배포한다
+
+      - name: Report summarize failure
+        if: steps.summarize.outcome == 'failure'
+        run: |
+          echo "::error::모든 LLM 제공자가 실패했습니다. raw 데이터는 커밋되었습니다."
+          exit 1

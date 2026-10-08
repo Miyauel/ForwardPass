@@ -1,0 +1,44 @@
+# LLM 제공자 목록 (모두 OpenAI 호환 /chat/completions)
+#
+# 동작 방식
+#   - key_env 에 해당하는 환경변수가 없는 제공자는 건너뛴다
+#   - 날짜별로 시작 제공자가 순환한다 (골고루 사용)
+#   - 실패하면(429·5xx·타임아웃·잘못된 JSON) 같은 제공자의 다음 모델 → 다음 제공자 순으로 넘어간다
+#   - models 는 위에서부터 시도한다. 모델이 단종되면 목록만 고치면 된다
+#
+# json_mode: response_format=json_object 지원 여부 (미지원이어도 응답에서 JSON 을 추출한다)
+
+providers:
+  - name: gemini
+    base_url: https://generativelanguage.googleapis.com/v1beta/openai
+    key_env: GEMINI_API_KEY
+    models: [gemini-flash-latest, gemini-flash-lite-latest]
+    json_mode: true
+
+  - name: sambanova
+    base_url: https://api.sambanova.ai/v1
+    key_env: SAMBANOVA_API_KEY
+    models: [DeepSeek-V3.1, gpt-oss-120b, Meta-Llama-3.3-70B-Instruct]
+    json_mode: true
+
+  - name: openrouter
+    base_url: https://openrouter.ai/api/v1
+    key_env: OPENROUTER_API_KEY
+    models:
+      - openai/gpt-oss-120b:free
+      - meta-llama/llama-3.3-70b-instruct:free
+      - qwen/qwen3-coder:free
+    json_mode: false
+
+  - name: mistral
+    base_url: https://api.mistral.ai/v1
+    key_env: MISTRAL_API_KEY
+    models: [mistral-small-latest, mistral-medium-latest]
+    json_mode: true
+
+  # 분당 8,000 토큰 제한이 있어 입력이 크면 실패할 수 있다. 마지막 예비로 둔다
+  - name: groq
+    base_url: https://api.groq.com/openai/v1
+    key_env: GROQ_API_KEY
+    models: [openai/gpt-oss-120b, openai/gpt-oss-20b]
+    json_mode: true

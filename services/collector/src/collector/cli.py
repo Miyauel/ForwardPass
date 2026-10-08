@@ -1,0 +1,176 @@
+"""
+파이프라인은 두 단계로 나뉜다.
+
+  collect   : 소스 수집 → content/raw/YYYY-MM-DD.json
+  summarize : raw JSON → LLM 요약 → content/news/YYYY-MM-DD.md
+
+summarize 단계는 Claude/Codex 가 대신할 수 있다 (AGENTS.md 참고).
+
+보조 명령
+  recent    : 최근 발행된 항목 목록 (에이전트가 중복을 피하려고 먼저 본다)
+  validate  : 다이제스트의 형식·중복 검사 (커밋 전 필수)
+  check     : LLM 제공자 키·모델 동작 확인
+
+  merge     : 에이전트(Claude/Codex)가 쓴 항목을 오늘 다이제스트에 보탠다
+
+다이제스트는 하루 하나이고, 자체 크롤링·Claude·Codex 가 차례로 항목을 보탠다.
+보탤 때마다 오늘 이미 있는 URL 과 최근 7일 발행 URL 은 자동으로 빠진다.
+collect 는 오늘 raw 가 이미 있으면 건너뛴다 (--force 로 다시 수집).
+"""
+
+import argparse
+import sys
+
+from . import config, store
+from .fetch import fetch_all
+
+
+def cmd_collect(day: str, force: bool = False) -> int:
+    print(f"[collect] {day}")
+    if store.raw_path(day).exists() and not force:
+        print("[collect] 오늘 raw 가 이미 있어 건너뜁니다 (--force 로 다시 수집).")
+        return 0
+    seen = store.recent_urls(day)
+    items, urls = [], set()
+    for it in fetch_all():
+        if it.url and it.url not in seen and it.url not in urls:
+            urls.add(it.url)
+            items.append(it)
+    store.save_raw(day, items)
+    print(f"[collect] {len(items)} items -> {store.raw_path(day).relative_to(config.ROOT)}")
+    return 0
+
+
+def _print_merge(label: str, result) -> None:
+    for e in result.added:
+        print(f"  [add]  {e.title}")
+    for title, reason in result.skipped:
+        print(f"  [skip] {title} — {reason}")
+    print(f"[{label}] 추가 {len(result.added)}, 건너뜀 {len(result.skipped)}, "
+          f"오늘 총 {len(result.digest.entries)}개 -> {store.news_path(result.digest.date).relative_to(config.ROOT)}")
+
+
+def cmd_summarize(day: str, force: bool = False) -> int:
+    """자체 크롤링 결과를 무료 LLM 으로 요약해 오늘 다이제스트에 보탠다."""
+    from .llm import LLMError
+    from .summarize import summarize
+
+    if not store.raw_path(day).exists():
+        print(f"[summarize] raw 파일이 없습니다: {day}. 먼저 collect 를 실행하세요.")
+        return 1
+    if force and store.news_path(day).exists():
+        store.news_path(day).unlink()
+
+    existing = store.load_digest(day)
+    taken = {store.normalize_url(e.url) for e in existing.entries} if existing else set()
+    items = [it for it in store.load_raw(day) if store.normalize_url(it.url) not in taken]
+    if not items:
+        print("[summarize] 새로 요약할 항목이 없어 건너뜁니다.")
+        return 0
+    try:
+        result = summarize(day, items)
+    except LLMError as e:
+        print(f"[summarize] 실패: {e}")
+        return 1
+
+    # 이미 다른 주체가 쓴 다이제스트가 있으면 헤드라인은 유지하고 항목만 보탠다
+    merged = store.merge_entries(
+        day, result.entries, by=f"crawler/{result.generator}",
+        headline=None if existing else result.headline,
+        summary=None if existing else result.summary,
+    )
+    _print_merge("summarize", merged)
+    return 0
+
+
+def cmd_merge(day: str, file: str | None, by: str | None) -> int:
+    """
+    에이전트(Claude/Codex)가 쓴 항목 JSON 을 오늘 다이제스트에 보탠다.
+    JSON: {"headline"?: str, "summary"?: str,
+           "entries": [{"title", "url", "source", "summary", "tags": [..]}]}
+    """
+    import json
+    from pathlib import Path
+
+    from .models import DigestEntry
+
+    if not file or not by:
+        print("[merge] --file 과 --by 가 필요합니다. 예: collector merge --by claude --file /tmp/claude.json")
+        return 2
+    data = json.loads(Path(file).read_text("utf-8"))
+    fields = ("title", "url", "source", "summary", "tags")
+    entries = [DigestEntry(**{k: e[k] for k in fields if k in e}) for e in data.get("entries", [])]
+    try:
+        merged = store.merge_entries(day, entries, by=by, headline=data.get("headline"), summary=data.get("summary"))
+    except (ValueError, TypeError) as e:
+        print(f"[merge] 실패: {e}")
+        return 1
+    _print_merge("merge", merged)
+    return 0
+
+
+def cmd_recent(day: str, days: int) -> int:
+    entries = store.published_entries(day, days, include_today=True)
+    print(f"[recent] {day} 포함 최근 {days}일간 발행된 항목 {len(entries)}개 (날짜, 작성, 제목, URL)")
+    for e in entries:
+        print(f"{e.date}	{e.by}	{e.title}	{e.url}")
+    return 0
+
+
+def cmd_validate(day: str) -> int:
+    errors, warnings = store.validate_digest(day)
+    for w in warnings:
+        print(f"  [warn]  {w}")
+    for e in errors:
+        print(f"  [error] {e}")
+    print(f"[validate] {day}: " + ("통과" if not errors else f"실패 ({len(errors)}건)"))
+    return 1 if errors else 0
+
+
+def cmd_check(day: str) -> int:
+    """키가 설정된 제공자마다 짧은 요청을 보내 동작 여부를 확인한다."""
+    from .llm import chat_json, load_providers, rotation_order
+
+    providers = load_providers()
+    active = [p for p in providers if p.api_key]
+    for p in providers:
+        if not p.api_key:
+            reason = "형식 오류 (공백·한글 포함)" if p.raw_key else "없음"
+            print(f"  [skip] {p.name}: {p.key_env} {reason}")
+            continue
+        for model in p.models:
+            try:
+                chat_json(p, model, "JSON 으로만 답한다.", '{"ok": true} 를 그대로 출력', timeout=30)
+                print(f"  [ok]   {p.name}/{model}")
+            except Exception as e:
+                print(f"  [fail] {p.name}/{model}: {str(e)[:120]}")
+
+    order = " → ".join(p.name for p in rotation_order(day, active)) or "(없음)"
+    print(f"\n{day} 시도 순서: {order}")
+    return 0 if active else 1
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(prog="collector")
+    parser.add_argument("command", choices=["collect", "summarize", "run", "merge", "recent", "validate", "check"])
+    parser.add_argument("--date", default=config.today_kst(), help="YYYY-MM-DD (기본: 오늘 KST)")
+    parser.add_argument("--force", action="store_true", help="이미 있는 raw/news 를 덮어쓴다")
+    parser.add_argument("--days", type=int, default=config.DEDUPE_DAYS, help="recent 조회 기간")
+    parser.add_argument("--file", help="merge 할 항목 JSON 경로")
+    parser.add_argument("--by", help="merge 작성 주체 (claude, codex 등)")
+    args = parser.parse_args()
+
+    commands = {
+        "collect": lambda: cmd_collect(args.date, args.force),
+        "summarize": lambda: cmd_summarize(args.date, args.force),
+        "run": lambda: cmd_collect(args.date, args.force) or cmd_summarize(args.date, args.force),
+        "merge": lambda: cmd_merge(args.date, args.file, args.by),
+        "recent": lambda: cmd_recent(args.date, args.days),
+        "validate": lambda: cmd_validate(args.date),
+        "check": lambda: cmd_check(args.date),
+    }
+    sys.exit(commands[args.command]())
+
+
+if __name__ == "__main__":
+    main()
