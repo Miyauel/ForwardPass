@@ -1,5 +1,7 @@
 # ForwardPass
 
+사이트: https://forward-pass-theta.vercel.app/
+
 매일 AI 신기술 소식을 크롤링하고 LLM으로 요약해 공유하는 사이트. 전부 무료 티어로 운영한다.
 
 ## 아키텍처
@@ -52,7 +54,7 @@ npm run dev          # 사이트 로컬 실행 (http://localhost:4321)
 | 08:07 | Claude 예약 실행 | 선택 |
 | 09:07 | Codex 예약 작업 | 선택 |
 
-- **자체 크롤링**: 무료 LLM 여러 개(Gemini, SambaNova, OpenRouter, Mistral, Groq)를 날짜별로 순환하고
+- **자체 크롤링**: 무료 LLM 여러 개(Gemini, Groq, OpenRouter, Mistral)를 날짜별로 순환하고
   실패하면 자동 폴백한다. 제공자·모델은 `services/collector/providers.yaml`에서 관리한다.
 - **Claude · Codex**: [AGENTS.md](AGENTS.md)의 절차대로 빠진 소식을 보탠다.
   예약 설정은 [docs/agent-schedules.md](docs/agent-schedules.md) 참고.
@@ -63,8 +65,12 @@ npm run dev          # 사이트 로컬 실행 (http://localhost:4321)
 npm run recent     # 오늘 포함 최근 7일 발행 항목 (작성 주체 포함)
 npm run merge -- --by claude --file /tmp/claude.json   # 항목 보태기 (중복 자동 제외)
 npm run validate   # 오늘 다이제스트 형식·중복 검사
-npm run article -- --url https://...   # 원문 본문 추출 (상세 작성용)
+npm run article -- --url https://...   # 원문 본문·대표 이미지 추출 (상세 작성용)
+npm run images     # 오늘 항목의 대표 이미지(og:image 주소) 채우기
 ```
+
+지난 날짜 채우기(백필): `uv run --package collector collector collect --backfill --date YYYY-MM-DD`
+과거 데이터를 주는 소스만 쓰고(트렌딩 소스 제외), 그 날짜에 실제 발행된 기사만 남긴다.
 
 브리핑 페이지는 요약만 보여주고, 각 소식의 **자세히 보기**(`/posts/<날짜>/<id>/`)에서
 원문 본문을 바탕으로 한 상세 정리(핵심 내용·배경·왜 중요한가)를 보여준다.
@@ -73,8 +79,10 @@ npm run article -- --url https://...   # 원문 본문 추출 (상세 작성용)
 ## 배포 설정
 
 1. GitHub 저장소 → Settings → Secrets and variables → Actions
-   - Secrets: `GEMINI_API_KEY`, `SAMBANOVA_API_KEY`, `OPENROUTER_API_KEY`, `MISTRAL_API_KEY`, `GROQ_API_KEY`
+   - Secrets: `GEMINI_API_KEY`, `GROQ_API_KEY`, `OPENROUTER_API_KEY`, `MISTRAL_API_KEY`
      (있는 것만 등록하면 된다)
+   - Settings → Actions → General → Workflow permissions: **Read and write**
+   - 키 동작 확인: Actions → **llm-check** → Run workflow (키 값은 출력하지 않고 ok/fail 만 표시)
 2. Vercel → New Project → 이 저장소 Import
    - Root Directory는 **저장소 루트 그대로** 둔다 (사이트가 루트의 `content/`를 읽음)
    - 빌드 설정은 루트의 `vercel.json`이 지정한다 (빌드 `npm run build`, 출력 `apps/web/dist`)
