@@ -24,7 +24,10 @@ const posts = defineCollection({
       itemCount: z.number().int().nonnegative(),
     })
     .transform(d => ({
-      title: d.title,
+      // 목록·페이지 제목은 날짜로 통일해 '하루치 브리핑'임이 드러나게 한다.
+      // 데이터의 title(그날의 헤드라인)은 부제로 쓴다.
+      title: `${d.date.getUTCMonth() + 1}월 ${d.date.getUTCDate()}일 AI 브리핑`,
+      headline: d.title,
       description: d.summary,
       pubDatetime: new Date(d.date.getTime() - PUBLISH_HOUR_OFFSET_MS),
       modDatetime: null,
@@ -41,6 +44,21 @@ const posts = defineCollection({
     })),
 });
 
+// 항목 상세 (content/items/<날짜>/<id>.md). id 는 "2026-10-08/abcd1234" 형태
+const items = defineCollection({
+  loader: glob({ pattern: "*/*.md", base: "../../content/items" }),
+  schema: z.object({
+    title: z.string(),
+    date: z.coerce.date(),
+    url: z.url(),
+    source: z.string(),
+    summary: z.string(),
+    tags: z.array(z.string()).default([]),
+    by: z.string(),
+    detailBy: z.string(),
+  }),
+});
+
 const pages = defineCollection({
   loader: glob({ pattern: "**/[^_]*.{md,mdx}", base: "./src/content/pages" }),
   schema: z.object({
@@ -51,4 +69,4 @@ const pages = defineCollection({
   }),
 });
 
-export const collections = { posts, pages };
+export const collections = { posts, items, pages };

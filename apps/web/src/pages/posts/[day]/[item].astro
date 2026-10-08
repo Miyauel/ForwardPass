@@ -1,0 +1,92 @@
+---
+/**
+ * 항목 상세 페이지: /posts/<날짜>/<id>/
+ * 브리핑 페이지는 요약만, 여기서는 원문 기반 상세 정리를 보여준다.
+ */
+import { getCollection, render } from "astro:content";
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+import Tag from "@/components/Tag.astro";
+import { slugifyStr } from "@/utils/slugify";
+import config from "@/config";
+
+export async function getStaticPaths() {
+  const [items, posts] = await Promise.all([getCollection("items"), getCollection("posts")]);
+  return items.map(item => {
+    const [day, id] = item.id.split("/");
+    const siblings = items.filter(i => i.id.startsWith(`${day}/`));
+    return {
+      params: { day, item: id },
+      props: { item, briefing: posts.find(p => p.id === day), siblings },
+    };
+  });
+}
+
+const { item, briefing, siblings } = Astro.props;
+const { Content } = await render(item);
+const day = item.id.split("/")[0];
+const briefingUrl = `/posts/${day}/`;
+const briefingTitle = briefing?.data.title ?? `${day} AI 브리핑`;
+const others = siblings.filter(s => s.id !== item.id);
+const ogImage = config.features.dynamicOgImage ? `${briefingUrl}index.png` : undefined;
+---
+
+<Layout
+  title={`${item.data.title} | ${config.site.title}`}
+  description={item.data.summary}
+  ogImage={ogImage}
+>
+  <Header />
+  <main id="main-content" class="app-layout mt-8" data-pagefind-body>
+    <a href={briefingUrl} class="text-muted-foreground hover:text-accent text-sm">
+      ← {briefingTitle}
+    </a>
+
+    <h1 class="text-accent mt-3 text-2xl font-bold sm:text-3xl">{item.data.title}</h1>
+    <p class="text-muted-foreground mt-2 text-sm">
+      {item.data.source} · {day}
+    </p>
+
+    <p class="border-accent mt-6 border-l-4 pl-4">{item.data.summary}</p>
+
+    <article id="article" class="app-prose max-w-app mt-8 w-full">
+      <Content />
+    </article>
+
+    <a
+      href={item.data.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="border-accent text-accent hover:bg-accent hover:text-accent-foreground mt-8 inline-block rounded-md border px-4 py-2 text-sm font-semibold"
+    >
+      원문 보기 ({item.data.source}) ↗
+    </a>
+
+    <ul class="mt-8 flex flex-wrap gap-4">
+      {item.data.tags.map(tag => <Tag tag={slugifyStr(tag)} tagName={tag} size="sm" />)}
+    </ul>
+
+    <p class="text-muted-foreground mt-6 text-xs">
+      요약: {item.data.by} · 상세: {item.data.detailBy} · AI가 원문을 바탕으로 정리했습니다. 중요한 내용은 원문에서 확인하세요.
+    </p>
+
+    {
+      others.length > 0 && (
+        <nav aria-label="같은 날 다른 소식" class="border-border mt-10 border-t border-dashed pt-6">
+          <p class="mb-3 text-sm font-semibold">같은 날 다른 소식</p>
+          <ul class="space-y-1 text-sm">
+            {others.map(o => (
+              <li>
+                <a href={`/posts/${o.id}/`} class="hover:text-accent underline-offset-4 hover:underline">
+                  {o.data.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )
+    }
+  </main>
+  <Footer />
+</Layout>

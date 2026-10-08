@@ -73,9 +73,11 @@ const {
   hideEditPost,
   generator,
   itemCount,
+  headline,
 } = post.data;
 
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
+const stories = headings.filter(h => h.depth === 2);
 
 let ogImageUrl: string | undefined;
 
@@ -136,12 +138,28 @@ const ogImage = ogImageUrl
       <EditPost {hideEditPost} {post} class="max-sm:hidden" />
     </div>
 
-    <p class="text-muted-foreground mt-4 border-l-4 border-accent pl-4">
+    <p class="mt-6 text-xl font-bold sm:text-2xl">{headline}</p>
+    <p class="text-muted-foreground border-accent mt-3 border-l-4 pl-4">
       {description}
     </p>
-    <p class="text-muted-foreground mt-2 text-sm">
-      {itemCount}개 소식 · 작성: {generator}
-    </p>
+
+    <nav aria-label="오늘의 소식" class="border-border mt-8 rounded-md border p-4">
+      <p class="mb-2 text-sm font-semibold">
+        오늘의 소식 {itemCount}개
+        <span class="text-muted-foreground font-normal"> · 작성: {generator}</span>
+      </p>
+      <ol class="marker:text-accent list-decimal space-y-1 ps-5 text-sm">
+        {
+          stories.map(h => (
+            <li>
+              <a href={`#${h.slug}`} class="hover:text-accent underline-offset-4 hover:underline">
+                {h.text}
+              </a>
+            </li>
+          ))
+        }
+      </ol>
+    </nav>
 
     <article
       id="article"

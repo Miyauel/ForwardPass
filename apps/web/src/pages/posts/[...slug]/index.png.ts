@@ -46,7 +46,7 @@ export const GET: APIRoute = async ({ props, url }) => {
   ]);
 
   const subtitle = `${props.id} · ${props.data.itemCount}개 소식`;
-  const koreanFonts = await loadKoreanOgFonts(props.data.title, subtitle, config.site.title);
+  const koreanFonts = await loadKoreanOgFonts(props.data.title, props.data.headline, subtitle, config.site.title);
 
   const svg = await satori(
     {
@@ -106,15 +106,30 @@ export const GET: APIRoute = async ({ props, url }) => {
                   },
                   children: [
                     {
-                      type: "p",
+                      type: "div",
                       props: {
                         style: {
-                          fontSize: 72,
-                          fontWeight: "bold",
+                          display: "flex",
+                          flexDirection: "column",
                           maxHeight: "84%",
                           overflow: "hidden",
                         },
-                        children: props.data.title,
+                        children: [
+                          {
+                            type: "p",
+                            props: {
+                              style: { fontSize: 72, fontWeight: "bold", margin: 0 },
+                              children: props.data.title,
+                            },
+                          },
+                          {
+                            type: "p",
+                            props: {
+                              style: { fontSize: 40, color: "#555", marginTop: 28 },
+                              children: props.data.headline,
+                            },
+                          },
+                        ],
                       },
                     },
                     {
