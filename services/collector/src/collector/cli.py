@@ -219,9 +219,14 @@ def cmd_notify(day: str, force: bool = False, dry_run: bool = False) -> int:
 
 def cmd_telegram_chats() -> int:
     """봇에게 온 최근 메시지에서 TELEGRAM_CHAT_ID 로 쓸 값을 찾는다."""
-    from .notify import NotifyError, list_chats
+    from .notify import NotifyError, _api, list_chats
 
     try:
+        me = _api("getMe")
+        hook = _api("getWebhookInfo")
+        print(f"[telegram] 등록된 토큰의 봇: @{me.get('username')} ({me.get('first_name')})")
+        if hook.get("url"):
+            print("[telegram] 이 봇에 웹훅이 설정되어 있어 메시지 조회가 막힙니다. BotFather 나 deleteWebhook 으로 해제하세요.")
         chats = list_chats()
     except NotifyError as e:
         print(f"[telegram] 실패: {e}")
