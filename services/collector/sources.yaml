@@ -7,6 +7,11 @@
 # enabled   : false 로 두면 건너뜀
 #
 # 날짜가 없는 소스(트렌딩 등)는 최근 7일 중복 제거로 '새로 뜬 것'만 남는다.
+#
+# 백필(collect --backfill --date 과거날짜): 과거 데이터를 주는 소스만 쓴다.
+#   backfill_pages: WordPress 피드를 ?paged=N 으로 더 읽음
+#   backfill      : 전용 과거 페이지 핸들러 (geeknews_past)
+#   트렌딩·날짜 없는 소스는 건너뛴다
 
 sources:
   # ── 공식 발표 ──────────────────────────────────────────
@@ -44,6 +49,7 @@ sources:
     url: https://techcrunch.com/category/artificial-intelligence/feed/
     category: news
     limit: 8
+    backfill_pages: 8  # 백필 시 ?paged=N 으로 과거 글까지
 
   - name: The Verge AI
     type: rss
@@ -70,6 +76,7 @@ sources:
     category: community
     limit: 10
     keywords: [ai]
+    backfill: geeknews_past  # 백필 시 /past?day= 페이지
 
   - name: AI타임스
     type: rss

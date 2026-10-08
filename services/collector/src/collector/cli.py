@@ -27,14 +27,17 @@ from . import config, store
 from .fetch import fetch_all
 
 
-def cmd_collect(day: str, force: bool = False) -> int:
-    print(f"[collect] {day}")
+def cmd_collect(day: str, force: bool = False, backfill: bool = False) -> int:
+    print(f"[collect] {day}" + (" (backfill)" if backfill else ""))
     if store.raw_path(day).exists() and not force:
-        print("[collect] 오늘 raw 가 이미 있어 건너뜁니다 (--force 로 다시 수집).")
+        print("[collect] 해당 날짜 raw 가 이미 있어 건너뜁니다 (--force 로 다시 수집).")
         return 0
     seen = {store.normalize_url(u) for u in store.recent_urls(day)}
+    if backfill:
+        # 지난 날짜를 채울 때는 이후 날짜에 이미 발행된 항목도 제외한다
+        seen |= {store.normalize_url(e.url) for e in store.published_entries(day, 0, include_future=True)}
     items = []
-    for it in fetch_all():
+    for it in fetch_all(backfill_day=day if backfill else None):
         key = store.normalize_url(it.url) if it.url else ""
         if key and key not in seen:
             seen.add(key)
@@ -218,6 +221,7 @@ def main() -> None:
     parser.add_argument("command", choices=["collect", "summarize", "run", "merge", "article", "images", "recent", "validate", "check"])
     parser.add_argument("--date", default=config.today_kst(), help="YYYY-MM-DD (기본: 오늘 KST)")
     parser.add_argument("--force", action="store_true", help="이미 있는 raw/news 를 덮어쓴다")
+    parser.add_argument("--backfill", action="store_true", help="collect: 지난 날짜를 과거 데이터 경로로 수집")
     parser.add_argument("--days", type=int, default=config.DEDUPE_DAYS, help="recent 조회 기간")
     parser.add_argument("--file", help="merge 할 항목 JSON 경로")
     parser.add_argument("--by", help="merge 작성 주체 (claude, codex 등)")
@@ -225,7 +229,7 @@ def main() -> None:
     args = parser.parse_args()
 
     commands = {
-        "collect": lambda: cmd_collect(args.date, args.force),
+        "collect": lambda: cmd_collect(args.date, args.force, args.backfill),
         "summarize": lambda: cmd_summarize(args.date, args.force),
         "run": lambda: cmd_collect(args.date, args.force) or cmd_summarize(args.date, args.force),
         "merge": lambda: cmd_merge(args.date, args.file, args.by),

@@ -218,6 +218,96 @@ def fetch_meta_ai(client: httpx.Client, src: dict) -> list[Item]:
     return items
 
 
+# ---------- 백필 (지난 날짜 수집) ----------
+#
+# 과거 데이터를 얻을 수 있는 소스만 쓴다. 트렌딩처럼 '지금' 목록만 주는 소스는 건너뛴다.
+# 결과는 published 가 그 날짜(KST)인 항목으로 한정된다.
+
+BACKFILL_SKIP = {"github_trending", "trendshift", "hf_models", "meta_ai"}
+
+
+def _kst_day_range(day: str) -> tuple[int, int]:
+    start = datetime.fromisoformat(day).replace(tzinfo=config.KST)
+    return int(start.timestamp()), int((start + timedelta(days=1)).timestamp())
+
+
+def backfill_rss(client: httpx.Client, src: dict, day: str) -> list[Item]:
+    """RSS. backfill_pages 가 있으면 WordPress 식 ?paged=N 으로 더 과거까지 읽는다."""
+    items = []
+    for page in range(1, src.get("backfill_pages", 1) + 1):
+        url = src["url"] if page == 1 else f"{src['url']}?paged={page}"
+        try:
+            got = fetch_rss(client, {**src, "url": url})
+        except httpx.HTTPStatusError:
+            break
+        items += got
+        oldest = min((it.published for it in got if it.published), default=None)
+        if oldest and oldest[:10] < day:
+            break
+    return items
+
+
+def backfill_hn(client: httpx.Client, src: dict, day: str) -> list[Item]:
+    start, end = _kst_day_range(day)
+    resp = client.get(
+        "https://hn.algolia.com/api/v1/search",
+        params={
+            "tags": "story",
+            "numericFilters": f"created_at_i>={start},created_at_i<{end},points>={src.get('min_points', 0)}",
+            "hitsPerPage": 100,
+        },
+    )
+    resp.raise_for_status()
+    items = []
+    for hit in sorted(resp.json()["hits"], key=lambda h: h.get("points") or 0, reverse=True):
+        hn_url = f"https://news.ycombinator.com/item?id={hit['objectID']}"
+        excerpt = f"HN {hit.get('points', 0)}점, 댓글 {hit.get('num_comments', 0)}개. 토론: {hn_url}"
+        published = datetime.fromtimestamp(hit["created_at_i"], tz=timezone.utc)
+        items.append(_item(src, hit.get("title", ""), hit.get("url") or hn_url, published, excerpt))
+    return items
+
+
+def backfill_hf_papers(client: httpx.Client, src: dict, day: str) -> list[Item]:
+    resp = client.get("https://huggingface.co/api/daily_papers", params={"date": day, "limit": 50})
+    resp.raise_for_status()
+    papers = sorted(resp.json(), key=lambda p: p["paper"].get("upvotes", 0), reverse=True)
+    published = datetime.fromisoformat(day).replace(hour=12, tzinfo=config.KST)  # 그날 큐레이션 기준
+    return [
+        _item(src, p["paper"]["title"], f"https://huggingface.co/papers/{p['paper']['id']}", published,
+              f"upvotes {p['paper'].get('upvotes', 0)}. {p['paper'].get('summary', '')}")
+        for p in papers
+    ]
+
+
+def backfill_geeknews(client: httpx.Client, src: dict, day: str) -> list[Item]:
+    """GeekNews '지난 글' 페이지 (/past?day=)"""
+    soup = _soup(client, f"https://news.hada.io/past?day={day}")
+    published = datetime.fromisoformat(day).replace(hour=12, tzinfo=config.KST)
+    items = []
+    for row in soup.select("[data-topic-state-id]"):
+        title = row.select_one(".topic-title-heading")
+        desc = row.select_one(".topicdesc a")
+        if title:
+            url = f"https://news.hada.io/topic?id={row['data-topic-state-id']}"
+            items.append(_item(src, title.get_text(), url, published, desc.get_text() if desc else ""))
+    return items
+
+
+BACKFILL_HANDLERS = {
+    "rss": backfill_rss,
+    "hn": backfill_hn,
+    "hf_papers": backfill_hf_papers,
+    # 목록 페이지에 날짜가 있어 그대로 쓰고, 날짜 필터는 fetch_all 에서 건다
+    "anthropic": lambda client, src, day: fetch_anthropic(client, src),
+}
+
+
+def _kst_date(item: Item) -> str | None:
+    if not item.published:
+        return None
+    return datetime.fromisoformat(item.published).astimezone(config.KST).strftime("%Y-%m-%d")
+
+
 HANDLERS = {
     "rss": fetch_rss,
     "hn": fetch_hn,
@@ -230,12 +320,27 @@ HANDLERS = {
 }
 
 
-def fetch_all() -> list[Item]:
+def fetch_all(backfill_day: str | None = None) -> list[Item]:
+    """backfill_day 를 주면 그 날짜(KST)에 발행된 항목만 과거 데이터 경로로 수집한다."""
     items: list[Item] = []
+    saved_age = config.MAX_AGE_HOURS
+    if backfill_day:
+        config.MAX_AGE_HOURS = 24 * 60  # RSS 시간 필터를 풀고 날짜로 거른다
     with httpx.Client(headers={"User-Agent": USER_AGENT}, timeout=20, follow_redirects=True) as client:
         for src in load_sources():
+            kind = src.get("type", "rss")
+            if backfill_day and kind in BACKFILL_SKIP:
+                print(f"  [skip] {src['name']}: 과거 데이터 없음 (트렌딩·날짜 없는 소스)")
+                continue
             try:
-                got = HANDLERS[src.get("type", "rss")](client, src)
+                if backfill_day:
+                    if src.get("backfill") == "geeknews_past":
+                        got = backfill_geeknews(client, src, backfill_day)
+                    else:
+                        got = BACKFILL_HANDLERS[kind](client, src, backfill_day)
+                    got = [it for it in got if _kst_date(it) == backfill_day]
+                else:
+                    got = HANDLERS[kind](client, src)
                 kw = _keyword_regex(src.get("keywords", []))
                 if kw:
                     got = [it for it in got if kw.search(f"{it.title} {it.excerpt}")]
@@ -244,4 +349,5 @@ def fetch_all() -> list[Item]:
                 items.extend(got)
             except Exception as e:  # 한 소스 실패가 전체를 멈추지 않게
                 print(f"  [fail] {src['name']}: {str(e)[:120]}")
+    config.MAX_AGE_HOURS = saved_age
     return items

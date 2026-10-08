@@ -202,10 +202,13 @@ def attach_detail(day: str, url: str, detail: str, detail_by: str) -> bool:
 
 # ---------- 중복 판단 ----------
 
-def published_entries(day: str, days: int = config.DEDUPE_DAYS, include_today: bool = False) -> list[PublishedEntry]:
-    """최근 발행된 다이제스트 항목 (모든 작성 주체 포함)"""
+def published_entries(
+    day: str, days: int = config.DEDUPE_DAYS, include_today: bool = False, include_future: bool = False
+) -> list[PublishedEntry]:
+    """최근 발행된 다이제스트 항목 (모든 작성 주체 포함). include_future 는 백필용 (day 이후 전부)"""
     out = []
-    for d in ([day] if include_today else []) + _previous_days(day, days):
+    future = sorted(f.stem for f in config.NEWS_DIR.glob("*.md") if f.stem > day) if include_future else []
+    for d in future + ([day] if include_today else []) + _previous_days(day, days):
         digest = load_digest(d)
         if digest:
             out += [PublishedEntry(d, e.title, e.url, e.by) for e in digest.entries if e.url]
