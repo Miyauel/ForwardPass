@@ -11,6 +11,7 @@ tags:
 - benchmark
 by: claude
 detailBy: claude
+image: https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2610.07557/gradient.png
 ---
 
 ## 핵심 내용

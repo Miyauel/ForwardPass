@@ -12,6 +12,7 @@ tags:
 - open-source
 by: claude
 detailBy: claude
+image: https://opengraph.githubassets.com/203f8b2d5fa5323a1fb8edea2052fcdd830865d40b1954c4a7bb3e18e47ed4ee/ggml-org/llama.cpp/pull/29887
 ---
 
 ## 핵심 내용
