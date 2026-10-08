@@ -30,11 +30,12 @@ def cmd_collect(day: str, force: bool = False) -> int:
     if store.raw_path(day).exists() and not force:
         print("[collect] 오늘 raw 가 이미 있어 건너뜁니다 (--force 로 다시 수집).")
         return 0
-    seen = store.recent_urls(day)
-    items, urls = [], set()
+    seen = {store.normalize_url(u) for u in store.recent_urls(day)}
+    items = []
     for it in fetch_all():
-        if it.url and it.url not in seen and it.url not in urls:
-            urls.add(it.url)
+        key = store.normalize_url(it.url) if it.url else ""
+        if key and key not in seen:
+            seen.add(key)
             items.append(it)
     store.save_raw(day, items)
     print(f"[collect] {len(items)} items -> {store.raw_path(day).relative_to(config.ROOT)}")
