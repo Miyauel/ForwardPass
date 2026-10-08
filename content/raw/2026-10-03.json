@@ -1,0 +1,205 @@
+{
+  "date": "2026-10-03",
+  "items": [
+    {
+      "source": "TechCrunch AI",
+      "title": "Amazon responds to data center backlash, says it no longer uses NDAs",
+      "url": "https://techcrunch.com/2026/10/03/amazon-responds-to-data-center-backlash-says-it-no-longer-uses-ndas/",
+      "published": "2026-10-03T09:43:57+00:00",
+      "excerpt": "The CEO of Amazon Web Services tried to push back against widespread suspicion of data centers.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI safety employee resigns, claiming the company’s ‘culture is broken’",
+      "url": "https://techcrunch.com/2026/10/03/openai-safety-employee-resigns-claiming-the-companys-culture-is-broken/",
+      "published": "2026-10-03T07:30:01+00:00",
+      "excerpt": "By his own admission, David Robinson is “something of a cliché”: an employee at a leading AI company who issues a dire warning while resigning from their job.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "All the AI agents that can live in your text messages",
+      "url": "https://techcrunch.com/2026/10/03/all-the-ai-agents-that-can-live-in-your-text-messages/",
+      "published": "2026-10-03T05:00:00+00:00",
+      "excerpt": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Meta wants your next gadget to be Muse-infused",
+      "url": "https://techcrunch.com/2026/10/02/meta-wants-you-to-build-your-own-muse-gadget/",
+      "published": "2026-10-02T15:45:39+00:00",
+      "excerpt": "Meta wants Muse in your TV and your toaster, so it's giving the code away for free.",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "We're going to need default hard budget caps on pretty much everything",
+      "url": "https://simonwillison.net/2026/Oct/3/default-hard-budget-caps/",
+      "published": "2026-10-03T14:34:02+00:00",
+      "excerpt": "Here's a product feature which the world is going to need a whole lot more of over the coming months and years: default hard budget caps . I'm talking about the feature of pay-by-usage services and APIs that lets you say \"after $X/month, cut this thing off and return errors\". These need to be hard limits. Soft caps, \"after $X/month, send me a warning email\", will not cut it. Coding agents, and personal agents (coding agents wrapped in a less threatening UI), greatly reduce the friction of spinni",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "September sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Oct/3/newsletter/",
+      "published": "2026-10-03T13:00:31+00:00",
+      "excerpt": "I just sent the September edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: More Fable class models A pricing war 3D graphics, Blender, and pixel art LLMs come for mathematics So many more accidental cyberattacks The vulnapocalypse comes for Datasette What I'm using right now My software releases this month 2026 in LLMs (so far) Here's a copy of the August newsletter as a preview of what you'll get. Pay $10/mon",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "PicoMQ - S3 기반 실시간 데이터 스트림 서버",
+      "url": "https://news.hada.io/topic?id=34694",
+      "published": "2026-10-03T12:00:00+09:00",
+      "excerpt": "채팅, 기기 이벤트, 작업 이력과 에이전트 대화를 순서대로 저장하고 실시간으로 전달하는 스트림 서버 읽던 위치부터 이어받거나 과거 기록을 다...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "개발 못 하는 영업 직장인이 옵시디언에 클로드 코드를 붙여 일한 기록",
+      "url": "https://news.hada.io/topic?id=34711",
+      "published": "2026-10-03T12:00:00+09:00",
+      "excerpt": "개발을 못 하는 B2B 영업 직장인이 옵시디언 볼트에 클로드 코드를 붙여 일한 기록입니다. 볼트 맨 위 CLAUDE.md 한 장, 지적받을 때마다 AI가 직...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: 당신이 직접 관계를 고르는 AI 컴패니언, Inanna",
+      "url": "https://news.hada.io/topic?id=34701",
+      "published": "2026-10-03T12:00:00+09:00",
+      "excerpt": "먼저 관계를 정합니다. 연인, 친구, 동생, 부모. 관계를 정하면 호칭과 말투와 거리감이 거기서 따라 나오고, 성격은 그 위에 얹습니다. 얼굴은 일...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: 가격 — 클립당 10원 최고의 쇼츠 편집 에이전트 쇼츠존",
+      "url": "https://news.hada.io/topic?id=34697",
+      "published": "2026-10-03T12:00:00+09:00",
+      "excerpt": "안녕하세요, 쇼츠존(Shorts Zone) 만들고 있는 있습니다. 롱폼 영상 하나 올리면 편집 에이전트가 통째로 다 보고, 어디를 잘라야 쇼츠가 되는지부...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: ALPS Writer·ADR Writer - Claude Code와 Codex용 제품 명세·설계 결정 관리 플러그인",
+      "url": "https://news.hada.io/topic?id=34705",
+      "published": "2026-10-03T12:00:00+09:00",
+      "excerpt": "Claude Code와 Codex에서 제품 요구사항과 설계 결정을 문서로 남기도록 돕는 ALPS Writer와 ADR Writer를 만들었습니다. MIT 라이선스로 공개한 ...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "에이전트 코딩의 묵시록 4기사",
+      "url": "https://news.hada.io/topic?id=34713",
+      "published": "2026-10-03T12:00:00+09:00",
+      "excerpt": "에이전트 코딩은 매우 유용하지만, 슬롭, 소외, 숙련도 저하, 팀 관계 약화라는 네 가지 문제를 낳으며 개발자의 호기심, 장인정신, 사회적 연결에...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Opus 5.5에게 가상 캔버스를 주고 그림을 그리게 해봤다",
+      "url": "https://news.hada.io/topic?id=34679",
+      "published": "2026-10-03T12:00:00+09:00",
+      "excerpt": "stillwet은 Opus 5.5 등 AI 모델이 붓질을 코드로 작성해 유화를 그리는 실험으로, 이미지 생성 모델은 사용하지 않음 가상 작업실은 붓, 젖은 물...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "리눅스 커널 개발자 Greg Kroah-Hartman, LLM 시대의 보안 [영상]",
+      "url": "https://news.hada.io/topic?id=34683",
+      "published": "2026-10-03T12:00:00+09:00",
+      "excerpt": "LLM이 찾아낸 취약점의 숫자보다 실제 버그를 검증하고 고치는 일이 중요함. 리눅스 커널 개발자 Greg Kroah-Hartman이 AI 보안 도구의 성과와 한...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Audionaut - AI 에이전트로 편집할 수 있는 오픈소스 멀티트랙 오디오 편집기",
+      "url": "https://news.hada.io/topic?id=34682",
+      "published": "2026-10-03T12:00:00+09:00",
+      "excerpt": "음악·팟캐스트·멀티트랙 녹음을 위한 무료 오픈소스 오디오 편집기로, 복잡한 음악 제작 환경 대신 필요한 구간을 자르고 조합하는 작업에 집중함 ...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "AI는 나를 슬프게 한다",
+      "url": "https://news.hada.io/topic?id=34673",
+      "published": "2026-10-03T12:00:00+09:00",
+      "excerpt": "AI 덕분에 좋은 일자리를 얻을 수 있더라도, 코드를 직접 만드는 대신 에이전트에 지시하는 일을 하고 싶지는 않음. 기술과 통제권, 창의성을 잃는...",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Kolibri: A Sovereign Open-Weight Model",
+      "url": "https://aleph-alpha.com/en/blog/kolibri-has-landed-a-sovereign-open-weight-model/",
+      "published": "2026-10-03T09:36:04+00:00",
+      "excerpt": "HN 704점, 댓글 336개. 토론: https://news.ycombinator.com/item?id=49942706",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "I quit OpenAI because its culture is broken",
+      "url": "https://www.theatlantic.com/technology/2026/10/openai-safety-team-resignation/688881/?gift=v5U_UzUTothfWXsPxtvNVAh7esWToMRD6XnbXmc5WgA",
+      "published": "2026-10-03T13:46:34+00:00",
+      "excerpt": "HN 492점, 댓글 817개. 토론: https://news.ycombinator.com/item?id=49944227",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Aleph Alpha Kolibri: How the sovereign German LLM works",
+      "url": "https://tej.as/blog/aleph-alpha-kolibri",
+      "published": "2026-10-03T10:43:51+00:00",
+      "excerpt": "HN 423점, 댓글 12개. 토론: https://news.ycombinator.com/item?id=49943034",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "From the creator of Redis; run LLM locally with ds4",
+      "url": "https://dwarfstar.sh/",
+      "published": "2026-10-02T18:01:16+00:00",
+      "excerpt": "HN 364점, 댓글 107개. 토론: https://news.ycombinator.com/item?id=49936575",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI Makes Me Sad",
+      "url": "https://mondobe.com/ai-makes-me-sad",
+      "published": "2026-10-02T15:18:00+00:00",
+      "excerpt": "HN 199점, 댓글 246개. 토론: https://news.ycombinator.com/item?id=49934487",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Every SaaS business will become a harness around a model",
+      "url": "https://blog.sshh.io/p/the-harness-is-the-company",
+      "published": "2026-10-02T21:06:56+00:00",
+      "excerpt": "HN 166점, 댓글 111개. 토론: https://news.ycombinator.com/item?id=49938616",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Made an open-source Lego AI generator",
+      "url": "https://github.com/anteloc/ldraw-nova",
+      "published": "2026-10-02T20:00:15+00:00",
+      "excerpt": "HN 166점, 댓글 52개. 토론: https://news.ycombinator.com/item?id=49937916",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Pi pod – Run your pi coding agent in sandboxes on your own server",
+      "url": "https://pipod.dev/",
+      "published": "2026-10-02T19:10:38+00:00",
+      "excerpt": "HN 121점, 댓글 47개. 토론: https://news.ycombinator.com/item?id=49937304",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The Four Horsemen of Agentic Coding",
+      "url": "https://distantprovince.substack.com/p/the-four-horsemen-of-agentic-coding",
+      "published": "2026-10-02T15:19:56+00:00",
+      "excerpt": "HN 114점, 댓글 89개. 토론: https://news.ycombinator.com/item?id=49934511",
+      "category": "community"
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "date": "2026-10-02",
+  "items": [
+    {
+      "source": "OpenAI News",
+      "title": "A model guide for the GPT-6 family",
+      "url": "https://openai.com/index/practical-guide-building-gpt-6",
+      "published": "2026-10-02T07:15:00+00:00",
+      "excerpt": "Learn how startups can choose GPT-6 models, tune reasoning effort, improve prompts and skills, coordinate tools, and prepare workflows for production.",
+      "category": "news"
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Chatham scales its capital markets expertise with OpenAI",
+      "url": "https://openai.com/index/chatham-financial",
+      "published": "2026-10-01T15:00:00+00:00",
+      "excerpt": "Chatham Financial uses Codex and GPT-5.6 to build technology and redesign workflows, cutting trade validation from 30 minutes to under 4.",
+      "category": "news"
+    },
+    {
+      "source": "Anthropic News",
+      "title": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
+      "url": "https://www.anthropic.com/news/claude-frontier-academy",
+      "published": "2026-10-02T00:00:00+00:00",
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "The latest AI news we announced in September 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026/",
+      "published": "2026-10-02T06:00:00+00:00",
+      "excerpt": "A video showing the September AI updates",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Sean Parker is rebuilding Stability AI around music",
+      "url": "https://techcrunch.com/2026/10/02/sean-parker-is-rebuilding-stability-ai-around-music/",
+      "published": "2026-10-02T12:09:14+00:00",
+      "excerpt": "Sean Parker, who once taught the music industry what asking for forgiveness looks like, is now back with the labels' blessing and money.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Affected by layoffs? Don’t miss this $75 deal for your TechCrunch Disrupt 2026 Expo+ Pass",
+      "url": "https://techcrunch.com/2026/10/02/disrupt-2026-layoff-expo-plus-passes-available-for-75-dollars/",
+      "published": "2026-10-02T10:15:51+00:00",
+      "excerpt": "Your next opportunity could be one conversation away. Get your Expo+ Pass for just $75. Limited to the first 100 qualifying people.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Apple says it’s tightening macOS ‘Full Disk Access’ controls due to new risks from AI agents",
+      "url": "https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/",
+      "published": "2026-10-02T09:11:27+00:00",
+      "excerpt": "Apple says it will add new controls around macOS’s Full Disk Access permission, warning that increasingly capable AI agents make broad access to users’ files, messages, mail, and browsing history riskier.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Call it AI, call it Super Intelligence, only 2% of consumers are buying it",
+      "url": "https://techcrunch.com/podcast/call-it-ai-call-it-super-intelligence-only-2-of-consumers-are-buying-it/",
+      "published": "2026-10-02T08:56:00+00:00",
+      "excerpt": "This week, the White House got nearly every major tech CEO in one room — Zuckerberg, Bezos, Musk, and Anthropic’s Dario Amodei among them — to sign an AI safety pledge that President Donald Trump called “morally binding.” Trump also signed an executive order officially rebranding AI as “super intelligence,” and meanwhile, Meta and OpenAI are putting friendlier faces on their AI products, even as the biggest money […]",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "It’s not AI anymore, it’s ‘super intelligence’ (according to the White House)",
+      "url": "https://techcrunch.com/video/its-not-ai-anymore-its-super-intelligence-according-to-the-white-house/",
+      "published": "2026-10-02T08:48:16+00:00",
+      "excerpt": "This week, the White House got nearly every major tech CEO in one room — Zuckerberg, Bezos, Musk, and Anthropic’s Dario Amodei among them — to sign an AI safety pledge that President Donald Trump called “morally binding.” Trump also signed an executive order officially rebranding AI as “super intelligence,” and meanwhile, Meta and OpenAI are putting friendlier faces on their AI products, even as the biggest money […]",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "TechCrunch Disrupt 2026: Blackstone’s Jas Khaira on building the next generation of AI giants",
+      "url": "https://techcrunch.com/2026/10/02/techcrunch-disrupt-2026-blackstones-jas-khaira-on-building-the-next-generation-of-ai-giants/",
+      "published": "2026-10-02T08:32:05+00:00",
+      "excerpt": "Blackstone's Jas Khaira will take the Builders Stage at TechCrunch Disrupt 2026 on building next-gen AI. Register for your pass and get 50% off a second.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Circuit Breaker Labs hopes to make AI safer for your kids (and you)",
+      "url": "https://techcrunch.com/2026/10/02/circuit-breaker-labs-hopes-to-make-ai-safer-for-your-kids-and-you/",
+      "published": "2026-10-02T08:00:00+00:00",
+      "excerpt": "With all the talk about how AI might one day kill us all, it's easy to forget that AI has already harmed some people psychologically. Circuit Breaker Labs has created \"crash-test dummies\" to solve that.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Pope Leo XIV is not a fan of AI-generated art",
+      "url": "https://techcrunch.com/2026/10/02/pope-leo-xiv-is-not-a-fan-of-ai-generated-art/",
+      "published": "2026-10-02T06:39:41+00:00",
+      "excerpt": "\"There is an ontological difference, even before an aesthetic one, between art and what a machine can generate through statistical calculation based on millions of images created by others,\" the pope wrote. \"Algorithms lack the spark of humanity.\"",
+      "category": "news"
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Redefining enterprise intelligence with autonomous AI",
+      "url": "https://www.technologyreview.com/2026/10/02/1143774/redefining-enterprise-intelligence-with-autonomous-ai/",
+      "published": "2026-10-02T06:49:04+00:00",
+      "excerpt": "Enterprise AI is no longer a future ambition. It is in full operational flight. Model capabilities are advancing faster than most organizations can absorb, while the cost of performance continues to fall. Globally, AI investment is set to reach $2.5 trillion in 2026, up 44% from the previous year. For many enterprises, this investment has…",
+      "category": "news"
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Don’t be fooled—LLMs don’t reason",
+      "url": "https://www.technologyreview.com/2026/10/02/1145639/dont-be-fooled-llms-dont-reason/",
+      "published": "2026-10-01T23:00:00+00:00",
+      "excerpt": "On an afternoon in Seoul in March 2016, I watched a program I helped build put a stone on the fifth line of a Go board in what looked like a gift to its human opponent. Move 37 in game two of the five-game match looked so absurd that some commentators thought it was a…",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Rex's Dino Store",
+      "url": "https://simonwillison.net/2026/Oct/2/rex-s-dino-store/",
+      "published": "2026-10-02T13:57:38+00:00",
+      "excerpt": "Museum: Rex's Dino Store Located just before the turnstiles in the Grand Army Plaza subway station at the north end of Brooklyn's Prospect Park is this former newsstand which is now operated by a dinosaur. The density of dinosaur puns is exceptional . Tags: art , new-york",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "AI-Infra-Guard - AI 인프라와 에이전트를 점검하는 오픈소스 레드팀 플랫폼",
+      "url": "https://news.hada.io/topic?id=34645",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "Tencent가 개발한 AI 보안 점검 플랫폼으로, 서버의 알려진 취약점부터 에이전트의 도구 오용·정보 유출, LLM 탈옥 공격까지 검사 실행 중인 Ollam...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: Brief - AI Slop이 만든 기——인 글을 GeekNews 요약처럼 만들어 주는 Mac 앱",
+      "url": "https://news.hada.io/topic?id=34651",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "AI가 만든 긴 글을 사람이 읽기 쉬운 요약으로 만들어 줌 (Meat Proxy에서 벗어나기 위한 몸부림) 단축키(기본 ⌃X)를 누르면 어떤 앱에서든 바로 ...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: kontext-brain-ts - 출처 근거를 추적하는 TypeScript 지식 그래프 RAG",
+      "url": "https://news.hada.io/topic?id=34658",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "프로젝트 제작자로서 kontext-brain-ts를 소개합니다. 이 소개글은 AI의 도움을 받아 공개 문서의 기능과 한계를 확인해 작성했습니다. 여러 문서...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: oh-my-jev - Jev-Style 판단 모델을 벤치마크하고 테스트하고 직접 파인튜닝까지 가능한 오픈소스 도구",
+      "url": "https://news.hada.io/topic?id=34649",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "소개 판단 모델이란 \"어느 팀으로 보낼까\", \"규정 위반인가\" 같은 정해진 질문에 문장 대신 선택지별 확률로 답하는 모델임. TypeSafe의 Jev가 대...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: 애플 워치·갤럭시 워치를 Plaud처럼 쓰게 해 주는 오픈소스 녹음·전사 앱 Recly",
+      "url": "https://news.hada.io/topic?id=34631",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "Plaud 같은 AI 녹음기를 따로 사지 않고, 이미 차고 있는 애플 워치나 갤럭시 워치로 같은 일을 하게 해 주는 앱입니다. 녹음과 전사만 워치 기반 ...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "AI 네이티브 회사에서 일한다는 것",
+      "url": "https://news.hada.io/topic?id=34639",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "Lovable에서는 AI가 개별 업무의 생산성을 높이는 데 그치지 않고, 직무 경계와 의사결정, 정보 흐름, 일을 잘한다는 기준까지 바꾸고 있음 세분화...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Pi Durable - 중단된 작업을 이어가는 AI 에이전트 하네스",
+      "url": "https://news.hada.io/topic?id=34641",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "장시간 실행되는 AI 에이전트 애플리케이션을 만들기 위한 실험적 하네스로, 터미널 코딩 에이전트 Pi 1.0과 별도로 공개 작업 상태를 저장해 프로...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "웹 개발 교육의 죽음",
+      "url": "https://news.hada.io/topic?id=34647",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "생성형 AI로 학습 수요가 이동하면서 웹 개발 강좌, 전자책, 튜토리얼로 생계를 이어온 독립 교육자들이 매출 급감과 사업 중단을 겪고 있음 교육 ...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Pi 1.0 출시 - 미니멀한 터미널 코딩 에이전트",
+      "url": "https://news.hada.io/topic?id=34632",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "여러 AI 모델을 지원하는 터미널 코딩 에이전트 Pi가 1.0을 출시함. 매주 수십만 명이 사용하며, 수개월간의 피드백을 반영해 안정성을 개선 Codem...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "컨텍스트 언어 모델 - 자신의 컨텍스트를 직접 편집하는 AI",
+      "url": "https://news.hada.io/topic?id=34653",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "컨텍스트 언어 모델(CLM) 은 대화 기록과 도구 실행 결과 등 모델이 현재 읽는 내용을 파일로 만들고, 모델이 직접 편집하며 관리하는 방식임 정해...",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Clef: Open-weight decision models, and new RL fine-tuning platform",
+      "url": "https://blog.cloudflare.com/clef-decision-models/",
+      "published": "2026-10-01T16:18:57+00:00",
+      "excerpt": "HN 641점, 댓글 218개. 토론: https://news.ycombinator.com/item?id=49923692",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "DeepSeek Harness Desktop for macOS and Windows",
+      "url": "https://www.deepseek.com/en/harness/",
+      "published": "2026-10-02T03:11:20+00:00",
+      "excerpt": "HN 416점, 댓글 226개. 토론: https://news.ycombinator.com/item?id=49929489",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Greg Kroah-Hartman – Security in the LLM Age [video]",
+      "url": "https://www.youtube.com/watch?v=NnV_cWeoo5Q",
+      "published": "2026-10-02T02:51:27+00:00",
+      "excerpt": "HN 342점, 댓글 127개. 토론: https://news.ycombinator.com/item?id=49929391",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "With most information hidden, the game Stratego had stumped AI until now",
+      "url": "https://arstechnica.com/science/2026/10/ai-finally-beat-the-best-stratego-player-in-history-and-did-it-on-a-budget/",
+      "published": "2026-10-02T14:11:24+00:00",
+      "excerpt": "HN 289점, 댓글 153개. 토론: https://news.ycombinator.com/item?id=49933740",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Vote on which of Hacker News' challenges for AI have been met",
+      "url": "https://stoppels.ch/goalposts/",
+      "published": "2026-10-01T17:32:43+00:00",
+      "excerpt": "HN 202점, 댓글 273개. 토론: https://news.ycombinator.com/item?id=49924618",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Figma restricts MCP access to whitelisted clients, excluding Pi",
+      "url": "https://twitter.com/GayaniFigma/status/2105295629941350454",
+      "published": "2026-10-01T15:10:46+00:00",
+      "excerpt": "HN 188점, 댓글 106개. 토론: https://news.ycombinator.com/item?id=49922729",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Decision models like Jev don't beat LLM-as-a-judge or traditional classifiers",
+      "url": "https://developers.redhat.com/articles/2026/10/02/benchmarking-ai-decision-models-against-traditional-guardrails",
+      "published": "2026-10-02T13:47:41+00:00",
+      "excerpt": "HN 165점, 댓글 76개. 토론: https://news.ycombinator.com/item?id=49933476",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Janus – Go binary that runs GGUF models via Vulkan on AMD/Intel/Nvidia",
+      "url": "https://github.com/Vibra-Ingenn/Janus",
+      "published": "2026-10-01T20:36:47+00:00",
+      "excerpt": "HN 106점, 댓글 19개. 토론: https://news.ycombinator.com/item?id=49926773",
+      "category": "community"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction",
+      "url": "https://huggingface.co/papers/2610.01762",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "upvotes 232. Streaming video LLMs must retain evidence before its relevance to future tasks is known and respond when sufficient evidence becomes available. The challenge is to form reusable factual memory without compromising real-time perception. We introduce OneStreamer, which jointly learns query-independent evidence recording and task response through a shared proactive generation process. Its Proactive Hierarchical Caption Memory (PHCM) produces time-grounded local-detail captions and summ",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "On-Policy or Off-Policy Learning? A Systematic Study of Distillation Dynamics",
+      "url": "https://huggingface.co/papers/2609.35259",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "upvotes 198. On-policy learning has been argued to reduce catastrophic forgetting, produce sparser parameter updates, and improve generalisation. However, existing comparisons between supervised fine-tuning and reinforcement learning vary many factors simultaneously, making the contribution of rollout policy difficult to isolate. We study the effect of rollout policy in a controlled strong-to-weak distillation setting, by independently varying rollout policy, token-level KL direction, and learni",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "GraphForge: Training Working Agents with Graph-Anchored Workspace Synthesis",
+      "url": "https://huggingface.co/papers/2609.38923",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "upvotes 146. Working agents need to read diverse files, coordinate tools, and produce deliverables. Training such agents requires tasks built on many real files with verifiable results, but few pipelines exist to synthesize this kind of data. Existing pipelines either generate files with models, which lack realism and diversity, or build tasks on real files without task-specific verifiers, leaving result quality unchecked. We introduce GraphForge, an evidence-graph based framework that grounds b",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Adaptive Reward Routing: Dynamic Multi-Reward Optimization for Joint Audio-Video Diffusion via Forward-Process RL",
+      "url": "https://huggingface.co/papers/2609.37200",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "upvotes 138. Multi-reward guided reinforcement learning (i.e., RL) offers a promising way to improve joint audio-video diffusion models along several complementary objectives, including modality-specific quality, cross-modal semantic alignment, and temporal synchronization. Its effectiveness, however, depends on two quantities that change during training: where reward-driven updates should act, and how competing rewards should be combined. Existing methods tend to rely on fixed routing and rewar",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Sharpening Tax in Post-Training",
+      "url": "https://huggingface.co/papers/2610.01509",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "upvotes 104. An emerging hypothesis about reinforcement learning (RL) post-training of large language models (LLMs) is that it merely sharpens existing behaviors of a base model, improving single-shot accuracy at the cost of solution coverage. Although this trade-off has been observed in math and coding tasks, it need not extend to agentic tasks, where multi-turn tool use and interaction may require capabilities newly acquired during post-training. Our surprising finding is that pre-trained LLMs",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Predictive Credit: Measuring What Scientific Explanations Add to Experimental Forecasts",
+      "url": "https://huggingface.co/papers/2610.00314",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "upvotes 101. Research agents explain planned experiments. We measure predictive credit with paired forecasts sharing an intervention, forecaster, and outcome while varying description, matched explanation, and donor context. Five checks track commitment, delivery, predictive gain, alignment, and known-signal uptake. Across 336 prospective states in controlled learning, 12 Tox21 endpoints, and 24 OpenML tasks, v5's frozen credit decision was inconclusive. Tox21's preregistered ROC AUC interval-sc",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Prefill-Free Cross-Family KV Cache Transfer for Heterogeneous Multi-Agent LLMs",
+      "url": "https://huggingface.co/papers/2609.32259",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "upvotes 95. Recent multi-agent LLM systems increasingly combine heterogeneous models for specialized agent roles. However, text-based communication requires each receiver to prefill shared context already processed by the sender. Reusing the sender's key-value (KV) cache avoids this redundancy, but prefill-free transfer across model families must handle differences in tokenization, model depth, and KV representations. To address these issues, we propose HeteroFold, a prefill-free cross-family KV",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Beyond Memory: Harnessing Long-Horizon Agents with Explicit Belief States",
+      "url": "https://huggingface.co/papers/2610.01415",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "upvotes 93. Large language model (LLM) agents can now undertake increasingly complex tasks, but the way they organize interaction history into memory does not ensure a coherent understanding of the current world. We introduce PoS, an inference-time framework that constructs and continually maintains explicit belief states as the agent's decision context. Each belief combines an estimate of the current world state with unresolved task requirements, making explicit what the agent still needs to le",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Hierarchical Continuous Diffusion Language Models",
+      "url": "https://huggingface.co/papers/2610.02193",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "upvotes 89. Discrete diffusion language models offer a compelling alternative to autoregressive generation for tasks demanding bidirectional reasoning and global constraint satisfaction. Yet they share a structural bottleneck: when decoding in parallel, each token is sampled independently from its marginal, severing the statistical dependencies among the tokens decoded together. Continuous diffusion language models avoid this by denoising a shared continuous state, but their denoiser sees only t",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "World Observer: Joint Actor-Observer Generation for Persistent World Modeling",
+      "url": "https://huggingface.co/papers/2610.02162",
+      "published": "2026-10-02T12:00:00+09:00",
+      "excerpt": "upvotes 85. How can a world model continuously observe regions beyond the actor's current view? Video world models simulate how an environment evolves from an agent's actions, yet remain actor-centric. Once an object leaves the actor's view, they lose direct evidence of its evolution, often failing to preserve its state and dynamics upon re-entry. To address this, we introduce World Observer, which decouples observing from acting by jointly generating a perspective actor for the agent-centric vi",
+      "category": "research"
+    }
+  ]
+}

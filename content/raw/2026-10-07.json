@@ -1,0 +1,517 @@
+{
+  "date": "2026-10-07",
+  "items": [
+    {
+      "source": "OpenAI News",
+      "title": "Helping teens learn, plan, and shape the future of AI",
+      "url": "https://openai.com/index/teens-learn-and-plan",
+      "published": "2026-10-07T03:00:00+00:00",
+      "excerpt": "College Planner is coming to ChatGPT for Teens to help students manage college applications, alongside new flashcards, quizzes, and a teen AI council.",
+      "category": "news"
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Radisson Hotel Group brings hotel discovery into ChatGPT",
+      "url": "https://openai.com/index/radisson",
+      "published": "2026-10-06T22:00:00+00:00",
+      "excerpt": "Radisson partnered with Accenture to build a ChatGPT plugin using OpenAI technology, helping travelers find, compare, and book hotels while planning their trips.",
+      "category": "news"
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Introducing Playground: Create and play custom games",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/",
+      "published": "2026-10-07T03:00:00+00:00",
+      "excerpt": "Overview of Playground",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nous Research confirms it hit $1.5B valuation, launches AI agents for business users",
+      "url": "https://techcrunch.com/2026/10/07/nous-research-confirms-it-hit-1-5b-valuation-launches-ai-agents-for-business-users/",
+      "published": "2026-10-07T11:48:45+00:00",
+      "excerpt": "The developer of Hermes Agent raised a $90 million Series B.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Microsoft releases new Nvidia-chip AI PCs with revamped Windows 11",
+      "url": "https://techcrunch.com/2026/10/07/microsoft-releases-new-nvidia-chip-ai-pcs-with-revamped-windows-11/",
+      "published": "2026-10-07T11:22:37+00:00",
+      "excerpt": "Microsoft revealed the specs and price for its Surface Laptop Ultra, AI PCs that run on Nvidia chips that are designed to run AI models and agents.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Meta’s Muse launches on iPad just a month after its mobile debut",
+      "url": "https://techcrunch.com/2026/10/07/metas-muse-launches-on-ipad-just-a-month-after-its-mobile-debut/",
+      "published": "2026-10-07T09:30:57+00:00",
+      "excerpt": "Meta’s AI agent Muse is now available on iPad, just a month after its mobile debut, as the company rapidly expands the assistant’s reach and integrations.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "ChatGPT for Teens keeps teens talking, even during mental health crises",
+      "url": "https://techcrunch.com/2026/10/07/chatgpt-for-teens-keeps-teens-talking-even-during-mental-health-crises/",
+      "published": "2026-10-07T09:15:28+00:00",
+      "excerpt": "ChatGPT’s teen safeguards are meant to protect vulnerable users, but new testing found the chatbot continues encouraging engagement during crises and potentially encourages unhealthy relationships with the AI itself.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "ChatGPT is getting a lot more visual, with the launch of a new interface",
+      "url": "https://techcrunch.com/2026/10/07/chatgpt-is-getting-a-lot-more-visual-with-the-launch-of-a-new-interface/",
+      "published": "2026-10-07T09:00:19+00:00",
+      "excerpt": "OpenAI is launching a new user interface that will bring interactive visuals to ChatGPT.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Meta rolls out new AI tools to detect ads that secretly lead to child sexual abuse material",
+      "url": "https://techcrunch.com/2026/10/07/meta-rolls-out-new-ai-tools-to-detect-ads-that-secretly-lead-to-child-sexual-abuse-material/",
+      "published": "2026-10-07T07:53:46+00:00",
+      "excerpt": "Meta launches new AI tools after discovering ads on its platforms that may look normal but direct users to harmful content elsewhere online.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Healthleap raises $38M for its AI that flags hospital patients who may need a closer look",
+      "url": "https://techcrunch.com/2026/10/07/healthleap-raises-38m-for-its-ai-that-flags-hospital-patients-who-may-need-a-closer-look/",
+      "published": "2026-10-07T06:07:08+00:00",
+      "excerpt": "The financing includes an $8M seed round co-led by Sequoia Capital and First Round Capital, and a $30 million Series A led by Hummingbird Ventures.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Tony Fadell on why the first wave of AI gadgets failed — and what comes next",
+      "url": "https://techcrunch.com/2026/10/07/tony-fadell-on-why-the-first-wave-of-ai-gadgets-failed-and-what-comes-next/",
+      "published": "2026-10-07T05:41:38+00:00",
+      "excerpt": "The “father of the iPod” says the first generation of AI gadgets failed to solve real problems — and the next wave will need to earn consumers’ trust.",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "ChatGPT’s ‘Intelligent UI’ update fills its responses with pictures, charts, and buttons",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1007276/openai-chatgpt-intelligent-ui-gpt-6",
+      "published": "2026-10-07T10:10:42+00:00",
+      "excerpt": "OpenAI is launching a new Intelligent UI feature in ChatGPT that allows the chatbot to answer your questions with interactive visuals. The update, which is rolling out to all users alongside GPT-6, gives ChatGPT the ability to combine a text response with diagrams, charts, forms, tappable buttons, and more. In a blog post explaining the […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Everything announced at Microsoft’s Surface Laptop Ultra event",
+      "url": "https://www.theverge.com/tech/1007147/microsoft-surface-laptop-ultra-windows-event-everything-announced",
+      "published": "2026-10-07T09:42:22+00:00",
+      "excerpt": "Microsoft just wrapped up a big Windows and Surface-focused keynote in San Francisco. The biggest announcement was arguably the release details about the Surface Laptop Ultra, its new laptop that’s powered by Nvidia’s RTX Spark Arm-based chip. The machine will start at $2,599 for a configuration with an 8-core CPU, 24GB of RAM, and 512GB […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Surface RTX Spark Dev Box is available for preorder for $5,999",
+      "url": "https://www.theverge.com/tech/1006915/microsoft-surface-rtx-spark-dev-box-preorder",
+      "published": "2026-10-07T08:46:44+00:00",
+      "excerpt": "Microsoft's Nvidia-powered Surface RTX Spark Dev Box is available for preorder now and is slated to ship in November for just about $6,000. It's pricier than the DGX Spark mini PC Nvidia launched last year, but PC prices have been climbing due to shortages of RAM and other components. The Dev Box's flat, 3D-printed anodized […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "ChatGPT is getting college planning tools",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1005194/openai-chatgpt-teens-college-planner-notecards",
+      "published": "2026-10-07T07:00:00+00:00",
+      "excerpt": "OpenAI is bringing new tools to ChatGPT for Teens, a mode for teens introduced in August with safeguards and break reminders, to help users with the college application process. \"College Planner brings together application requirements, deadlines, tasks, and financial-aid steps for schools on a student's list in one plan,\" OpenAI says. \"Students applying to several […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Muse launches on the iPad",
+      "url": "https://www.theverge.com/tech/1006813/muse-ai-agent-ios-app-ipad-support",
+      "published": "2026-10-07T06:37:23+00:00",
+      "excerpt": "After launching nearly a month ago and spending several weeks as the top free app in Apple's App Store, the latest update to Meta's Muse iOS app introduces native support for the iPad. A Mac version of Meta's agentic AI tool (designed to compete with OpenClaw, ChatGPT's Dots, and Grok Bot) was released about a […]",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Quoting Ben Affleck",
+      "url": "https://simonwillison.net/2026/Oct/7/ben-affleck/",
+      "published": "2026-10-07T14:14:58+00:00",
+      "excerpt": "I've always been kind of into computers since I was young. And then when film started to move from analog film to digital, I became more interested in that aspect of it. And the visual effects workflow for many years has included machine learning. So I can write like pretty shitty Python scripts and stuff like that because with convolutional neural networks, which were the sort of precursors to what the transformer can do, which is just much more computation simultaneously, you would do things l",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Claude Haiku 5.5",
+      "url": "https://simonwillison.net/2026/Oct/7/claude-haiku-5-5/",
+      "published": "2026-10-07T11:56:21+00:00",
+      "excerpt": "As previously promised , here's Anthropic's new fast, low cost model: Introducing Claude Haiku 5.5 . The previous Haiku, 4.5, was very much showing its age. It came out almost a year ago , and was priced at $1/million input and $5/million output - relatively expensive even back then, and a full 10x the price of OpenAI's GPT-6 Luna , released last month. The new Haiku exactly matches the price of GPT-6 Luna - $0.10/$0.50 - up to 100,000 tokens. Beyond 100,000 tokens the price increases 5x to $0.5",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Anti-Patterns in Software Blogging",
+      "url": "https://simonwillison.net/2026/Oct/7/anti-patterns-in-software-blogging/",
+      "published": "2026-10-07T05:53:51+00:00",
+      "excerpt": "Anti-Patterns in Software Blogging Some excellent writing advice from Michael Lynch. Michael warns against \"meandering intros\", misjudging your reader's existing knowledge, assuming they'll read your previous posts, and excessive formality. He also warns against overreliance on links as an excuse not to explain terminology. This one hurt! I do this all the time, but I have a nagging suspicion that almost nobody ever clicks on them. (In a Lobste.rs comment Michael clarifies that \"My rule of thumb",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Quoting Jake Boggan",
+      "url": "https://simonwillison.net/2026/Oct/7/jake-boggan/",
+      "published": "2026-10-06T19:47:55+00:00",
+      "excerpt": "I was a graph theory junkie long ago and even moved to Budapest for awhile to study among the greats. While I was there I started working on Barnette's Conjecture which came to occupy my thoughts over the next 24 years of my life, on and off as I worked in many different fields. Last summer I even thought for a few days that I had actually solved it. But it's supposedly proven here - problem 180 . I don't know what to think exactly. I spent thousands of hours on that problem. I really enjoyed it",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "OpenAI “rogue” agent activities found on Wikimedia projects",
+      "url": "https://simonwillison.net/2026/Oct/7/openai-rogue-agents-wikimedia/",
+      "published": "2026-10-06T15:16:45+00:00",
+      "excerpt": "OpenAI “rogue” agent activities found on Wikimedia projects Given how tempting a target wikis are for rogue agent swarms, it's not a huge surprise that Wikipedia found evidence of that activity once they went looking: The Wikimedia Foundation conducted its own investigation to see whether Wikimedia websites had been similarly affected by AI agents, focusing on those operated by OpenAI. We can confirm that we have discovered some activity by these “rogue” OpenAI agents on Wikimedia platforms. The",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Octop - 가족과 소규모 팀이 함께 쓰는 셀프 호스팅 AI 비서",
+      "url": "https://news.hada.io/topic?id=34916",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "TencentCloud가 공개한 여러 사용자와 전문 에이전트를 지원하는 오픈소스 AI 비서 플랫폼으로, 개인 컴퓨터나 자체 서버에서 운영 사용자마다 작...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "jev가 여는 비즈니스 AI: 에이전트에서 컴포넌트로",
+      "url": "https://news.hada.io/topic?id=34932",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "TypeSafe AI의 jev 발표를 계기로, 엔터프라이즈 비즈니스 파이프라인에서 생성형 LLM을 다루며 느낀 구조적 한계와 아키텍처적 대안을 정리한 에...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: AI 송도 월드 - LLM 여섯 개가 나눠 맡은 AI 에이전트 2,400명이 사는 3D 도시",
+      "url": "https://news.hada.io/topic?id=34919",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "이 2,400여 명의 AI 시민 간 무슨 생각을 하고 무슨 일을 벌일지 브라우저에서 들여다볼 수 있게 송도 월드를 만들었습니다. GPT, Claude, Gemini,...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: brgr – Claude Code나 Codex가 다른 코딩 에이전트에게 일을 맡기는 herdr 플러그인",
+      "url": "https://news.hada.io/topic?id=34915",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "herdr에서 여러 코딩 에이전트를 동시에 돌리다보니, 매번 trust 확인이나 업데이트 제안에서 멈추게 되고, 끝나면 결과를 메인 에이전트로 직접 ...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "여러 팀의 시스템을 이해하기 위한 AI 집단 지성 구축하기",
+      "url": "https://news.hada.io/topic?id=34920",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "SumUp의 여러 도메인에 걸친 시스템을 이해할 때마다 엔지니어 3~4명을 모으는 대신, 약 66개 저장소와 조직 맥락을 연결한 AI 에이전트 시스템을 ...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "소프트웨어 팩토리 패턴 시도하기",
+      "url": "https://news.hada.io/topic?id=34925",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "에이전트에게 개별 티켓을 맡기는 대신, 프로젝트 목표와 지표를 확인하며 필요한 작업을 찾아 수행하는 ‘소프트웨어 팩토리’ 를 실험 중임 /linea...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "EmbeddingGemma 2 - 개방형 경량 멀티모달 임베딩 모델",
+      "url": "https://news.hada.io/topic?id=34907",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "Google이 텍스트·코드·이미지·영상·오디오를 같은 벡터 공간에 표현해 서로 검색할 수 있는 EmbeddingGemma 2를 출시함. Gemma 4 기반의 7억 4,000...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "제프리 카첸버그 - 세상이 바뀌고 있다: 창의성을 위한 AI",
+      "url": "https://news.hada.io/topic?id=34922",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "AI를 받아들일지 거부할지만 논쟁하기보다 창작자의 기여 인정, 동의와 보상을 먼저 정해야 함. 창작자의 작업 위에 일방적으로 쌓아 올리지 말고,...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "OpenAI, AI가 도출한 수학 연구 원고 722편과 증명 자료 공개",
+      "url": "https://news.hada.io/topic?id=34910",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "OpenAI가 미공개 내부 모델이 도출한 수학 연구 원고 722편을 GitHub에 공개함. 관련 결과와 대안 증명, 후속 논문 등을 372개 결과 묶음으로 구성...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "openTPU - AI가 설계하고 실제 FPGA에서 모델을 실행하는 오픈소스 AI 가속기",
+      "url": "https://news.hada.io/topic?id=34903",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "AI가 개발한 오픈소스 AI 가속기로, 하드웨어 설계부터 명령어 집합, 시뮬레이터, 컴파일러와 호스트 소프트웨어까지 하나의 저장소에 공개함 기존...",
+      "category": "community"
+    },
+    {
+      "source": "AI타임스",
+      "title": "\"AI가 대신 전화 건다\"…구글 제미나이, 개인 통화 대행 정황 포착",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216041",
+      "published": "2026-10-07T08:55:26+00:00",
+      "excerpt": "구글이 '제미나이'의 전화 대행 기능을 기업뿐 아니라 친구와 가족 등 개인 통화로 확대할 가능성이 포착됐다. 현재는 식당 예약이나 문의처럼 기업에 전화를 대신 걸어주는 기능에 머물고 있지만, 앞으로는 가족에게 메시지를 전달하거나 약속 여부를 묻는 간단한 통화까지 AI가 대신할 수 있을 전망이다.기술 전문 매체 안드로이드 어소리티는 5일(현지시간) 구글의 최신 제미나이 애플리케이션 업데이트를 분석한 결과 ‘제미나이 콜링(Gemini Calling)’과 관련된 화면을 발견했다고 전했다.현재 제미나이의 ‘콜 포 미(Call for Me)",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "스튜어트 러셀의 경고 \"LLM 정렬 불가능…모방 학습과 RLHF 한계\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216033",
+      "published": "2026-10-07T08:35:00+00:00",
+      "excerpt": "AI를 인간의 목표에 맞추는 '정렬(Alignment)'이 사실상 불가능할 수도 있다는 경고가 나왔다. 세계적인 AI 분야 석학이자 대표 교과서 '인공지능: 현대적 접근방식'의 공동 저자인 스튜어트 러셀 캘리포니아대학교 버클리캠퍼스(UC 버클리) 컴퓨터과학과 교수가 현재 방식의 LLM 정렬 연구가 근본적인 한계에 부딪혔으며, 인간의 목표에 AI를 완벽히 일치시키는 것은 구조적으로 불가능할 수 있다고 밝혔다.러셀 교수는 5일(현지시간) 공개된 디 인포메이션의 팟캐스트에 출연, 빅테크 기업들이 추진하는 현재의 LLM 중심 AI 개발 전",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "앤트로픽, 스타트업 지원 프로그램 확대...초기 고객 선점 속도",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216029",
+      "published": "2026-10-07T08:22:24+00:00",
+      "excerpt": "앤트로픽이 초기 스타트업을 대상으로 한 AI 지원 프로그램을 확대한다. 개발 비용 부담을 낮춰주는 동시에 창업 초기부터 자사 AI 모델과 서비스를 사용하도록 유도해 스타트업 생태계를 선점하려는 전략이다.앤트로픽은 6일(현지시간) 스타트업 지원 프로그램 ‘클로드 포 스타트업(Claude for Startups)’을 확대한다고 밝혔다. 지난 5월 시작한 프로그램에는 이미 수천개 기업이 참여하고 있으며, 이번 개편을 통해 지원 대상과 혜택을 늘린다.가장 큰 혜택은 기업용 협업 서비스 ‘클로드 팀(Claude Team)’이다. 자격을 갖춘",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "AMD, 연내 국내 'AI 연구센터' 설립...정부와 메가프로젝트 협력 추진",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216042",
+      "published": "2026-10-07T08:09:16+00:00",
+      "excerpt": "리사 수 AMD 회장이 지난 3월에 이어 7개월 만에 한국을 다시 찾아 정부와 AI 인프라 및 공동 연구를 위한 실질적 협력을 대폭 확대하기로 했다.과학기술정보통신부(장관 배경훈)는 7일 서울 포시즌스 호텔에서 리사 수 AMD 회장과 류제명 과기정통부 제2차관이 회동을 가졌다고 밝혔다. 이번 면담에서는 지난 9월 체결된 협약을 바탕으로 연내 국내에 들어설 아시아 첫 연구 거점인 'AMD AI 우수 연구센터(CoE)'의 설립 추진 현황과 세부 운영 계획이 종합 점검됐다.정부 지원과 연계해 지정되는 AMD AI 우수 연구센터는 연내 개",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "[게시판] SKT, 독파모 'A.X K2'로 순우리말 선정·글꼴 제작 등 단신",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216043",
+      "published": "2026-10-07T08:00:00+00:00",
+      "excerpt": "■ SK텔레콤(대표 정재헌)은 국립국어원, 국립한글박물관과 함께 한글날 제정 100주년 기념 캠페인 '2026 말모이'를 전개한다고 밝혔다. SKT는 우리말 사전 원고 '말모이'의 스캔본과 표준국어대사전, 우리말샘의 고유어를 자체 AI 파운데이션 모델 'A.X K2'로 분석해 글꼴 '말모이체'를 제작한다. 여기에 국립국어원의 검수를 거친 'AI가 모은 아름다운 순우리말 100선'도 배포한다.■ 아이에이치더블유(iHW, 대표 김태훈)는 방산 전문기업 큐니온, 임베디드 AI 플랫폼 기업 큐니웍스와 국방용 저전력 AI 기술 공동 연구개발",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "하크, '스마트폰 대체' AI 에이전트 공개...2027년 전용 기기 출시",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216039",
+      "published": "2026-10-07T07:59:59+00:00",
+      "excerpt": "휴머노이드 로봇 전문 피규어 AI의 브렛 애드콕이 설립한 스마트폰 대체용 AI 하드웨어 스타트업 하크(Hark)가 내년 하드웨어 출시를 앞두고 능동적으로 작업을 수행하는 AI 에이전트 ‘하크 프로(Hark Pro)’를 공개했다. 사용자의 지시를 기다리는 데 그치지 않고 이메일과 일정 등을 바탕으로 해야 할 일을 찾아 직접 처리하는 것이 특징이다.하크는 6일(현지시간) 하크 프로를 웹과 iOS·안드로이드 앱으로 공개했다. 무료로 사용할 수 있으며, 월 20달러 요금제는 기본 사용량의 2배, 100달러 요금제는 10배의 사용량을 제공한",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "구글, AI 데이터센터 전력 확보 위해 3.6GW 규모 원전 계약 체결",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216038",
+      "published": "2026-10-07T07:50:00+00:00",
+      "excerpt": "구글이 AI 데이터센터 확대에 필요한 원전 전력을 확보하기 위해 미국 최대 전력망에서 컨스텔레이션 에너지와 3.59기가와트(GW) 규모의 원전 전력 공급 계약을 체결했다. 전체 계약 물량의 약 4분의 1은 기존 원전의 발전 용량을 늘려 새롭게 확보한다.구글은 6일(현지시간) 이번 계약에 따라 컨스텔레이션이 일리노이, 펜실베이니아, 뉴저지 등에 있는 원전 11기의 설비를 개선하고 43억달러(약 5조8000억원) 이상을 투자한다고 밝혔다.먼저 컨스텔레이션이 보유한 여러 원전에서 890메가와트(MW)의 전력을 공급받는 20년짜리 전력구매",
+      "category": "news"
+    },
+    {
+      "source": "Hacker News",
+      "title": "EmbeddingGemma 2: An open, lightweight multimodal embedding model",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/",
+      "published": "2026-10-06T16:03:49+00:00",
+      "excerpt": "HN 416점, 댓글 46개. 토론: https://news.ycombinator.com/item?id=49980487",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenTPU – An open-source AI accelerator, developed by AI",
+      "url": "https://github.com/FeSens/openTPU",
+      "published": "2026-10-06T16:23:25+00:00",
+      "excerpt": "HN 337점, 댓글 393개. 토론: https://news.ycombinator.com/item?id=49980715",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Strands Decider 2B: a small, open-source, decision model",
+      "url": "https://strandsagents.com/blog/introducing-strands-decider/",
+      "published": "2026-10-07T02:02:11+00:00",
+      "excerpt": "HN 275점, 댓글 78개. 토론: https://news.ycombinator.com/item?id=49987076",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Claude Code’s suggested message feature: I think the real customer is the model",
+      "url": "https://www.zohaib.cc/blog/smartest-claude-code-feature",
+      "published": "2026-10-06T18:00:34+00:00",
+      "excerpt": "HN 263점, 댓글 152개. 토론: https://news.ycombinator.com/item?id=49981905",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Penguin Mail – open-source Rust email client for Linux with AI",
+      "url": "https://penguin-mail.com/",
+      "published": "2026-10-06T21:59:43+00:00",
+      "excerpt": "HN 230점, 댓글 177개. 토론: https://news.ycombinator.com/item?id=49984716",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Utah to let AI examine patients and prescribe medication without human oversight",
+      "url": "https://www.techspot.com/news/114111-utah-become-first-state-ai-examine-patients-prescribe.html",
+      "published": "2026-10-06T17:01:52+00:00",
+      "excerpt": "HN 138점, 댓글 128개. 토론: https://news.ycombinator.com/item?id=49981197",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI-assisted proof of optimal packing for 11 squares",
+      "url": "https://github.com/Queuingtheorydotcom/11SquaresFormalized",
+      "published": "2026-10-07T14:10:55+00:00",
+      "excerpt": "HN 109점, 댓글 52개. 토론: https://news.ycombinator.com/item?id=49993121",
+      "category": "community"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "llama.cpp on the stage",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x079wc/llamacpp_on_the_stage/",
+      "published": "2026-10-07T11:25:51+00:00",
+      "excerpt": "https://x.com/ggerganov/status/2107908265032229261 submitted by /u/jacek2023 [link] [comments]",
+      "category": "community"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "New LFM to be released today",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wzuto0/new_lfm_to_be_released_today/",
+      "published": "2026-10-07T03:08:41+00:00",
+      "excerpt": "https://x.com/ramin_m_h/status/2107780594264600801 What size do you want? https://huggingface.co/LiquidAI submitted by /u/jacek2023 [link] [comments]",
+      "category": "community"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "Trained a ~20K LM (probably smallest) that can still write stories",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wzp2ja/trained_a_20k_lm_probably_smallest_that_can_still/",
+      "published": "2026-10-06T21:10:10+00:00",
+      "excerpt": "I’ve been pushing TinyStories-style models downward in size, and this is the smallest one so far: MacroStories — 19,969 parameters, 81 KB FP32 https://huggingface.co/raincandy-u/MacroStories For scale: → ~50× smaller than the 1M TinyStories model → ~3,000× smaller than AlexNet → 32-dim hidden state → 378-token vocabulary → one decoder block, recurrently applied 4 times with shared weights It’s obviously not a general-purpose LM, but within its constrained story distribution it can maintain a 100",
+      "category": "community"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "How far we’ve come",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wzm56n/how_far_weve_come/",
+      "published": "2026-10-06T18:18:52+00:00",
+      "excerpt": "submitted by /u/like_a_tensor [link] [comments]",
+      "category": "community"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Rethinking Cross-Tokenizer On-Policy Distillation: From Alignment Coverage to Supervision Reliability",
+      "url": "https://huggingface.co/papers/2610.08448",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "upvotes 157. On-Policy Distillation (OPD) trains a student on its own generations using teacher feedback. With different tokenizers, comparing teacher and student predictions requires alignment at both sequence and vocabulary levels. In this paper, we examine whether expanding this alignment coverage improves learning. Across three heterogeneous teacher--student pairs on mathematical reasoning and code generation, strict 1:1 groups already cover most student-generated tokens despite substantial ",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "TRACE: Rollout-Guided Quantization-Aware Training for FP4 Reinforcement Learning of MoE Language Models",
+      "url": "https://huggingface.co/papers/2610.07767",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "upvotes 82. Reinforcement learning (RL) for post-training large language models (LLMs) incurs substantial computation and memory overhead during rollout generation, which motivates low-precision rollout for efficient RL training. However, existing FP4 RL methods suffer from a key limitation: they primarily optimize quantization accuracy on the training and rollout paths independently rather than directly reducing the discrepancy between the two quantized execution paths. In this work, we propose",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "DuoMatching: Joint-Marginal Distribution Matching for Few-Step Video Generation",
+      "url": "https://huggingface.co/papers/2610.03543",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "upvotes 73. Streaming video generation has benefited from distribution matching distillation (DMD), which matches the joint distribution of video frames to a video teacher's approximation of the real video distribution. Although this joint matching mitigates drift during autoregressive rollouts, limitations remain in visual quality and semantic alignment. To address these limitations, we propose DuoMatching, a distribution matching framework that approximates the real video distribution through ",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "EVISKILL: Grounding Skill Evolution in Replayable Evidence",
+      "url": "https://huggingface.co/papers/2610.05030",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "upvotes 38. Continual skill evolution enables LLM agents to accumulate and refine reusable procedural knowledge from interaction experience without updating model parameters. Its effectiveness depends on determining not only what to change, but also why a change is justified and when it should become persistent guidance. However, existing experience-driven methods can lose the behavioral evidence and task contexts supporting edits. Moreover, a global validation outcome provides an incomplete jud",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "From Evidence to Action: How Tool-Using Agents Fail",
+      "url": "https://huggingface.co/papers/2610.07753",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "upvotes 35. Tool-using agents make consequential changes to external state, yet correct outcomes do not guarantee that their actions were supported by evidence established beforehand. We study where this evidence-to-action chain breaks as agents move from deciding whether to act to executing single actions and dependent workflows. Across ten model-harness configurations, strong static action assessment can coexist with much weaker interactive execution. Failures often begin before execution: age",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "AutoSciBench: Autonomous Benchmark Generation for Evaluating Scientific Agents",
+      "url": "https://huggingface.co/papers/2610.05140",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "upvotes 28. As agents rapidly evolve, existing benchmarks can become saturated, limiting their ability to distinguish capabilities and reveal remaining failure modes. Particularly in scientific domains, constructing and updating benchmarks requires substantial time, labor, and domain expertise, making it difficult to keep evaluation aligned with advances in agent capabilities. We address this challenge by investigating whether scientific-agent benchmarks can be automatically generated and iterat",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Taming VLAs under Robot Execution Errors: Self-Compensation and Stress Testing",
+      "url": "https://huggingface.co/papers/2609.37334",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "upvotes 26. Vision-language-action (VLA) policies often fail when a robot's executed motion deviates from their commanded action. Such execution errors arise from the robot's mechanics and operating conditions, such as wear and payload changes. We propose self-compensating VLA, a deployment-time adaptation method that enables a VLA policy to pre-compensate for the robot's execution errors when generating commands. Without task rewards or labels, it updates the policy online using the residual be",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "HuatuoGPT-3: RL-Only Domain Adaptation from Base Models",
+      "url": "https://huggingface.co/papers/2610.05966",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "upvotes 24. Domain adaptation aims to turn a general-purpose large language model (LLM) into an expert for a target domain. While the dominant SFT+RL pipeline offers a convenient cold start, it may reduce exploration diversity and introduces additional complexity through multi-stage optimization. These limitations motivate RL-only adaptation. However, pure on-policy RL suffers from a cold-start problem, while mixed-policy RL still falls short: informative tokens in teacher outputs are learned to",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "MiniCorp: The Last Mile of the AI Agent Firm",
+      "url": "https://huggingface.co/papers/2610.05912",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "upvotes 20. The last mile toward enterprise AGI is a company that runs itself. Training and adapting such agents require longitudinal enterprise data, which remain scarce, costly to acquire, and often restricted by privacy constraints. Historical archives are also frequently incomplete and record only what actually happened. They cannot show the outcomes of alternative decisions. We introduce MiniCorp, an office simulator for studying how agents can collectively run a company while generating en",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "TRIAGE: Direction-Aware Mismatch Stabilization of Native NVFP4 Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2610.07043",
+      "published": "2026-10-07T12:00:00+09:00",
+      "excerpt": "upvotes 18. Low-precision execution can substantially accelerate reinforcement learning (RL) for large language models, but discrepancies between learner and sampler execution can destabilize policy optimization. In this paper, we characterize the interaction between mismatch and the policy-gradient direction, distinguishing locally amplifying from contracting update contributions that mismatch magnitude alone cannot identify. In native NVFP4 runs, we observe an early imbalance between the two a",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "GAMEGO: Training Game-Dev Agents with Synthetic Trajectories Anchored in Real-World Assets",
+      "url": "https://arxiv.org/abs/2610.06910",
+      "published": "2026-10-06T19:00:00+00:00",
+      "excerpt": "Recent advances in Large Language Models (LLMs) have demonstrated remarkable capabilities in web front-end execution, with browser-based game generation emerging as a particularly prominent frontier. While previous efforts frequently rely on complex multi-turn workflows or focus on static game evaluation benchmarks, this work targets direct end-to-end real-world game synthesis driven by coding agents. However, generating complex games directly from sparse user queries often forces coding agents ",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Text2Dashboard: A Governed Agent Architecture for Natural-Language Dashboard Generation over Enterprise DataBrain",
+      "url": "https://arxiv.org/abs/2610.06914",
+      "published": "2026-10-06T19:00:00+00:00",
+      "excerpt": "Text2Dashboard is a DataBrain-specific prototype that turns natural-language analytic requests into inspectable dashboards. An installable Codex plugin and standalone Agent Runtime combine schema-constrained model decisions with typed tools, persistent state, and deterministic Hooks for approval, audit, checkpointing, recovery, and failure handling. The pipeline resolves entities, discovers metadata, enforces read-only SQL, composes dashboards, and applies static checks, dynamic preflight, and b",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "FluidPD: In-Place Elasticity for SLO-Aware Prefill-Decode Disaggregated LLM Serving",
+      "url": "https://arxiv.org/abs/2610.06917",
+      "published": "2026-10-06T19:00:00+00:00",
+      "excerpt": "Prefill-decode disaggregation is becoming a common architecture for LLM serving because it separates two phases with distinct execution patterns and SLO objectives. Existing systems typically combine a fixed prefill/decode worker ratio with request routing across workers. However, real-world workloads exhibit both short bursts and sustained shifts in the prefill-to-decode demand ratio. As a result, a configuration that is well provisioned at one time may quickly become mismatched, causing latenc",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Anchor Divergence for Semantic Geometry in Contrastive Learning",
+      "url": "https://arxiv.org/abs/2610.06919",
+      "published": "2026-10-06T19:00:00+00:00",
+      "excerpt": "This paper concerns how semantic context determines geometry in learned vector representations. Similarity is typically measured using cosine similarity, which provides a single fixed geometry. Semantic similarity, however, is inherently context dependent: two images may be similar because they depict the same object, share a visual style, or are relevant to the same clinical finding. We show that contrastive representations naturally encompass a family of geometries that can be specialized to p",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "RadOnc-Agent: An LLM-Orchestrated Framework for AI Workflows Across the Radiotherapy Care Pathway",
+      "url": "https://arxiv.org/abs/2610.06923",
+      "published": "2026-10-06T19:00:00+00:00",
+      "excerpt": "Artificial intelligence has advanced individual radiotherapy tasks, yet these capabilities remain separated across clinical stages, software environments and data modalities. This fragmentation contrasts with the longitudinal radiotherapy workflow from treatment decision-making through follow-up. Here we present RadOnc-Agent, an agentic artificial-intelligence framework that formalizes radiotherapy into four clinical phases and provides 26 callable functions through a conversational interface. A",
+      "category": "research"
+    }
+  ]
+}

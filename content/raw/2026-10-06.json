@@ -1,0 +1,437 @@
+{
+  "date": "2026-10-06",
+  "items": [
+    {
+      "source": "OpenAI News",
+      "title": "How Jump Trading is scaling quant research with ChatGPT",
+      "url": "https://openai.com/index/jump-trading",
+      "published": "2026-10-06T03:00:00+00:00",
+      "excerpt": "Jump Trading uses OpenAI to expand quantitative research. See how longer-running AI workflows combine multiple data sources with human review.",
+      "category": "news"
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Advancing computer use with Ironclad",
+      "url": "https://openai.com/index/advancing-computer-use-with-ironclad",
+      "published": "2026-10-06T01:00:00+00:00",
+      "excerpt": "Learn how OpenAI and Ironclad are training and evaluating AI agents on complex contracting workflows to advance computer use for professional work.",
+      "category": "news"
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Atlassian and OpenAI expand partnership to turn enterprise knowledge into action",
+      "url": "https://openai.com/index/atlassian-partnership",
+      "published": "2026-10-06T07:00:00+00:00",
+      "excerpt": "Atlassian and OpenAI are expanding their partnership to connect frontier models with enterprise knowledge and help teams plan, build, and deliver work.",
+      "category": "news"
+    },
+    {
+      "source": "Anthropic News",
+      "title": "Expanding the Cyber Verification Program",
+      "url": "https://www.anthropic.com/news/cyber-verification-program",
+      "published": "2026-10-06T00:00:00+00:00",
+      "excerpt": "We’re launching a new, expanded version of our Cyber Verification Program, which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.",
+      "category": "news"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
+      "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
+      "published": "2026-10-06T10:57:04+00:00",
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Ex-Ramp engineers raise $20M for platform Melius after scrapping their first product",
+      "url": "https://techcrunch.com/2026/10/06/ex-ramp-engineers-raise-20m-for-platform-melius-after-scrapping-their-first-product/",
+      "published": "2026-10-06T13:34:03+00:00",
+      "excerpt": "Instead of helping marketers manage and optimize ad spend, the company is focusing on building the tools that generate the creative assets and campaigns.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "How AI decision models could change content moderation",
+      "url": "https://techcrunch.com/2026/10/06/how-ai-decision-models-could-change-content-moderation/",
+      "published": "2026-10-06T11:35:20+00:00",
+      "excerpt": "On Tuesday, Musubi announced a lightweight decision model made for real-time moderation called PolicyLM-1.7B, released with open weights.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI computing startup Lambda to raise $4B ahead of planned IPO",
+      "url": "https://techcrunch.com/2026/10/06/ai-computing-startup-lambda-to-raise-4b-ahead-of-planned-ipo/",
+      "published": "2026-10-06T11:00:30+00:00",
+      "excerpt": "Nvidia-backed Lambda is raising up to $4 billion at a $14.5 billion pre-money valuation ahead of a planned 2027 IPO, led by Coatue and Blackstone.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "The next hurdle for AI agents: getting websites to let them in",
+      "url": "https://techcrunch.com/2026/10/06/the-next-hurdle-for-ai-agents-getting-websites-to-let-them-in/",
+      "published": "2026-10-06T10:56:50+00:00",
+      "excerpt": "Personal AI agents promise to shop, book flights, and make reservations for you. But deliberate blocks and anti-bot defenses are getting in the way, leaving consumers caught in the middle. A new standard aims to help.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Hark releases an AI personal assistant with a focus on privacy",
+      "url": "https://techcrunch.com/2026/10/06/hark-releases-an-ai-personal-assistant-with-a-focus-on-privacy/",
+      "published": "2026-10-06T09:22:45+00:00",
+      "excerpt": "The AI lab's personal assistant is an operating system from the future designed to compete with Muse, Dots, and Instinct.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Mirror Particle is building a ‘world model’ of human behavior",
+      "url": "https://techcrunch.com/2026/10/06/mirror-particle-is-building-a-world-model-of-human-behavior/",
+      "published": "2026-10-06T07:35:00+00:00",
+      "excerpt": "Mirror Particle will launch at TechCrunch Disrupt's Startup Battlefield 200 with a world model built from scratch to predict human behavior, arguing that LLM role-play falls short for market research and brand strategy.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic is giving startups a free year of Claude Team and $1,000 in credits",
+      "url": "https://techcrunch.com/2026/10/06/anthropic-gives-startups-a-free-year-of-enterprise-service-and-1000-in-token-credits/",
+      "published": "2026-10-06T07:00:00+00:00",
+      "excerpt": "\"We created this program because we believe the benefits of AI will reach most people through the companies that build on top of models, rather than through the models alone.\"",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "LibreOffice says ‘no AI’ is now a software feature",
+      "url": "https://techcrunch.com/2026/10/06/libreoffice-says-no-ai-is-now-a-software-feature/",
+      "published": "2026-10-06T06:25:00+00:00",
+      "excerpt": "The maker of the open source document editor says it has no plans to add AI to its software's default configuration, citing user privacy.",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI drops another batch of mathematical breakthroughs",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1005004/openai-math-release-github",
+      "published": "2026-10-06T14:26:38+00:00",
+      "excerpt": "OpenAI has revealed solutions to a number of long-standing mathematics problems produced by an unreleased frontier model in a batch of 722 manuscripts, covering 372 result families that group related papers. It extends a run of breakthroughs that have both impressed and unsettled parts of the mathematical community while raising questions about research ethics and […]",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Quoting Victoria Kim",
+      "url": "https://simonwillison.net/2026/Oct/6/victoria-kim/",
+      "published": "2026-10-06T14:58:56+00:00",
+      "excerpt": "Since the Medicare breach, OpenAI has put in place additional monitoring to allow “immediate intervention” by staff to stop training if the company’s models access the internet in ways they’re not supposed to, Mr. Kwon [chief strategy officer at OpenAI] said. — Victoria Kim , Reporting from the Australian parliament Tags: accidental-cyberattacks , generative-ai , ai-security-research , openai , ai , llms",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "llm-openai-decisions 0.1a0",
+      "url": "https://simonwillison.net/2026/Oct/6/llm-openai-decisions/",
+      "published": "2026-10-06T14:04:13+00:00",
+      "excerpt": "Release: llm-openai-decisions 0.1a0 OpenAI released their new Jev-style Decisions API , as previously announced at last week's DevDay. Since I already have an llm-typesafe plugin for talking to Jev, I had GPT-6 Astra read the new OpenAI API documentation and build an llm-openai-decisions plugin inspired by llm-typesafe . Unlike Jev, the new gpt-6-luna decision model supports image input in addition to text. Both models charge for input it and not for output: OpenAI's is 10 cents per million inpu",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "llm-mistral 0.16",
+      "url": "https://simonwillison.net/2026/Oct/6/llm-mistral/",
+      "published": "2026-10-06T12:32:34+00:00",
+      "excerpt": "Release: llm-mistral 0.16 Adds support for reasoning models, such as the newly released Mistral Large 4 . Tags: llm , mistral , llm-reasoning",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "EmbeddingGemma 2",
+      "url": "https://simonwillison.net/2026/Oct/6/hn-49983751/",
+      "published": "2026-10-06T11:37:53+00:00",
+      "excerpt": "My comment on EmbeddingGemma 2 — Hacker News. I really appreciate that EmbeddingGemma 2 is under the Apache 2.0 license. For embedding models in particular, I don't think it makes sense to use a closed, proprietary, hosted-only model. Most applications of embedding models involve calculating thousands or even millions of embedding vectors and storing them for later comparison. If your model is proprietary, the vendor is likely someday going to decide to stop offering that model. They'll have a b",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Introducing Mistral Large 4: Le chonk",
+      "url": "https://simonwillison.net/2026/Oct/6/le-chonk/",
+      "published": "2026-10-06T11:18:19+00:00",
+      "excerpt": "Introducing Mistral Large 4: Le chonk Mistral are back in the game. Today they're releasing a preview of Mistral Large 4, a 1 trillion parameter, 49 billion active parameter model trained on their own cluster of 3,800 NVIDIA Grace Blackwell GPUs. The preview is available via their API. They promise to release the open weights model at the \"end of this month\". The model only supports two reasoning levels - \"none\" and \"high\" - via the Mistral API. Here are both pelicans - the \"high\" one looks bett",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "OpenRig - Claude Code와 Codex를 팀으로 운영하는 멀티 에이전트 오케스트레이터",
+      "url": "https://news.hada.io/topic?id=34854",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "Claude Code, Codex, Pi 등의 코딩 에이전트를 역할과 공유 문맥을 갖춘 지속적인 팀으로 구성하는 오픈소스 도구 개별 터미널 세션에 일일이 지시...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "에이전트가 쓴 테스트는 무엇을 증명하나",
+      "url": "https://news.hada.io/topic?id=34873",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "토론토대 연구진이 모델 11개에 Defects4J v3.0의 실제 결함 233건을 주고 단위 테스트를 생성시켰더니, 고친 코드 대신 버그 있는 코드를 입력했...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: 오름 – 주소만 넣으면 1분 안에 SEO 점수와 고칠 곳, AI 답변 노출까지 보여주는 진단 도구",
+      "url": "https://news.hada.io/topic?id=34877",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "한국 사이트를 구글 검색 기준으로 진단해 주는 도구를 만들었습니다. 가입 없이 주소만 넣으면 됩니다. 만든 이유 해외 SEO 도구는 영어 기준이고...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: Agent HUD - Claude Code 플러그인과 스킬을 프로젝트별로 켜고 끄는 대시보드",
+      "url": "https://news.hada.io/topic?id=34878",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "글 쓸때도 코딩용 플러그인과 스킬이 세션마다 읽혀서 토큰을 먹길래, 프로젝트마다 쓰는 것만 켜 두는 대시보드를 만들었습니다. 프로젝트를 옮길...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: agent-gc – AI 코딩 에이전트가 남긴 worktree 쓰레기를 치워주는 TUI",
+      "url": "https://news.hada.io/topic?id=34893",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "Codex, Claude Code 같은 에이전트에 병렬로 일을 시키다 보니 worktree가 계속 늘어났음. worktree마다 install, 빌드, 테스트가 돌면서 nodemodu...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: Illithid - 여러 코딩 에이전트의 룰·스킬·MCP 설정을 한곳에서 관리하는 macOS 앱",
+      "url": "https://news.hada.io/topic?id=34883",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "Claude Code와 Codex에 OpenCode Go 플랜, Gemini CLI까지 같이 쓰다 보니, 같은 룰과 MCP 설정을 툴마다 따로 고치는 게 번거로워서 만들었습니다...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: Agent Guard - Claude Code·Codex의 비밀정보 노출을 줄이는 로컬 보안 도구",
+      "url": "https://news.hada.io/topic?id=34831",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "Claude Code나 Codex가 .env를 읽거나, 명령어 출력에 API 키와 토큰이 포함되면 Git에 커밋하지 않더라도 비밀정보가 에이전트의 컨텍스트나 대화...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: Tarotop — 먼저 듣고 나서 카드를 뽑는 AI 패밀리어 타로",
+      "url": "https://news.hada.io/topic?id=34866",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "안녕하세요. AI 영적 반려동물(패밀리어) Maevera와 함께하는 온라인 타로 Tarotop을 만들었습니다. 대부분의 AI 타로는 질문하자마자 카드를 뽑습...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "AI 시대, 매니저의 길",
+      "url": "https://news.hada.io/topic?id=34865",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "AI로 한 사람이 여러 사람 분량의 코드를 만들 수 있어도, 팀이 같은 방향으로 움직이게 하는 일까지 자동으로 해결되지는 않음. 관리자의 기술적 ...",
+      "category": "community"
+    },
+    {
+      "source": "AI타임스",
+      "title": "'미국 오픈소스 대표' 리플렉션 AI, 첫 모델 공개…반응은 엇갈려",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=215987",
+      "published": "2026-10-06T09:19:10+00:00",
+      "excerpt": "미국 오픈소스 진영의 기대주 리플렉션 AI가 첫 자체 오픈웨이트 모델을 선보였다. 최첨단 모델 수준의 성능에는 미치지 못했으나, 코딩·추론·에이전트 작업에 특화해 경쟁 모델 대비 적은 연산으로 동급 성능을 내는 뛰어난 효율성을 강점으로 내세웠다.리플렉션 AI는 5일(현지시간) 첫 오픈웨이트 모델 ‘빔(Beam)’을 공개했다. 빔은 총 5010억개 매개변수를 갖춘 희소 전문가 혼합(MoE) 모델로, 토큰당 실제 활성화되는 매개변수는 230억개다.2조개 이상의 매개변수를 사용하는 대형 모델에 비해 추론 연산량을 크게 줄인 구조다. 리플",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "MS는 3분의 1·메타는 절반...'클로드' 사내 사용 대폭 축소",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=215998",
+      "published": "2026-10-06T09:06:29+00:00",
+      "excerpt": "앤트로픽의 주요 기업 고객인 마이크로소프트(MS)와 메타가 내부 직원들의 클로드(Claude) 사용을 줄이고 있다. 두 회사가 자체 AI 도구와 경쟁 모델 활용을 늘리면서 앤트로픽이 빠르게 늘어난 기업용 수요를 계속 유지하는 데 부담으로 작용할 수 있다는 분석이 나온다.5일(현지시간) 디 인포메이션에 따르면, MS는 올해 초 직원들의 앤트로픽 AI 사용에 연간 최소 10억달러(약 1조3000억원)를 지출할 것으로 예상했지만, 비용 절감을 위해 직원들에게 클로드 사용을 줄이고 자체 AI 도구를 더 활용하도록 하면서 관련 지출을 3분의",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "오픈AI, 챗GPT에 '시각적 광고' 도입…이미지 생성 옆 노출",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=215993",
+      "published": "2026-10-06T08:56:02+00:00",
+      "excerpt": "오픈AI가 '챗GPT'의 이미지 생성 기능에 광고를 결합한 새로운 시각적 광고 형식을 선보인다. 사용자가 이미지를 생성하는 동안 제품이나 서비스와 관련된 광고가 생성 결과 옆에 표시되는 방식이다. 오픈AI는 5일(현지시간) 새로운 시각적 광고를 이달 말부터 미국에서 일부 광고주를 대상으로 테스트한다고 밝혔다.광고는 사용자가 생성하는 이미지와 명확하게 구분되며 '광고' 표시도 붙는다. 오픈AI는 기존 광고와 마찬가지로 광고가 챗GPT의 답변에 영향을 주지 않는다고 강조했다.새 광고 형식은 제품 자체뿐만 아니라 사용법과 경험을 시각적으",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "노르웨이, 공공장소 ‘AI 안경’ 일시 금지 추진…세계 첫 규제 움직임",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=215999",
+      "published": "2026-10-06T08:50:59+00:00",
+      "excerpt": "웨어러블 기술을 둘러싼 개인정보 보호 우려가 커지는 가운데, 노르웨이가 주요 국가 가운데 처음으로 일부 공공장소에서 AI 안경 사용을 일시적으로 금지하는 방안을 제안했다. 카메라와 마이크가 탑재된 AI 안경을 통해 본인도 모르는 사이 사진이나 영상, 음성이 기록될 수 있다는 우려가 커지면서 나온 조치다.5일(현지시간) 파이낸셜타임스와 로이터 등에 따르면, 노르웨이 정부는 공원과 해변, 박물관, 쇼핑센터, 공공 행사장 등 사람들이 많이 모이는 장소에서 AI 안경 사용을 제한하는 법안을 조만간 의회에 제출할 예정이다.학교와 놀이터, 유",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "위키피디아 \"오픈AI 불량 에이전트, 5월 장애·무단 편집 연관 가능성\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216002",
+      "published": "2026-10-06T08:46:07+00:00",
+      "excerpt": "위키피디아를 운영하는 위키미디어 재단이 오픈AI의 ‘불량 에이전트(rogue agents)’가 지난 5월 발생한 데이터 서비스 장애와 연관됐을 가능성이 있다고 밝혔다. 오픈AI 에이전트가 위키미디어 플랫폼에서 대규모 페이지를 방문하고 과도한 데이터 요청을 보내면서 서비스에 부담을 줬다는 설명이다.위키미디어 재단은 5일(현지시간) 블로그를 통해 위키미디어 플랫폼에서 오픈AI 불량 에이전트의 활동을 확인했다고 밝혔다.특히 5월 발생한 위키데이터 쿼리 서비스(Wikidata Query Service)의 부분 장애가 에이전트 활동과 관련됐",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "한전KDN, ‘2026년 발전5사 AI-ICT 컨퍼런스’개최... 인공지능 기반 발전산업 혁신 모색",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216018",
+      "published": "2026-10-06T08:40:00+00:00",
+      "excerpt": "에너지ICT 전문 공기업 한전KDN(사장 박상형)은 1일과 2일, 코트야드 바이 메리어트 세종 그랜드볼룸에서 ‘2026년 발전 5사 AI-ICT 컨퍼런스’를 개최했다고 밝혔다.한전KDN이 주관한 이번 행사는 발전 5사(남동발전, 남부발전, 동서발전, 서부발전, 중부발전 가나다 順)와 함께 발전산업의 지능형 전환 선도와 지속가능한 미래를 위한 신기술 공유, 공공부문의 인공지능(AI) 활용 확대 흐름에 발맞춰 발전산업 현장에 적용할 수 있는 AI 기술과 활용 방안을 모색하기 위해 마련됐다.컨퍼런스에는 한전KDN을 비롯해 발전 5사의 인",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "[게시판] 두산로보틱스, 989억 규모 피지컬 AI 국책과제 2건 선정 등 단신",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216013",
+      "published": "2026-10-06T08:26:19+00:00",
+      "excerpt": "■ 두산로보틱스(대표 권영민)는 산업통상부와 한국산업기술기획평가원이 공동 주관한 'K-온디바이스 AI 반도체 기술개발사업'과 '로봇산업 기술개발사업'이 국책과제로 선정됐다고 밝혔다. 총 연구개발비는 989억원이며, 이 중 정부 지원금은 681억원이다. 에이딘로보틱스, 모빌린트 등과 온디바이스 AI 반도체 기반 차세대 협동로봇을, 딥엑스 등과 원전 특화 용접 AI 솔루션을 개발할 예정이다.■ 메가존클라우드(대표 염동훈)는 엔터프라이즈 AI 운영체제(OS) '에어 스튜디오 v3'를 업데이트했다고 밝혔다. 에어 스튜디오는 기업의 AI 구",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "코히어, 에이전트 비용·보안 통제 플랫폼 '노스 2' 출시...알레프 알파 인수 후 첫 행보",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216014",
+      "published": "2026-10-06T08:25:05+00:00",
+      "excerpt": "캐나다의 기업용 AI 전문 코히어가 AI 에이전트의 예산 통제 및 메모리 기능을 대폭 강화한 '노스 2(North 2)'를 공개했다. 지난달 독일의 대표 AI 스타트업 알레프 알파(Aleph Alpha)와 200억달러(약 26조원) 규모의 합병 계약을 체결한 이후 선보이는 첫 대형 플랫폼 업데이트다.코히어는 5일(현지시간) 노스 2 출시를 통해 기업들이 AI 에이전트를 도입할 때 직면하는 최대 난제인 예상치 못한 비용 폭증과 보안 및 맥락 유지 한계를 정면으로 해결하는 데 중점을 뒀다고 밝혔다.기존 AI 에이전트 환경에서는 복잡한",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "엔비디아-그로크 27조 계약 파장…소외된 엔지니어들 \"거래 불공정\" 소송",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216009",
+      "published": "2026-10-06T08:11:49+00:00",
+      "excerpt": "엔비디아가 AI 칩 스타트업 그로크(Groq)와 체결한 200억달러(약 27조원) 규모의 라이선스 계약이 소송에 휘말렸다. 계약 과정에서 그로크의 일부 주주와 엔지니어들이 제대로 된 대가를 받지 못했고, 사실상 회사의 핵심 기술과 인력을 엔비디아에 넘긴 거래였다는 게 원고 측 주장이다.파이낸셜타임스에 따르면, 그로크의 전직 엔지니어인 벤저민 세레브린과 조슈아 루빈은 2일(현지시간) 델라웨어 기업법원에 제출한 소장에서 그로크 이사회가 2025년 회사의 핵심 자산과 주요 인력을 엔비디아에 넘기면서 다른 주주들의 이익을 충분히 보호하지",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "19세 청년의 반란...고스트, 개인용 AI PC '코어'로 147억 투자 유치",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216012",
+      "published": "2026-10-06T08:02:23+00:00",
+      "excerpt": "클라우드가 아닌 개인 기기 안에서 직접 작동하는 로컬 AI 에이전트에 대한 관심이 높아지는 가운데, 19세 창업가가 이끄는 스타트업이 대형 기술 기업 중심의 하드웨어 시장에 도전장을 내밀어 눈길을 끌고 있다.고스트(Ghost)는 5일(현지시간) 로컬에서 AI 에이전트를 지속적으로 실행할 수 있는 전용 PC '코어(Core)'를 공개하고, 1100만달러(약 147억원) 규모의 시드 투자를 유치했다고 밝혔다.이번 투자는 앤드리슨 호로위츠(a16z)가 주도했으며, 앱스트랙트, 오더셔스 벤처스, SV 엔젤, 노바 등이 참여했다. 빅테크 기",
+      "category": "news"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Mistral Large 4",
+      "url": "https://mistral.ai/news/mistral-large-4/\\",
+      "published": "2026-10-06T13:15:49+00:00",
+      "excerpt": "HN 1999점, 댓글 1191개. 토론: https://news.ycombinator.com/item?id=49977979",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Beam: Reflection's 501B open-weight model",
+      "url": "https://reflection.ai/blog/introducing-beam",
+      "published": "2026-10-05T19:16:35+00:00",
+      "excerpt": "HN 549점, 댓글 174개. 토론: https://news.ycombinator.com/item?id=49969183",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Mistral Large 4: \"Le Chonk\"",
+      "url": "https://mistral.ai/news/mistral-large-4/",
+      "published": "2026-10-06T13:25:50+00:00",
+      "excerpt": "HN 521점, 댓글 5개. 토론: https://news.ycombinator.com/item?id=49978116",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Opus 5.5 agents discover two room-temperature magnetic semiconductor candidates",
+      "url": "https://www.vals.ai/blogs/room-temperature-magnetic-semiconductors",
+      "published": "2026-10-05T21:00:21+00:00",
+      "excerpt": "HN 488점, 댓글 338개. 토론: https://news.ycombinator.com/item?id=49970667",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenAI \"rogue\" agent activities found on Wikimedia projects",
+      "url": "https://diff.wikimedia.org/2026/10/05/openai-rogue-agent-activities-found-on-wikimedia-projects/",
+      "published": "2026-10-05T17:53:35+00:00",
+      "excerpt": "HN 301점, 댓글 199개. 토론: https://news.ycombinator.com/item?id=49968105",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Erdosproblems.com Succumbs to the AI Onslaught",
+      "url": "https://www.erdosproblems.com/forum/thread/blog:9",
+      "published": "2026-10-06T12:53:58+00:00",
+      "excerpt": "HN 116점, 댓글 52개. 토론: https://news.ycombinator.com/item?id=49977689",
+      "category": "community"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Kandinsky 6.0 Video: Foundation Models for Synchronized Video and Audio Generation",
+      "url": "https://huggingface.co/papers/2610.05608",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "upvotes 133. We present Kandinsky 6.0 Video, a family of foundation diffusion models for synchronized text-to-audio-video generation, comprising Kandinsky 6.0 Video Lite (3B parameters) and Kandinsky 6.0 Video Pro (29B parameters). Both models generate 5-second video clips with synchronized 44 kHz audio, including lip-sync, in text-to-audio-video (T2AV) and image-to-audio-video (I2AV) modes; a built-in super-resolution model raises the output resolution to Full-HD (1920times1080). Building on th",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "ALoDLM: Adaptively Looped Diffusion Language Models",
+      "url": "https://huggingface.co/papers/2610.04198",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "upvotes 62. Diffusion language models (DLMs) enable fast generation by predicting multiple tokens in parallel, but their practical adoption remains limited by a persistent quality gap relative to comparably sized autoregressive (AR) models. We attribute this gap to a computation-difficulty mismatch: within a partially observed sequence, some unknown tokens are easy to predict, while others require substantially more computation. Existing DLMs nevertheless apply uniform computational depth to all",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "LoGRA: Scaling LLM Reinforcement Learning with Low-Rank Gradient Sketches",
+      "url": "https://huggingface.co/papers/2610.06647",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "upvotes 50. Reinforcement learning (RL) has greatly advanced the capabilities of large language models (LLMs), but its memory demands remain a barrier to broader adoption. We introduce LoGRA, an approach to RL post-training that reduces memory by retaining useful learning signals in low-rank gradient sketches. These compact representations support both model updates and efficient policy synchronization. To prevent overly large updates from disrupting learning, we complement gradient compression ",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Memadapter: Counterfactual Adaptation Against Memory-induced Sycophancy",
+      "url": "https://huggingface.co/papers/2610.05162",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "upvotes 40. Long-term memory enables LLM-based agents to retain and reuse information across tasks and sessions, supporting personalization and long-horizon interactions. However, persistent memories can also induce sycophancy, causing agents to over-align with users' historical beliefs even when they are inaccurate, outdated, or inconsistent with objective evidence. Existing mitigation methods assume that memory-induced sycophancy originates from biased or incorrect memories and attempt to redu",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "In-Distribution Forcing for Long Video Generation at Test Time",
+      "url": "https://huggingface.co/papers/2610.03120",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "upvotes 35. Modern autoregressive (AR) video diffusion models excel at short-horizon video generation, yet generating long videos remains challenging due to drifting, where colors and textures shift, and motion dynamics decay. Existing works primarily rely on KV conditioning, which selects or modifies cached key-value (KV) entries to mitigate drifting. However, we observe that KV conditioning alone is insufficient as it assumes cached KV entries remain in-distribution. This assumption fails beyo",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "LMBuild: Evaluating LLM Agents for Generating Buildable and Functional Structures",
+      "url": "https://huggingface.co/papers/2610.04292",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "upvotes 32. LLM-based agents are increasingly capable of generating complex 3D structures, with the potential to reshape how objects are designed and realized in the physical world. Yet, producing elegant geometry is fundamentally different from producing objects that can be built and perform their intended functions. Existing evaluations largely focus on geometric quality while overlooking physical realizability. We introduce LMBuild, a benchmark for evaluating LLM agents on generating buildabl",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Foundations of Proactive Agents: Principles, Technical Layers, and Proactivity-Gym",
+      "url": "https://huggingface.co/papers/2609.37267",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "upvotes 30. Proactive LLM agents can turn idle compute into useful support before users ask. Yet even correct work can misread user context, impose review costs, or undermine trust. This work proposes foundations for designing, realizing, and evaluating proactive LLM agents around three joint principles (3T): Task Capability, anticipating relevant needs and correctly performing useful work; Temporal Allocation, allocating compute according to resource availability and when results are needed; an",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "OmniReasoning: Pushing the Limits of Audio-Visual Joint Reasoning",
+      "url": "https://huggingface.co/papers/2609.39490",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "upvotes 24. Recent advances have enabled unified omni-modal models in understanding audio, vision, and language. However, existing benchmarks, training data, and learning methods largely treat the modalities independently, leaving the capability of audio-visual joint reasoning poorly evaluated and insufficiently elicited. We address this gap with a benchmark, data engine, and learning method. First, we introduce OmniReasoningBench, a benchmark where both audio and visual evidence are indispensab",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Representation-Space MMD for Diffusion Language Models",
+      "url": "https://huggingface.co/papers/2610.06648",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "upvotes 24. We introduce a post-training method for diffusion language models (DLMs) that minimizes Maximum Mean Discrepancy (MMD) between generated and reference distributions in the feature space of a frozen pretrained DLM. To estimate MMD, we retain contextual features at individual token positions, obtaining multiple observations per sequence from a single extractor pass. We optimize this objective using policy gradients for discrete models and direct differentiation through generated latent",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Self-Generated Feedback Destabilizes Test-Time Training: A Causal Decomposition of Long-Horizon Adaptation",
+      "url": "https://huggingface.co/papers/2610.05076",
+      "published": "2026-10-06T12:00:00+09:00",
+      "excerpt": "upvotes 23. Test-time training (TTT) lets a model store information in its weights during inference. When the model learns from its own output, however, each update also changes the model that generates the next training example. Across 128K-token streams, retaining generated-text updates worsens prediction on independent human-written text with three TTT-E2E model configurations (labeled 125M, 760M, and 3B). The same failure occurs when Adam updates Qwen3-4B's existing weights. The same update ",
+      "category": "research"
+    }
+  ]
+}

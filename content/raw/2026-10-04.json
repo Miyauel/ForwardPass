@@ -1,0 +1,189 @@
+{
+  "date": "2026-10-04",
+  "items": [
+    {
+      "source": "TechCrunch AI",
+      "title": "Google froze its open source bug bounty program due to a ‘significant rise’ in AI submissions",
+      "url": "https://techcrunch.com/2026/10/04/google-froze-its-open-source-bug-bounty-program-due-to-a-significant-rise-in-ai-submissions/",
+      "published": "2026-10-04T11:31:07+00:00",
+      "excerpt": "AI slop seems to be overwhelming bug bounty programs.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Can ‘super intelligence’ and a non-binding safety pact solve AI’s image problem?",
+      "url": "https://techcrunch.com/2026/10/04/can-super-intelligence-and-a-non-binding-safety-pact-solve-ais-image-problem/",
+      "published": "2026-10-04T11:08:34+00:00",
+      "excerpt": "On Equity, we discussed the Trump administration's attempts to rebrand AI.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Trump unveils his new Super Intelligence Force",
+      "url": "https://techcrunch.com/2026/10/04/trump-unveils-his-new-super-intelligence-force/",
+      "published": "2026-10-04T06:15:10+00:00",
+      "excerpt": "This new task force is Trump's latest response to the debate over AI safety.",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Qwen3.8 27B addition in words",
+      "url": "https://simonwillison.net/2026/Oct/4/qwen38-addition-in-words/",
+      "published": "2026-10-04T14:34:00+00:00",
+      "excerpt": "Research: Qwen3.8 27B addition in words Colin Frasier posted on Bluesky about an experiment he ran over two years ago using GPT-4o to see how well it could \"compute the sum but return the answer in words\" across increasingly large numbers. Here's the chart he shared of those results: I'm confident GPT-4o didn't cheat and use a calculator, especially since it got so many of the calculations wrong, but I was inspired to run the experiment again on local hardware (a DGX Spark) to explore the effect",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Claude Code 스킬 패턴 — 반복 작업을 재사용 가능한 스킬로 설계하는 법과 실무에서 쌓으며 배운 것",
+      "url": "https://news.hada.io/topic?id=34752",
+      "published": "2026-10-04T12:00:00+09:00",
+      "excerpt": "Claude Code 스킬을 설계하는 원칙과, 여러 스킬을 실제 개발 흐름에서 같이 쓰면서 확인한 점을 정리했습니다. 스킬의 description은 설명문이 아...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: 5달러 시계에 Claude·Codex 사용량을 띄워봤습니다",
+      "url": "https://news.hada.io/topic?id=34724",
+      "published": "2026-10-04T12:00:00+09:00",
+      "excerpt": "알리에서 약 5달러에 산 시계에 Claude·Codex 사용량을 띄워봤습니다. 책상에 두니 생각보다 귀엽네요. 시계 펌웨어는 그대로이고, 켜 둔 컴퓨터가...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: AutoroShopping - AI 에이전트를 위한 이커머스 구매 관리 커넥터",
+      "url": "https://news.hada.io/topic?id=34745",
+      "published": "2026-10-04T12:00:00+09:00",
+      "excerpt": "AutoroShopping은 AI 에이전트가 쇼핑몰에서 물품을 찾고, 장바구니 및 결제 전 단계까지 자동화하여 진행할 수 있도록 도와주는 커넥터 입니다. ...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Ask GN: 코딩 에이전트 뭐 쓰고 계세요? 고른 이유가 궁금합니다",
+      "url": "https://news.hada.io/topic?id=34756",
+      "published": "2026-10-04T12:00:00+09:00",
+      "excerpt": "저는 지금 Claude Code로 작업하고 있는데, 요즘 코딩 에이전트가 너무 많아져서 다른 것도 써봐야 하나 고민이 됩니다. 저는 코드를 직접 짜는 쪽...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "하네스가 곧 회사다",
+      "url": "https://news.hada.io/topic?id=34718",
+      "published": "2026-10-04T12:00:00+09:00",
+      "excerpt": "SaaS 기업의 개발·기획·영업을 AI 에이전트가 수행하게 되면, 회사는 모델에 업무 지식과 도구, 권한, 검토 절차를 제공하는 하네스로 바뀔 수 있...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "에이전트에게 필요한 것은 메모리가 아니라 문서다",
+      "url": "https://news.hada.io/topic?id=34750",
+      "published": "2026-10-04T12:00:00+09:00",
+      "excerpt": "에이전트가 프로젝트를 이해하려면 과거 대화 조각을 검색하는 메모리보다 프로젝트 문서가 필요함. 기능의 위치, 구현 이유, 합의 사항, 중요하게...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Claude와 Claude Code에서 Opus 5.5를 최대한 활용하는 방법",
+      "url": "https://news.hada.io/topic?id=34734",
+      "published": "2026-10-04T12:00:00+09:00",
+      "excerpt": "Opus 5.5는 긴 다단계 작업을 이어가는 능력이 개선돼, 작업 전체와 완료 조건, 멈춰서 질문할 조건을 한 번에 전달하는 방식이 적합함 모델이 응...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Cloudflare, 에이전트 시대의 Git 플랫폼 개발 대회 개최",
+      "url": "https://news.hada.io/topic?id=34749",
+      "published": "2026-10-04T12:00:00+09:00",
+      "excerpt": "Cloudflare가 Workers와 Artifacts를 이용해 에이전트 시대의 Git 플랫폼을 만드는 대회를 개최함 기존 GitHub에 에이전트를 덧붙이는 수준을 넘어...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Strata - Qwen 3.8 Flash Next(125B)를 일반 PC에서 초당 100토큰으로 실행하기",
+      "url": "https://news.hada.io/topic?id=34761",
+      "published": "2026-10-04T12:00:00+09:00",
+      "excerpt": "Qwen3.8-Flash-Next를 개인 PC에서 실행하는 오픈소스 추론 엔진으로, 대화·코딩·이미지 이해를 클라우드 없이 처리 모델 전체를 GPU에 올리는 대...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "업스테이지, GPU 한 장에서 실행하는 Solar Mini 4 발표",
+      "url": "https://news.hada.io/topic?id=34738",
+      "published": "2026-10-04T12:00:00+09:00",
+      "excerpt": "정보 조회, 문서 분류, 도구 호출처럼 반복되는 에이전트 작업을 적은 연산과 비용으로 처리하는 언어 모델 총 350억 파라미터 중 토큰당 30억만 ...",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Run Qwen 3.8 Flash Next (125B) on consumer hardware (RTX 4090) at 100T/s",
+      "url": "https://github.com/Niko1221/Strata",
+      "published": "2026-10-04T12:51:53+00:00",
+      "excerpt": "HN 927점, 댓글 422개. 토론: https://news.ycombinator.com/item?id=49953495",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "LeCun has \"zero concerns\" about AI wiping out humanity, recent \"rogue\" incidents",
+      "url": "https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/",
+      "published": "2026-10-03T17:44:29+00:00",
+      "excerpt": "HN 423점, 댓글 844개. 토론: https://news.ycombinator.com/item?id=49946228",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Agents don't need memory, they need documentation",
+      "url": "https://liao.gg/blog/agents-dont-need-memory",
+      "published": "2026-10-03T17:03:37+00:00",
+      "excerpt": "HN 380점, 댓글 305개. 토론: https://news.ycombinator.com/item?id=49945933",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenAI safety leader quits, warning AI company's culture is 'broken'",
+      "url": "https://www.theguardian.com/technology/2026/oct/03/openai-safety-leader-quits-warning-ai-companys-culture-is-broken",
+      "published": "2026-10-03T22:18:13+00:00",
+      "excerpt": "HN 268점, 댓글 3개. 토론: https://news.ycombinator.com/item?id=49948332",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Getting the most out of Opus 5.5 in Claude and Claude Code",
+      "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-5/",
+      "published": "2026-10-03T18:29:30+00:00",
+      "excerpt": "HN 247점, 댓글 161개. 토론: https://news.ycombinator.com/item?id=49946567",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: AI search for every photo and every frame of video on macOS",
+      "url": "https://github.com/allenv0/SCM",
+      "published": "2026-10-04T09:24:52+00:00",
+      "excerpt": "HN 178점, 댓글 74개. 토론: https://news.ycombinator.com/item?id=49952111",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Religious scholars met with Anthropic",
+      "url": "https://www.nytimes.com/2026/09/29/us/anthropic-claude-morals-ai.html",
+      "published": "2026-10-04T02:34:22+00:00",
+      "excerpt": "HN 165점, 댓글 444개. 토론: https://news.ycombinator.com/item?id=49950052",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Pop!_OS bans AI-generated code from much of its codebase",
+      "url": "https://www.neowin.net/news/system76-bans-ai-generated-code-across-many-of-its-cosmic-codebases/",
+      "published": "2026-10-03T17:57:03+00:00",
+      "excerpt": "HN 122점, 댓글 169개. 토론: https://news.ycombinator.com/item?id=49946321",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "How to scale intent, quality, and artistry with AI [video]",
+      "url": "https://www.youtube.com/watch?v=GLvFTMtw4Jk",
+      "published": "2026-10-04T08:41:58+00:00",
+      "excerpt": "HN 103점, 댓글 51개. 토론: https://news.ycombinator.com/item?id=49951891",
+      "category": "community"
+    }
+  ]
+}

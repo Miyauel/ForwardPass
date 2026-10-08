@@ -1,0 +1,293 @@
+{
+  "date": "2026-10-05",
+  "items": [
+    {
+      "source": "OpenAI News",
+      "title": "Our approach to EU text provenance rules",
+      "url": "https://openai.com/index/eu-text-provenance",
+      "published": "2026-10-05T06:00:00+00:00",
+      "excerpt": "How OpenAI is approaching text watermarking under EU rules. Learn where watermarks apply, how detection works, and why access starts with researchers.",
+      "category": "news"
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Building advertising for the way people use AI",
+      "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
+      "published": "2026-10-05T01:00:00+00:00",
+      "excerpt": "OpenAI introduces a new visual ad format in ChatGPT and expands measurement tools, attribution partnerships, and brand suitability for advertisers.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI will start watermarking ChatGPT’s text in the EU",
+      "url": "https://techcrunch.com/2026/10/05/openai-will-start-watermarking-chatgpts-text-in-the-eu/",
+      "published": "2026-10-05T11:36:48+00:00",
+      "excerpt": "OpenAI will watermark ChatGPT and Codex text in the EU to comply with the AI Act. Editing can make the invisible marks harder to detect, it says.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Reflection debuts Beam, an open-weight AI model to rival Chinese models at lower compute cost",
+      "url": "https://techcrunch.com/2026/10/05/reflection-debuts-beam-a-open-weight-ai-model-to-rival-chinese-models-at-lower-compute-cost/",
+      "published": "2026-10-05T10:33:53+00:00",
+      "excerpt": "Reflection is aiming Beam and future models at enterprises and sovereign nations. The pitch is to build “AI factories,” a product that would let institutions build their own customized, local AI system by training Reflection’s AI models on their own proprietary data.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Instinct brings its AI agent to group chats, even for friends without an account",
+      "url": "https://techcrunch.com/2026/10/05/instinct-brings-its-ai-agent-to-group-chats-even-for-friends-without-an-account/",
+      "published": "2026-10-05T09:54:30+00:00",
+      "excerpt": "Instinct is launching group chats that let friends use its AI agent together for tasks like planning trips, organizing carpools, and coordinating events. The company says personal accounts remain separate, with permission required before personal agents share information or take action.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "TikTok rolls out an AI shopping assistant and one-click checkout",
+      "url": "https://techcrunch.com/2026/10/05/tiktok-rolls-out-an-ai-shopping-assistant-and-one-click-checkout/",
+      "published": "2026-10-05T09:29:00+00:00",
+      "excerpt": "TikTok describes its new Shopping Assistant as a conversational AI agent designed to help users discover and purchase products.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Hot Girl Hotline is like ‘Dear Abby’ for the AI era",
+      "url": "https://techcrunch.com/2026/10/05/hot-girl-hotline-is-like-dear-abby-for-the-ai-era/",
+      "published": "2026-10-05T08:29:22+00:00",
+      "excerpt": "Founded by two sisters, Hot Girl Hotline uses AI to give young women personalized dating and relationship advice, with an emphasis on safety and avoiding emotional dependency.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "HackerRank’s AI interviewer offers a glimpse into what job interviews could become",
+      "url": "https://techcrunch.com/2026/10/05/hackerranks-ai-interviewer-offers-a-glimpse-into-what-job-interviews-could-become/",
+      "published": "2026-10-05T07:43:35+00:00",
+      "excerpt": "HackerRank’s AI interviewer has already conducted more than 500,000 interviews, with Snowflake, Snorkel, and Capgemini among its early testers.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI launches visual ads that appear alongside image generation results",
+      "url": "https://techcrunch.com/2026/10/05/openai-launches-visual-ads-that-appear-alongside-image-generation-results/",
+      "published": "2026-10-05T06:14:24+00:00",
+      "excerpt": "The new ads will begin to appear later this month in the U.S. only for now, and will feature products and services from an initial test group of advertisers.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Open or closed AI? How founders are choosing what to build on at TechCrunch Disrupt 2026",
+      "url": "https://techcrunch.com/2026/10/05/open-or-closed-ai-how-founders-are-choosing-what-to-build-on-at-techcrunch-disrupt-2026/",
+      "published": "2026-10-05T06:00:00+00:00",
+      "excerpt": "Learn how founders are choosing between building on open or closed AI at TechCrunch Disrupt 2026. Register now to save up to $100 and get a second pass at 50% off.",
+      "category": "news"
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Connecting AI agents to enterprise knowledge",
+      "url": "https://www.technologyreview.com/2026/10/05/1145580/connecting-ai-agents-to-enterprise-knowledge/",
+      "published": "2026-10-05T06:47:52+00:00",
+      "excerpt": "For all the data that AI systems continually amass and analyze, enterprise AI agents often suffer from a curious shortcoming: a lack of knowledge. More than data, knowledge is the understanding of what the data means in the context of individual organizations. AI agents need this understanding to reason about situations, make decisions, and ultimately…",
+      "category": "news"
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Bringing predictive analytics to the agentic AI era",
+      "url": "https://www.technologyreview.com/2026/10/05/1143813/bringing-predictive-analytics-to-the-agentic-ai-era/",
+      "published": "2026-10-05T04:29:32+00:00",
+      "excerpt": "In 2026, the question for enterprise AI is no longer whether predictive models can outperform statistical forecasts—that argument is settled. The big question now is how to enable predictive systems to act on their own conclusions without drifting from business intent. The frontier has moved from prediction to autonomous decision making, and the gap between…",
+      "category": "news"
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "People really hate AI, so why can’t they get enough?",
+      "url": "https://www.technologyreview.com/2026/10/05/1145682/people-really-hate-ai-so-why-cant-they-get-enough/",
+      "published": "2026-10-04T23:00:00+00:00",
+      "excerpt": "Over the summer I talked to the CEO of Springboards, a startup building an LLM that’s designed to come up with a wider variety of responses than its mainstream rivals do. At the start of the call, he said something that’s been stuck in my head since: “We often say that we’re a self-loathing AI…",
+      "category": "news"
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "EmTech Future 2026: When AI Meets Everything",
+      "url": "https://www.technologyreview.com/2026/10/05/1145413/emtech-future-2026-when-ai-meets-everything/",
+      "published": "2026-10-04T19:00:00+00:00",
+      "excerpt": "Yossi Matias, Vice President & Head of Google Research, explores how AI is beginning to reshape biology, infrastructure, manufacturing, and science, and why its greatest impact may come when it intersects with other fields. Step inside the newsroom with our MIT Technology Review editors for sharp analysis and unpublished insights from the team that researches…",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Quoting Felix Rieseberg",
+      "url": "https://simonwillison.net/2026/Oct/5/felix-rieseberg/",
+      "published": "2026-10-05T14:56:47+00:00",
+      "excerpt": "The \"old\" version of Cowork runs model inference in the cloud, executing tool calls in an Anthropic-provided VM we shipped to your computer. We added the VM for capability, safety, and security reasons - mapping in just the data you explicitly added to your session. People loved what they were able to do with Claude but didn't love the disk, battery, and performance cost of running the VM locally. Also, people didn't love that closing your laptop means the work stops. The \"new\" version of Cowork",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "OpenMuse - 브라우저와 터미널로 일하는 오픈소스 개인 AI 에이전트",
+      "url": "https://news.hada.io/topic?id=34790",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "Meta Muse처럼 AI에 원하는 결과를 맡기고 작업 과정을 확인하는 개인 에이전트 앱으로, CopilotKit이 오픈소스로 개발 자체 브라우저와 파일, 선...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "MCPB로 로컬 MCP 서버를 Claude Desktop 원클릭 확장으로 만들기",
+      "url": "https://news.hada.io/topic?id=34822",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "Anthropic 공식 문서. MCPB(.mcpb)는 로컬 MCP 서버와 manifest.json을 담은 zip 하나로, Claude Desktop이 브라우저 확장처럼 설치하는 방법입니...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: LunarIQ — AI 번역이 되는 익명 텔레그램 채팅 봇",
+      "url": "https://news.hada.io/topic?id=34772",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "안녕하세요. LunarIQ를 만들고 있는 개발자입니다. 텔레그램에서 익명으로 대화할 수 있는 챗봇입니다. 상대와 언어가 달라도 AI가 실시간으로 번...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: MentaAgent - 내 컴퓨터에서 돌아가는 오픈소스 AI 비즈니스 분석가",
+      "url": "https://news.hada.io/topic?id=34814",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "올해 6월에 중소기업을 위한 AI분석 도구를 구독형 서비스로 만들었고 출시했다가 깃헙에 오픈소스로 공개합니다 주요 기능 회사 엑셀, 계약서, PD...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: 정령 AI - 웹페이지 위에 떠서 보고 있는 내용에 답해주는 캐릭터 크롬 확장",
+      "url": "https://news.hada.io/topic?id=34806",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "사이드바에 띄우는 챗봇 말고, 내 웹브라우저 안에 나랑 이야기하면서 브라우징을 같이 할 수 있는 작은 캐릭터가 같이 있으면 어떨까 해서 만든 ...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: Alpine-Code - 에이전트가 쓸 도구를 직접 개발해 커스터마이징 가능한 코딩 에이전트를 만들었습니다. ...",
+      "url": "https://news.hada.io/topic?id=34803",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "Alpine-Code 가 뭐냐? 폴더를 열고 하고 싶은 걸 말하면 파일을 읽고, 고치고, 제대로 되는지 확인까지 하는 오픈소스(MIT) AI 코딩 에이전트를 만...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: BCD - ChatGPT·Claude가 내 컴퓨터에서 직접 일하게 하는 원격 MCP",
+      "url": "https://news.hada.io/topic?id=34801",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "ChatGPT나 Claude에게 \"다운로드 폴더 정리해줘\"라고 하면 방법만 알려주고 끝나는 게 답답해서 만들었습니다. BCD는 내 컴퓨터에서 도는 작은 에...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: smooth-stream - Claude Code 답변을 타자기처럼 부드럽게 보여주는 mod",
+      "url": "https://news.hada.io/topic?id=34799",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "Claude Code CLI는 스트리밍 응답이 청크 단위로 툭툭 끊겨서 나타나는데, 이걸 claude.ai 웹처럼 한 글자씩 부드럽게 흘러나오게 바꿔주는 mod를 ...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "AI가 코드를 쓸수록 도메인 주도 설계가 더 중요해지는 이유",
+      "url": "https://news.hada.io/topic?id=34791",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "AI가 언어와 프레임워크의 구현 세부를 빠르게 처리해도, 어떤 문제를 어떤 방식으로 해결해야 하는지 이해하고 모델링하는 일은 여전히 사람이 맡...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "AI 시대의 커리어 조언 - 문제를 푸는 능력보다 찾고 선택하는 능력",
+      "url": "https://news.hada.io/topic?id=34793",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "AI는 정답과 평가 기준을 명확히 정의할 수 있는 문제에서 빠르게 발전하므로, 앞으로의 가치는 훈련 과정 안에서 채점하기 어려운 문제를 발견하...",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anthropic reported diary entry to police, woman faces felony charge",
+      "url": "https://www.techspot.com/news/114091-florida-woman-used-claude-diary-anthropic-reported-shoot.html",
+      "published": "2026-10-05T05:37:40+00:00",
+      "excerpt": "HN 825점, 댓글 673개. 토론: https://news.ycombinator.com/item?id=49961057",
+      "category": "community"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "RealCompanion: Benchmarking Human Understanding from Reasoning over Longitudinal Real-World Conversations",
+      "url": "https://huggingface.co/papers/2610.01780",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "upvotes 274. A companion that talks with a person for months should come to understand them. It should remember what they said, infer who they are, and know when the past bears on the message in front of it. Testing this requires a real person's record, and such records are private, so benchmarks generate the person and the questions and settle in advance what matters. We release \\bench, ten real relationships with an AI companion: 27,218 messages over up to 120 days, released as the conversatio",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Does Learning Protein Folding Generalize to Broader Reasoning?",
+      "url": "https://huggingface.co/papers/2609.38879",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "upvotes 116. Large language models rely heavily on human text, which often conveys surface answers rather than the spatial and structural logic behind them. Protein folding is a natural testbed, because one solved structure yields thousands of exactly checkable spatial and topological statements. We ask: can learning to fold proteins teach general models reusable reasoning capabilities? To answer this, we build FoldingCorpus, a protein-derived question-answer dataset, and Fold2Reason, a recipe t",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation",
+      "url": "https://huggingface.co/papers/2609.38078",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "upvotes 110. Vision-language-action (VLA) models have advanced robotic manipulation, but their zero-shot generalization in new tasks and environments remains limited, and their reliance on specialized training keeps them from benefiting directly from rapidly advancing general-purpose vision-language models (VLMs). In parallel, recent agentic robotic systems leverage VLMs for high-level reasoning or coding agents for robot control, but often depend on extensive external models and tools, introduc",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "FrameMorrow: Future-guided Frame Selection with Prospective Tokens for Long-Horizon Video Generation",
+      "url": "https://huggingface.co/papers/2609.38839",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "upvotes 108. Long-horizon video generation requires models to effectively leverage an increasingly long generation history. As the generated history grows, retaining all previous content becomes increasingly expensive and redundant, making effective historical selection essential. Existing approaches often determine historical relevance based on the current content. However, information relevant to the present is not necessarily useful for future generation, while seemingly less relevant history",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Scaling Trajectories for Complex Tasks through Recursive Self-Rewrite",
+      "url": "https://huggingface.co/papers/2610.02826",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "upvotes 100. Successful trajectories on difficult tasks provide valuable supervision for model improvement, but specialized harnesses introduce interventions that may be unavailable during deployment. We propose Recursive Self-Rewrite (RSR), a framework that uses one base model, Qwen-3.8-27B, to discover successful solutions under diverse harnesses and reconstruct them as training trajectories under a general harness. A planner extracts procedures into runbooks, a critic screens for verifier and",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "World Action Modeling with Progressive Visual Planning",
+      "url": "https://huggingface.co/papers/2610.02508",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "upvotes 92. World action models (WAMs) have emerged as a promising paradigm for robotic control by jointly predicting future visual dynamics and actions from an initial observation and instruction. However, existing WAMs struggle with long-horizon prediction, as generating dense video rollouts is highly inefficient. Some recent WAMs address this by predicting a single future frame without generating the full video, but this approach neglects how to progress toward the goal. We present ProWAM, a ",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Native Action-Prior Learning from Videos for World Action Models",
+      "url": "https://huggingface.co/papers/2610.03391",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "upvotes 87. World action models integrate future visual dynamics with robot action prediction, but their scalability remains limited by the need for action-annotated robot trajectories. Observation-only videos contain rich evidence about interaction dynamics, but existing approaches typically use them either to pretrain visual representations that must later be adapted for control, or to infer latent actions that are subsequently grounded to robot commands. We present NAVA-WAM, which introduces ",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "On-Policy Parameter Update Direction Underlies Generalization in LLM Post-Training",
+      "url": "https://huggingface.co/papers/2609.36659",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "upvotes 86. The strong generalization performance of on-policy post-training paradigms has motivated studies of their parameter update behaviors. However, these studies treat the observed behaviors only as byproducts in on-policy training, overlooking their potential to serve as optimization principles for improving the generalization of other paradigms such as supervised fine-tuning (SFT). To address this limitation, we investigate whether there exists a specific on-policy update behavior that ",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Latent-MOPD: Latent Multi-Teacher On-Policy Distillation",
+      "url": "https://huggingface.co/papers/2610.02381",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "upvotes 68. On-policy distillation (OPD) trains a student on the responses it generates. Existing LLM multi-teacher OPD transfers what specialists predict through their output distributions. We introduce Latent-MOPD, to our knowledge the first representation-level multi-teacher OPD method for LLMs. It integrates existing specialists through both their predictions and the hidden states used to compute them, without additional teacher training. To coordinate representation supervision from multipl",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "LexReward: A Taxonomy-Driven Reward Framework for Legal Language Models",
+      "url": "https://huggingface.co/papers/2609.39071",
+      "published": "2026-10-05T12:00:00+09:00",
+      "excerpt": "upvotes 62. Legal language models require reward signals that capture not only answer correctness but also the multidimensional quality of legal responses. Existing reward methods, however, often rely on coarse-grained holistic judgments, providing limited domain specificity and interpretability. We introduce LexReward, a taxonomy-driven framework for legal reward modeling. LexReward characterizes legal response quality along three complementary dimensions: Style, covering lexical and syntactic ",
+      "category": "research"
+    }
+  ]
+}
