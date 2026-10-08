@@ -51,7 +51,7 @@ class Digest:
         for e in self.entries:
             for t in e.tags:
                 seen.setdefault(t.lower(), None)
-        return list(seen)[:10]
+        return list(seen)  # 상한 없음: 모든 소식 태그에 태그 페이지가 생기게
 
     @property
     def image(self) -> str:

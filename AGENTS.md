@@ -22,7 +22,7 @@ content/news/        2단계 산출물: 발행용 Markdown (YYYY-MM-DD.md)
 title: 오늘의 헤드라인 (30자 내외)
 date: 'YYYY-MM-DD'
 summary: 오늘 전체를 한 줄로 요약
-tags: [llm, agent]           # 소문자 영문, 최대 10개
+tags: [llm, agent]           # 소문자 영문. 모든 항목 태그를 모은 것 (자동 계산)
 generator: crawler/gemini/gemini-flash-latest, claude  # 항목 작성 주체 목록 (자동 계산)
 itemCount: 8                 # 아래 ## 항목 수
 image: https://...           # 대표 이미지 (이미지가 있는 첫 항목, 자동 계산)
