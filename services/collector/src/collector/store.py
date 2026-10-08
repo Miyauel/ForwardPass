@@ -3,6 +3,7 @@ content/ 읽기·쓰기. Git 저장소가 곧 DB 이고, 중복 판단도 여기
 
   content/raw/YYYY-MM-DD.json   수집 원본
   content/news/YYYY-MM-DD.md    다이제스트 (여러 작성 주체가 merge 로 항목을 보탬)
+  content/items/YYYY-MM-DD/<id>.md  항목 상세 (선택. 있으면 다이제스트에 '자세히 보기' 링크)
 """
 
 import json
@@ -38,6 +39,14 @@ def raw_path(day: str):
 
 def news_path(day: str):
     return config.NEWS_DIR / f"{day}.md"
+
+
+def item_path(day: str, item_id: str):
+    return config.ITEMS_DIR / day / f"{item_id}.md"
+
+
+def item_url(day: str, item_id: str) -> str:
+    return f"/posts/{day}/{item_id}/"
 
 
 def _previous_days(day: str, days: int) -> list[str]:
@@ -127,10 +136,42 @@ def save_digest(digest: Digest) -> None:
             lines.append(f"- 태그: {', '.join(e.tags)}")
         if e.by:
             lines.append(f"- 작성: {e.by}")
+        if item_path(digest.date, e.id).exists():
+            lines.append(f"- [자세히 보기 →]({item_url(digest.date, e.id)})")
         lines.append("")
 
     config.NEWS_DIR.mkdir(parents=True, exist_ok=True)
     news_path(digest.date).write_text("\n".join(lines), encoding="utf-8")
+
+
+def save_item(day: str, entry: DigestEntry, detail: str, detail_by: str) -> None:
+    """항목 상세 파일 저장. 다이제스트의 요약·출처를 frontmatter 로 함께 둔다."""
+    front = {
+        "title": entry.title,
+        "date": day,
+        "url": entry.url,
+        "source": entry.source,
+        "summary": entry.summary,
+        "tags": entry.tags,
+        "by": entry.by,
+        "detailBy": detail_by,
+    }
+    p = item_path(day, entry.id)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    body = yaml.safe_dump(front, allow_unicode=True, sort_keys=False).strip()
+    p.write_text(f"---\n{body}\n---\n\n{detail.strip()}\n", encoding="utf-8")
+
+
+def attach_detail(day: str, url: str, detail: str, detail_by: str) -> bool:
+    """오늘 다이제스트의 기존 항목에 상세를 붙인다. 이미 상세가 있으면 False."""
+    digest = load_digest(day)
+    key = normalize_url(url)
+    entry = next((e for e in digest.entries if normalize_url(e.url) == key), None) if digest else None
+    if entry is None or item_path(day, entry.id).exists() or not detail.strip():
+        return False
+    save_item(day, entry, detail, detail_by)
+    save_digest(digest)  # '자세히 보기' 링크 추가
+    return True
 
 
 # ---------- 중복 판단 ----------
@@ -161,6 +202,7 @@ class MergeResult:
     digest: Digest
     added: list[DigestEntry]
     skipped: list[tuple[str, str]]  # (제목, 이유)
+    detailed: list[str]  # 상세가 새로 붙은 항목 제목
 
 
 def merge_entries(
@@ -175,6 +217,7 @@ def merge_entries(
     - 오늘 이미 있는 URL, 최근 DEDUPE_DAYS 일 발행된 URL 은 건너뛴다
     - 하루 최대 MAX_DAILY_ENTRIES 개
     - headline/summary 를 주면 교체한다 (마지막 작성 주체가 하루 전체를 보고 다시 쓰는 용도)
+    - detail 이 있으면 상세 파일을 만든다. 오늘 이미 있는 항목이라도 상세가 없으면 상세만 붙인다
     """
     digest = load_digest(day)
     if digest is None:
@@ -182,15 +225,18 @@ def merge_entries(
             raise ValueError("오늘 다이제스트가 없어 headline 과 summary 가 필요합니다.")
         digest = Digest(date=day, headline=headline, summary=summary, entries=[])
 
-    taken = {normalize_url(e.url): f"오늘 이미 있음 ({e.by})" for e in digest.entries}
+    today = {normalize_url(e.url): e for e in digest.entries}
+    taken = {k: f"오늘 이미 있음 ({e.by})" for k, e in today.items()}
     for e in published_entries(day):
         taken.setdefault(normalize_url(e.url), f"{e.date} 에 발행됨 ({e.by})")
 
-    added, skipped = [], []
+    added, skipped, details = [], [], []  # details: (entry, detail)
     for e in new_entries:
         key = normalize_url(e.url)
         if not e.url or not e.title or not e.summary:
             skipped.append((e.title or e.url, "title/url/summary 누락"))
+        elif key in today and e.detail and not item_path(day, today[key].id).exists():
+            details.append((today[key], e.detail))  # 다른 주체가 쓴 항목에 상세만 보탬
         elif key in taken:
             skipped.append((e.title, taken[key]))
         elif len(digest.entries) >= config.MAX_DAILY_ENTRIES:
@@ -201,14 +247,18 @@ def merge_entries(
             digest.entries.append(e)
             taken[key] = "이번 merge 에서 추가됨"
             added.append(e)
+            if e.detail:
+                details.append((e, e.detail))
 
     if headline:
         digest.headline = headline
     if summary:
         digest.summary = summary
+    for entry, detail in details:
+        save_item(day, entry, detail, by)
     if digest.entries:
         save_digest(digest)
-    return MergeResult(digest, added, skipped)
+    return MergeResult(digest, added, skipped, [entry.title for entry, _ in details])
 
 
 def validate_digest(day: str) -> tuple[list[str], list[str]]:
@@ -246,6 +296,13 @@ def validate_digest(day: str) -> tuple[list[str], list[str]]:
         key = normalize_url(pe.url)
         if key in seen:
             errors.append(f"{pe.date} 에 이미 발행된 URL: {pe.url} ({seen[key]})")
+
+    ids = {DigestEntry(title="", url=e.url, source="", summary="").id for e in entries if e.url}
+    item_dir = config.ITEMS_DIR / day
+    if item_dir.exists():
+        for f in item_dir.glob("*.md"):
+            if f.stem not in ids:
+                errors.append(f"다이제스트에 없는 상세 파일: {f.relative_to(config.ROOT)}")
 
     raw_urls = {normalize_url(it.url) for it in load_raw(day)} if raw_path(day).exists() else set()
     for key, title in seen.items():

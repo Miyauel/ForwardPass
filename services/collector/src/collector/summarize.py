@@ -101,3 +101,39 @@ def summarize(day: str, items: list[Item]) -> SummaryResult:
         entries=_parse_entries(data, known_urls),
         generator=generator,
     )
+
+
+DETAIL_PROMPT = """너는 AI 기술 뉴스 에디터다.
+입력으로 기사 한 건의 제목, 요약, 원문 본문이 주어진다.
+원문 본문에 있는 사실만으로 한국어 상세 정리를 Markdown 으로 쓴다.
+
+형식 (제목 줄은 그대로 쓴다):
+## 핵심 내용
+- 원문의 주요 사실 3~6개. 수치·이름·날짜는 원문 그대로
+## 배경
+2~3문장. 원문에 배경 설명이 없으면 이 섹션을 빼라
+## 왜 중요한가
+실무 개발자 관점에서 2~3문장
+
+규칙:
+- 원문에 없는 사실, 추측, 과장을 쓰지 않는다
+- 원문이 영어여도 한국어로 쓴다. 제품명·고유명사는 원어 유지
+- 600~1200자
+
+반드시 {"detail": "<Markdown>"} JSON 으로만 답한다."""
+
+
+def write_detail(day: str, entry: DigestEntry, article_text: str) -> tuple[str, str]:
+    """원문 본문으로 상세 Markdown 을 쓴다. 반환: (detail, "provider/model")"""
+    user = json.dumps(
+        {"title": entry.title, "summary": entry.summary, "article": article_text},
+        ensure_ascii=False,
+    )
+
+    def validate(data: dict) -> None:
+        detail = str(data.get("detail", ""))
+        if len(detail) < 200 or "## 핵심 내용" not in detail:
+            raise ValueError("상세 형식 불일치")
+
+    data, generator = run_with_fallback(day, DETAIL_PROMPT, user, validate)
+    return str(data["detail"]).strip(), generator

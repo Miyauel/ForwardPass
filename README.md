@@ -63,7 +63,12 @@ npm run dev          # 사이트 로컬 실행 (http://localhost:4321)
 npm run recent     # 오늘 포함 최근 7일 발행 항목 (작성 주체 포함)
 npm run merge -- --by claude --file /tmp/claude.json   # 항목 보태기 (중복 자동 제외)
 npm run validate   # 오늘 다이제스트 형식·중복 검사
+npm run article -- --url https://...   # 원문 본문 추출 (상세 작성용)
 ```
+
+브리핑 페이지는 요약만 보여주고, 각 소식의 **자세히 보기**(`/posts/<날짜>/<id>/`)에서
+원문 본문을 바탕으로 한 상세 정리(핵심 내용·배경·왜 중요한가)를 보여준다.
+자체 크롤링은 원문 본문을 가져올 수 있는 항목만 상세를 만들고, 나머지는 요약만 발행한다.
 
 ## 배포 설정
 

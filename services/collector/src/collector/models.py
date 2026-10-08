@@ -1,3 +1,4 @@
+import hashlib
 from dataclasses import asdict, dataclass, field
 
 
@@ -24,6 +25,14 @@ class DigestEntry:
     summary: str
     tags: list[str] = field(default_factory=list)
     by: str = ""  # 작성 주체: crawler/<provider>/<model> | claude | codex
+    detail: str = ""  # 상세 페이지 본문 (Markdown). 없으면 상세 페이지를 만들지 않는다
+
+    @property
+    def id(self) -> str:
+        """상세 페이지 주소용 고정 id (URL 기반)"""
+        from .store import normalize_url  # 순환 import 회피
+
+        return hashlib.sha1(normalize_url(self.url).encode()).hexdigest()[:8]
 
 
 @dataclass

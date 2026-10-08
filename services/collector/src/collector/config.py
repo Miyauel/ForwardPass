@@ -12,6 +12,7 @@ load_dotenv(ROOT / ".env")
 CONTENT_DIR = ROOT / "content"
 RAW_DIR = CONTENT_DIR / "raw"
 NEWS_DIR = CONTENT_DIR / "news"
+ITEMS_DIR = CONTENT_DIR / "items"  # 항목별 상세 페이지
 SOURCES_FILE = SERVICE_DIR / "sources.yaml"
 PROVIDERS_FILE = SERVICE_DIR / "providers.yaml"
 

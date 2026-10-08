@@ -11,7 +11,8 @@ summarize 단계는 Claude/Codex 가 대신할 수 있다 (AGENTS.md 참고).
   validate  : 다이제스트의 형식·중복 검사 (커밋 전 필수)
   check     : LLM 제공자 키·모델 동작 확인
 
-  merge     : 에이전트(Claude/Codex)가 쓴 항목을 오늘 다이제스트에 보탠다
+  merge     : 에이전트(Claude/Codex)가 쓴 항목을 오늘 다이제스트에 보탠다 (상세 포함 가능)
+  article   : 원문 본문 추출 (상세를 쓸 때 참고)
 
 다이제스트는 하루 하나이고, 자체 크롤링·Claude·Codex 가 차례로 항목을 보탠다.
 보탤 때마다 오늘 이미 있는 URL 과 최근 7일 발행 URL 은 자동으로 빠진다.
@@ -45,6 +46,8 @@ def cmd_collect(day: str, force: bool = False) -> int:
 def _print_merge(label: str, result) -> None:
     for e in result.added:
         print(f"  [add]  {e.title}")
+    for title in result.detailed:
+        print(f"  [detail] {title}")
     for title, reason in result.skipped:
         print(f"  [skip] {title} — {reason}")
     print(f"[{label}] 추가 {len(result.added)}, 건너뜀 {len(result.skipped)}, "
@@ -81,14 +84,47 @@ def cmd_summarize(day: str, force: bool = False) -> int:
         summary=None if existing else result.summary,
     )
     _print_merge("summarize", merged)
+    _write_details(day, merged.added)
     return 0
+
+
+def _write_details(day: str, entries) -> None:
+    """추가된 항목마다 원문 본문을 가져와 상세를 쓴다. 실패한 항목은 요약만 남는다."""
+    from .article import fetch_article
+    from .summarize import write_detail
+
+    for e in entries:
+        text = fetch_article(e.url)
+        if not text:
+            print(f"  [detail skip] {e.title} — 원문 본문을 가져오지 못함")
+            continue
+        try:
+            detail, generator = write_detail(day, e, text)
+        except Exception as ex:
+            print(f"  [detail fail] {e.title} — {str(ex)[:80]}")
+            continue
+        if store.attach_detail(day, e.url, detail, f"crawler/{generator}"):
+            print(f"  [detail] {e.title}")
+
+
+def cmd_article(url: str | None) -> int:
+    """원문 본문 추출 결과를 출력한다 (에이전트가 상세를 쓸 때 참고용)."""
+    from .article import fetch_article
+
+    if not url:
+        print("[article] --url 이 필요합니다.")
+        return 2
+    text = fetch_article(url)
+    print(text if text else "[article] 본문을 가져오지 못했습니다 (차단·짧은 페이지). 다른 출처를 찾아보세요.")
+    return 0 if text else 1
 
 
 def cmd_merge(day: str, file: str | None, by: str | None) -> int:
     """
     에이전트(Claude/Codex)가 쓴 항목 JSON 을 오늘 다이제스트에 보탠다.
     JSON: {"headline"?: str, "summary"?: str,
-           "entries": [{"title", "url", "source", "summary", "tags": [..]}]}
+           "entries": [{"title", "url", "source", "summary", "tags": [..], "detail"?: str}]}
+    오늘 이미 있는 URL 이라도 상세가 없으면 detail 만 붙는다.
     """
     import json
     from pathlib import Path
@@ -99,7 +135,7 @@ def cmd_merge(day: str, file: str | None, by: str | None) -> int:
         print("[merge] --file 과 --by 가 필요합니다. 예: collector merge --by claude --file /tmp/claude.json")
         return 2
     data = json.loads(Path(file).read_text("utf-8"))
-    fields = ("title", "url", "source", "summary", "tags")
+    fields = ("title", "url", "source", "summary", "tags", "detail")
     entries = [DigestEntry(**{k: e[k] for k in fields if k in e}) for e in data.get("entries", [])]
     try:
         merged = store.merge_entries(day, entries, by=by, headline=data.get("headline"), summary=data.get("summary"))
@@ -153,12 +189,13 @@ def cmd_check(day: str) -> int:
 
 def main() -> None:
     parser = argparse.ArgumentParser(prog="collector")
-    parser.add_argument("command", choices=["collect", "summarize", "run", "merge", "recent", "validate", "check"])
+    parser.add_argument("command", choices=["collect", "summarize", "run", "merge", "article", "recent", "validate", "check"])
     parser.add_argument("--date", default=config.today_kst(), help="YYYY-MM-DD (기본: 오늘 KST)")
     parser.add_argument("--force", action="store_true", help="이미 있는 raw/news 를 덮어쓴다")
     parser.add_argument("--days", type=int, default=config.DEDUPE_DAYS, help="recent 조회 기간")
     parser.add_argument("--file", help="merge 할 항목 JSON 경로")
     parser.add_argument("--by", help="merge 작성 주체 (claude, codex 등)")
+    parser.add_argument("--url", help="article 대상 URL")
     args = parser.parse_args()
 
     commands = {
@@ -166,6 +203,7 @@ def main() -> None:
         "summarize": lambda: cmd_summarize(args.date, args.force),
         "run": lambda: cmd_collect(args.date, args.force) or cmd_summarize(args.date, args.force),
         "merge": lambda: cmd_merge(args.date, args.file, args.by),
+        "article": lambda: cmd_article(args.url),
         "recent": lambda: cmd_recent(args.date, args.days),
         "validate": lambda: cmd_validate(args.date),
         "check": lambda: cmd_check(args.date),

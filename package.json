@@ -17,6 +17,7 @@
     "llm:check": "uv run --package collector collector check",
     "recent": "uv run --package collector collector recent",
     "merge": "uv run --package collector collector merge",
+    "article": "uv run --package collector collector article",
     "validate": "uv run --package collector collector validate"
   }
 }
