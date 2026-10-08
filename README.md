@@ -90,6 +90,22 @@ npm run images     # 오늘 항목의 대표 이미지(og:image 주소) 채우�
 3. `apps/web/astro-paper.config.ts`의 `url`을 실제 도메인으로 수정
    (링크 미리보기 이미지 주소가 이 값으로 만들어진다)
 
+## 텔레그램 알림
+
+매일 자동 수집 후 그날 브리핑(헤드라인, 소식 6개, 전체 링크)을 텔레그램으로 **하루 한 번** 보낸다.
+Vercel 배포가 끝나 페이지가 열린 뒤에 보내고, 보낸 날짜는 `content/state/notified.json`에 기록한다.
+
+1. @BotFather 로 봇을 만들고 토큰을 Secret `TELEGRAM_BOT_TOKEN` 으로 등록
+2. 받을 곳 정하기
+   - 개인: 봇과 대화를 열고 아무 메시지나 보낸다
+   - 채널: 채널을 만들고 봇을 관리자로 추가한 뒤 채널에 글을 하나 올린다
+3. Actions → **telegram** → Run workflow (`chats`) → 로그의 `chat_id` 를 Secret `TELEGRAM_CHAT_ID` 로 등록
+4. Actions → **telegram** → Run workflow (`send`) 로 테스트 발송
+
+```bash
+npm run notify -- --dry-run   # 보낼 메시지 미리보기
+```
+
 ## 소스 추가
 
 `services/collector/sources.yaml`에 추가한다. 현재 19개 소스(공식 발표, 해외·국내 미디어,

@@ -18,6 +18,9 @@ PROVIDERS_FILE = SERVICE_DIR / "providers.yaml"
 
 KST = timezone(timedelta(hours=9))
 
+# 배포된 사이트 주소 (텔레그램 알림 링크용)
+SITE_URL = os.environ.get("FP_SITE_URL", "https://forward-pass-theta.vercel.app")
+
 # 이 시간보다 오래된 항목은 버린다 (날짜 없는 항목은 중복 제거에 맡김)
 MAX_AGE_HOURS = int(os.environ.get("FP_MAX_AGE_HOURS", "36"))
 # 최근 며칠치 raw 파일의 URL과 비교해 중복 제거

@@ -47,6 +47,20 @@ jobs:
           git push
         # push 되면 Vercel 이 자동으로 apps/web 을 다시 빌드·배포한다
 
+      # 텔레그램 알림 (하루 한 번). 배포가 끝나 페이지가 열릴 때까지 기다렸다가 보낸다
+      - name: Notify Telegram
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          uv run --package collector collector notify
+          git add content/state/
+          git diff --cached --quiet && exit 0
+          git commit -m "state: telegram notified $(TZ=Asia/Seoul date +%F)"
+          git pull --rebase
+          git push
+
       - name: Report summarize failure
         if: steps.summarize.outcome == 'failure'
         run: |

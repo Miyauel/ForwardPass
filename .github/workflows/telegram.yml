@@ -1,0 +1,35 @@
+name: telegram
+
+# 텔레그램 설정·테스트 (수동 실행)
+#   chats: 봇이 받은 메시지에서 TELEGRAM_CHAT_ID 로 쓸 값을 찾는다
+#   send : 오늘 브리핑을 지금 보낸다 (이미 보냈어도 다시 보냄, 기록은 남기지 않음)
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "chats = chat id 찾기, send = 오늘 브리핑 테스트 발송"
+        type: choice
+        options: [chats, send]
+        default: chats
+
+permissions:
+  contents: read
+
+jobs:
+  telegram:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Run
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "${{ inputs.action }}" = "send" ]; then
+            uv run --package collector collector notify --force
+          else
+            uv run --package collector collector telegram-chats
+          fi

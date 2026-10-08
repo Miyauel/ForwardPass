@@ -10,6 +10,8 @@ summarize 단계는 Claude/Codex 가 대신할 수 있다 (AGENTS.md 참고).
   recent    : 최근 발행된 항목 목록 (에이전트가 중복을 피하려고 먼저 본다)
   validate  : 다이제스트의 형식·중복 검사 (커밋 전 필수)
   check     : LLM 제공자 키·모델 동작 확인
+  notify    : 오늘 브리핑을 텔레그램으로 발송 (하루 한 번, --dry-run 으로 미리보기)
+  telegram-chats : TELEGRAM_CHAT_ID 찾기
 
   merge     : 에이전트(Claude/Codex)가 쓴 항목을 오늘 다이제스트에 보탠다 (상세 포함 가능)
   article   : 원문 본문·대표 이미지 추출 (상세를 쓸 때 참고)
@@ -200,6 +202,42 @@ def cmd_validate(day: str) -> int:
     return 1 if errors else 0
 
 
+def cmd_notify(day: str, force: bool = False, dry_run: bool = False) -> int:
+    """오늘 브리핑을 텔레그램으로 보낸다 (하루 한 번)."""
+    from .notify import NotifyError, build_message, send_briefing
+
+    try:
+        if dry_run:
+            print(build_message(day))
+            return 0
+        send_briefing(day, force=force)
+    except NotifyError as e:
+        print(f"[notify] 실패: {e}")
+        return 1
+    return 0
+
+
+def cmd_telegram_chats() -> int:
+    """봇에게 온 최근 메시지에서 TELEGRAM_CHAT_ID 로 쓸 값을 찾는다."""
+    from .notify import NotifyError, list_chats
+
+    try:
+        chats = list_chats()
+    except NotifyError as e:
+        print(f"[telegram] 실패: {e}")
+        return 1
+    if not chats:
+        print("[telegram] 받은 메시지가 없습니다. 봇에게 아무 메시지나 보내거나(개인),"
+              " 봇을 관리자로 넣은 채널에 글을 하나 올린 뒤 다시 실행하세요.")
+        return 1
+    for c in chats:
+        handle = f"@{c['username']}" if c.get("username") else "-"
+        print(f"  type={c['type']:<10} chat_id={c['id']:<16} 이름={c['name']}  아이디={handle}")
+    print()
+    print("위 chat_id 를 GitHub Secret TELEGRAM_CHAT_ID 로 등록하세요 (공개 채널은 @아이디도 가능).")
+    return 0
+
+
 def cmd_check(day: str) -> int:
     """키가 설정된 제공자마다 짧은 요청을 보내 동작 여부를 확인한다."""
     from .llm import chat_json, load_providers, rotation_order
@@ -225,7 +263,7 @@ def cmd_check(day: str) -> int:
 
 def main() -> None:
     parser = argparse.ArgumentParser(prog="collector")
-    parser.add_argument("command", choices=["collect", "summarize", "run", "merge", "article", "images", "recent", "validate", "check"])
+    parser.add_argument("command", choices=["collect", "summarize", "run", "merge", "article", "images", "recent", "validate", "check", "notify", "telegram-chats"])
     parser.add_argument("--date", default=config.today_kst(), help="YYYY-MM-DD (기본: 오늘 KST)")
     parser.add_argument("--force", action="store_true", help="이미 있는 raw/news 를 덮어쓴다")
     parser.add_argument("--backfill", action="store_true", help="collect: 지난 날짜를 과거 데이터 경로로 수집")
@@ -233,6 +271,7 @@ def main() -> None:
     parser.add_argument("--file", help="merge 할 항목 JSON 경로")
     parser.add_argument("--by", help="merge 작성 주체 (claude, codex 등)")
     parser.add_argument("--url", help="article 대상 URL")
+    parser.add_argument("--dry-run", action="store_true", help="notify: 보내지 않고 메시지만 출력")
     args = parser.parse_args()
 
     commands = {
@@ -245,6 +284,8 @@ def main() -> None:
         "recent": lambda: cmd_recent(args.date, args.days),
         "validate": lambda: cmd_validate(args.date),
         "check": lambda: cmd_check(args.date),
+        "notify": lambda: cmd_notify(args.date, args.force, args.dry_run),
+        "telegram-chats": cmd_telegram_chats,
     }
     sys.exit(commands[args.command]())
 

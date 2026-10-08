@@ -4,5 +4,5 @@
   "installCommand": "npm install",
   "buildCommand": "npm run build",
   "outputDirectory": "apps/web/dist",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':(exclude)content/raw' ':(exclude)services' ':(exclude)docs'"
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':(exclude)content/raw' ':(exclude)content/state' ':(exclude)services' ':(exclude)docs'"
 }
