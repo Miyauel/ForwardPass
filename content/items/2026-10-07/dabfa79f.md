@@ -23,6 +23,32 @@ image: https://opengraph.githubassets.com/557a5a2bec3de19f5b474f50209997d6c17b43
 - 4GiB를 넘는 MoE는 전문가를 호스트 저장소에서 스트리밍한다. Qwen3.5-35B-A3B는 3.95 tok/s, LFM2.5-8B-A1B는 10.6 tok/s(전문가 슬롯 적중률 98.5%)다.
 - 4비트 가중치는 2단계 블록 스케일을 쓴 FP4(가중치당 4.25비트)로, 디코드 속도를 40~45% 높였다.
 
+## 주요 수치
+
+**FPGA 카드 실측 (4비트 구성 위주, 512토큰 프롬프트 후 64토큰 그리디 디코드)**
+
+| 모델 | 가중치 | 디코드 (기기) | 디코드 (wall) | 프리필 (기기) | 디코드 중 DRAM |
+|---|---|---|---|---|---|
+| LFM2.5-230M | 4-bit, int8 head | 85.8 tok/s | 82.1 tok/s | 335.4 tok/s | 14.1 GB/s (82%) |
+| Qwen3-0.6B | 4-bit, int8 head | 31.3 tok/s | 30.7 tok/s | 103.4 tok/s | 13.9 GB/s (82%) |
+| Qwen3.5-0.8B | 4-bit, int8 head | 24.5 tok/s | 23.3 tok/s | 66.7 tok/s | 14.1 GB/s (83%) |
+| Qwen3.5-2B | 4-bit, int8 head | 12.09 tok/s | 12.03 tok/s | 41.7 tok/s | 15.8 GB/s (92%) |
+| Qwen3.5-4B | 4-bit, int8 head | 5.88 tok/s | 5.87 tok/s | 12.9 tok/s | 15.7 GB/s (92%) |
+| Gemma 4 E2B | 4-bit, 4-bit head | 12.14 tok/s | 12.09 tok/s | 29.9 tok/s | 15.5 GB/s (91%) |
+| Gemma 4 E4B | int8, 4-bit head and down 0-23 | 3.78 tok/s | 3.75 tok/s | 14.8 tok/s | 16.0 GB/s (94%) |
+| LFM2-2.6B | 4-bit, int8 head | 10.96 tok/s | 10.93 tok/s | 20.6 tok/s | 15.8 GB/s (93%) |
+| SmolLM3-3B | 4-bit, int8 head | 8.74 tok/s | 8.72 tok/s | 22.8 tok/s | 15.7 GB/s (92%) |
+| Phi-4-mini (3.8B) | 4-bit, int8 head | 6.56 tok/s | 6.55 tok/s | 15.0 tok/s | 15.8 GB/s (92%) |
+
+괄호 안 비율은 DDR3 피크(17.1 GB/s) 대비 사용률이다. int8 구성은 같은 모델에서 대체로 더 느리다(예: LFM2.5-230M 59.0 tok/s, Qwen3-0.6B 21.6 tok/s).
+
+**전문가 스트리밍 MoE (카드 자체 디코드 루프, 4비트 전문가)**
+
+| 모델 | 파라미터 (전체 / 활성) | 디코드 | 전문가 슬롯 적중률 | 토큰당 스트리밍 |
+|---|---|---|---|---|
+| LFM2.5-8B-A1B | 8.5B / 1.7B | 10.6 tok/s | 98.5% | 5.2 MB |
+| Qwen3.5-35B-A3B | 34.7B / 3.0B | 3.95 tok/s | 62% | 153 MB |
+
 ## 배경
 구조는 일부러 단순하다. 시퀀서가 사이클마다 명령 하나를 DMA·행렬 유닛(int8)·벡터 유닛(fp32)·양자화기에 내리며, 캐시나 숨은 스케줄링이 없어 트레이스로 사이클이 어디에 쓰였는지 그대로 보인다.
 
