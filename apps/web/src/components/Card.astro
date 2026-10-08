@@ -22,7 +22,7 @@ const thumbnail = image ?? generatedCard;
 ---
 
 <li
-  class="border-border flex flex-col gap-4 border-b border-dashed py-6 last:border-b-0 sm:flex-row-reverse sm:items-start"
+  class="border-border group flex flex-col gap-4 border-b py-7 last:border-b-0 sm:flex-row-reverse sm:items-start sm:gap-6"
 >
   {
     thumbnail && (
@@ -37,29 +37,30 @@ const thumbnail = image ?? generatedCard;
           referrerpolicy="no-referrer"
           data-fallback={image && generatedCard ? generatedCard : undefined}
           onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;delete this.dataset.fallback}"
-          class="border-border aspect-[1200/630] w-full rounded-md border object-cover sm:w-56"
+          class="border-border aspect-[1200/630] w-full rounded-md border object-cover transition-opacity group-hover:opacity-90 sm:w-52"
         />
       </a>
     )
   }
   <div class="min-w-0 flex-1">
+    <Datetime {...props} />
     <a
       href={postUrl}
-      class:list={[
-        "text-accent inline-block text-lg font-medium",
-        "decoration-dashed underline-offset-4 hover:underline",
-        "focus-visible:no-underline focus-visible:underline-offset-0",
-      ]}
+      class="mt-1 block focus-visible:no-underline"
     >
-      <Heading transition:name={toTransitionName(id)}>
+      <Heading
+        transition:name={toTransitionName(id)}
+        class="group-hover:text-accent text-lg font-bold tracking-tight transition-colors sm:text-xl"
+      >
         {title}
       </Heading>
     </a>
-    <Datetime {...props} />
-    <p class="mt-2 font-semibold">
+    <p class="mt-2 font-semibold leading-snug">
       {headline}
-      <span class="text-muted-foreground font-normal"> · {itemCount}개 소식</span>
+      <span class="text-muted-foreground font-normal"> · 소식 {itemCount}개</span>
     </p>
-    <p class="text-muted-foreground mt-1 line-clamp-2 text-sm">{description}</p>
+    <p class="text-muted-foreground mt-1.5 line-clamp-2 text-sm leading-relaxed">
+      {description}
+    </p>
   </div>
 </li>

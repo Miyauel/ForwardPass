@@ -1,5 +1,7 @@
 ---
 import { Font } from "astro:assets";
+// 본문 한글 폰트: 화면에 쓰인 글자 묶음만 내려받는 dynamic subset
+import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
 import { ClientRouter } from "astro:transitions";
 import { getRelativeLocaleUrl } from "astro:i18n";
 import { resolveDefaultOgImagePath } from "@/utils/resolveDefaultOgImagePath";
@@ -45,11 +47,7 @@ const rssHref = getRelativeLocaleUrl(
     <meta name="generator" content={Astro.generator} />
 
     <!-- Font -->
-    <Font
-      cssVariable="--font-google-sans-code"
-      preload={[{ subset: "latin", weight: 400, style: "normal" }]}
-    />
-    <Font cssVariable="--font-noto-sans-kr" />
+    <Font cssVariable="--font-google-sans-code" />
 
     <!-- Primary meta -->
     <title>{title}</title>

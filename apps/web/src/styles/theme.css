@@ -7,28 +7,36 @@
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
-  --font-app: var(--font-google-sans-code), var(--font-noto-sans-kr);
+  --font-app:
+    "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-mono: var(--font-google-sans-code), ui-monospace, monospace;
 }
+
+/*
+ * ForwardPass 팔레트: 따뜻한 종이색 바탕 + 테라코타 강조색 하나.
+ * 강조색은 링크·번호·포인트에만 쓴다. (본문 대비 WCAG AA 이상)
+ */
 
 /* Light theme values */
 :root,
 [data-theme="light"] {
-  --background: #fdfdfd;
-  --foreground: #282728;
-  --accent: #006cac;
+  --background: #faf9f7;
+  --foreground: #1d1c1a;
+  --accent: #b3472b;
   --accent-foreground: #ffffff;
-  --muted: #e6e6e6;
-  --muted-foreground: #6b7280;
-  --border: #d4d4d8; /* 원래 #ece9e9: 흰 배경에서 구분선이 거의 안 보여 진하게 */
+  --muted: #efece8;
+  --muted-foreground: #6b655e;
+  --border: #dcd6cf;
 }
 
 /* Dark theme values */
 [data-theme="dark"] {
-  --background: #212737;
-  --foreground: #eaedf3;
-  --accent: #ff6b01;
-  --accent-foreground: #ffffff;
-  --muted: #343f60;
-  --muted-foreground: #afb9ca;
-  --border: #ab4b08;
+  --background: #161514;
+  --foreground: #ebe7e2;
+  --accent: #f08a68;
+  --accent-foreground: #161514;
+  --muted: #24221f;
+  --muted-foreground: #a8a29a;
+  --border: #34312d;
 }

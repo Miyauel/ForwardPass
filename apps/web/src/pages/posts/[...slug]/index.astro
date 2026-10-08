@@ -117,42 +117,32 @@ const ogImage = ogImageUrl
     class:list={["app-layout", { "mt-8": !config.features.showBackButton }]}
     data-pagefind-body
   >
+    <Datetime {pubDatetime} {modDatetime} {timezone} size="lg" class="mt-2" />
     <h1
       style={{ viewTransitionName: toTransitionName(post.id) }}
-      class="text-accent inline-block text-2xl font-bold sm:text-3xl"
+      class="mt-1 text-3xl font-bold sm:text-4xl"
     >
       {title}
     </h1>
 
-    <div class="my-2 flex items-center gap-2">
-      <Datetime {pubDatetime} {modDatetime} {timezone} size="lg" />
-      <span
-        aria-hidden="true"
-        class:list={[
-          "text-muted-foreground max-sm:hidden",
-          { hidden: !config.features.editPost?.enabled || hideEditPost },
-        ]}
-      >
-        |
-      </span>
-      <EditPost {hideEditPost} {post} class="max-sm:hidden" />
-    </div>
-
-    <p class="mt-6 text-xl font-bold sm:text-2xl">{headline}</p>
-    <p class="text-muted-foreground border-accent mt-3 border-l-4 pl-4">
+    <p class="mt-6 text-xl leading-snug font-semibold sm:text-2xl">{headline}</p>
+    <p class="text-foreground/80 mt-3 text-[1.05rem] leading-relaxed">
       {description}
     </p>
 
-    <nav aria-label="오늘의 소식" class="border-border mt-8 rounded-md border p-4">
-      <p class="mb-2 text-sm font-semibold">
-        오늘의 소식 {itemCount}개
-        <span class="text-muted-foreground font-normal"> · 작성: {generator}</span>
+    <nav aria-label="오늘의 소식" class="border-border mt-10 border-y py-6">
+      <p class="text-muted-foreground flex items-baseline justify-between text-sm font-semibold">
+        <span>오늘의 소식</span>
+        <span class="tabular-nums">{itemCount}개</span>
       </p>
-      <ol class="marker:text-accent list-decimal space-y-1 ps-5 text-sm">
+      <ol class="mt-4 space-y-2.5">
         {
-          stories.map(h => (
-            <li>
-              <a href={`#${h.slug}`} class="hover:text-accent underline-offset-4 hover:underline">
+          stories.map((h, i) => (
+            <li class="flex gap-3">
+              <span class="text-accent w-6 shrink-0 pt-0.5 font-mono text-xs font-semibold tabular-nums">
+                {String(i + 1).padStart(2, "0")}
+              </span>
+              <a href={`#${h.slug}`} class="hover:text-accent leading-snug transition-colors">
                 {h.text}
               </a>
             </li>
@@ -164,7 +154,7 @@ const ogImage = ogImageUrl
     <article
       id="article"
       class:list={[
-        "mt-8 w-full",
+        "mt-12 w-full",
         "app-prose max-w-app",
         "prose-pre:bg-(--shiki-light-bg) dark:prose-pre:bg-(--shiki-dark-bg)",
       ]}
@@ -182,19 +172,24 @@ const ogImage = ogImageUrl
       });
     </script>
 
-    <hr class="my-8 border-dashed" />
+    <hr class="border-border mt-14 mb-8" />
 
     <EditPost class="sm:hidden" {hideEditPost} {post} />
 
     <BackToTopButton />
 
-    <ul class="mt-4 mb-8 flex flex-wrap gap-4 sm:my-8">
-      {tags.map(tag => <Tag tag={slugifyStr(tag)} tagName={tag} size="sm" />)}
+    <ul class="mb-6 flex flex-wrap gap-2">
+      {tags.slice(0, 12).map(tag => <Tag tag={slugifyStr(tag)} tagName={tag} size="sm" />)}
     </ul>
+
+    <p class="text-muted-foreground mb-8 text-xs leading-relaxed">
+      작성: <span class="font-mono">{generator}</span> · AI가 원문을 바탕으로 정리했습니다.
+      중요한 내용은 원문에서 확인하세요.
+    </p>
 
     <ShareLinks />
 
-    <hr class="my-8 border-dashed" />
+    <hr class="border-border my-8" />
 
     <AdjacentPostNav {prevPost} {nextPost} />
   </main>
@@ -242,7 +237,7 @@ const ogImage = ogImageUrl
       heading.classList.add("group");
       const link = document.createElement("a");
       link.className =
-        "heading-link ms-2 no-underline opacity-75 md:opacity-0 md:group-hover:opacity-100 md:focus:opacity-100";
+        "heading-link text-muted-foreground ms-2 no-underline opacity-0 group-hover:opacity-100 focus:opacity-100";
       link.href = "#" + heading.id;
 
       const span = document.createElement("span");

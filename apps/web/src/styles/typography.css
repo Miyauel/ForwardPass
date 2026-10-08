@@ -1,42 +1,30 @@
 @plugin "@tailwindcss/typography";
 
 @layer base {
-  /* ===== Override default Tailwind Typography styles ===== */
+  /* ===== 본문(브리핑·상세) 타이포그래피 ===== */
   .app-prose {
-    @apply prose;
+    @apply prose max-w-none leading-relaxed;
 
     h1,
     h2,
     h3,
     h4,
     th {
-      @apply text-foreground mb-3;
+      @apply text-foreground;
     }
 
-    h3 {
-      @apply italic;
-    }
-
-    /* 다이제스트 항목(##) 사이 구분선 */
+    /* 브리핑의 소식 제목, 상세의 섹션 제목 */
     h2 {
-      @apply border-border mt-10 border-t border-dashed pt-8;
+      @apply mt-14 mb-3 text-xl leading-snug font-bold sm:text-[1.35rem];
+      clear: both; /* 오른쪽 썸네일이 다음 소식으로 넘치지 않게 */
     }
 
     > h2:first-child {
-      @apply mt-0 border-t-0 pt-0;
+      @apply mt-0;
     }
 
-    /* 브리핑 항목 대표 이미지: 제목 아래 오른쪽 작은 썸네일 */
-    h2 {
-      clear: both;
-    }
-
-    h2 + p:has(> img:only-child) {
-      @apply float-right ms-4 mt-0 mb-2 w-32 sm:w-44;
-
-      img {
-        @apply m-0 aspect-[1200/630] w-full rounded-md object-cover;
-      }
+    h3 {
+      @apply mt-8 mb-2 text-lg font-semibold;
     }
 
     p,
@@ -44,13 +32,16 @@
     ol,
     ul,
     figcaption,
-    table,
-    code {
+    table {
       @apply text-foreground;
     }
 
+    p {
+      @apply text-foreground/90;
+    }
+
     a {
-      @apply text-foreground hover:text-accent wrap-break-word decoration-dashed underline-offset-4 focus-visible:no-underline;
+      @apply text-foreground decoration-foreground/30 hover:text-accent hover:decoration-accent underline underline-offset-4 wrap-break-word transition-colors focus-visible:no-underline;
     }
 
     ul {
@@ -66,7 +57,7 @@
     }
 
     img {
-      @apply border-border mx-auto border;
+      @apply border-border mx-auto rounded-md border;
     }
 
     img[role="button"] {
@@ -77,21 +68,64 @@
       }
     }
 
+    /* 브리핑: 소식 제목 아래 오른쪽 작은 썸네일 */
+    h2 + p:has(> img:only-child) {
+      @apply float-right ms-5 mt-1 mb-3 w-28 sm:w-40;
+
+      img {
+        @apply m-0 aspect-[1200/630] w-full object-cover;
+      }
+    }
+
+    /* 브리핑: 출처 · 태그 · 작성 · 자세히 보기 (rehypeStoryMeta 가 만든 한 줄) */
+    .story-meta {
+      @apply text-muted-foreground mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-sm;
+
+      a {
+        @apply no-underline;
+      }
+
+      .meta-source {
+        @apply text-foreground/80 hover:text-accent font-medium;
+      }
+
+      .meta-tags {
+        @apply flex flex-wrap gap-x-2;
+      }
+
+      .meta-tag {
+        @apply text-muted-foreground hover:text-accent;
+      }
+
+      .meta-by {
+        @apply font-mono text-xs opacity-70;
+      }
+
+      .meta-detail {
+        @apply text-accent hover:text-accent font-semibold hover:underline sm:ms-auto;
+      }
+    }
+
     figcaption {
       @apply opacity-75;
     }
 
+    /* 주요 수치 표 */
     table {
       /* 모바일에서 넓은 수치 표는 가로 스크롤 */
-      @apply block max-w-full overflow-x-auto text-sm;
+      @apply my-6 block max-w-full overflow-x-auto text-sm tabular-nums;
 
       th,
       td {
-        @apply border-border border p-2 whitespace-nowrap;
+        @apply border-border border-b px-3 py-2 whitespace-nowrap;
       }
 
-      th {
-        @apply py-1.5;
+      thead th {
+        @apply bg-muted text-foreground border-b-2 font-semibold;
+      }
+
+      tbody tr:hover {
+        @apply bg-muted/50;
       }
 
       th[align="center"],
@@ -111,15 +145,21 @@
     }
 
     code {
-      @apply bg-muted/75 text-foreground rounded p-1 wrap-break-word before:content-none after:content-none;
+      @apply bg-muted text-foreground rounded px-1.5 py-0.5 text-[0.85em] font-normal wrap-break-word before:content-none after:content-none;
     }
 
     .astro-code code {
       @apply flex-[1_0_100%] bg-inherit p-0;
     }
 
+    /* 상세 끝의 "> 출처: ..." 메모: 인용 박스 대신 작은 각주처럼 */
     blockquote {
-      @apply border-s-accent/80 wrap-break-word opacity-80;
+      @apply text-muted-foreground mt-10 border-none p-0 text-sm font-normal not-italic;
+
+      p::before,
+      p::after {
+        content: none;
+      }
     }
 
     details:not(.callout) {

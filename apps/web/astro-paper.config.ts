@@ -5,7 +5,7 @@ export default defineAstroPaperConfig({
     // 배포 후 실제 도메인으로 교체
     url: "https://forward-pass-theta.vercel.app/",
     title: "ForwardPass",
-    description: "매일 아침 정리하는 AI 신기술 소식",
+    description: "매일 아침, 개발자를 위한 AI 브리핑",
     author: "ForwardPass",
     profile: "https://forward-pass-theta.vercel.app/",
     ogImage: "default-og.jpg",

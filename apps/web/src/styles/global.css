@@ -20,6 +20,26 @@
   [role="button"]:not(:disabled) {
     cursor: pointer;
   }
+
+  /* 한글: 단어 중간에서 줄바꿈하지 않고, 긴 URL 은 넘치지 않게 */
+  body {
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    letter-spacing: -0.005em;
+  }
+
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.02em;
+  }
+
+  code,
+  kbd,
+  pre,
+  samp {
+    font-family: var(--font-mono);
+  }
 }
 
 @utility max-w-app {
@@ -31,7 +51,7 @@
 }
 
 @utility active-nav {
-  @apply underline decoration-wavy decoration-2 underline-offset-8;
+  @apply decoration-accent underline decoration-2 underline-offset-8;
 }
 
 :target {

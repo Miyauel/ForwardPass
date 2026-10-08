@@ -17,6 +17,7 @@ import {
   transformerNotationWordHighlight,
 } from "@shikijs/transformers";
 import { transformerFileName } from "./src/utils/transformers/fileName";
+import rehypeStoryMeta from "./src/utils/rehypeStoryMeta";
 import config from "./astro-paper.config";
 
 export default defineConfig({
@@ -41,7 +42,7 @@ export default defineConfig({
         remarkToc,
         [remarkCollapse, { test: "Table of contents" }],
       ],
-      rehypePlugins: [rehypeCallouts],
+      rehypePlugins: [rehypeCallouts, rehypeStoryMeta],
     }),
     shikiConfig: {
       themes: { light: "min-light", dark: "night-owl" },
@@ -63,18 +64,9 @@ export default defineConfig({
       name: "Google Sans Code",
       cssVariable: "--font-google-sans-code",
       provider: fontProviders.google(),
-      fallbacks: [],
-      weights: [300, 400, 500, 600, 700],
-      styles: ["normal", "italic"],
-      formats: ["woff", "ttf"],
-    },
-    // 한글 글리프 (Google Sans Code 에 없는 글자는 이 폰트로 표시)
-    {
-      name: "Noto Sans KR",
-      cssVariable: "--font-noto-sans-kr",
-      provider: fontProviders.google(),
-      fallbacks: ["sans-serif"],
-      weights: [400, 700],
+      // 코드·숫자 전용 (본문은 Pretendard)
+      fallbacks: ["monospace"],
+      weights: [400, 500, 600],
       styles: ["normal"],
     },
   ],

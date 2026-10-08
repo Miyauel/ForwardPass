@@ -33,39 +33,39 @@ const homePath = getRelativeLocaleUrl(locale, "");
     data-home-path={homePath}
     class="app-layout my-1"
   >
-    <section id="hero" class="border-border border-b pt-8 pb-6">
-      <h1 class="my-4 inline-block text-4xl font-bold sm:my-8 sm:text-5xl">
-        {config.site.title}
-      </h1>
-      <a
-        target="_blank"
-        href={`${import.meta.env.BASE_URL.replace(/\/?$/, "/")}rss.xml`}
-        class="inline-block"
-        aria-label="RSS Feed"
-        title="RSS Feed"
-      >
-        <IconRss
-          width={20}
-          height={20}
-          class="stroke-accent scale-125 stroke-3 rtl:-rotate-90"
-        />
-        <span class="sr-only">RSS Feed</span>
-      </a>
-
-      <p>
-        매일 아침 07시, 공식 발표·테크 미디어·커뮤니티·논문·오픈소스 트렌드에서 AI
-        신기술 소식을 모아 실무 개발자 관점으로 정리합니다.
+    <section id="hero" class="border-border border-b pt-10 pb-10 sm:pt-14">
+      <p class="text-accent text-sm font-semibold tracking-wide">
+        매일 아침 7시 발행
       </p>
-      <p class="mt-2">
-        모든 항목에 원문 링크가 있습니다. 자세한 수집 방식은{" "}
+      <h1 class="mt-3 text-3xl leading-tight font-bold sm:text-[2.6rem]">
+        개발자를 위한<br />AI 브리핑
+      </h1>
+      <p class="text-foreground/80 mt-5 max-w-xl leading-relaxed sm:text-lg">
+        새 모델·개발 도구·오픈소스·논문 소식을 골라 짧게 정리합니다. 모든
+        소식에 원문 링크와 상세 정리가 있어요.
+      </p>
+      <div class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+        <a
+          href={getRelativeLocaleUrl(locale, "posts")}
+          class="bg-foreground text-background hover:bg-accent hover:text-accent-foreground rounded-full px-4 py-2 font-semibold transition-colors"
+        >
+          브리핑 보기
+        </a>
+        <a
+          target="_blank"
+          href={`${import.meta.env.BASE_URL.replace(/\/?$/, "/")}rss.xml`}
+          class="text-muted-foreground hover:text-accent inline-flex items-center gap-1.5 font-medium"
+        >
+          <IconRss width={16} height={16} class="stroke-current rtl:-rotate-90" />
+          RSS
+        </a>
         <LinkButton
-          class="hover:text-accent underline decoration-dashed underline-offset-4"
+          class="text-muted-foreground hover:text-accent font-medium"
           href={getRelativeLocaleUrl(locale, "about")}
         >
           소개
         </LinkButton>
-        에서 볼 수 있어요.
-      </p>
+      </div>
       {
         socials.length > 0 && (
           <div class="mt-4 flex max-sm:flex-col sm:items-center">
@@ -101,8 +101,8 @@ const homePath = getRelativeLocaleUrl(locale, "");
 
     {
       recentPosts.length > 0 && (
-        <section id="recent-posts" class="pt-12 pb-6">
-          <h2 class="text-2xl font-semibold tracking-wide">
+        <section id="recent-posts" class="pt-10 pb-6">
+          <h2 class="text-muted-foreground text-sm font-semibold tracking-wide">
             {t.home.recentPosts}
           </h2>
           <ul>
