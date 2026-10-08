@@ -82,9 +82,12 @@
     }
 
     table {
+      /* 모바일에서 넓은 수치 표는 가로 스크롤 */
+      @apply block max-w-full overflow-x-auto text-sm;
+
       th,
       td {
-        @apply border-border border p-2;
+        @apply border-border border p-2 whitespace-nowrap;
       }
 
       th {
