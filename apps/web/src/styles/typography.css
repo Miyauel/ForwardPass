@@ -26,6 +26,19 @@
       @apply mt-0 border-t-0 pt-0;
     }
 
+    /* 브리핑 항목 대표 이미지: 제목 아래 오른쪽 작은 썸네일 */
+    h2 {
+      clear: both;
+    }
+
+    h2 + p:has(> img:only-child) {
+      @apply float-right ms-4 mt-0 mb-2 w-32 sm:w-44;
+
+      img {
+        @apply m-0 aspect-[1200/630] w-full rounded-md object-cover;
+      }
+    }
+
     p,
     strong,
     ol,

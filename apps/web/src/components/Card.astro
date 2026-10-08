@@ -11,13 +11,14 @@ type Props = {
 
 const { variant: Heading = "h2", id, data, filePath } = Astro.props;
 
-const { title, description, headline, itemCount, ...props } = data;
+const { title, description, headline, itemCount, image, ...props } = data;
 
 const postUrl = getPostUrl(id, filePath, Astro.currentLocale);
-// 링크 공유용으로 생성되는 OG 이미지를 목록 썸네일로도 쓴다
-const thumbnail = config.features.dynamicOgImage
+// 썸네일: 그날의 대표 이미지(원문 og:image). 없거나 로드에 실패하면 생성한 카드 이미지
+const generatedCard = config.features.dynamicOgImage
   ? `${postUrl.replace(/\/+$/, "")}/index.png`
   : undefined;
+const thumbnail = image ?? generatedCard;
 ---
 
 <li
@@ -33,7 +34,10 @@ const thumbnail = config.features.dynamicOgImage
           height="630"
           loading="lazy"
           decoding="async"
-          class="border-border w-full rounded-md border sm:w-56"
+          referrerpolicy="no-referrer"
+          data-fallback={image && generatedCard ? generatedCard : undefined}
+          onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;delete this.dataset.fallback}"
+          class="border-border aspect-[1200/630] w-full rounded-md border object-cover sm:w-56"
         />
       </a>
     )

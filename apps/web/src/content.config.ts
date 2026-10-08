@@ -22,6 +22,7 @@ const posts = defineCollection({
       tags: z.array(z.string()).default([]),
       generator: z.string(),
       itemCount: z.number().int().nonnegative(),
+      image: z.string().optional(), // 대표 이미지 (원문 og:image 주소)
     })
     .transform(d => ({
       // 목록·페이지 제목은 날짜로 통일해 '하루치 브리핑'임이 드러나게 한다.
@@ -41,6 +42,7 @@ const posts = defineCollection({
       timezone: "Asia/Seoul",
       generator: d.generator,
       itemCount: d.itemCount,
+      image: d.image,
     })),
 });
 
@@ -56,6 +58,7 @@ const items = defineCollection({
     tags: z.array(z.string()).default([]),
     by: z.string(),
     detailBy: z.string(),
+    image: z.string().optional(),
   }),
 });
 

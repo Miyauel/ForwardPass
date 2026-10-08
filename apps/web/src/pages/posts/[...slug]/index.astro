@@ -171,6 +171,16 @@ const ogImage = ogImageUrl
     >
       <Content />
     </article>
+    <script is:inline>
+      // 원문 이미지는 외부 주소라 막힐 수 있다. 실패하면 썸네일 자리를 숨긴다
+      document.querySelectorAll("#article img").forEach(img => {
+        img.referrerPolicy = "no-referrer";
+        img.loading = "lazy";
+        const hide = () => (img.closest("p") ?? img).remove();
+        if (img.complete && img.naturalWidth === 0) hide();
+        else img.addEventListener("error", hide);
+      });
+    </script>
 
     <hr class="my-8 border-dashed" />
 
