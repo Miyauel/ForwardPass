@@ -20,6 +20,7 @@ summarize 단계는 Claude/Codex 가 대신할 수 있다 (AGENTS.md 참고).
 다이제스트는 하루 하나이고, 자체 크롤링·Claude·Codex 가 차례로 항목을 보탠다.
 보탤 때마다 오늘 이미 있는 URL 과 최근 7일 발행 URL 은 자동으로 빠진다.
 collect 는 오늘 raw 가 이미 있으면 건너뛴다 (--force 로 다시 수집).
+summarize 는 오늘 크롤러 항목이 이미 있으면 건너뛴다 (--force 로 다시 요약).
 """
 
 import argparse
@@ -75,6 +76,10 @@ def cmd_summarize(day: str, force: bool = False) -> int:
         store.news_path(day).unlink()
 
     existing = store.load_digest(day)
+    # 보조 예약 실행·수동 재실행이 같은 raw 로 항목을 또 보태지 않게 한다
+    if existing and any(e.by.startswith("crawler/") for e in existing.entries):
+        print("[summarize] 오늘 크롤러 항목이 이미 있어 건너뜁니다 (--force 로 다시 요약).")
+        return 0
     taken = {store.normalize_url(e.url) for e in existing.entries} if existing else set()
     items = [it for it in store.load_raw(day) if store.normalize_url(it.url) not in taken]
     # 다른 주체가 이미 쓴 날엔 빠진 소식만 조금 보탠다
