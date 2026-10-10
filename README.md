@@ -7,7 +7,7 @@
 ## 아키텍처
 
 ```
-┌───────────────────────── GitHub Actions (매일 07:00 KST) ─────────────────────────┐
+┌───────────────────────── GitHub Actions (매일 06:43 KST) ─────────────────────────┐
 │                                                                                   │
 │  services/collector (Python)                                                      │
 │    collect   ──▶ content/raw/2026-10-08.json                                      │
@@ -50,9 +50,12 @@ npm run dev          # 사이트 로컬 실행 (http://localhost:4321)
 
 | 시각 (KST) | 주체 | 필수 |
 |---|---|---|
-| 07:00 | 자체 크롤링 + 무료 LLM (GitHub Actions) | ✅ |
+| 06:43 (보조 07:43) | 자체 크롤링 + 무료 LLM (GitHub Actions) | ✅ |
 | 08:07 | Claude 예약 실행 | 선택 |
 | 09:07 | Codex 예약 작업 | 선택 |
+
+시각은 예약 시각이다. GitHub 예약 실행은 몇 시간씩 늦게 시작하기도 해서 자체 크롤링이 에이전트보다 늦게 올 수 있고,
+그래도 순서와 상관없이 동작한다. 보조 실행은 앞 실행이 빠진 날만 실제로 일한다.
 
 - **자체 크롤링**: 무료 LLM 여러 개(Gemini, Groq, OpenRouter, Mistral)를 날짜별로 순환하고
   실패하면 자동 폴백한다. 제공자·모델은 `services/collector/providers.yaml`에서 관리한다.
