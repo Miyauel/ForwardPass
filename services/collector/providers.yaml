@@ -2,7 +2,8 @@
 #
 # 동작 방식
 #   - key_env 에 해당하는 환경변수가 없는 제공자는 건너뛴다
-#   - 날짜별로 시작 제공자가 순환한다 (골고루 사용)
+#   - 상세 작성: 날짜별로 시작 제공자가 순환한다 (골고루 사용)
+#   - 선별 채점(하루 한 번): 순환 없이 위에서부터, scoring_models 가 있으면 그 모델만 쓴다 (기준을 일정하게)
 #   - 실패하면(429·5xx·타임아웃·잘못된 JSON) 같은 제공자의 다음 모델 → 다음 제공자 순으로 넘어간다
 #   - models 는 위에서부터 시도한다. 모델이 단종·유료화되면 목록만 고치면 된다
 #   - 키·모델 동작 확인: GitHub Actions 의 llm-check 워크플로 (또는 로컬 npm run llm:check)
@@ -24,6 +25,7 @@ providers:
     key_env: GROQ_API_KEY
     models: [openai/gpt-oss-120b, openai/gpt-oss-20b]
     json_mode: true
+    scoring_models: []  # 선별 채점 입력이 분당 한도보다 커서 채점에는 쓰지 않는다
 
   # openrouter/free: 그때그때 사용 가능한 무료 모델로 자동 연결 (무료 목록이 바뀌어도 동작)
   - name: openrouter
@@ -34,6 +36,10 @@ providers:
       - google/gemma-4-31b-it:free
       - nvidia/nemotron-3-super-120b-a12b:free
     json_mode: false
+    # 채점은 기준이 일정해야 해서 무작위로 연결되는 openrouter/free 대신 지정 모델만 쓴다
+    scoring_models:
+      - google/gemma-4-31b-it:free
+      - nvidia/nemotron-3-super-120b-a12b:free
 
   # 무료 플랜은 초당 요청 한도가 낮아 429 가 날 수 있다
   - name: mistral

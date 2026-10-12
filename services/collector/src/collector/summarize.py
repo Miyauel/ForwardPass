@@ -6,21 +6,22 @@ from .models import DigestEntry, Item
 
 MAX_ENTRIES = 30  # 점수 부풀리기 방지선. 실제 개수는 중요도가 정하고, 넘으면 경고를 남긴다
 MIN_IMPORTANCE = 4  # 이 점수 이상만 발행
-MIN_ENTRIES = 3  # 새 브리핑을 만들 때 4점 이상이 이보다 적으면 3점으로 이만큼까지만 채운다
+MIN_ENTRIES = 8  # 새 브리핑은 최소 이만큼 (4점 이상이 적으면 3점으로 채운다)
 MAX_CANDIDATES = 45  # 응답 파싱 안전 한도 (4점 이상 전부 + 3점 일부)
-MAX_THREE_POINT = 5  # LLM 이 돌려줄 3점 후보 수 (조용한 날 채우기·기록용)
+MAX_THREE_POINT = 10  # LLM 이 돌려줄 3점 후보 수 (조용한 날 채우기·기록용)
 # 무료 티어의 분당 토큰 한도를 고려해 입력 크기를 제한한다
 MAX_INPUT_ITEMS = 70
 MAX_EXCERPT_CHARS = 220
 
-IMPORTANCE_RUBRIC = """중요도 기준 (실무 개발자 관점, 1~5점):
+IMPORTANCE_RUBRIC = """중요도 기준 (AI 를 활용·개발하는 실무 개발자 관점, 1~5점):
 5 = 업계 흐름을 바꾸는 발표. 주요 프런티어 모델 출시, 큰 가격 변화, 주요 플랫폼의 대형 기능. 대부분의 날은 0~2개
-4 = 실무 개발자가 이번 주 안에 알아야 할 것. 주요 도구·라이브러리·SDK 출시, 쓸 만한 오픈 모델,
-    실무에 영향을 주는 연구 결과, 국내 주요 AI 소식
-3 = 알아두면 좋은 정도. 소규모 업데이트, 일반적인 연구, 흥미로운 개인 프로젝트
+4 = 개발자가 알아두거나 바로 써볼 만한 것.
+    주요 도구·라이브러리·SDK 출시, 쓸 만한 오픈 모델, 바로 써볼 수 있는 새 도구·MCP 서버·기법,
+    개발자 사이에서 화제가 된 실험·사례(HN 상위 등), 주목받는 논문(HF Papers 상위 등), 국내 주요 AI 소식
+3 = 알아두면 좋은 정도. 소규모 업데이트, 의견·후기 글, 일반적인 연구, 흥미로운 개인 프로젝트
 2 = 특정 관심층에만 의미. 좁은 주제의 논문, 투자·인사 소식, 행사
 1 = 홍보성·가십·AI 와 거의 무관
-점수는 정직하게 매긴다. 개수를 채우려고 점수를 올리지 않는다. 조용한 날은 4점 이상이 몇 개뿐이어도 된다."""
+점수는 정직하게 매긴다. 개수를 채우려고 점수를 올리지 않는다."""
 
 
 def _system_prompt() -> str:
@@ -116,7 +117,7 @@ def _parse_scored(data: dict, known_urls: set[str]) -> list[Scored]:
 
 def select(scored: list[Scored], max_entries: int, min_entries: int) -> tuple[list[Scored], list[Scored]]:
     """
-    4점 이상을 점수 순으로 max_entries 까지. 부족하면 3점으로 min_entries 까지만 채운다.
+    4점 이상을 점수 순으로 max_entries 까지. 부족하면 3점으로 min_entries 까지 채운다.
     반환: (발행할 것, 4점 이상인데 상한 때문에 빠진 것)
     """
     qualified = [s for s in scored if s.importance >= MIN_IMPORTANCE]
@@ -146,7 +147,8 @@ def summarize(
     min_entries: int = MIN_ENTRIES,
 ) -> SummaryResult:
     """
-    후보를 채점받아 중요도 4점 이상만 발행한다. 개수는 그날 소식의 무게에 따라 달라진다.
+    후보를 채점받아 4점 이상은 모두 발행하고, 부족하면 3점으로 min_entries 까지 채운다.
+    조용한 날은 min_entries 수준, 큰 발표가 몰린 날은 그 이상으로 늘어난다.
     covered: 이미 발행한 소식 제목 (같은 소식을 다른 URL 로 다시 고르지 않게)
     """
     known_urls = {it.url for it in items}
@@ -162,7 +164,9 @@ def summarize(
         if scored and sum(_has_hangul(s.entry.title) for s in scored) < len(scored) / 2:
             raise ValueError("제목이 한국어가 아님")
 
-    data, generator = run_with_fallback(day, _system_prompt(), _build_input(items, covered or []), validate)
+    data, generator = run_with_fallback(
+        day, _system_prompt(), _build_input(items, covered or []), validate, scoring=True
+    )
     candidates = [s for s in _parse_scored(data, known_urls) if _has_hangul(s.entry.title)]
     picked, capped = select(candidates, max_entries, min_entries)
 

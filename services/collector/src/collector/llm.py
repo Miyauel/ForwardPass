@@ -24,6 +24,13 @@ class Provider:
     key_env: str
     models: list[str]
     json_mode: bool = True
+    # 채점(하루 한 번)에 쓸 모델. None 이면 models 를 쓰고, [] 이면 채점에서 이 제공자를 건너뛴다
+    scoring_models: list[str] | None = None
+
+    def models_for(self, scoring: bool) -> list[str]:
+        if scoring and self.scoring_models is not None:
+            return self.scoring_models
+        return self.models
 
     @property
     def raw_key(self) -> str:
@@ -101,13 +108,17 @@ def chat_json(provider: Provider, model: str, system: str, user: str, timeout: f
         raise LLMError(f"JSON 파싱 실패: {e}") from e
 
 
-def run_with_fallback(day: str, system: str, user: str, validate) -> tuple[dict, str]:
+def run_with_fallback(day: str, system: str, user: str, validate, scoring: bool = False) -> tuple[dict, str]:
     """
-    순환 순서대로 제공자·모델을 시도해 첫 성공 결과를 돌려준다.
+    제공자·모델을 차례로 시도해 첫 성공 결과를 돌려준다.
     validate(data) 가 예외를 던지면 실패로 보고 다음으로 넘어간다.
+    scoring=True (선별 채점): 날짜 순환 없이 providers.yaml 순서대로, scoring_models 를 쓴다.
+      채점 기준이 날마다 흔들리지 않게 하려는 것이다.
+    scoring=False (상세 작성 등): 날짜별로 시작 제공자를 순환해 무료 한도를 골고루 쓴다.
     반환: (data, "provider/model")
     """
-    order = rotation_order(day, available_providers())
+    providers = available_providers()
+    order = providers if scoring else rotation_order(day, providers)
     if not order:
         raise LLMError(
             "사용 가능한 LLM 제공자가 없습니다. .env 또는 GitHub Secrets 에 API 키를 하나 이상 넣으세요."
@@ -115,7 +126,7 @@ def run_with_fallback(day: str, system: str, user: str, validate) -> tuple[dict,
 
     errors = []
     for provider in order:
-        for model in provider.models:
+        for model in provider.models_for(scoring):
             label = f"{provider.name}/{model}"
             try:
                 data = chat_json(provider, model, system, user)
