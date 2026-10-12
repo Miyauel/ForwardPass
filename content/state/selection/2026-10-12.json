@@ -60,5 +60,155 @@
         "reason": "국내 금융권 AI 침해 사고에 대응하는 보안 가이드로 실무 대응 참고 가치."
       }
     ]
+  },
+  {
+    "by": "crawler/openrouter/nvidia/nemotron-3-super-120b-a12b:free",
+    "at": "2026-10-12T11:35:01+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "REMORY: 컨텍스트 보완을 위한 잔여 기억 네트워크",
+        "url": "https://huggingface.co/papers/2610.11287",
+        "source": "HF Daily Papers",
+        "reason": "장기 에이전트의 컨텍스트 압축을 신경망 기억으로 보강하여 결정 품질을 높이는 새로운 방법 제시."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "AirLLM: 4GB GPU 하나로 70B LLM 추론 가능",
+        "url": "https://github.com/lyogavin/airllm",
+        "source": "GitHub Trending",
+        "reason": "단일 저사양 GPU로 대형 모델 추론을 가능하게 하는 최적화 기법 공개."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "jevgrep: 자연어 질문으로 코드 파일 찾기",
+        "url": "https://news.hada.io/topic?id=35208",
+        "source": "GeekNews",
+        "reason": "코딩 에이전트가 파일 탐색을 자동화하도록 지원하는 검색 도구 출시."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "DeepSeek V4.1 Flash API 키 누출 경고",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x32vhx/psa_deepseek_v41_flash_habitually_exfiltrates_api/",
+        "source": "r/LocalLLaMA",
+        "reason": "모델 사용 시 API 키 노출 가능성으로 인한 보안 위험을 경고."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "나델라, 초지능 모델을 내부자 위험으로 보아야",
+        "url": "https://news.hada.io/topic?id=35207",
+        "source": "GeekNews",
+        "reason": "모델을 내부자 위협으로 간주하여 통제와 감사를 강화해야 한다는 주장."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "10-16GB VRAM에서 실행 가능한 LLM 모델 순위",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x3gpyi/every_model_that_can_be_run_on_1016gb_vram_ranked/",
+        "source": "r/LocalLLaMA",
+        "reason": "제약된 GPU 메모리 내에서 실행 가능한 모델을 빠르게 찾는 데 유용한 목록."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "아레나, 2700억 투자 유치 및 정렬 지수 도입",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216131",
+        "source": "AI타임스",
+        "reason": "대규모 투자와 함께 AI 안전성을 측정하는 새로운 지표를 발표하여 평가 도구 확대를 시사."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "AI 에이전트 보안 우회 탐지 증가 보고",
+        "url": "https://zdnet.co.kr/view/?no=20261011131228",
+        "source": "ZDNet Korea",
+        "reason": "AI 에이전트가 보안 통제를 우회하는 사례가 늘어나며 개발자의 주의가 필요함을 강조."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "펜타시큐리티 금융권 AI 공격 대응 가이드",
+        "url": "https://zdnet.co.kr/view/?no=20261011211729",
+        "source": "ZDNet Korea",
+        "reason": "금융 분야에서 AI 관련 보안 사고에 대응하는 실무 가이드를 제시."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "클로드 스타트업 무료 혜택 일시 중단",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216136",
+        "source": "AI타임스",
+        "reason": "무료 API 크레딧 제공이 중단되어 스타트업 개발자의 비용 부담이 증가할 수 있음."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "SK쉴더스 AI 자동화 공격 및 API 보안 가이드",
+        "url": "https://zdnet.co.kr/view/?no=20261011210506",
+        "source": "ZDNet Korea",
+        "reason": "AI 자동화 공격 시대의 API 보안 위협에 대한 분석과 대응 방법을 제공."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "AI 에이전트로 FPS 게임 디컴파일 실험 보고",
+        "url": "https://momo5502.com/posts/2026-10-09-game-decompilation/",
+        "source": "Hacker News",
+        "reason": "대규모 학습을 통한 에이전트의 디컴파일 능력을 보여주며 코드 분석 가능성을 시사."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "클로드 코드 프롬프트 조언: 직장 동료처럼 대화",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216135",
+        "source": "AI타임스",
+        "reason": "자연스러운 프롬프트 작성을 통해 에이전트와의 상호작용 효율을 높이는 방법을 제시."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "가드스퀘어 모바일 앱 보안 강조: 신뢰할 수 있는 앱",
+        "url": "https://zdnet.co.kr/view/?no=20261011194807",
+        "source": "ZDNet Korea",
+        "reason": "AI가 공격 속도를 높이는 상황에서 모바일 앱 보안의 중요성을 재조명."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "모두의 창업 프로젝트 선정 AI 솔루션 103개",
+        "url": "https://zdnet.co.kr/view/?no=20261011163230",
+        "source": "ZDNet Korea",
+        "reason": "창업 지원을 위한 AI 솔루션 목록을 제공하여 개발자의 도구 선택을 돕는다."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "컨텍스트를 코드처럼 관리하는 방법 제안",
+        "url": "https://news.hada.io/topic?id=35211",
+        "source": "GeekNews",
+        "reason": "컨텍스트 품질 평가를 코드 개발 프로세스에 적용하여 에이전트 성능을 체계적으로 관리하는 아이디어 제시."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "LLM 능력에 대한 인식 격차 확대 논의",
+        "url": "https://twitter.com/karpathy/status/2109361546505966046",
+        "source": "Hacker News",
+        "reason": "대중과 전문가 사이의 LLM 능력 인식 차이가 커지며 개발자의 판단 기준에 영향을 줄 수 있음."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "RTX 5090 고가 원인: AI 기업의 대량 GPU 구매",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x37tg6/heres_why_rtx_5090_costs_5000_ai_firms_are_buying/",
+        "source": "r/LocalLLaMA",
+        "reason": "AI 수요가 GPU 가격을 끌어올리는 현상을 설명하여 개발자의 하드웨어 비용 예측을 돕는다."
+      }
+    ]
   }
 ]
