@@ -26,7 +26,7 @@ MAX_AGE_HOURS = int(os.environ.get("FP_MAX_AGE_HOURS", "36"))
 # 최근 며칠치 raw 파일의 URL과 비교해 중복 제거
 DEDUPE_DAYS = int(os.environ.get("FP_DEDUPE_DAYS", "7"))
 # 여러 작성 주체가 보태도 하루 다이제스트가 너무 길어지지 않게
-MAX_DAILY_ENTRIES = int(os.environ.get("FP_MAX_DAILY_ENTRIES", "30"))
+MAX_DAILY_ENTRIES = int(os.environ.get("FP_MAX_DAILY_ENTRIES", "40"))
 
 
 def today_kst() -> str:

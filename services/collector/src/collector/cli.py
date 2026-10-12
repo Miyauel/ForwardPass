@@ -99,6 +99,11 @@ def cmd_summarize(day: str, force: bool = False) -> int:
     counts = {n: sum(1 for c in result.candidates if c.importance == n) for n in (5, 4, 3)}
     print(f"[summarize] 후보 {len(result.candidates)}개 채점 (5점 {counts[5]}, 4점 {counts[4]}, 3점 {counts[3]})"
           f" → 발행 {len(result.entries)}개")
+    if result.capped_urls:
+        # GitHub Actions 경고로 표시된다. 자주 뜨면 점수가 부풀려졌다는 신호라 기준을 점검한다
+        print(f"::warning::중요도 4점 이상 {len(result.entries) + len(result.capped_urls)}개 중"
+              f" 상한 {max_entries}개만 발행했습니다 ({len(result.capped_urls)}개 제외)."
+              f" content/state/selection/{day}.json 에서 확인하세요.")
     if not result.entries:
         print("[summarize] 발행 기준(중요도 4점 이상)을 넘는 새 소식이 없습니다.")
         return 0

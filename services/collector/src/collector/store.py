@@ -219,7 +219,12 @@ def save_selection(day: str, result, by: str) -> None:
         "candidates": [
             {
                 "importance": c.importance,
-                "selected": c.entry.url in result.selected_urls,
+                # selected = 발행, capped = 4점 이상인데 상한으로 제외, below = 기준 미달
+                "status": (
+                    "selected" if c.entry.url in result.selected_urls
+                    else "capped" if c.entry.url in result.capped_urls
+                    else "below"
+                ),
                 "title": c.entry.title,
                 "url": c.entry.url,
                 "source": c.entry.source,

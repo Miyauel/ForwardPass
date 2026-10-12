@@ -4,10 +4,11 @@ from dataclasses import dataclass
 from .llm import run_with_fallback
 from .models import DigestEntry, Item
 
-MAX_ENTRIES = 20  # 안전 상한. 실제 개수는 중요도가 정한다
+MAX_ENTRIES = 30  # 점수 부풀리기 방지선. 실제 개수는 중요도가 정하고, 넘으면 경고를 남긴다
 MIN_IMPORTANCE = 4  # 이 점수 이상만 발행
 MIN_ENTRIES = 3  # 새 브리핑을 만들 때 4점 이상이 이보다 적으면 3점으로 이만큼까지만 채운다
-MAX_CANDIDATES = 30  # LLM 이 채점해 돌려주는 후보 수 상한 (발행 상한보다 넉넉히)
+MAX_CANDIDATES = 45  # 응답 파싱 안전 한도 (4점 이상 전부 + 3점 일부)
+MAX_THREE_POINT = 5  # LLM 이 돌려줄 3점 후보 수 (조용한 날 채우기·기록용)
 # 무료 티어의 분당 토큰 한도를 고려해 입력 크기를 제한한다
 MAX_INPUT_ITEMS = 70
 MAX_EXCERPT_CHARS = 220
@@ -30,7 +31,8 @@ already_covered 는 오늘과 최근 며칠 동안 이미 발행한 소식의 �
 {IMPORTANCE_RUBRIC}
 
 할 일:
-1. items 를 위 기준으로 채점하고, 3점 이상인 후보만 점수가 높은 순으로 최대 {MAX_CANDIDATES}개 돌려준다.
+1. items 를 위 기준으로 채점한다. 4점 이상인 후보는 빠짐없이 모두, 3점 후보는 가장 나은 것 최대 {MAX_THREE_POINT}개를
+   점수가 높은 순으로 돌려준다. 같은 점수 안에서는 더 중요한 것을 앞에 둔다.
    같은 소식이 여러 출처에 있으면 하나로 합치고 공식 출처의 URL 을 쓴다.
    already_covered 와 같은 소식은 URL·매체가 달라도 넣지 않는다 (새 사실이 있는 후속 소식만 예외).
 2. 각 후보에 importance(정수 1~5)와 reason(한국어 한 문장, 왜 그 점수인지)을 붙인다.
@@ -109,16 +111,20 @@ def _parse_scored(data: dict, known_urls: set[str]) -> list[Scored]:
             tags=tags[:3],
         )
         scored.append(Scored(entry, _importance(e.get("importance")), str(e.get("reason", "")).strip()))
-    return sorted(scored, key=lambda s: -s.importance)
+    return sorted(scored, key=lambda s: -s.importance)[:MAX_CANDIDATES]
 
 
-def select(scored: list[Scored], max_entries: int, min_entries: int) -> list[Scored]:
-    """4점 이상을 점수 순으로 max_entries 까지. 부족하면 3점으로 min_entries 까지만 채운다."""
-    picked = [s for s in scored if s.importance >= MIN_IMPORTANCE][:max_entries]
+def select(scored: list[Scored], max_entries: int, min_entries: int) -> tuple[list[Scored], list[Scored]]:
+    """
+    4점 이상을 점수 순으로 max_entries 까지. 부족하면 3점으로 min_entries 까지만 채운다.
+    반환: (발행할 것, 4점 이상인데 상한 때문에 빠진 것)
+    """
+    qualified = [s for s in scored if s.importance >= MIN_IMPORTANCE]
+    picked, capped = qualified[:max_entries], qualified[max_entries:]
     if len(picked) < min_entries:
         fill = [s for s in scored if s.importance == MIN_IMPORTANCE - 1]
         picked += fill[: min_entries - len(picked)]
-    return picked
+    return picked, capped
 
 
 @dataclass
@@ -128,6 +134,7 @@ class SummaryResult:
     entries: list[DigestEntry]  # 발행할 항목 (중요도 순)
     candidates: list[Scored]  # 채점된 전체 후보 (선정 기록용)
     selected_urls: set[str]
+    capped_urls: set[str]  # 4점 이상인데 상한 때문에 빠진 것
     generator: str  # provider/model
 
 
@@ -157,7 +164,7 @@ def summarize(
 
     data, generator = run_with_fallback(day, _system_prompt(), _build_input(items, covered or []), validate)
     candidates = [s for s in _parse_scored(data, known_urls) if _has_hangul(s.entry.title)]
-    picked = select(candidates, max_entries, min_entries)
+    picked, capped = select(candidates, max_entries, min_entries)
 
     return SummaryResult(
         headline=str(data["headline"]).strip(),
@@ -165,6 +172,7 @@ def summarize(
         entries=[s.entry for s in picked],
         candidates=candidates,
         selected_urls={s.entry.url for s in picked},
+        capped_urls={s.entry.url for s in capped},
         generator=generator,
     )
 
