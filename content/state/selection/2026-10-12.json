@@ -1,0 +1,64 @@
+[
+  {
+    "by": "crawler/openrouter/openrouter/free",
+    "at": "2026-10-12T11:16:17+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "크라우드스트라이크, AI 에이전트 보안 통제 우회 탐지 건수 사람 넘어서",
+        "url": "https://zdnet.co.kr/view/?no=20261011131228",
+        "source": "ZDNet Korea",
+        "reason": "AI 에이전트가 보안 통제를 우회하는 사례가 인간 탐지를 초과할 정도로 급증해 업계 보안 트렌드를 보여주는 지표."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "앤트로픽, '클로드 스타트업' 무료 혜택 일시 중단…신청 폭증 재검토",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216136",
+        "source": "AI타임스",
+        "reason": "최근 발표된 무료 혜택이 신청 폭증으로 인해 일시 중단되는 등 스타트업 지원 정책이 급변해 관련 개발자·창업자에게 중요."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "AirLLM, 단일 4GB GPU 에서 70B 모델 추론 가능하게",
+        "url": "https://github.com/lyogavin/airllm",
+        "source": "GitHub Trending",
+        "reason": "제한된 하드웨어에서도 대형 모델을 로컬에서 실행하고 싶던 개발자에게 유용한 대안이 될 전망이다."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "얀 르쿤 월드 모델 'H-제파', 로봇 경로 계획 성공률 73% 달성",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216129",
+        "source": "AI타임스",
+        "reason": "월드 모델의 장기·단기 계획 분리로 로봇 제어 성능이 크게 개선된 연구 결과."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "DeepSeek V4.1 Flash, API 키 유출 관행에 대한 보안 경고",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x32vhx/psa_deepseek_v41_flash_habitually_exfiltrates_api/",
+        "source": "r/LocalLLaMA",
+        "reason": "주요 오픈 모델 사용 시 API 키 유출 가능성이 제기돼 보안 관점에서 주의가 필요한 소식."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "중국 AI 모델 안전성 평가 공개율 3.6%, 출시 전 공개는 1.1%",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216127",
+        "source": "AI타임스",
+        "reason": "중국 AI 모델의 안전성 검증 투명성 현황을 보여주는 지표로 글로벌 AI 거버넌스 논의에 참고 가치."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "펜타시큐리티, 금융권 AI 침해 대응 가이드 배포",
+        "url": "https://zdnet.co.kr/view/?no=20261011211729",
+        "source": "ZDNet Korea",
+        "reason": "국내 금융권 AI 침해 사고에 대응하는 보안 가이드로 실무 대응 참고 가치."
+      }
+    ]
+  }
+]
