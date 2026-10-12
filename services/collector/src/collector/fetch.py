@@ -6,6 +6,7 @@
   hf_papers        Hugging Face Daily Papers (API)
   hf_models        Hugging Face 트렌딩 모델 (API)
   github_trending  GitHub Trending (HTML)
+  github_releases  GitHub 저장소 릴리스 (Atom). 기본은 x.y.0 같은 주요 버전만
   trendshift       Trendshift (HTML)
   anthropic        Anthropic News (HTML)
   meta_ai          Meta AI Blog (HTML)
@@ -13,9 +14,9 @@
 새 소스가 RSS 를 제공하면 rss 로 추가하고, 아니면 핸들러를 만들어 HANDLERS 에 등록한다.
 """
 
+import calendar
 import html
 import re
-import time
 from datetime import datetime, timedelta, timezone
 
 import feedparser
@@ -54,11 +55,23 @@ def clean(text: str, limit: int = 500) -> str:
     return text[:limit]
 
 
+# keywords: ai-security 를 쓰면 이 목록으로 대체된다.
+# 보안 매체용. 'model', 'agent' 처럼 보안 기사에도 흔한 단어는 빼고 AI 를 분명히 가리키는 말만 둔다
+AI_SECURITY_KEYWORDS = [
+    "AI", "LLM", "LLMs", "GPT", "ChatGPT", "Claude", "Gemini", "Copilot", "OpenAI", "Anthropic",
+    "MCP", "AI agent", "AI agents", "agentic", "prompt injection", "jailbreak", "deepfake",
+    "model poisoning", "data poisoning", "machine learning", "generative",
+    "인공지능", "생성형", "딥페이크", "프롬프트", "AI 에이전트",
+]
+
+
 def _keyword_regex(keywords: list[str]) -> re.Pattern | None:
     if not keywords:
         return None
     if keywords == ["ai"]:
         keywords = AI_KEYWORDS
+    elif keywords == ["ai-security"]:
+        keywords = AI_SECURITY_KEYWORDS
     parts = []
     for k in keywords:
         k = re.escape(k)
@@ -88,6 +101,16 @@ def _soup(client: httpx.Client, url: str) -> BeautifulSoup:
     return BeautifulSoup(resp.text, "html.parser")
 
 
+def _to_datetime(parsed) -> datetime | None:
+    """feedparser 의 UTC struct_time → datetime. 이상한 날짜(범위 밖 등)는 날짜 없음으로 본다."""
+    if not parsed:
+        return None
+    try:
+        return datetime.fromtimestamp(calendar.timegm(parsed), tz=timezone.utc)
+    except (OverflowError, ValueError, OSError):
+        return None
+
+
 def _parse_date(text: str, fmt: str) -> datetime | None:
     try:
         return datetime.strptime(text.strip(), fmt).replace(tzinfo=timezone.utc)
@@ -104,11 +127,15 @@ def fetch_rss(client: httpx.Client, src: dict) -> list[Item]:
 
     items = []
     for entry in feed.entries:
-        parsed = entry.get("published_parsed") or entry.get("updated_parsed")
-        published = datetime.fromtimestamp(time.mktime(parsed), tz=timezone.utc) if parsed else None
-        if published and published < _cutoff():
+        published = _to_datetime(entry.get("published_parsed") or entry.get("updated_parsed"))
+        # RSS 는 날짜가 있어야 정상이다. 날짜·제목이 깨진 항목은 최신인지 알 수 없어 버린다
+        if not published or not entry.get("title", "").strip() or published < _cutoff():
             continue
-        items.append(_item(src, entry.get("title", ""), entry.get("link", ""), published, entry.get("summary", "")))
+        item_src = src
+        if src.get("source_from_tag") and entry.get("tags"):
+            # 여러 서브레딧을 한 번에 받는 Reddit 피드: 항목마다 원래 서브레딧을 출처로 남긴다
+            item_src = {**src, "name": f"r/{entry['tags'][0].get('term', '')}"}
+        items.append(_item(item_src, entry.get("title", ""), entry.get("link", ""), published, entry.get("summary", "")))
     return items
 
 
@@ -167,6 +194,40 @@ def fetch_github_trending(client: httpx.Client, src: dict) -> list[Item]:
         stars = row.select_one("span.d-inline-block.float-sm-right")
         meta = ", ".join(x.get_text(" ", strip=True) for x in (lang, stars) if x)
         items.append(_item(src, repo, f"https://github.com/{repo}", None, f"{desc} ({meta})" if meta else desc))
+    return items
+
+
+_VERSION_RE = re.compile(r"(\d+)\.(\d+)\.(\d+)$")
+_PRERELEASE_RE = re.compile(r"(alpha|beta|rc|preview|nightly|dev)", re.I)
+
+
+def fetch_github_releases(client: httpx.Client, src: dict) -> list[Item]:
+    """
+    GitHub 릴리스 Atom. 패치 릴리스가 매일 나오는 저장소가 많아 기본은 주요 버전(x.y.0)만 받는다.
+    sources.yaml: repo: owner/name, name, releases: minor(기본) | all,
+                  tag_prefix: 이 접두사로 시작하는 태그만 (같은 저장소의 다른 구성요소 릴리스 제외)
+    """
+    resp = client.get(f"https://github.com/{src['repo']}/releases.atom")
+    resp.raise_for_status()
+    feed = feedparser.parse(resp.content)
+    minor_only = src.get("releases", "minor") == "minor"
+
+    items = []
+    for entry in feed.entries:
+        link = entry.get("link", "")
+        tag = link.rsplit("/tag/", 1)[-1] if "/tag/" in link else entry.get("title", "")
+        if _PRERELEASE_RE.search(tag):
+            continue
+        if src.get("tag_prefix") and not tag.startswith(src["tag_prefix"]):
+            continue
+        version = _VERSION_RE.search(tag)
+        if minor_only and (not version or version.group(3) != "0"):
+            continue
+        published = _to_datetime(entry.get("updated_parsed") or entry.get("published_parsed"))
+        if published and published < _cutoff():
+            continue
+        notes = entry.get("content", [{}])[0].get("value", "") or entry.get("summary", "")
+        items.append(_item(src, f"{src['name']} {tag} 릴리스", link, published, notes))
     return items
 
 
@@ -299,6 +360,7 @@ BACKFILL_HANDLERS = {
     "hf_papers": backfill_hf_papers,
     # 목록 페이지에 날짜가 있어 그대로 쓰고, 날짜 필터는 fetch_all 에서 건다
     "anthropic": lambda client, src, day: fetch_anthropic(client, src),
+    "github_releases": lambda client, src, day: fetch_github_releases(client, src),
 }
 
 
@@ -314,6 +376,7 @@ HANDLERS = {
     "hf_papers": fetch_hf_papers,
     "hf_models": fetch_hf_models,
     "github_trending": fetch_github_trending,
+    "github_releases": fetch_github_releases,
     "trendshift": fetch_trendshift,
     "anthropic": fetch_anthropic,
     "meta_ai": fetch_meta_ai,

@@ -113,10 +113,23 @@ npm run notify -- --dry-run   # 보낼 메시지 미리보기
 
 ## 소스 추가
 
-`services/collector/sources.yaml`에 추가한다. 현재 19개 소스(공식 발표, 해외·국내 미디어,
-커뮤니티, 논문, GitHub·HF 트렌딩)를 수집한다.
+`services/collector/sources.yaml`에 추가한다. 현재 44개 소스를 수집한다.
+
+| 영역 | 소스 |
+|---|---|
+| 공식 발표 | OpenAI, Anthropic, Google AI, DeepMind, Meta AI |
+| 해외 미디어 | TechCrunch AI, The Verge AI, MIT Technology Review |
+| 엔지니어링 블로그 | Hugging Face, GitHub (AI & ML), Cloudflare (AI), NVIDIA Developer, Vercel |
+| 뉴스레터·분석 | Latent Space, Interconnects, Import AI, Ahead of AI, Simon Willison |
+| AI 보안 | The Hacker News, BleepingComputer, Trail of Bits, Google Security (AI 관련 글만), OWASP GenAI, Embrace The Red |
+| 국내 | GeekNews, AI타임스, ZDNet Korea, 바이라인네트워크, 네이버 D2·토스·당근·카카오 기술 블로그 (AI 글만) |
+| 커뮤니티 | Hacker News, Reddit (r/LocalLLaMA·r/ClaudeAI 한 번에), Lobsters |
+| 연구 | HF Daily Papers, arXiv cs.AI |
+| 오픈소스·모델 | GitHub Trending, Trendshift, HF 트렌딩 모델 |
+| 개발 도구 릴리스 | Claude Code, Codex CLI, Ollama, vLLM |
 
 - RSS가 있으면 `type: rss` 한 줄로 끝난다 (가장 안정적)
 - 없으면 `fetch.py`에 핸들러를 만들고 `HANDLERS`에 등록한다 (현재 HTML 스크래핑: GitHub Trending, Trendshift, Anthropic, Meta AI)
-- `keywords: [ai]`로 AI 관련 글만 거를 수 있다 (영문은 단어 단위 매칭)
+- `keywords: [ai]`로 AI 관련 글만 거를 수 있다 (영문은 단어 단위 매칭). 보안 매체는 더 엄격한 `[ai-security]`
+- GitHub 릴리스는 `type: github_releases` + `repo`. 기본은 주요 버전(x.y.0)만, `tag_prefix`로 태그를 거른다
 - 소스를 잠시 끄려면 `enabled: false`
