@@ -67,7 +67,7 @@ SUPPLEMENT_ENTRIES = 5  # 이미 다이제스트가 있을 때 크롤러가 보�
 def cmd_summarize(day: str, force: bool = False) -> int:
     """자체 크롤링 결과를 무료 LLM 으로 요약해 오늘 다이제스트에 보탠다."""
     from .llm import LLMError
-    from .summarize import summarize
+    from .summarize import MAX_ENTRIES, MIN_ENTRIES, summarize
 
     if not store.raw_path(day).exists():
         print(f"[summarize] raw 파일이 없습니다: {day}. 먼저 collect 를 실행하세요.")
@@ -82,18 +82,26 @@ def cmd_summarize(day: str, force: bool = False) -> int:
         return 0
     taken = {store.normalize_url(e.url) for e in existing.entries} if existing else set()
     items = [it for it in store.load_raw(day) if store.normalize_url(it.url) not in taken]
-    # 다른 주체가 이미 쓴 날엔 빠진 소식만 조금 보탠다
+    # 다른 주체가 이미 쓴 날엔 4점 이상인 빠진 소식만 조금 보탠다 (3점 채우기 없음)
     room = config.MAX_DAILY_ENTRIES - (len(existing.entries) if existing else 0)
-    max_entries = min(SUPPLEMENT_ENTRIES, room) if existing else min(12, room)
+    max_entries = min(SUPPLEMENT_ENTRIES, room) if existing else min(MAX_ENTRIES, room)
+    min_entries = 0 if existing else MIN_ENTRIES
     if not items or max_entries <= 0:
         print("[summarize] 새로 요약할 항목이 없거나 오늘 항목이 가득 차 건너뜁니다.")
         return 0
     covered = [e.title for e in store.published_entries(day, include_today=True)]
     try:
-        result = summarize(day, items, covered=covered, max_entries=max_entries)
+        result = summarize(day, items, covered=covered, max_entries=max_entries, min_entries=min_entries)
     except LLMError as e:
         print(f"[summarize] 실패: {e}")
         return 1
+    store.save_selection(day, result, by=f"crawler/{result.generator}")
+    counts = {n: sum(1 for c in result.candidates if c.importance == n) for n in (5, 4, 3)}
+    print(f"[summarize] 후보 {len(result.candidates)}개 채점 (5점 {counts[5]}, 4점 {counts[4]}, 3점 {counts[3]})"
+          f" → 발행 {len(result.entries)}개")
+    if not result.entries:
+        print("[summarize] 발행 기준(중요도 4점 이상)을 넘는 새 소식이 없습니다.")
+        return 0
 
     # 이미 다른 주체가 쓴 다이제스트가 있으면 헤드라인은 유지하고 항목만 보탠다
     merged = store.merge_entries(

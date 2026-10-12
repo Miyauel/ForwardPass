@@ -200,6 +200,38 @@ def attach_detail(day: str, url: str, detail: str, detail_by: str) -> bool:
     return True
 
 
+def selection_path(day: str):
+    return config.CONTENT_DIR / "state" / "selection" / f"{day}.json"
+
+
+def save_selection(day: str, result, by: str) -> None:
+    """
+    채점 결과를 남긴다 (뽑힌 것·빠진 것 모두, 점수와 이유 포함). 기준을 조정할 때 근거로 쓴다.
+    같은 날 여러 번 돌면 실행 기록이 뒤에 쌓인다. content/state 는 사이트 빌드에 쓰이지 않는다.
+    """
+    from datetime import datetime
+
+    p = selection_path(day)
+    runs = json.loads(p.read_text("utf-8")) if p.exists() else []
+    runs.append({
+        "by": by,
+        "at": datetime.now(config.KST).isoformat(timespec="seconds"),
+        "candidates": [
+            {
+                "importance": c.importance,
+                "selected": c.entry.url in result.selected_urls,
+                "title": c.entry.title,
+                "url": c.entry.url,
+                "source": c.entry.source,
+                "reason": c.reason,
+            }
+            for c in result.candidates
+        ],
+    })
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(runs, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 # ---------- 중복 판단 ----------
 
 def published_entries(
