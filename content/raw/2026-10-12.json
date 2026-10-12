@@ -1,0 +1,573 @@
+{
+  "date": "2026-10-12",
+  "items": [
+    {
+      "source": "TechCrunch AI",
+      "title": "Will the HomeView be Apple’s first smart home success?",
+      "url": "https://techcrunch.com/2026/10/11/will-the-homeview-be-apples-first-smart-home-success/",
+      "published": "2026-10-11T21:14:40+00:00",
+      "excerpt": "Over the past couple of years, we’ve seen multiple reports that Apple was working on a new smart home product, but now it seems the product has a name and a launch date.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "48 hours to TechCrunch Disrupt 2026 — hear directly from the people building what’s next",
+      "url": "https://techcrunch.com/2026/10/11/48-hours-to-techcrunch-disrupt-2026-hear-directly-from-the-people-building-whats-next/",
+      "published": "2026-10-11T19:00:00+00:00",
+      "excerpt": "Less than 48 hours, TechCrunch Disrupt 2026 starts in San Francisco’s Moscone West. Save up to $100 on your pass before prices increase at the door, plus get 50% on a second pass. Or score other deals.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Can the AI industry persuade data center opponents by getting rid of NDAs?",
+      "url": "https://techcrunch.com/2026/10/11/can-the-ai-industry-persuade-data-center-opponents-by-getting-rid-of-ndas/",
+      "published": "2026-10-11T16:52:33+00:00",
+      "excerpt": "On Equity, we debate the impact of data center moratoriums and whether the AI industry has a communication problem.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "These execs think voice AI hasn’t reached its ChatGPT moment yet",
+      "url": "https://techcrunch.com/2026/10/11/these-execs-think-voice-ai-hasnt-reached-its-chatgpt-moment-yet/",
+      "published": "2026-10-11T14:00:00+00:00",
+      "excerpt": "Voice AI's often misses important points for its context layer, and causes the whole pipeline to break",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Silicon Valley is falling in line with Trump’s attempt to rename AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1009406/silicon-valley-is-falling-in-line-with-trumps-attempt-to-rename-ai",
+      "published": "2026-10-11T18:33:56+00:00",
+      "excerpt": "When President Donald Trump announced his plans to rebrand artificial intelligence as \"super intelligence,\" you'd be forgiven for being skeptical that it would catch on. While most of the broader population is sticking with AI, some of Silicon Valley's most powerful are falling in line and trying to give Trump the great AI rebrand he […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Learning to use local AI is exciting, overwhelming, and frustrating",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1008484/learning-local-ai-hermes-qwen-model-mac-studio-testing-diary-progress",
+      "published": "2026-10-11T11:00:00+00:00",
+      "excerpt": "I'm embarking on a journey I've so far been hesitant to go on: actually using AI on the regular. Giving my most personal data to cloud services has been a major hold up for me, but it's increasingly possible to run powerful models locally to see what they're capable of. Is this tech so useful […]",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Dwarf Fortress uses version control now",
+      "url": "https://simonwillison.net/2026/Oct/11/dwarf-fortress/",
+      "published": "2026-10-11T00:52:37+00:00",
+      "excerpt": "I remember hearing a while ago that Dwarf Fortress didn't use version control. That fact has been lodged in my head, because given its inherent complexity I have trouble imagining a codebase that would benefit from version control more . That's art. I went looking and I'm sad to report that the days without version control appear to have ended. Quoting Tarn Adams over time: March 2013: \"I don't use version control -- I didn't like the feeling of having the code get committed into a black box thi",
+      "category": "community"
+    },
+    {
+      "source": "Latent Space",
+      "title": "[Subscriber Exclusive] NYC Subscriber Meetups!",
+      "url": "https://www.latent.space/p/nyc2026",
+      "published": "2026-10-10T22:07:17+00:00",
+      "excerpt": "Tomorrow and Tuesday. If you see this you’re in!",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Jev를 검색 리랭커로 활용하기: 확률 기반 점수화와 평가 기준 설계",
+      "url": "https://news.hada.io/topic?id=35221",
+      "published": "2026-10-12T03:39:09+00:00",
+      "excerpt": "TypeSafe의 판단 모델 Jev를 활용해 검색 결과를 재정렬하는 구현 방식과 평가 결과 를 소개 주제가 비슷한 문서 중에서 실제로 질문에 답하고 요구 조건을 충족하는 문서를 상위로 배치하는 것이 목적 검색으로 확보한 후보를 평가하는 단계로, 키워드 검색과 벡터 검색, 하...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "로컬 AI 모델 - 클라우드 중심 구조를 바꿀 대전환의 촉매",
+      "url": "https://news.hada.io/topic?id=35214",
+      "published": "2026-10-12T01:05:02+00:00",
+      "excerpt": "로컬 AI 추론 이 GPU 부족과 높은 클라우드 연산 비용을 해결하고, 중앙집중형 AI에서 분산형 구조로의 기술 대전환을 이끌 것임 MoE 모델 은 토큰마다 일부 매개변수만 활성화해 연산량과 메모리 대역폭 요구를 줄이며, 소비자용 하드웨어에서도 높은 성능을 낼 수 ...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "MCP Gateway - 기존 API를 MCP 도구로 통합하는 Uber의 플랫폼 설계",
+      "url": "https://news.hada.io/topic?id=35213",
+      "published": "2026-10-12T00:55:02+00:00",
+      "excerpt": "Uber는 분산된 MCP 연동을 MCP Gateway 로 통합해 기존 API와 네이티브 MCP 서버를 일관된 방식으로 제공하며, 현재 800개 이상의 서버와 5,000개 이상의 도구 를 운영함 MCP Registry 가 검색, 소유권, 활성화 설정을 관리하고, Proxy Gate...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "컨텍스트가 새로운 코드다",
+      "url": "https://news.hada.io/topic?id=35211",
+      "published": "2026-10-12T00:35:02+00:00",
+      "excerpt": "AI 에이전트에 제공하는 컨텍스트를 코드처럼 관리 하고, 생성 → 평가 → 배포 → 관찰의 수명주기를 적용해야 함 컨텍스트 품질은 문법 검사만으로 판단할 수 없으며, 실제 코드베이스에서의 작업 수행 평가 와 변경 전후 비교가 필요함 컨텍스트도",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "하루 160장 웹캠 촬영을 거부한 원격근무 직원, 회사는 그녀를 해고했다",
+      "url": "https://news.hada.io/topic?id=35210",
+      "published": "2026-10-12T00:32:10+00:00",
+      "excerpt": "뉴저지에서 제기된 소송에 따르면, Sutherland Healthcare Solutions 는 웹캠 감시에 동의하지 않은 장기 근속 원격근무 직원을 해고함 회사가 도입을 통보한 Sentinel AI 는 약 3분마다 웹캠으로 직원을 촬영해 하루 약 160장의 사진을 찍는 도구임 직원은...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "jevgrep - 코드의 동작을 질문해 관련 파일을 찾는 코딩 에이전트용 CLI",
+      "url": "https://news.hada.io/topic?id=35208",
+      "published": "2026-10-12T00:30:03+00:00",
+      "excerpt": "낯선 코드베이스에서 코딩 에이전트가 필요한 파일과 소스를 찾도록 돕는 검색 도구 \"인증을 어디서 검사해?\", \"재시도 동작을 검증하는 테스트는?\" 처럼 동작을 질문하면 관련 파일과 원문 코드 발췌를 반환",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "사티아 나델라: 초지능 시대, 모델도 내부자처럼 위험으로 다뤄야 한다",
+      "url": "https://news.hada.io/topic?id=35207",
+      "published": "2026-10-12T00:24:19+00:00",
+      "excerpt": "민감한 데이터에 접근하고 핵심 업무를 수행하는 초지능 모델을 내부자 위험으로 취급 해야 함. 악의가 있어서가 아니라, 중요한 시스템에 접근하는 유능한 행위자는 실수하거나 침해당할 수 있기 때문임 모델의 행동을 특정 학습 데이터나 가중치 구성으로 추적하기 어려운 상황에서...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "LLM의 능력에 대한 인식 격차가 커지고 있다",
+      "url": "https://news.hada.io/topic?id=35202",
+      "published": "2026-10-11T23:36:40+00:00",
+      "excerpt": "LLM을 어설픈 챗봇으로 경험하는 대중과 대규모 작업을 맡기는 전문 사용자 사이에서 능력에 대한 인식 격차 가 커지고 있으며, 활용 분야와 시스템 접근 수준에 따라 경험이 크게 달라짐 Karpathy의 대략적 추산으로 약 60억 명은 LLM을 거의 접하지 않았고 , 약 10...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: PartsPlan - AI가 제조사 데이터시트의 쪽을 근거로 답하게 하는 MCP 서버",
+      "url": "https://news.hada.io/topic?id=35201",
+      "published": "2026-10-11T23:06:43+00:00",
+      "excerpt": "전자부품 설계 값(열저항, 절대 최대 정격, 그래프에만 있는 특성 값)은 수십~수백 쪽 데이터시트 안쪽 표와 그래프에 있습니다. AI에게 물으면 기억으로 답하거나, 어느 쪽에서 나온 값인지 대지 못하는 경우가 많았습니다. PartsPlan은 Claude·ChatGPT·Cursor 같은 AI에 연결하는 MCP 서버입니다.",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "최신 AI 모델들, 인간의 알고리듬 혁신에 필적하는 성과를 내는 데 어려움 겪어",
+      "url": "https://news.hada.io/topic?id=35195",
+      "published": "2026-10-11T20:43:32+00:00",
+      "excerpt": "Epoch AI의 InnovationEval 은 AI가 아이디어 구상부터 구현, 실험과 분석까지 수행해 인간이 개발한 후속 학습 기법 SDPO에 필적하는 새로운 방법 을 만들 수 있는지 검증 Claude Fable 5와 GPT-5.6 Sol에 평가당 3,000 GPU시간과 100억 토큰 을 허...",
+      "category": "community"
+    },
+    {
+      "source": "AI타임스",
+      "title": "AI로 복제한 어도비 무료 대안 '아트크래프트' 등장…저작권 논란",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216149",
+      "published": "2026-10-12T12:58:17+00:00",
+      "excerpt": "수십년간 창작 소프트웨어 시장을 주도해 온 어도비 제품군을 대체하려는 오픈소스 프로젝트가 등장해 주목받고 있다. 그러나 저작권 논란과 프로그램의 기능 완성도 및 보안·안정성을 둘러싸고 우려도 등장하고 있다.'아트크래프트(ArtCraft)'라는 이름을 사용하는 개발자는 지난 8일(현지시간) AI와 러스트(Rust) 프로그래밍 언어를 활용해 어도비의 주요 창작 소프트웨어 제품군 '어도비 크리에이티브 스위트(Adobe Creative Suite)’를 모방한 오픈소스 대안을 개발해 공개했다.포토샵과 라이트룸, 일러스트레이터, 프리미어 프로",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "퀄컴 \"AI 기업들, 100B 온디바이스 모델 구동할 칩 요구\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216155",
+      "published": "2026-10-12T12:42:43+00:00",
+      "excerpt": "크리스티아노 아몬 퀄컴 CEO가 주요 AI 기업들이 2028년까지 스마트폰에서 최소 1000억개 매개변수(100B) 규모의 AI 모델을 구동할 수 있는 칩을 요구하고 있다고 밝혔다. 이는 일상 속 AI 에이전트 구동에 맞춰 하드웨어 생태계 전반의 혁신이 필요해지고 있음을 보여준다.아몬 CEO는 8일(현지시간) 팟캐스트 '소시스(Sources)'에 출연해 주요 AI 기업들이 퀄컴에 스마트폰의 하드웨어 한계를 뛰어넘는 성능을 요구하고 있다고 말했다.그는 \"2028년까지 휴대폰에서 최소 1000억개 매개변수 모델을 구동할 수 있어야 한다",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "네이버클라우드, 베트남 FPT와 아태 지역 AI 팩토리 사업 확대",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216156",
+      "published": "2026-10-12T12:21:41+00:00",
+      "excerpt": "네이버클라우드(대표 김유원)는 베트남 ICT 기업 FPT와 협력해 아시아태평양(APAC) 지역으로 AI 인프라 사업을 확대한다.네이버클라우드는 FPT와 서비스형 GPU(GPUaaS) 사업 확대 및 APAC 중심 AI 팩토리 사업 공동 추진을 위해 협력한다고 12일 밝혔다. 엔비디아 클라우드 파트너사인 FPT와 GPU 인프라, 클라우드 기술, 현지 고객 네트워크를 연계해 역내 수요에 공동 대응할 방침이다.양사는 대규모 AI 학습·추론용 GPU 컴퓨팅 자원이 필요한 기업과 AI 서비스 사업자를 대상으로 인프라, AI 모델, AI 서비스",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "임직원 채용·교육에 'AI 활용역량 평가체계' 도입 확대",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216152",
+      "published": "2026-10-12T12:21:11+00:00",
+      "excerpt": "임직원 채용 및 교육을 위해 AI 활용 역량을 평가하는 국내 기업들이 늘고 있다.AI 온라인 평가 전문 그렙(대표 임성수)은 지난 3월 출시한 '프로그래머스 AI 역량평가' 서비스를 우리카드·국민대학교 등 16개 기업·기관이 도입했다고 12일 밝혔다. 회사 측은 누적 응시자가 연내에 4만명을 넘어설 것으로 기대하고 있다.서비스를 도입한 곳은 대기업·중견기업이 약 70%로 가장 많고, 대학(25%)과 공공기관이 뒤를 이었다. 활용 목적은 ▲'채용 전형'이 절반(50%)으로 가장 높은 비중을 차지했고, ▲AI 경진대회·체험 행사 ▲임직",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "미국, 영국의 AI 모델 사전 안전 테스트 허용...트럼프 행정부 입장 번복",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216153",
+      "published": "2026-10-12T12:17:14+00:00",
+      "excerpt": "도널드 트럼프 행정부가 영국 정부의 AI 모델 사전 안전성 테스트와 관련해 기존 입장을 번복했다. 오픈AI와 앤트로픽 등 미국 기업들이 AI 모델 정식 출시 전 영국에 최신형 AI 모델을 제공해 안전성 평가를 받을 수 있도록 길을 열어준 것이다.텔레그래프는 11일(현지시간) 미국 AI 개발사들이 트럼프 행정부의 제재 우려 없이 영국 AI 안전 연구 기관에 신형 모델을 사전 제공할 수 있게 됐다고 보도했다.앞서 트럼프 행정부는 오픈AI와 앤트로픽 등 미국 기업에 출시 전 AI 모델을 영국 AI 안전연구소(UK AISI)와 공유하지 말",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "아마존, AI 인프라 강화 위해 데카르트 9조 인수 협상 중",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216151",
+      "published": "2026-10-12T12:02:44+00:00",
+      "excerpt": "아마존이 AI 스타트업 데카르트(Decart)를 70억달러(약 9조원)에 인수하는 방안을 논의하고 있다. 협상이 순조롭게 진행되면 조만간 거래가 성사될 수 있지만, 협상이 결렬되거나 다른 인수 후보가 등장할 가능성도 남아 있다.월스트리트저널(WSJ)은 9일(현지시간) 정통한 소식통을 인용, 아마존이 데카르트 인수를 위한 협상을 진행하고 있다고 보도했다.앞서 블룸버그는 지난 8월 데카르트가 앤트로픽과 60억달러(약 8조원) 규모의 매각을 위한 협상을 진행 중이라고 전한 바 있다.미국 샌프란시스코에 본사를 둔 이 회사는 개발자가 서로",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "EU, 태양광 사이버보안 강화 논의…고위험 공급업체 제한 권고",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216140",
+      "published": "2026-10-12T11:30:00+00:00",
+      "excerpt": "유럽연합(EU) 에너지 분야 전문가들이 사이버보안 위험이 높은 공급업체의 태양광 부품과 소프트웨어 사용을 제한할 것을 권고했다. 소형 플러그인 태양광부터 주택용, 상업·산업용, 대규모 발전소까지 전체 태양광 시장을 대상으로 공급망 보안을 강화하자는 내용이다.EU 집행위원회 산하 스마트에너지전문가그룹(SEEG) 사이버보안 작업반은 ‘태양광 발전의 사이버보안 위험 대응 권고’ 보고서에서 이같이 권고했다. 보고서는 2025~2026년 전문가 논의를 토대로 작성됐으며, 전문가그룹의 합의 결과로 EU 집행위원회의 공식 입장을 의미하지는 않는",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "한전KDN, 태양광 원격제어에 국정원 검증 암호모듈 도입…사이버 안보 강화",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216137",
+      "published": "2026-10-12T11:20:00+00:00",
+      "excerpt": "한전KDN이 국가정보원 검증을 받은 암호모듈을 민간 태양광 발전소의 원격감시제어 장비와 중앙 통합관제 서버에 공급한다. 공공 전력망에서 검증된 보안 기술을 민간 신재생에너지 분야로 확대해 발전 데이터 송수신과 원격 설비 제어의 사이버 안보를 강화한다.한전KDN은 신재생에너지 전문기업 에너지어스에 국정원 검증필 암호모듈 ‘이파워 크립토(ePower Crypto) V2.2’를 공급한다고 7일 밝혔다.이파워 크립토 V2.2는 암호모듈 검증제도(KCMVP·Korea Cryptographic Module Validation Program)의",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "호주, ‘태양광 주택 3억가구’ 글로벌 선언 지지…2030년까지 두 배로",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216142",
+      "published": "2026-10-12T11:15:00+00:00",
+      "excerpt": "호주가 전 세계 지붕형 태양광 보급 가구를 2030년까지 현재의 두 배인 3억가구로 확대하는 글로벌 구상을 지지했다. 인허가 간소화와 금융지원, 전력망 현대화, 에너지저장장치 확대 등을 통해 앞으로 약 1억5000만가구에 태양광을 추가 보급한다는 목표다.글로벌솔라카운슬(GSC)은 호주가 지난 8일(현지시간) 피지에서 열린 ‘2026 태평양 프리 COP’ 회의에서 ‘글로벌 지붕형 태양광 선언(Global Rooftop Solar Declaration)’을 지지한 첫 국가가 됐다고 밝혔다. 선언은 오는 11월 튀르키예 안탈리아에서 열리",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "[AI리더의 서가] 핸즈온 머신러닝 with 사이킷런. 파이토치",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216139",
+      "published": "2026-10-12T09:03:08+00:00",
+      "excerpt": "핸즈온 머신러닝 with 사이킷런. 파이토치오렐리앙 제롱 | 한빛미디어2026년 9월 28일추천이유저자는 머신러닝의 기본 원리부터 트랜스포머, LLM, 멀티모달까지 실제 코드로 직접 구현하며 현대 AI 기술의 흐름을 이해하도록 안내합니다. 기초 개념과 최신 기술을 체계적으로 연결하여 AI를 단순히 사용하는 것을 넘어 원리를 깊이 있게 학습할 수 있습니다.상세보기영풍문고 개발서 서가에서 '핸즈온 머신러닝'은 판이 바뀔 때마다 다시 찾는 독자가 많은 이름이다. 한빛미디어가 지난달 28일 펴낸 『핸즈온 머신러닝 with 사이킷런. 파이토",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "\"방미통위가 AI 알고리즘 폐해 대응 나서야\"",
+      "url": "https://zdnet.co.kr/view/?no=20261012115240",
+      "published": "2026-10-12T03:25:36+00:00",
+      "excerpt": "[지디넷코리아]송기헌 국회 과학기술정보방송통신위원장이 12일 “각 부처가 서로 소관을 따지며 미룰 것이 아니라, ‘내 업무’라는 적극적인 자세로 가짜뉴스와 알고리즘 폐해 대응에 나서야 한다는 점을 유념해달라”고 말했다.이날 과방위 국정감사에서 AI 알고리즘에 대한 폐해를 방지하는 정책을 방송미디어통신위원회가 맡아야 한다는 더불어민주당 김우영 의원의 질의와 김종철 방미통위원장의 답변을 두고 나온 이야기다.김 의원은 알고리즘 폐해 대응 정책을 두고 “방미통위는 현행법상 근거가 없다, 방송미디어통신심의위원회는 직무에 포함되지 않는다, 과학기술정보통신부는 타 부처 소관이다 라면서 핑퐁 게임만 벌이고 있다”고 꼬집었다.이어 “설치법상 이용자 권익 보호와 건전한 인터넷 이용 환경 조성, 청소년 보호 조치 책무가 명시되어 있다”며 “위원회 명칭에 ‘미디어’를 넣은 취지에 맞게 방미통위가 주도적 책임을 지고 과기정통부 등 관계부처와 함께 태스크포스 구성을 서둘러야 한다”고 촉구했다.김종철 위원장은",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "얀 르쿤 \"차세대 AI는 실세계 이해해야…韓 연구 협력 확장\"",
+      "url": "https://zdnet.co.kr/view/?no=20261012115216",
+      "published": "2026-10-12T03:24:18+00:00",
+      "excerpt": "[지디넷코리아]\"인공지능(AI) 발전은 단순한 언어 학습에서 물리적 세계 이해로 이동할 것입니다. 각국은 행동 결과를 예측하고 계획을 세우는 '월드 모델'을 통해 산업 현장서 발생하는 AI 한계를 극복해야 할 것입니다.\"얀 르쿤 AMI랩스 창업자 겸 회장은 12일 서울 웨스틴 조선 호텔에서 열린 '산업 AI 주권과 글로벌 공동개발' 간담회에서 차세대 AI 개발 방향을 제시했다. 이날 행사에서는 한국의 제조 전문성을 글로벌 AI 연구와 연결하는 방안도 논의됐다.르쿤 회장은 현재 AI가 코딩과 수학 등에서 성과를 냈지만 물리적 환경을 이해하고 제어하는 능력은 부족하다고 진단했다. 로봇과 자율주행 분야에서는 방대한 데이터를 활용한 모방학습만으로 충분한 신뢰성을 확보하기 어렵다는 지적이다.그가 대안으로 제시한 월드 모델은 AI가 주변 상황을 이해하고, 어떤 결과를 낳을지 예측하는 기술이다. 이를 바탕으로 목표를 달성하는 데 필요한 작업 순서를 스스로 정할 수 있다.그는 현실 세계의 모든 상",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "비상교육 AI 교육 플랫폼 '올비아', 중동 교육 박람회 최종 후보 올라",
+      "url": "https://zdnet.co.kr/view/?no=20261012121037",
+      "published": "2026-10-12T03:10:37+00:00",
+      "excerpt": "[지디넷코리아]비상교육의 인공지능(AI) 기반 교육 플랫폼 '올비아(AllviA)'가 중동 지역 교육 박람회에서 우수 AI 교육 제품 최종 후보에 올랐다.비상교육은 'GESS 두바이 2026'과 함께 열리는 'GESS 에듀케이션 어워드 2026'에서 올비아가 '교육 분야 최우수 AI 제품·도구(Best AI Product/Tool in Education)' 부문 파이널리스트로 선정됐다고 12일 밝혔다.GESS 두바이는 교육 관련 기업과 기관이 참여해 교육 기술과 서비스를 소개하는 중동 지역 교육 전시회다. 함께 진행되는 GESS 에듀케이션 어워드는 올해 총 30개 부문에서 수상작을 선정한다.올비아는 AI 교육 제품·도구 부문 최종 후보 12개 제품 가운데 하나로 이름을 올렸다. 최종 수상 결과는 다음 달 11일 아랍에미리트 두바이 콘래드 호텔에서 발표된다.올비아는 수업 운영과 교육 콘텐츠, AI 학습 기능을 통합한 플랫폼이다. 온라인과 오프라인은 물론 두 방식을 결합한 하이브리드 수",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "쓰레기 사진 찍으면 버리는 법 알려준다",
+      "url": "https://zdnet.co.kr/view/?no=20261012113442",
+      "published": "2026-10-12T03:00:03+00:00",
+      "excerpt": "[지디넷코리아]쓰레기를 어디에, 언제 버려야 할지 헷갈릴 때 스마트폰으로 사진을 찍어 확인할 수 있는 서비스가 서울 은평구에서 시험 운영된다. 소파나 가전제품처럼 별도 신고가 필요한 물품은 앱에서 수거 신청과 비용 납부까지 할 수 있다.과학기술정보통신부와 기후에너지환경부는 13일부터 은평구 주민에게 AI 폐기물 배출 지원 앱 '가져가'를 시범 제공한다고 밝혔다. 버릴 물건을 휴대전화 카메라로 비추면 AI가 종류를 판별한다. 이후 위치정보를 활용해 거주 지역의 분리수거 방식과 배출 가능 요일, 필요한 비용을 안내한다. 지방자치단체마다 서로 다른 규칙을 일일이 찾아봐야 하는 번거로움을 줄이려는 취지다.대형 가구와 가전제품 처리도 지원한다. 별도의 신고 창구를 찾지 않고 앱 안에서 배출 접수와 수수료 납부를 마칠 수 있도록 구성했다.은평구에서 시범서비스 운영은 전국 확대에 앞선 검증 단계다. 정부는 사진 속 물품을 얼마나 정확히 구별하는지, 신청 과정에서 오류가 발생하지 않는지, 주민들이",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "넵튠 '총잡이 고양이', 4개월 만에 매출 200억 돌파",
+      "url": "https://zdnet.co.kr/view/?no=20261012114118",
+      "published": "2026-10-12T02:55:01+00:00",
+      "excerpt": "[지디넷코리아]넵튠이 퍼블리싱하는 모바일 방치형 RPG '총잡이 고양이'가 서비스 4개월 만에 누적 매출 200억원을 넘어섰다.넵튠(대표 강율빈)은 모바일 방치형 RPG 총잡이 고양이가 출시 4개월 만에 누적 매출 200억원을 돌파하며 하이브리드 캐주얼 게임 퍼블리싱 사업의 첫 성과를 거뒀다고 12일 밝혔다.회사는 올해 핵심 신사업 중 하나로 하이브리드 캐주얼 게임 퍼블리싱을 선정하고 사업을 본격화해 왔다. 자회사 트리플라 합병에 이어 전용 퍼블리싱 브랜드 '플릭'을 선보인 바 있다.지난 6월 넵튠이 퍼블리싱을 시작한 총잡이 고양이는 인디 개발사 유수게임즈가 인공지능(AI)을 활용해 소규모 인원으로 개발한 작품이다. 총을 든 고양이가 나무를 채집하는 설정과 단계별 능력치 강화 요소인 '환생' 시스템을 전면에 내세웠다.해당 게임은 직관적인 조작 방식을 앞세워 서비스 첫 달 신규 이용자 기준 1일차 잔존율 50%, 7일차 잔존율 25%를 기록했다. 광고비 대비 매출액(ROAS) 역시 1",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "문화산업은 AI를 어떻게 써야 하는가",
+      "url": "https://zdnet.co.kr/view/?no=20261012114216",
+      "published": "2026-10-12T02:42:21+00:00",
+      "excerpt": "[지디넷코리아]‘문화엔진’은 문화정책과 콘텐츠산업, 도시공간과 예술 현장의 흐름을 깊고 넓게 통찰하기 위해 마련된 시리즈입니다. 이 연재를 통해 우리 문화가 나아가는 방향과 그 속에 담긴 다층적인 의미를 입체적으로 만날 수 있습니다. 콘텐츠 디렉터 이창근과 현대미술가 최지원, 도시경관 계획가 박상희, 미디어공학자 정지윤을 비롯한 다양한 분야의 필진이 각자의 전문 영역과 현장 경험을 바탕으로 지디넷코리아 문화산업팀 기자들과 협업해 연재를 이어갑니다. ‘문화엔진’이 K-컬처를 미래산업의 엔진이자 동시대 문화의 새로운 가능성으로 바라보는 계기가 되기를 기대합니다. [편집자주]AI는 이제 가능성보다 활용의 문제로 넘어가고 있다. 지난 7일 서울 코엑스에서 열린 ‘AI Festa 26’을 K헤리티지산업포럼 워킹그룹 멤버들과 둘러봤다. AI 에이전트와 로봇, 피지컬 AI, 군집드론, 실시간 3D, 디지털트윈 등 수많은 기술이 한 공간에 모였지만, 현장에서 더 눈에 들어온 것은 기술의 종류보다 ",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "코오롱오토모티브, 볼보 전기 플래그십 EX90·ES90 전시…7천명 찾아",
+      "url": "https://zdnet.co.kr/view/?no=20261012111427",
+      "published": "2026-10-12T02:14:27+00:00",
+      "excerpt": "[지디넷코리아]코오롱모빌리티그룹이 전개하는 볼보자동차 공식 딜러 코오롱오토모티브가 서울 강동구 강동 더 리버몰에서 운영한 볼보 순수 전기 플래그십 팝업 전시를 마쳤다. 행사 기간 약 7000명이 현장을 찾았다.코오롱오토모티브는 지난 2일부터 11일까지 강동 더 리버몰 1층에서 '메이드 바이 유 앤 90(MADE BY YOU & 90)' 팝업을 운영했다고 12일 밝혔다.이번 팝업에는 볼보 전기 플래그십 스포츠유틸리티차(SUV) EX90과 전기 플래그십 세단 ES90을 전시했다. 방문객은 차량을 살펴보고 볼보 세일즈 컨설턴트로부터 차량 구성과 구매 관련 안내를 받았다.행사 기간 차량 구매 상담과 방문 등록 고객을 대상으로 한 경품 추첨 행사도 진행했다.강동 더 리버몰은 이케아 강동점이 입점한 복합쇼핑몰이다. 코오롱오토모티브는 쇼핑과 나들이 수요가 있는 공간에서 고객이 볼보 전동화 플래그십 모델을 접할 수 있도록 행사를 마련했다고 설명했다.ES90은 볼보 최초로 800V 전기 시스템을 적",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "Leadde AI, 아시아 태평양 교육팀이 수업 자료를 몇 분 만에 영상으로 전환하도록 지원",
+      "url": "https://zdnet.co.kr/view/?no=20261012111002",
+      "published": "2026-10-12T02:10:02+00:00",
+      "excerpt": "[지디넷코리아]싱가포르, 2026년 10월 12일 /PRNewswire/ -- Leadde AI는 교육자, 의료진 및 연구팀이 수업 자료, 강의 노트, 슬라이드 및 PDF를 몇 분 만에 학습 영상으로 전환할 수 있도록 지원하는 교육 중심 워크플로를 공개했다. 교육 영상 제작의 병목 해소 교육 기관은 방대한 교육 자료를 보유하고 있지만 대본 작성, 녹음, 편집, 자막 제작 및 현지화에 투입할 수 있는 자원은 제한적인 경우가 많다. 이러한 문제는 정확하고 일관되며 쉽게 업데이트할 수 있는 콘텐츠가 필요한 아시아 태평양 지역의 하이브리드 교육 과정과 다국어 강의 환경에서 더욱 두드러진다. Leadde의 교육용 AI Video Agent는 원본 자료를 분석하고 핵심 메시지를 파악해 대본, 내레이션 장면, 자막 및 편집 가능한 영상 초안을 생성한다. 일부 교육팀은 이 워크플로를 통해 영상 제작 시간을 최대 80% 단축했다고 보고했다. AI 강의 영상 및 PDF 영상 제작 워크플로 Leadde",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "“보안이 IT 인프라를 이끄는 시대”…소만사의 다음 승부수",
+      "url": "https://byline.network/2026/10/8-542/",
+      "published": "2026-10-12T02:37:08+00:00",
+      "excerpt": "소만사(대표 김대환)가 30년 가까이 축적한 보안 기술을 바탕으로 인공지능(AI) 보안과 정보기술(IT) 인프라 사업을 확대하고 있다. 기존의 데이터유출방지(DLP) 기술을 AI 보안으로 발전시키는 동시에 PC 가상화에 이어 서버 가상화 시장까지 진출했다. 김대환 소만사 대표는 8일 바이라인네트워크와의 인터뷰에서 “보안에서의 전문성을 중심으로 IT 인프라를 설계하고 운영하는 기업으로 사업을 넓히겠다”고 밝혔다.",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "KT클라우드가 AIDC 사업에서 BIM을 강조하는 이유",
+      "url": "https://byline.network/2026/10/1007-7/",
+      "published": "2026-10-12T01:35:16+00:00",
+      "excerpt": "데이터센터(DC) 건물이 완성되면 공사 중 버려지던 수많은 설계 도면과 건설 데이터가 건물 수명과 함께 관리되는 ‘디지털 자산’으로 활용되고 있다. 설계부터 시공 단계까지 생성된 방대한 정보를 운영 조직으로 끊김 없이 넘겨주는 빌딩정보모델링(BIM) 기술이 건설 현장에 적용되면서 운영 방식에도 변화가 나타나고 있다.",
+      "category": "news"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The gap in shared understanding of LLM capability is widening",
+      "url": "https://twitter.com/karpathy/status/2109361546505966046",
+      "published": "2026-10-11T20:20:52+00:00",
+      "excerpt": "HN 329점, 댓글 499개. 토론: https://news.ycombinator.com/item?id=50047422",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "500B tokens later: Letting AI agents decompile a first-person shooter",
+      "url": "https://momo5502.com/posts/2026-10-09-game-decompilation/",
+      "published": "2026-10-11T02:02:38+00:00",
+      "excerpt": "HN 186점, 댓글 132개. 토론: https://news.ycombinator.com/item?id=50039092",
+      "category": "community"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "Qualcomm CEO reveals AI companies want phones running 100-billion-parameter models continuously by 2028.",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x2z14s/qualcomm_ceo_reveals_ai_companies_want_phones/",
+      "published": "2026-10-11T04:37:21+00:00",
+      "excerpt": "https://x.com/firesidealpha/status/2108930562794864912 submitted by /u/Recoil42 to r/LocalLLaMA [link] [comments]",
+      "category": "community"
+    },
+    {
+      "source": "r/ClaudeAI",
+      "title": "The day we can run Sonnet-level AI locally on a regular PC will be insane",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1x35dqe/the_day_we_can_run_sonnetlevel_ai_locally_on_a/",
+      "published": "2026-10-11T11:01:28+00:00",
+      "excerpt": "I genuinely think this will be one of the biggest turning points in AI. Imagine having Claude Sonnet-level coding, reasoning, and agent capabilities running entirely on your own PC. No subscriptions, no API limits, no cloud dependency. Just your hardware and a model you actually control. And I'm not talking about needing a $10,000 workstation. I mean a normal consumer PC with a decent GPU. The capabilities we're getting from Claude today are already incredible. Having that level of intelligence ",
+      "category": "community"
+    },
+    {
+      "source": "r/ClaudeAI",
+      "title": "Opus 5.5 is INSANE at decompilation / ports",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/",
+      "published": "2026-10-12T00:12:14+00:00",
+      "excerpt": "Just decompiled and natively ported StarFox, StarFox 2 and Sonic CD to Windows, Mac and Linux, using Opus 5.5 without REA or similar skills. Claude analyzed the games' roms, built high level hardware runtimes, and added quality of life improvements (resolution, framerate, audio, full controller support, etc.), Even going as far as editing the game's extracted source code to implement features (SuperFX overclocking, True16:9 in Sonic CD) Projects are here, if you wanna try it out ;) https://githu",
+      "category": "community"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "Here’s why RTX 5090 costs $5,000: AI firms are buying gaming GPUs by the pallet",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x37tg6/heres_why_rtx_5090_costs_5000_ai_firms_are_buying/",
+      "published": "2026-10-11T13:08:43+00:00",
+      "excerpt": "submitted by /u/chemist_slime to r/LocalLLaMA [link] [comments]",
+      "category": "community"
+    },
+    {
+      "source": "r/ClaudeAI",
+      "title": "Claude saved my marriage. 😂💀",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1x395p7/claude_saved_my_marriage/",
+      "published": "2026-10-11T14:09:42+00:00",
+      "excerpt": "My wife and I share the same Claude account. Lately, I noticed she’d been asking Claude a LOT of questions about our relationship issues. So, I set up custom instructions for our account, and now things are more than sorted. 😂 Thanks, Claude, for this feature! submitted by /u/crafts_man_89 to r/ClaudeAI [link] [comments]",
+      "category": "community"
+    },
+    {
+      "source": "r/ClaudeAI",
+      "title": "New Projects rolling out for Chat and Cowork, oh God Anthropic please don't",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1x33na4/new_projects_rolling_out_for_chat_and_cowork_oh/",
+      "published": "2026-10-11T09:16:48+00:00",
+      "excerpt": "\"We'll upgrade them as the rollout expands to Chat and Cowork\" DON'T!!!!! I use project folders all the time, this will literally ruin my entire experience, make it opt in, do ANYTHING besides making projects \"one conversation\" I don't want the conversations inside a project to communicate, that defeats literally the entire purpose of how I use projects, oh my God Anthropic please do NOT bring this to chat, or make it a separate feature. I use project folders for hours a day I'll genuinely cance",
+      "category": "community"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "Every Model That Can Be Run On 10-16GB VRAM Ranked",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x3gpyi/every_model_that_can_be_run_on_1016gb_vram_ranked/",
+      "published": "2026-10-11T19:12:36+00:00",
+      "excerpt": "It's been 4 years since c.ai first hallucination model, and yet, we're nowhere good enough at LLMs in terms of spontaneity/interesting hallucination features. Fortunately, last year brought new architecture that allow those within 10-16GB VRAM range to run something usable up to 64k Context Windows via Kobold or LLAMA. Requirements: 10-16GB VRAM - 26-32GB RAM. How I Evaluated: Speed; If tokens per second are at least 10t/s. Coherency: If dialogue/monologue/POV makes any internal sense asides fro",
+      "category": "community"
+    },
+    {
+      "source": "r/ClaudeAI",
+      "title": "I made a free Minecraft mod where Claude builds whatever you describe",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1x3olix/i_made_a_free_minecraft_mod_where_claude_builds/",
+      "published": "2026-10-12T01:03:54+00:00",
+      "excerpt": "I made a Minecraft mod for Claude Code and it's free You press K in game and tell it what you want like a medieval castle with a moat and Claude builds it in your world while you keep playing. Don't like it and one click undoes everything I built it myself and used Claude Code a lot along the way for the code the tests and the debugging. I decided what to build and tested it in the game Under the hood the mod launches your own Claude Code on your PC and it builds by calling 20 tools that run ins",
+      "category": "community"
+    },
+    {
+      "source": "Lobsters (ai)",
+      "title": "Consistency is not a localized property",
+      "url": "https://n-the-loop.com/blog/consistency-is-not-a-localized-property/",
+      "published": "2026-10-11T00:51:28+00:00",
+      "excerpt": "Comments",
+      "category": "community"
+    },
+    {
+      "source": "Lobsters (ai)",
+      "title": "Byte Language Models: Scaling, Emergent Abstractions, and Information Allocation",
+      "url": "https://arxiv.org/html/2610.05978v1",
+      "published": "2026-10-10T22:25:14+00:00",
+      "excerpt": "The paper challenges the assumption that language models need explicit tokenizers to be efficient demonstrating that standard flat Transformers can process raw byte sequences and actually outperform traditional subword models as parameter sizes scale. The prevailing thought in the field has been that processing raw bytes is computationally inefficient because the sequences are substantially longer. A typical subword contains around four bytes. The authors argue that this extra sequence length is",
+      "category": "community"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "REMORY: Learning Residual Memory for Context Compaction",
+      "url": "https://huggingface.co/papers/2610.11287",
+      "published": "2026-10-07T20:00:00+00:00",
+      "excerpt": "upvotes 38. Long-horizon agents compact their history to continue within a finite context window, but a textual summary alone may not support every subsequent decision. We introduce REMORY, a neural memory network that supplements the summary with a bounded sequence of soft memory tokens. Given the history and summary, the network learns to generate tokens that help a frozen LLM approximate the continuation it would produce with the full history. The tokens are conditioned on the summary and app",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "ProgramGym: Scaling Training Environments for Long-Horizon Program Reproduction Agents",
+      "url": "https://huggingface.co/papers/2610.13395",
+      "published": "2026-10-08T20:00:00+00:00",
+      "excerpt": "upvotes 26. Coding agents are increasingly used to build programs from scratch as software engineers do rather than to resolve issues within a repository or to generate a repository from a given requirements document. However, scalable verifiable training environments that force agents to discover what is required and to decide how the system should be designed remain scarce. Moreover, existing agent workflows also cannot sustain long-horizon development in which the agent explores the reference",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Here the World in Stereo: Learning Dynamic Spatial Correspondence for Immersive Joint Video-Audio Generation",
+      "url": "https://huggingface.co/papers/2609.38748",
+      "published": "2026-09-29T20:00:00+00:00",
+      "excerpt": "upvotes 21. Recent joint video-audio generation models have achieved strong semantic correspondence and temporal synchronization. However, applications such as AR/VR and interactive gaming further require stereo audio to provide an immersive sense, which remains largely overlooked. Effective stereo audio requires the perceived sound location to evolve consistently with the motion of its corresponding visual source. We refer to this property as Dynamic Spatial Correspondence and propose StereoBin",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "VisionWeave: Weaving Elastic Visual Representations as a Native Capability of MLLMs",
+      "url": "https://huggingface.co/papers/2610.07987",
+      "published": "2026-10-05T20:00:00+00:00",
+      "excerpt": "upvotes 20. Multimodal large language models have become the dominant paradigm for visual understanding, but incur substantial costs by encoding inputs into dense, fixed-size patch tokens. However, visual information is unevenly distributed: some regions require fine-grained detail, while others admit compact representations. Downsampling sacrifices this detail, while existing token pruning and adaptive approaches remain limited in content-adaptive granularity, task generalization, and integrati",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "SoloQ: Calibration-Free Quantization for Diffusion Language Models",
+      "url": "https://huggingface.co/papers/2610.07121",
+      "published": "2026-10-04T20:00:00+00:00",
+      "excerpt": "upvotes 20. Diffusion large language models dLLMs) have emerged as a promising alternative to autoregressive language models through bidirectional diffusion-based token generation. However, their growing model sizes and high inference costs make efficient deployment challenging: full-sequence denoising repeatedly invokes compute-intensive forward passes, while block-diffusion models additionally introduce a memory-intensive KV-cache. Low-bit weight-activation quantization is therefore attractive",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "EmbodiedCLBench: Evaluating Continual Learning for Self-Evolving Embodied Agents",
+      "url": "https://huggingface.co/papers/2610.13021",
+      "published": "2026-10-08T20:00:00+00:00",
+      "excerpt": "upvotes 19. Continual learning requires models to accumulate past experience and transfer it to new tasks. Despite substantial research on continual learning, existing work remains largely confined to non-embodied settings, without extending to embodied environments. To address this gap, we introduce EmbodiedCLBench, the first benchmark in embodied simulation for evaluating the continual learning capability of self-evolving agents. With compositional generalization as the core evaluation princip",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Pumpire: Unified Benchmark for Metric Distance Estimation",
+      "url": "https://huggingface.co/papers/2610.12423",
+      "published": "2026-10-07T20:00:00+00:00",
+      "excerpt": "upvotes 18. We present Pumpire, a unified benchmark for evaluating metric point-pair distance estimation capability of both image- and video-level 3D foundation models, with or without depth priors. In contrast to previous approaches that normally evaluate depth and camera intrinsics separately or evaluate point-clouds with geometric similarity metrics, which cannot directly reflect models' point-to-point distance estimation capability, Pumpire directly assesses point-to-point distances from the",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Opera: A Verbal Critic Framework for Long-horizon Coding Agents",
+      "url": "https://huggingface.co/papers/2609.33987",
+      "published": "2026-10-07T20:00:00+00:00",
+      "excerpt": "upvotes 14. Long-horizon coding agents need timely corrections, yet feedback can be ineffective or even harmful when it misjudges ongoing work or fails to address the underlying problem. Existing critics focus on evaluating trajectories and generating feedback, but rarely track what happens after feedback is delivered. We present Opera, a verbal critic framework that treats each correction as a persistent note, followed until the diagnosed problem is resolved. Opera decides when to review throug",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Faithfulness Without Anchors: A Position Paper on the Structural Misalignments of Explainable AI Faithfulness Metrics for Feature Importance",
+      "url": "https://arxiv.org/abs/2610.12493",
+      "published": "2026-10-12T04:00:00+00:00",
+      "excerpt": "Explainable Artificial Intelligence (XAI) tools have often been presented as methods to increase trust in machine learning models by making aspects of their algorithms more human-understandable. However, evidence accumulated over the last decade points to an overall failure of this objective, instead promoting overreliance on incorrect predictions, which can subsequently lead to algorithmic aversion. Rather, XAI appears to function primarily as a debugging tool, useful for obtaining anecdotal in",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "EliteTable: Self-Improving Program Search for Executable Control Policies",
+      "url": "https://arxiv.org/abs/2610.12536",
+      "published": "2026-10-12T04:00:00+00:00",
+      "excerpt": "EliteTable is a self-improving program-search algorithm guided by large language models (LLMs) that uses a fixed-capacity table of high-scoring solutions to guide new proposals, edits of existing solutions, and remixes of several solutions. Performance was evaluated across six Gymnasium control tasks, each with ten generations and fifty candidate slots per generation. Each task was evaluated across ten independently initialized searches. Candidate-score medians rose between the first and final g",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Equal-Budget Monte Carlo Tree Search versus Randomized-Restart List Scheduling for DAG Workflows: A Controlled Equal-Budget Computational Study",
+      "url": "https://arxiv.org/abs/2610.12542",
+      "published": "2026-10-12T04:00:00+00:00",
+      "excerpt": "Monte Carlo Tree Search (MCTS) is often proposed for scheduling directed-acyclic-graph (DAG) workflows, yet most studies never run the comparison that could refute it - giving a much simpler method the same search effort. We run that comparison under a controlled protocol. All arms receive an identical budget - the same number of candidate schedules built and evaluated: an MCTS scheduling method, preregistered as the main arm; a randomized-restart list scheduler with no search tree as the contro",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Know What You Don't Know: Agentic Data Synthesis by Evolving Generation Space for Closed-Loop Learning",
+      "url": "https://arxiv.org/abs/2610.12593",
+      "published": "2026-10-12T04:00:00+00:00",
+      "excerpt": "The continued improvement of large language models increasingly depends on synthetic experience, yet effective data synthesis for interactive agents requires not only executable and verifiable trajectories, but also interactions that provide learning value for the current task agent. Existing methods increasingly incorporate environment feedback, data validation, or learner failures, but still face a feedback-to-decision gap: observed weaknesses do not directly specify how future synthesis shoul",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "SpireBench: Evaluating Long-Horizon Strategic Play of Agentic Models with Slay the Spire",
+      "url": "https://arxiv.org/abs/2610.12596",
+      "published": "2026-10-12T04:00:00+00:00",
+      "excerpt": "Agentic large language models now tackle complex tasks, yet strategic reasoning over long horizons is under-studied: most agentic benchmarks are short and episodic, and performance on long tasks is hard to dissect into stored knowledge, reasoning and luck. We introduce SpireBench, in which models play the complete commercial deck-builder Slay the Spire (StS), where early decisions decide long-term success. Across 20 large language models (LLMs) at the game's highest difficulty, frontier models b",
+      "category": "research"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "lyogavin/airllm",
+      "url": "https://github.com/lyogavin/airllm",
+      "published": null,
+      "excerpt": "AirLLM 70B inference with single 4GB GPU (Jupyter Notebook, 548 stars today)",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "liseami/CCBaga",
+      "url": "https://github.com/liseami/CCBaga",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/298806",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "storytold/wordcraft",
+      "url": "https://github.com/storytold/wordcraft",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/287838",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "wheresryan22/anatomy",
+      "url": "https://github.com/wheresryan22/anatomy",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/296609",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/261203",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "ARahim3/DigUp",
+      "url": "https://github.com/ARahim3/DigUp",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/295333",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/257963",
+      "category": "repo"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "Qwen/Qwen3.8-27B",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "published": null,
+      "excerpt": "likes 17517, downloads 6843108. image-text-to-text, transformers, license:apache-2.0",
+      "category": "model"
+    }
+  ]
+}

@@ -210,5 +210,115 @@
         "reason": "AI 수요가 GPU 가격을 끌어올리는 현상을 설명하여 개발자의 하드웨어 비용 예측을 돕는다."
       }
     ]
+  },
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-10-12T13:36:23+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "MCP Gateway: 우버의 대규모 내부 API MCP 통합 플랫폼 설계",
+        "url": "https://news.hada.io/topic?id=35213",
+        "source": "GeekNews",
+        "reason": "대규모 엔터프라이즈 환경에서 수천 개 도구를 MCP로 표준화하고 통합 운영한 대표적인 아키텍처 사례입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "jevgrep: 자연어로 코드 동작을 검색하는 에이전트용 CLI 도구",
+        "url": "https://news.hada.io/topic?id=35208",
+        "source": "GeekNews",
+        "reason": "코딩 에이전트의 컨텍스트 낭비를 줄이고 대규모 저장소 탐색을 개선하는 실용적인 개발자 도구입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "안드레이 카파시: LLM 역량에 대한 대중과 전문가의 인식 격차 심화",
+        "url": "https://twitter.com/karpathy/status/2109361546505966046",
+        "source": "Hacker News",
+        "reason": "안드레이 카파시의 발언으로 HN 등 개발자 커뮤니티에서 LLM 활용도 격차와 실무 적용 양상에 대해 큰 화제가 되었습니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "아마존, 오픈소스 월드 모델 스타트업 데카르트 70억 달러 인수 협상",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216151",
+        "source": "AI타임스",
+        "reason": "빅테크의 대규모 AI 원천 기술 스타트업 인수로, 클라우드 및 월드 모델 시장 판도에 큰 영향을 미칠 소식입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "퀄컴 CEO: 주요 AI 기업들, 2028년 스마트폰서 100B 모델 구동 요구",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216155",
+        "source": "AI타임스",
+        "reason": "향후 3~4년 내 온디바이스 AI 환경이 100B 규모로 확장될 로드맵을 보여주는 주요 칩셋 제조사 수장의 발언입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "컨텍스트가 새로운 코드다: 에이전트 컨텍스트 라이프사이클 관리론",
+        "url": "https://news.hada.io/topic?id=35211",
+        "source": "GeekNews",
+        "reason": "에이전트 시스템을 안정적으로 프로덕션에 운영하기 위한 컨텍스트 엔지니어링 방법론을 잘 정리했습니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "REMORY: 에이전트 컨텍스트 압축을 위한 잔차 메모리 학습 기법",
+        "url": "https://huggingface.co/papers/2610.11287",
+        "source": "HF Daily Papers",
+        "reason": "에이전트의 장기 컨텍스트 유지 한계를 극복하기 위한 최신 연구로 실무 적용 가치가 있습니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "500B 토큰을 사용해 FPS 게임을 성공적으로 디컴파일한 AI 에이전트 실험",
+        "url": "https://momo5502.com/posts/2026-10-09-game-decompilation/",
+        "source": "Hacker News",
+        "reason": "대규모 토큰을 투입한 실질적인 바이너리 리버스 엔지니어링 성공 사례로 개발자들의 주목을 받았습니다."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "미국 정부, 자국 AI 기업의 영국 사전 안전성 테스트 참여 허용",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216153",
+        "source": "AI타임스",
+        "reason": "프런티어 모델 사전 안전 검증의 국제 협력 경로가 열려 출시 프로세스에 직접적인 영향을 미칩니다."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "PartsPlan: 전자부품 데이터시트 페이지를 인용해 답변하는 MCP 서버",
+        "url": "https://news.hada.io/topic?id=35201",
+        "source": "GeekNews",
+        "reason": "정확한 수치 근거가 필수적인 하드웨어 설계 분야에서 유용하게 쓰일 수 있는 특화 MCP 서버입니다."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "Jev를 활용한 검색 리랭커 설계: 확률 기반 점수화와 평가 체계",
+        "url": "https://news.hada.io/topic?id=35221",
+        "source": "GeekNews",
+        "reason": "RAG 파이프라인의 핵심인 리랭킹 품질을 소형 결정 모델로 개선하는 구체적 구현 기법입니다."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "ProgramGym: 대규모 신규 프로그램 작성을 위한 에이전트 훈련 환경",
+        "url": "https://huggingface.co/papers/2610.13395",
+        "source": "HF Daily Papers",
+        "reason": "코딩 에이전트 연구가 단순 단일 파일 패치에서 완전한 프로젝트 생성으로 진화하는 흐름을 보여줍니다."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "InnovationEval: 최신 AI 모델의 자율적 알고리즘 연구 역량 평가",
+        "url": "https://news.hada.io/topic?id=35195",
+        "source": "GeekNews",
+        "reason": "AI 모델이 자율적으로 과학적 연구와 알고리즘 혁신을 이룰 수 있는지에 대한 실증적 벤치마크 결과입니다."
+      }
+    ]
   }
 ]
