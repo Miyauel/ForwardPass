@@ -4,10 +4,10 @@ from dataclasses import dataclass
 from .llm import run_with_fallback
 from .models import DigestEntry, Item
 
-MAX_ENTRIES = 12  # 안전 상한. 실제 개수는 중요도가 정한다
+MAX_ENTRIES = 20  # 안전 상한. 실제 개수는 중요도가 정한다
 MIN_IMPORTANCE = 4  # 이 점수 이상만 발행
 MIN_ENTRIES = 3  # 새 브리핑을 만들 때 4점 이상이 이보다 적으면 3점으로 이만큼까지만 채운다
-MAX_CANDIDATES = 20  # LLM 이 채점해 돌려주는 후보 수 상한
+MAX_CANDIDATES = 30  # LLM 이 채점해 돌려주는 후보 수 상한 (발행 상한보다 넉넉히)
 # 무료 티어의 분당 토큰 한도를 고려해 입력 크기를 제한한다
 MAX_INPUT_ITEMS = 70
 MAX_EXCERPT_CHARS = 220

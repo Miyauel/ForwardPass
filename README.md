@@ -60,7 +60,7 @@ npm run dev          # 사이트 로컬 실행 (http://localhost:4321)
 - **자체 크롤링**: 무료 LLM 여러 개(Gemini, Groq, OpenRouter, Mistral)를 날짜별로 순환하고
   실패하면 자동 폴백한다. 제공자·모델은 `services/collector/providers.yaml`에서 관리한다.
 - **고르는 기준**: 후보마다 중요도 1~5점을 매겨 **4점 이상만** 발행한다. 개수는 고정이 아니라
-  그날 소식의 무게에 따라 달라진다 (상한 12개). 채점 기록은 `content/state/selection/<날짜>.json`.
+  그날 소식의 무게에 따라 달라진다 (상한 20개). 채점 기록은 `content/state/selection/<날짜>.json`.
 - **Claude · Codex**: [AGENTS.md](AGENTS.md)의 절차대로 빠진 소식을 보탠다.
   예약 설정은 [docs/agent-schedules.md](docs/agent-schedules.md) 참고.
 
