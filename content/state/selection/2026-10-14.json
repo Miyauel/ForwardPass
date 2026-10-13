@@ -1,0 +1,224 @@
+[
+  {
+    "by": "crawler/openrouter/nvidia/nemotron-3-super-120b-a12b:free",
+    "at": "2026-10-14T06:46:44+09:00",
+    "candidates": [
+      {
+        "importance": 5,
+        "status": "selected",
+        "title": "제미나이 4 아르곤 출시 – 가장 어려운 문제 해결 목표",
+        "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
+        "source": "Google DeepMind",
+        "reason": "구글의 최신 프런티어 모델 출시로 AI 개발 환경에 큰 변화를 가져올 가능성이 높다."
+      },
+      {
+        "importance": 5,
+        "status": "selected",
+        "title": "메타 뮤즈 원더 – 클로드 5.5급 프런티어 모델 공개",
+        "url": "https://www.latent.space/p/ainews-meta-muse-wonder-and-wonder",
+        "source": "Latent Space",
+        "reason": "메타 역시 프런티어 모델 시장에 진입하며 경쟁 구도를 intensify시키고 있다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "제미나이 4 아르곤 로봇 적용 사례 발표",
+        "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
+        "source": "Google DeepMind",
+        "reason": "플래그십 모델을 실제 로봇 작업에 직접 연결함으로써 에이전트 기반 자동화의 가능성을 입증했다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "NVIDIA Run:ai 오픈소스 전환 – DSX AI 플랫폼 일부 공개",
+        "url": "https://developer.nvidia.com/blog/nvidia-runai-is-now-open-source-as-part-of-nvidia-dsx-ai-factory-platform/",
+        "source": "NVIDIA Developer Blog",
+        "reason": "주요 AI 인프라 도구의 오픈소스 전환은 개발자와 기업이 자유롭게 커스터마이징하고 확장할 수 있게 한다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "GPT-6.1 솔 컨텍스트 길이 50만 토큰으로 확장",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216196",
+        "source": "AI타임스",
+        "reason": "컨텍스트 길이 확장은 장기 추론 및 대규모 코드 생성 작업에서 직접적인 성능 향상을 가져온다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "의사결정 모델 멀티모달 진화 – vLLM·클라우드플레어 모델 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216213",
+        "source": "AI타임스",
+        "reason": "의사결정 에이전트가 다양한 감각 입력을 처리할 수 있게 되면서 실제 업무 자동화 범위가 넓어진다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "안트로픽, 소형 AI 모델의 자율 복제 경고 – IoT 봇넷 위험",
+        "url": "https://thehackernews.com/2026/10/anthropic-warns-small-ai-models-could.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "AI 보안 위협 중에서도 자율 복제 가능성은 시스템 전반에 걸쳐 심각한 위험을 시사한다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "AI 기반 권한 상승 차단 웨비나 – 런타임 아이덴티티 통제 소개",
+        "url": "https://thehackernews.com/2026/10/webinar-how-to-stop-ai-driven-privilege.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "AI가 활용된 권한 상승 공격에 대한 구체적인 대응법을 제시해 개발자의 보안 인식을 높인다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "온디바이스 프라이빗 에이전트 실행 – LFM2.5-24B-A2B 모델 공개",
+        "url": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
+        "source": "Hugging Face Blog",
+        "reason": "개발자가 개인 데이터 유출 없이 기기 내에서 강력한 에이전트를 구현할 수 있는 길을 열었다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "GitHub 컨텍스트 인식 시크릿 탐지 모델 – 탐지 정확도 향상",
+        "url": "https://github.blog/ai-and-ml/githubs-model-for-secret-detection-finding-more-secrets-with-less-noise/",
+        "source": "GitHub Blog (AI & ML)",
+        "reason": "시크릿 유출 방지는 AI 기반 개발 워크플로에서 필수적인 보안 레이어로, 탐지 성능 향상이 직접적인 위험 감소로 이어진다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "AI 에이전트를 활용한 Spark UDF GPU 가속 방법 안내",
+        "url": "https://developer.nvidia.com/blog/rewrite-apache-spark-udfs-gpu-acceleration-ai-agents/",
+        "source": "NVIDIA Developer Blog",
+        "reason": "대규모 데이터 처리 작업에서 AI 에이전트를 통한 최적화는 개발 비용 절감과 성능 향상을 동시에 달성한다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "안트로픽 차세대 모델 실전 라우팅 테스트 중 – opus 5.5 넘어선 성능 암시",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216200",
+        "source": "AI타임스",
+        "reason": "차세대 모델의 성능 힌트가 공개됨에 따라 개발자는 향후 모델 전환 계획을 미리 세울 수 있다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "안트로픽 AI 코딩 증가에 대응해 자체 버전 관리 시스템 Scion으로 전환",
+        "url": "https://news.hada.io/topic?id=35309",
+        "source": "GeekNews",
+        "reason": "AI가 소프트웨어 개발 프로세스에 미치는 규모 변화를 보여주는 실제 사례로, 도구 선택에 중요한 시사점을 제공한다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "EmbeddingGemma 2를 음성 인식 모델로 변환 – STT 성능 시연",
+        "url": "https://eg2.haku.sh/",
+        "source": "Hacker News",
+        "reason": "임베딩 모델을 다른 작업에 재활용하는 구체적인 예시를 제시해 모델의 유연성과 효율성을 보여준다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "AgentSWE: 코딩 에이전트가 사용자 원하는 에이전트를 만들 수 있는가?",
+        "url": "https://huggingface.co/papers/2610.13361",
+        "source": "HF Daily Papers",
+        "reason": "에이전트가 스스로 에이전트를 만드는 메타 능력은 향후 자기 개선 시스템 개발에 핵심적인 개념이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Laplace Intelligence, AI 에이전트로 로봇·자율주행차 사전 레드팀 수행",
+        "url": "https://techcrunch.com/2026/10/13/laplace-intelligence-red-teams-robots-and-self-driving-cars-before-they-hit-the-real-world/",
+        "source": "TechCrunch AI",
+        "reason": "AI 에이전트를 활용한 사전 검증은 안전-critical 시스템의 개발 주기를 단축하고 신뢰성을 높이는 유망한 접근법이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "MacBook Air에서 1시간 오디오를 13초 만에 전사 – EmbeddingGemma 2 활용",
+        "url": "https://news.hada.io/topic?id=35302",
+        "source": "GeekNews",
+        "reason": "경량 기기에서도 고성능 음성 처리가 가능함을 보여줌으로써 온디바이스 AI 응용 범위를 확장한다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "SSD 활용해 RAM보다 큰 MoE 언어 모델 실행하는 추론 엔진 Janas",
+        "url": "https://news.hada.io/topic?id=35298",
+        "source": "GeekNews",
+        "reason": "대규모 MoE 모델을 제한된 자원으로 실행할 수 있는 방법을 제시해 개발자의 모델 배포 옵션을 넓힌다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "MAI-Image-2.6 및 플래시 버전, AI Gateway에서 이용 가능",
+        "url": "https://vercel.com/changelog/mai-image-2-6-and-mai-image-2-6-flash-now-available-on-ai-gateway",
+        "source": "Vercel Blog",
+        "reason": "최신 이미지 생성 모델이 손쉽게 API 형태로 제공돼 개발자가 즉시 애플리케이션에 통합할 수 있다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Shopify, 카탈로그에 더 많은 AI 에이전트 접근 허용",
+        "url": "https://www.theverge.com/news/1010365/shopify-opens-its-catalog-up-to-more-ai-agents",
+        "source": "The Verge AI",
+        "reason": "에이전트가 실제 상업 환경에서 상품 탐색 및 구매를 수행할 수 있는 길이 열리면서 실증 사례가 늘어날 것이다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "유휴 Apple Silicon 기기로 동적 분산 가상 GPU 클라우드 구축",
+        "url": "https://news.hada.io/topic?id=35312",
+        "source": "GeekNews",
+        "reason": "개발자가 기존 기기의 유휴 자원을 활용해 저비용 GPU 클라우드를 구성할 수 있는 구체적 방법을 보여준다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "GroundAnything: 플래시 속도에서의 정밀 시각 grounding 기술",
+        "url": "https://huggingface.co/papers/2609.39600",
+        "source": "HF Daily Papers",
+        "reason": "실시간 시각-언어 작업에서 지연을 줄이고 정확도를 높이는 기술은 인터랙티브 에이전트 개발에 직접적인 이점을 제공한다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Flats: AI 에이전트가 만든 웹사이트를 로컬에서 호스팅하는 오픈소스 프로젝트",
+        "url": "https://news.hada.io/topic?id=35303",
+        "source": "GeekNews",
+        "reason": "에이전트가 생성한 결과를 로컬에서 검증하고 배포하는 과정을 간소화해 개발 주기를 단축한다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "나래 한글(나래팩) – AI 에이전트용 HWP/HWPX 편집·생성 CLI/스킬/템플릿 패키지",
+        "url": "https://news.hada.io/topic?id=35296",
+        "source": "GeekNews",
+        "reason": "한국어 특정 문서 형식을 에이전트가 다룰 수 있도록 지원함으로써 지역별 업무 자동화 범위를 넓힌다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "지멘스, 제조 데이터에 온톨로지 제공하는 ICX 출시",
+        "url": "https://byline.network/2026/10/13-721/",
+        "source": "바이라인네트워크",
+        "reason": "제조 현장에서의 데이터 표준화와 에이전트 협업을 위한 인프라가 제공됨에 따라 산업별 AI 적용이 가속화될 수 있다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Thinking Inertia: LLMs이 '생각하지 말라'는 지시에도 계속 생각하는 현상 연구",
+        "url": "https://huggingface.co/papers/2610.11765",
+        "source": "HF Daily Papers",
+        "reason": "모델의 사고 제어 메커니즘을 이해하는 것은 프롬프트 엔지니어링과 안전 장치 설계에 중요한 기초 지식을 제공한다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "안트로픽 소스 관리 재설계 – AI 코딩 증가에 대응한 내부 공유",
+        "url": "https://www.anthropic.com/engineering/redesigning-source-control",
+        "source": "Hacker News",
+        "reason": "대규모 AI-assisted 개발 환경에서 버전 관리 및 워크플로 조정이 필요한 실제 사례를 제시한다."
+      }
+    ]
+  }
+]
