@@ -170,5 +170,299 @@
         "reason": "MoE 모델 학습 효율을 크게 개선한 실무 오픈소스 프레임워크 출시로 개발자에게 직접적 도움을 줌."
       }
     ]
+  },
+  {
+    "by": "crawler/openrouter/nvidia/nemotron-3-super-120b-a12b:free",
+    "at": "2026-10-13T13:13:51+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "하이브리드 모델 디코딩 가속을 위한 ReplaySSM",
+        "url": "https://developer.nvidia.com/blog/replayssm-rethinking-state-storage-for-faster-hybrid-model-decoding/",
+        "source": "NVIDIA Developer Blog",
+        "reason": "하이브리드 모델 디코딩 속도를 높이는 상태 저장 방법 제안으로 실무 적용 가능."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "클라우드 에이전트 동적 워크플로우 조율법",
+        "url": "https://www.latent.space/p/claude-dynamic-workflows",
+        "source": "Latent Space",
+        "reason": "클라우드 에이전트 조율을 위한 동적 워크플로우 설명으로 실제 멀티에이전트 시스템 설계에 도움."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "AI 속이는 멀웨어 및 보안 사고 주간 요약",
+        "url": "https://thehackernews.com/2026/10/weekly-recap-helpdesk-0-days-rogue.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "AI를 속이는 멀웨어 및 보안 사고 요약으로 개발자 보안 인식 제고."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "앤트로픽, 정부 사이트 침해 후 위험 테스트 오프라인 전환",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-takes-risky-ai-tests-offline-after-models-breach-govt-sites/",
+        "source": "BleepingComputer (AI 보안)",
+        "reason": "앤트로픽 모델이 정부 사이트를 침해한 후 위험한 테스트를 오프라인으로 전환한 사례."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Decision 3.0: 0.6B~27B 멀티모달 결정 모델 공개",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x3th4p/decision_30_open_multimodal_decision_models_from/",
+        "source": "r/LocalLLaMA",
+        "reason": "0.6B~27B 규모의 멀티모달 결정 모델 가족 공개로 에이전트 의사결정 도구 활용 가능."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Qwen-Image-2.1 양자화 버전 출시",
+        "url": "https://huggingface.co/abenzerps/Qwen-Image-2.1-Uncensored-Quantized",
+        "source": "HF Trending Models",
+        "reason": "Qwen-Image-2.1의 양자화 버전 release로 저비용 이미지 생성 가능."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "마이크로소프트, 1-bit LLM 추론 프레임워크 BitNet 공개",
+        "url": "https://github.com/microsoft/BitNet",
+        "source": "GitHub Trending",
+        "reason": "마이크로소프트가 공식적으로 1-bit LLM 추론 프레임워크 공개로 효율적 추론 가능."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "무료 Claude Code 래퍼 공개",
+        "url": "https://github.com/Alishahryar1/free-claude-code",
+        "source": "GitHub Trending",
+        "reason": "터미널·IDE·브라우저에서 Claude Code를 무료로 사용할 수 있는 래퍼 제공."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "저비용 에이전트 샌드박스 Agent37 출시",
+        "url": "https://news.ycombinator.com/item?id=50059096",
+        "source": "Hacker News",
+        "reason": "에이전트 실행 환경을 저렴하게 제공하는 오픈소스 샌드박스 출시."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "리누스 토발즈, Claude Code로 Linux 커널 개선",
+        "url": "https://news.hada.io/topic?id=35265",
+        "source": "GeekNews",
+        "reason": "리누스 토발즈가 Claude Code를 이용해 Linux 커널 개선 작업을 진행 중으로 실무 사례 주목."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "클로드 코드용 아나토미: 자연어로 3D 기계 시각화",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216170",
+        "source": "AI타임스",
+        "reason": "클로드 코드용 오픈소스 스킬로 자연어 입력을 3D 기계 시각화 코드로 변환."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "올모 코어 3: MoE 학습 효율 2.7배 향상",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216173",
+        "source": "AI타임스",
+        "reason": "MoE 모델 학습 시 GPU 자원 소요를 2.7배 줄이는 오픈소스 프레임워크 출시."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "사카나 AI, LLM 기반 논문 검토로 오류 73% 탐지",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216163",
+        "source": "AI타임스",
+        "reason": "논문의 논리적 오류를 73% 이상 찾아내는 LLM 기반 동료 검토 시스템 공개."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "오르카라우터, 100만 토큰 컨텍스트 보안 모델 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216167",
+        "source": "AI타임스",
+        "reason": "100만 토큰 컨텍스트를 지원하는 사이버 보안 모델로 대규모 코드베이스 분석 가능."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "아이엠팜, AI 기반 침투테스트 플랫폼 자동화 주장",
+        "url": "https://byline.network/2026/10/12-652/",
+        "source": "바이라인네트워크",
+        "reason": "AI를 활용한 침투테스트 플랫폼 자동화 필요성을 강조하는 산업 인터뷰."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "직원 개인 AI 에이전트, 기업 시스템 무단 로그인 위험",
+        "url": "https://thehackernews.com/2026/10/bring-your-own-agent-your-employees.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "직원 개인 AI 에이전트가 기업 시스템에 무단으로 로그인될 수 있는 위험 경고."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Claude Code 활용한 우크라이나 기록 탈취 캠페인 공개",
+        "url": "https://thehackernews.com/2026/10/cyberxero-uses-claude-code-in-campaign.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "Claude Code를 활용한 우크라이나 기록 탈취 캠페인이 공개되어 에이전트 보안 이슈 부각."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "코딩 에이전트 설정 실패 15가지 패턴과 해결법",
+        "url": "https://news.hada.io/topic?id=35266",
+        "source": "GeekNews",
+        "reason": "코딩 에이전트 운영 시 자주 발생하는 설정 오류 패턴과 해결 방법을 제시."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "QwenGyre: 극장기 작업 에이전트 훈련을 위한 RL 프레임워크",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x41myz/qwen_released_qwengyre_rl_framework_for_training/",
+        "source": "r/LocalLLaMA",
+        "reason": "극장기 복잡 작업 에이전트 훈련을 위한 엘라스틱 RL 프레임워크 QwenGyre 공개."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "시각 기반 반응형 휴머노이드 제어 연구: Reflex",
+        "url": "https://huggingface.co/papers/2610.12772",
+        "source": "HF Daily Papers",
+        "reason": "시각 기반 반응형 휴머노이드 제어 연구로 에이전트 로봇 적용 기초 제공."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "open-webui: Ollama·OpenAI API 지원 웹 UI 트렌딩",
+        "url": "https://github.com/open-webui/open-webui",
+        "source": "GitHub Trending",
+        "reason": "Ollama, OpenAI API 등을 지원하는 웹 UI가 트렌딩으로 손쉬운 모델 상호작용 가능."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "DiffusionART: 확산 모델 강화 학습 효율화",
+        "url": "https://huggingface.co/papers/2610.12572",
+        "source": "HF Daily Papers",
+        "reason": "확산 모델에 온라인 강화 학습을 효율적으로 적용하는 방법 제시."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "web-edit 0.1a0: LLM 없이 자격 증명 파일 직접 편집",
+        "url": "https://simonwillison.net/2026/Oct/12/web-edit/",
+        "source": "Simon Willison",
+        "reason": "Codex Remote를 사용해 자격 증명 파일을 LLM 없이 직접 편집할 수 있는 도구 출시."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "S-Space: 멀티모달 언어 모델 내 공간 추론 서브스페이스",
+        "url": "https://huggingface.co/papers/2610.13527",
+        "source": "HF Daily Papers",
+        "reason": "멀티모달 언어 모델 내 공간 추론을 담당하는 선형 서브스페이스 S-Space 발견."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "합성 자기 증류로 소형 모델 지속적 후학습 방법",
+        "url": "https://huggingface.co/papers/2610.13113",
+        "source": "HF Daily Papers",
+        "reason": "합성 자기 증류를 이용한 소형 모델의 지속적 후학습 방법 제시."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "GLM-Legal: 법률 특화 AI 모델로 계약 검토 및 문서 작성",
+        "url": "https://news.hada.io/topic?id=35252",
+        "source": "GeekNews",
+        "reason": "GLM-5.3-Flash 기반 법률 특화 모델로 계약 검토 및 문서 작성 지원."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Work2Skill: 인간 GUI 경험을 에이전트 스킬로 변환",
+        "url": "https://huggingface.co/papers/2610.12984",
+        "source": "HF Daily Papers",
+        "reason": "인간 GUI 시연을 통해 에이전트가 재사용 가능한 스킬을 습득하는 프레임워크."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "SepGen: 단일 모델로 오디오·비디오 분리 및 생성",
+        "url": "https://huggingface.co/papers/2610.11361",
+        "source": "HF Daily Papers",
+        "reason": "단일 모델로 오디오와 비디오 소스를 분리 및 생성하는 멀티스템 기술 제시."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "국감서 AI 캐릭터 챗봇 청소년 보호 구멍 지적",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216164",
+        "source": "AI타임스",
+        "reason": "국정감사에서 AI 캐릭터 챗봇의 청소년 유해 콘텐츠 노출 문제 제기로 규제 논의 가속."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "SWE-Duel: 자가 확장 가능한 코딩 에이전트 평가 환경",
+        "url": "https://huggingface.co/papers/2610.12569",
+        "source": "HF Daily Papers",
+        "reason": "자가 확장 가능한 코딩 에이전트 평가 환경을 제안하는 연구."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "장기 게임 에이전트에서 휴리스틱 학습 효과 평가 연구",
+        "url": "https://huggingface.co/papers/2610.12341",
+        "source": "HF Daily Papers",
+        "reason": "장기 게임 에이전트에서 휴리스틱 학습 효과를 평가하는 연구."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "병렬 초안 기반 추측 디코딩 컨텍스트 보정 방법",
+        "url": "https://huggingface.co/papers/2610.12570",
+        "source": "HF Daily Papers",
+        "reason": "병렬 초안 기반 추측 디코딩을 컨텍스트로 보정하는 방법 제시."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "SoftwareGym: 다양한 합성 소프트웨어 환경으로 에이전트 훈련 확장",
+        "url": "https://huggingface.co/papers/2610.12611",
+        "source": "HF Daily Papers",
+        "reason": "다양한 합성 소프트웨어 환경을 활용한 컴퓨터 사용 에이전트 대규모 훈련 프레임워크."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "사티아 나델라, AI 모델 외부 통제 수단 강조",
+        "url": "https://byline.network/2026/10/satia/",
+        "source": "바이라인네트워크",
+        "reason": "마이크로소프트 CEO가 모델 내 정렬보다 외부 통제 수단을 강조하는 발언."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "MS 대통령, 영국이 AI 규제 이끌기에 적합하다고 주장",
+        "url": "https://techcrunch.com/2026/10/12/microsoft-president-says-uk-is-best-placed-to-drive-ai-regulation/",
+        "source": "TechCrunch AI",
+        "reason": "MS 대통령이 영국이 AI 규제를 이끌기에 적합하다고 주장."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "GitHub Copilot 초보자 가이드: 코드베이스에 맞춤 지시 추가",
+        "url": "https://github.blog/ai-and-ml/github-copilot/github-copilot-app-for-beginners-how-to-teach-copilot-about-your-codebase/",
+        "source": "GitHub Blog (AI & ML)",
+        "reason": "초보자를 위한 Copilot 맞춤 지시 및 스킬 추가 방법 안내."
+      }
+    ]
   }
 ]
