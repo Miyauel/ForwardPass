@@ -108,7 +108,9 @@ def chat_json(provider: Provider, model: str, system: str, user: str, timeout: f
         raise LLMError(f"JSON 파싱 실패: {e}") from e
 
 
-def run_with_fallback(day: str, system: str, user: str, validate, scoring: bool = False) -> tuple[dict, str]:
+def run_with_fallback(
+    day: str, system: str, user: str, validate, scoring: bool = False, timeout: float = 120
+) -> tuple[dict, str]:
     """
     제공자·모델을 차례로 시도해 첫 성공 결과를 돌려준다.
     validate(data) 가 예외를 던지면 실패로 보고 다음으로 넘어간다.
@@ -129,7 +131,7 @@ def run_with_fallback(day: str, system: str, user: str, validate, scoring: bool 
         for model in provider.models_for(scoring):
             label = f"{provider.name}/{model}"
             try:
-                data = chat_json(provider, model, system, user)
+                data = chat_json(provider, model, system, user, timeout=timeout)
                 validate(data)
                 print(f"  [ok]   {label}")
                 return data, label

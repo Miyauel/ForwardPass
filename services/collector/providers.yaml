@@ -18,6 +18,8 @@ providers:
     key_env: GEMINI_API_KEY
     models: [gemini-flash-latest, gemini-flash-lite-latest]
     json_mode: true
+    # lite 는 "3점 이상 모두 돌려줘" 같은 지시를 잘 안 지켜 채점에서 뺀다 (상세 작성에는 쓴다)
+    scoring_models: [gemini-flash-latest]
 
   # 분당 8,000 토큰 제한: 상세 작성(입력 작음)은 잘 되고, 큰 요약 입력은 실패할 수 있다
   - name: groq

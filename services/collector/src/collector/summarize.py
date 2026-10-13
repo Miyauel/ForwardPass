@@ -8,6 +8,7 @@ MAX_ENTRIES = 30  # 점수 부풀리기 방지선. 실제 개수는 중요도가
 MIN_IMPORTANCE = 3  # 새 브리핑: 이 점수 이상은 모두 발행 ('알아두면 좋은 것'까지 담는다)
 SUPPLEMENT_IMPORTANCE = 4  # 이미 다른 주체가 쓴 브리핑에 보탤 때는 이 점수 이상만
 MAX_CANDIDATES = 45  # 응답 파싱 안전 한도
+SCORING_TIMEOUT = 300  # 3점 이상을 모두 돌려받아 응답이 길다
 # 무료 티어의 분당 토큰 한도를 고려해 입력 크기를 제한한다
 MAX_INPUT_ITEMS = 100
 MAX_EXCERPT_CHARS = 220
@@ -149,11 +150,16 @@ def summarize(
     covered: 이미 발행한 소식 제목 (같은 소식을 다른 URL 로 다시 고르지 않게)
     """
     known_urls = {it.url for it in items}
+    # 후보를 너무 적게 돌려주는 응답(지시 무시·잘린 응답)은 실패로 보고 다음 모델로 넘긴다.
+    # 입력 8건당 1개, 최대 10개 (86건이면 10개). 정말 조용한 날은 입력 자체가 적어 기준도 낮아진다
+    min_candidates = min(10, max(1, min(len(items), MAX_INPUT_ITEMS) // 8))
 
     def validate(data: dict) -> None:
         if not data.get("headline") or not data.get("summary"):
             raise ValueError("headline/summary 누락")
         scored = _parse_scored(data, known_urls)
+        if len(scored) < min_candidates:
+            raise ValueError(f"후보가 너무 적음 ({len(scored)}개 < {min_candidates}개)")
         if data.get("entries") and not scored:
             raise ValueError("유효한 항목이 없음 (URL 불일치 또는 형식 오류)")
         if scored and not any(s.importance for s in scored):
@@ -162,7 +168,7 @@ def summarize(
             raise ValueError("제목이 한국어가 아님")
 
     data, generator = run_with_fallback(
-        day, _system_prompt(), _build_input(items, covered or []), validate, scoring=True
+        day, _system_prompt(), _build_input(items, covered or []), validate, scoring=True, timeout=SCORING_TIMEOUT
     )
     candidates = [s for s in _parse_scored(data, known_urls) if _has_hangul(s.entry.title)]
     picked, capped = select(candidates, max_entries, min_importance)
