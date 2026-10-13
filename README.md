@@ -57,8 +57,9 @@ npm run dev          # 사이트 로컬 실행 (http://localhost:4321)
 시각은 예약 시각이다. GitHub 예약 실행은 몇 시간씩 늦게 시작하기도 해서 자체 크롤링이 에이전트보다 늦게 올 수 있고,
 그래도 순서와 상관없이 동작한다. 보조 실행은 앞 실행이 빠진 날만 실제로 일한다.
 
-- **자체 크롤링**: 무료 LLM 여러 개(Gemini, Groq, OpenRouter, Mistral)를 날짜별로 순환하고
-  실패하면 자동 폴백한다. 제공자·모델은 `services/collector/providers.yaml`에서 관리한다.
+- **자체 크롤링**: 무료 LLM 여러 개(Gemini, Groq, OpenRouter, Mistral)를 쓰고 실패하면 자동 폴백한다.
+  채점(하루 한 번)은 고정 순서의 지정 모델로, 상세 작성은 날짜·항목마다 시작 제공자를 돌려 한도를 골고루 쓴다.
+  상세 작성은 20분 예산을 넘으면 남은 항목을 요약만 발행한다. 제공자·모델은 `services/collector/providers.yaml`에서 관리한다.
 - **고르는 기준**: 후보마다 중요도 1~5점을 매겨 **3점 이상은 모두** 싣는다(2점 이하는 제외). 개수는 고정이 아니라
   그날 소식의 무게에 따라 달라진다 (상한 30개는 점수 부풀리기 방지선, 걸리면 Actions 경고). 채점 기록은 `content/state/selection/<날짜>.json`.
 - **Claude · Codex**: [AGENTS.md](AGENTS.md)의 절차대로 빠진 소식을 보탠다.
@@ -113,7 +114,7 @@ npm run notify -- --dry-run   # 보낼 메시지 미리보기
 
 ## 소스 추가
 
-`services/collector/sources.yaml`에 추가한다. 현재 44개 소스를 수집한다.
+`services/collector/sources.yaml`에 추가한다. 현재 45개 소스를 수집한다.
 
 | 영역 | 소스 |
 |---|---|
@@ -125,7 +126,7 @@ npm run notify -- --dry-run   # 보낼 메시지 미리보기
 | 국내 | GeekNews, AI타임스, ZDNet Korea, 바이라인네트워크, 네이버 D2·토스·당근·카카오 기술 블로그 (AI 글만) |
 | 커뮤니티 | Hacker News, Reddit (r/LocalLLaMA·r/ClaudeAI 한 번에), Lobsters |
 | 연구 | HF Daily Papers, arXiv cs.AI |
-| 오픈소스·모델 | GitHub Trending, Trendshift, HF 트렌딩 모델 |
+| 오픈소스·모델 | GitHub Trending (일간·주간), Trendshift, HF 트렌딩 모델 |
 | 개발 도구 릴리스 | Claude Code, Codex CLI, Ollama, vLLM |
 
 - RSS가 있으면 `type: rss` 한 줄로 끝난다 (가장 안정적)

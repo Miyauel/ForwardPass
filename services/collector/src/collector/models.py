@@ -27,6 +27,7 @@ class DigestEntry:
     by: str = ""  # 작성 주체: crawler/<provider>/<model> | claude | codex
     detail: str = ""  # 상세 페이지 본문 (Markdown). 없으면 상세 페이지를 만들지 않는다
     image: str = ""  # 원문 대표 이미지 URL (og:image). 내려받지 않고 원본 주소를 그대로 쓴다
+    importance: int = 0  # merge 때만 쓴다: 5점 항목은 맨 위에 놓인다 (파일에는 저장하지 않음)
 
     @property
     def id(self) -> str:

@@ -284,6 +284,8 @@ def merge_entries(
     - 하루 최대 MAX_DAILY_ENTRIES 개
     - headline/summary 를 주면 교체한다 (마지막 작성 주체가 하루 전체를 보고 다시 쓰는 용도)
     - detail 이 있으면 상세 파일을 만든다. 오늘 이미 있는 항목이라도 상세가 없으면 상세만 붙인다
+    - importance 5 항목(업계 흐름을 바꾸는 발표)은 맨 위에, 나머지는 맨 아래에 붙는다.
+      늦게 보탠 큰 소식이 목록 끝에 묻히지 않게 하려는 것이다
     """
     digest = load_digest(day)
     if digest is None:
@@ -297,6 +299,7 @@ def merge_entries(
         taken.setdefault(normalize_url(e.url), f"{e.date} 에 발행됨 ({e.by})")
 
     added, skipped, details = [], [], []  # details: (entry, detail)
+    top = 0  # 이번 merge 에서 맨 위에 넣은 5점 항목 수 (넣은 순서 유지)
     for e in new_entries:
         key = normalize_url(e.url)
         if not e.url or not e.title or not e.summary:
@@ -310,7 +313,11 @@ def merge_entries(
         else:
             e.by = by
             e.tags = [t.lower().strip() for t in e.tags if t.strip()][:3]
-            digest.entries.append(e)
+            if e.importance >= 5:
+                digest.entries.insert(top, e)
+                top += 1
+            else:
+                digest.entries.append(e)
             taken[key] = "이번 merge 에서 추가됨"
             added.append(e)
             if e.detail:

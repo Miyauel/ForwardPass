@@ -25,6 +25,7 @@ summarize 는 오늘 크롤러 항목이 이미 있으면 건너뛴다 (--force 
 
 import argparse
 import sys
+import time
 
 from . import config, store
 from .fetch import fetch_all
@@ -143,18 +144,29 @@ def cmd_images(day: str) -> int:
     return 0
 
 
+DETAIL_BUDGET_SECONDS = 20 * 60  # 상세 작성 전체 시간 예산. 넘으면 남은 항목은 요약만 발행한다
+
+
 def _write_details(day: str, entries) -> None:
-    """추가된 항목마다 원문 본문을 가져와 상세를 쓴다. 실패한 항목은 요약만 남는다."""
+    """
+    추가된 항목마다 원문 본문을 가져와 상세를 쓴다. 실패한 항목은 요약만 남는다.
+    느린 제공자가 걸린 날에도 발행이 늦어지지 않게 시간 예산을 둔다
+    (상세가 빠진 항목은 Claude·Codex 가 같은 URL 로 detail 만 보내 나중에 붙일 수 있다).
+    """
     from .article import fetch_article
     from .summarize import write_detail
 
-    for e in entries:
+    deadline = time.monotonic() + DETAIL_BUDGET_SECONDS
+    for i, e in enumerate(entries):
+        if time.monotonic() > deadline:
+            print(f"  [detail skip] 시간 예산({DETAIL_BUDGET_SECONDS // 60}분) 초과로 남은 {len(entries) - i}개는 요약만 발행")
+            break
         text = fetch_article(e.url)
         if not text:
             print(f"  [detail skip] {e.title} — 원문 본문을 가져오지 못함")
             continue
         try:
-            detail, generator = write_detail(day, e, text)
+            detail, generator = write_detail(day, e, text, offset=i)
         except Exception as ex:
             print(f"  [detail fail] {e.title} — {str(ex)[:80]}")
             continue
@@ -179,8 +191,9 @@ def cmd_merge(day: str, file: str | None, by: str | None) -> int:
     """
     에이전트(Claude/Codex)가 쓴 항목 JSON 을 오늘 다이제스트에 보탠다.
     JSON: {"headline"?: str, "summary"?: str,
-           "entries": [{"title", "url", "source", "summary", "tags": [..], "detail"?: str}]}
+           "entries": [{"title", "url", "source", "summary", "tags": [..], "detail"?: str, "importance"?: int}]}
     오늘 이미 있는 URL 이라도 상세가 없으면 detail 만 붙는다.
+    importance 5 항목은 맨 위에, 나머지는 맨 아래에 붙는다.
     """
     import json
     from pathlib import Path
@@ -191,7 +204,7 @@ def cmd_merge(day: str, file: str | None, by: str | None) -> int:
         print("[merge] --file 과 --by 가 필요합니다. 예: collector merge --by claude --file /tmp/claude.json")
         return 2
     data = json.loads(Path(file).read_text("utf-8"))
-    fields = ("title", "url", "source", "summary", "tags", "detail", "image")
+    fields = ("title", "url", "source", "summary", "tags", "detail", "image", "importance")
     entries = [DigestEntry(**{k: e[k] for k in fields if k in e}) for e in data.get("entries", [])]
     try:
         merged = store.merge_entries(day, entries, by=by, headline=data.get("headline"), summary=data.get("summary"))
@@ -272,7 +285,8 @@ def cmd_check(day: str) -> int:
             reason = "형식 오류 (공백·한글 포함)" if p.raw_key else "없음"
             print(f"  [skip] {p.name}: {p.key_env} {reason}")
             continue
-        for model in p.models:
+        # 상세용 models 와 채점용 scoring_models 를 모두 확인한다
+        for model in dict.fromkeys(p.models + (p.scoring_models or [])):
             try:
                 chat_json(p, model, "JSON 으로만 답한다.", '{"ok": true} 를 그대로 출력', timeout=30)
                 print(f"  [ok]   {p.name}/{model}")

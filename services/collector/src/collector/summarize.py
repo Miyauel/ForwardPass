@@ -210,8 +210,11 @@ DETAIL_PROMPT = """너는 AI 기술 뉴스 에디터다.
 반드시 {"detail": "<Markdown>"} JSON 으로만 답한다."""
 
 
-def write_detail(day: str, entry: DigestEntry, article_text: str) -> tuple[str, str]:
-    """원문 본문으로 상세 Markdown 을 쓴다. 반환: (detail, "provider/model")"""
+def write_detail(day: str, entry: DigestEntry, article_text: str, offset: int = 0) -> tuple[str, str]:
+    """
+    원문 본문으로 상세 Markdown 을 쓴다. 반환: (detail, "provider/model")
+    offset: 항목 순번. 항목마다 시작 제공자를 바꿔 한 제공자의 분당 한도에 몰리지 않게 한다.
+    """
     user = json.dumps(
         {"title": entry.title, "summary": entry.summary, "article": article_text},
         ensure_ascii=False,
@@ -222,7 +225,7 @@ def write_detail(day: str, entry: DigestEntry, article_text: str) -> tuple[str, 
         if len(detail) < 200 or "## 핵심 내용" not in detail:
             raise ValueError("상세 형식 불일치")
 
-    data, generator = run_with_fallback(day, DETAIL_PROMPT, user, validate)
+    data, generator = run_with_fallback(day, DETAIL_PROMPT, user, validate, offset=offset)
     detail = str(data["detail"]).strip()
     # 모델이 앞에 기사 제목 등을 덧붙이면 '## 핵심 내용' 앞부분을 잘라낸다
     detail = detail[detail.index("## 핵심 내용"):]

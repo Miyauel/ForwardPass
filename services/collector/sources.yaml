@@ -268,6 +268,15 @@ sources:
     limit: 10
     keywords: [ai]
 
+  # 일간 트렌딩은 9~10개뿐이고 하루 한 번만 보므로, 한 주 내내 꾸준히 뜬 저장소를 놓칠 수 있다.
+  # 주간 목록으로 보완한다 (7일 중복 제거라 같은 저장소는 한 번만 들어온다)
+  - name: GitHub Trending (Weekly)
+    type: github_trending
+    url: https://github.com/trending?since=weekly
+    category: repo
+    limit: 6
+    keywords: [ai]
+
   - name: Trendshift
     type: trendshift
     category: repo

@@ -60,11 +60,14 @@ def available_providers() -> list[Provider]:
     return [p for p in load_providers() if p.api_key]
 
 
-def rotation_order(day: str, providers: list[Provider]) -> list[Provider]:
-    """날짜에 따라 시작 제공자를 바꾼다. 나머지는 원래 순서대로 폴백."""
+def rotation_order(day: str, providers: list[Provider], offset: int = 0) -> list[Provider]:
+    """
+    날짜에 따라 시작 제공자를 바꾼다. 나머지는 원래 순서대로 폴백.
+    offset: 같은 날 여러 번 부를 때(항목별 상세) 시작 제공자를 한 칸씩 밀어 한 곳에 몰리지 않게 한다.
+    """
     if not providers:
         return []
-    start = date.fromisoformat(day).toordinal() % len(providers)
+    start = (date.fromisoformat(day).toordinal() + offset) % len(providers)
     return providers[start:] + providers[:start]
 
 
@@ -109,18 +112,18 @@ def chat_json(provider: Provider, model: str, system: str, user: str, timeout: f
 
 
 def run_with_fallback(
-    day: str, system: str, user: str, validate, scoring: bool = False, timeout: float = 120
+    day: str, system: str, user: str, validate, scoring: bool = False, timeout: float = 120, offset: int = 0
 ) -> tuple[dict, str]:
     """
     제공자·모델을 차례로 시도해 첫 성공 결과를 돌려준다.
     validate(data) 가 예외를 던지면 실패로 보고 다음으로 넘어간다.
     scoring=True (선별 채점): 날짜 순환 없이 providers.yaml 순서대로, scoring_models 를 쓴다.
       채점 기준이 날마다 흔들리지 않게 하려는 것이다.
-    scoring=False (상세 작성 등): 날짜별로 시작 제공자를 순환해 무료 한도를 골고루 쓴다.
+    scoring=False (상세 작성 등): 날짜 + offset 으로 시작 제공자를 순환해 무료 한도를 골고루 쓴다.
     반환: (data, "provider/model")
     """
     providers = available_providers()
-    order = providers if scoring else rotation_order(day, providers)
+    order = providers if scoring else rotation_order(day, providers, offset)
     if not order:
         raise LLMError(
             "사용 가능한 LLM 제공자가 없습니다. .env 또는 GitHub Secrets 에 API 키를 하나 이상 넣으세요."

@@ -2,7 +2,7 @@
 #
 # 동작 방식
 #   - key_env 에 해당하는 환경변수가 없는 제공자는 건너뛴다
-#   - 상세 작성: 날짜별로 시작 제공자가 순환한다 (골고루 사용)
+#   - 상세 작성: 날짜와 항목 순번에 따라 시작 제공자가 순환한다 (골고루 사용, 한 곳에 몰리지 않게)
 #   - 선별 채점(하루 한 번): 순환 없이 위에서부터, scoring_models 가 있으면 그 모델만 쓴다 (기준을 일정하게)
 #   - 실패하면(429·5xx·타임아웃·잘못된 JSON) 같은 제공자의 다음 모델 → 다음 제공자 순으로 넘어간다
 #   - models 는 위에서부터 시도한다. 모델이 단종·유료화되면 목록만 고치면 된다
@@ -16,10 +16,13 @@ providers:
   - name: gemini
     base_url: https://generativelanguage.googleapis.com/v1beta/openai
     key_env: GEMINI_API_KEY
-    models: [gemini-flash-latest, gemini-flash-lite-latest]
+    # 무료 한도(2026-10): flash 분당 5회·하루 20회, flash-lite 분당 15회·하루 500회
+    # flash 는 하루 한 번인 채점에만 아껴 쓰고, 상세 작성(항목 수만큼 호출)은 lite 가 맡는다
+    models: [gemini-flash-lite-latest]
     json_mode: true
-    # lite 는 "3점 이상 모두 돌려줘" 같은 지시를 잘 안 지켜 채점에서 뺀다 (상세 작성에는 쓴다)
-    scoring_models: [gemini-flash-latest]
+    # lite 는 "3점 이상 모두 돌려줘" 같은 지시를 잘 안 지켜 채점에서 뺀다.
+    # 2.5 flash 는 한도가 따로라 최신 flash 가 막힌 날의 예비로 둔다
+    scoring_models: [gemini-flash-latest, gemini-2.5-flash]
 
   # 분당 8,000 토큰 제한: 상세 작성(입력 작음)은 잘 되고, 큰 요약 입력은 실패할 수 있다
   - name: groq

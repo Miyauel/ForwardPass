@@ -35,7 +35,7 @@ _ARXIV_PREFIX_RE = re.compile(r"^arXiv:\S+\s+Announce Type:\s*\S+\s+Abstract:\s*
 # keywords: ai 를 쓰면 이 목록으로 대체된다
 AI_KEYWORDS = [
     "AI", "LLM", "GPT", "Claude", "Gemini", "Llama", "Qwen", "DeepSeek", "Mistral",
-    "OpenAI", "Anthropic", "agent", "agents", "agentic", "MCP", "RAG", "inference",
+    "OpenAI", "Anthropic", "Codex", "Cursor", "agent", "agents", "agentic", "MCP", "RAG", "inference",
     "transformer", "diffusion", "embedding", "fine-tune", "fine-tuning", "model", "models",
     "machine learning", "deep learning", "neural", "prompt", "chatbot", "copilot",
     "인공지능", "생성형", "에이전트", "모델", "머신러닝", "딥러닝", "챗봇", "언어모델",
@@ -192,8 +192,15 @@ def fetch_github_trending(client: httpx.Client, src: dict) -> list[Item]:
         desc = row.p.get_text(" ", strip=True) if row.p else ""
         lang = row.select_one("[itemprop=programmingLanguage]")
         stars = row.select_one("span.d-inline-block.float-sm-right")
-        meta = ", ".join(x.get_text(" ", strip=True) for x in (lang, stars) if x)
-        items.append(_item(src, repo, f"https://github.com/{repo}", None, f"{desc} ({meta})" if meta else desc))
+        # 기간 스타만으로는 규모를 알 수 없어(하루 4천 스타인 17만 스타 저장소 등) 누적 스타·포크도 붙인다
+        total = row.select_one('a[href$="/stargazers"]')
+        forks = row.select_one('a[href$="/forks"]')
+        meta = ", ".join(
+            [x.get_text(" ", strip=True) for x in (lang, stars) if x]
+            + [f"{label} {x.get_text(strip=True)}" for label, x in (("total stars", total), ("forks", forks)) if x]
+        )
+        # 채점 입력은 발췌 앞부분만 쓰므로 수치를 앞에 둔다 (설명이 길어도 잘리지 않게)
+        items.append(_item(src, repo, f"https://github.com/{repo}", None, f"({meta}) {desc}" if meta else desc))
     return items
 
 
