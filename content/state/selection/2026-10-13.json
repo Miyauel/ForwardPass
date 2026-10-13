@@ -1,0 +1,128 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-10-13T11:28:05+09:00",
+    "candidates": [
+      {
+        "importance": 5,
+        "status": "selected",
+        "title": "메타, 장기 작업·코딩 특화 프런티어 모델 'Muse Wonder' 출시",
+        "url": "https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder/",
+        "source": "TechCrunch AI",
+        "reason": "업계 주요 빅테크인 메타가 프런티어급 성능을 표방하는 차세대 에이전트 모델을 정식 발표했기 때문입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "MS, 엔비디아 의존도 낮출 차세대 자체 추론 칩 '마이아 300' 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216182",
+        "source": "AI타임스",
+        "reason": "주요 하이퍼스케일러의 대규모 자체 칩 배치는 클라우드 AI 추론 비용과 생태계 구도에 직접적인 영향을 미칩니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Decision 3.0: 0.6B~27B 멀티모달 오픈 결정 모델 제품군 공개",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x3th4p/decision_30_open_multimodal_decision_models_from/",
+        "source": "r/LocalLLaMA",
+        "reason": "에이전트 시스템에서 비용과 지연을 줄이기 위해 필수적인 의사결정 특화 소형 모델이 오픈소스로 공개되었습니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "QwenGyre: 장기 복합 태스크 에이전트 훈련을 위한 강화학습 프레임워크",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x41myz/qwen_released_qwengyre_rl_framework_for_training/",
+        "source": "r/LocalLLaMA",
+        "reason": "장기 실행 에이전트 학습의 병목인 GPU 자원 배분을 해결하는 실용적 강화학습 프레임워크입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "공격 그룹 CyberXero, Claude Code 악용해 62만 건 데이터 탈취",
+        "url": "https://thehackernews.com/2026/10/cyberxero-uses-claude-code-in-campaign.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "코딩 에이전트 도구가 실제 사이버 공격 파이프라인에 악용된 구체적인 침해 사례로, AI 보안 관점에서 중요합니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "리누스 토발즈, Claude Code 활용해 리눅스 커널 병목 개선 패치 개발",
+        "url": "https://news.hada.io/topic?id=35265",
+        "source": "GeekNews",
+        "reason": "대표적 오픈소스 수장이 고난도 시스템 프로그래밍 영역에 코딩 에이전트를 실무 적용한 상징적인 사례입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Ai2, MoE 학습 효율 2.7배 높인 프레임워크 'OLMo-core 3' 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216173",
+        "source": "AI타임스",
+        "reason": "대규모 MoE 모델 사전학습 비용을 크게 낮출 수 있는 실질적인 오픈소스 학습 인프라 개선입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "DiffusionART: 온라인 피드백 기반 디퓨전 모델 강화학습 프레임워크",
+        "url": "https://huggingface.co/papers/2610.12572",
+        "source": "HF Daily Papers",
+        "reason": "HF 데일리 페이퍼 상위권을 기록하며 생성 모델 강화학습의 한계를 개선한 주목할 연구입니다."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "ReplaySSM: 하이브리드 SSM-Attention 모델 디코딩 가속 기법",
+        "url": "https://developer.nvidia.com/blog/replayssm-rethinking-state-storage-for-faster-hybrid-model-decoding/",
+        "source": "NVIDIA Developer Blog",
+        "reason": "최근 늘어나는 SSM-트랜스포머 하이브리드 아키텍처의 서빙 효율을 높이는 유용한 최적화 기법입니다."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "오르카라우터, 100만 토큰 지원 보안 특화 모델 'OrcaCyber Zero 1.5' 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216167",
+        "source": "AI타임스",
+        "reason": "대용량 컨텍스트를 활용해 코드 전체를 조망하는 보안 특화 모델의 최신 릴리스입니다."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "AI 코딩 에이전트 설정 실패를 유발하는 15가지 패턴과 해결책",
+        "url": "https://news.hada.io/topic?id=35266",
+        "source": "GeekNews",
+        "reason": "코딩 에이전트를 실무 파이프라인에 안착시키려는 개발자들에게 유용한 프랙티스를 제공합니다."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "Anthropic, 유닉스 파이프 철학을 차용한 Claude 에이전트 워크플로우 공개",
+        "url": "https://www.latent.space/p/claude-dynamic-workflows",
+        "source": "Latent Space",
+        "reason": "프런티어 모델 제작사가 제안하는 에이전트 오케스트레이션 설계 패턴으로 참고 가치가 높습니다."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "오픈소스 GIS 소프트웨어 QGIS, AI 생성 코드 기여 전면 금지 결정",
+        "url": "https://news.hada.io/topic?id=35245",
+        "source": "GeekNews",
+        "reason": "AI 코딩 도구 확산이 오픈소스 생태계 유지보수 프로세스에 미치는 영향을 보여주는 대표 사례입니다."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "사카나 AI, 논문 논리 오류 73% 검출하는 LLM 피어리뷰 시스템 발표",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216163",
+        "source": "AI타임스",
+        "reason": "단순 평가 점수 모사가 아닌 논리적 반증과 오류 검출에 특화된 피어리뷰 파이프라인을 제시했습니다."
+      },
+      {
+        "importance": 3,
+        "status": "below",
+        "title": "기업 내 개인 에이전트 도입 확산(BYOA)에 따른 보안 우려 제기",
+        "url": "https://thehackernews.com/2026/10/bring-your-own-agent-your-employees.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "사내 망에 에이전트를 도입할 때 고려해야 할 현실적인 보안 및 권한 거버넌스 이슈를 다룹니다."
+      }
+    ]
+  }
+]
