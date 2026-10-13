@@ -124,5 +124,51 @@
         "reason": "사내 망에 에이전트를 도입할 때 고려해야 할 현실적인 보안 및 권한 거버넌스 이슈를 다룹니다."
       }
     ]
+  },
+  {
+    "by": "crawler/gemini/gemini-flash-lite-latest",
+    "at": "2026-10-13T12:03:04+09:00",
+    "candidates": [
+      {
+        "importance": 5,
+        "status": "selected",
+        "title": "메타, 첫 프런티어 모델 '뮤즈 원더' 및 '뮤즈 원더 풀' 출시",
+        "url": "https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder/",
+        "source": "TechCrunch AI",
+        "reason": "메타가 오랜만에 발표한 대형 프런티어 모델이자 업계 판도를 흔들 수 있는 중요 발표임."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "마이크로소프트, 자체 AI 칩 '마이아 300' 대규모 배치 선언",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216182",
+        "source": "AI타임스",
+        "reason": "빅테크의 자체 실리콘 칩 대규모 도입 선언으로 인프라 및 하드웨어 생태계에 큰 변화를 예고함."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "리누스 토발즈, Claude Code 활용해 Linux 커널 병목 개선 작업 진행",
+        "url": "https://news.hada.io/topic?id=35265",
+        "source": "GeekNews",
+        "reason": "오픈소스 거물이 AI 코딩 에이전트를 실무 커널 개발에 적극 활용하는 구체적이고 상징적인 사례임."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "사카나 AI, LLM 기반 동료 검토 시스템으로 논문 핵심 오류 73% 적발",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216163",
+        "source": "AI타임스",
+        "reason": "LLM의 고차원 논리 검증 및 학술적 활용 가능성을 크게 높인 주목할 만한 연구 성과임."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Ai2, MoE 학습 효율 2.7배 높인 오픈소스 프레임워크 '올모 코어 3' 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216173",
+        "source": "AI타임스",
+        "reason": "MoE 모델 학습 효율을 크게 개선한 실무 오픈소스 프레임워크 출시로 개발자에게 직접적 도움을 줌."
+      }
+    ]
   }
 ]
