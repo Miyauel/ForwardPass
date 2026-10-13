@@ -67,7 +67,7 @@ SUPPLEMENT_ENTRIES = 5  # 이미 다이제스트가 있을 때 크롤러가 보�
 def cmd_summarize(day: str, force: bool = False) -> int:
     """자체 크롤링 결과를 무료 LLM 으로 요약해 오늘 다이제스트에 보탠다."""
     from .llm import LLMError
-    from .summarize import MAX_ENTRIES, MIN_ENTRIES, summarize
+    from .summarize import MAX_ENTRIES, MIN_IMPORTANCE, SUPPLEMENT_IMPORTANCE, summarize
 
     if not store.raw_path(day).exists():
         print(f"[summarize] raw 파일이 없습니다: {day}. 먼저 collect 를 실행하세요.")
@@ -82,16 +82,16 @@ def cmd_summarize(day: str, force: bool = False) -> int:
         return 0
     taken = {store.normalize_url(e.url) for e in existing.entries} if existing else set()
     items = [it for it in store.load_raw(day) if store.normalize_url(it.url) not in taken]
-    # 다른 주체가 이미 쓴 날엔 4점 이상인 빠진 소식만 조금 보탠다 (3점 채우기 없음)
+    # 새 브리핑은 3점 이상 모두, 다른 주체가 이미 쓴 날엔 4점 이상인 빠진 소식만 조금 보탠다
     room = config.MAX_DAILY_ENTRIES - (len(existing.entries) if existing else 0)
     max_entries = min(SUPPLEMENT_ENTRIES, room) if existing else min(MAX_ENTRIES, room)
-    min_entries = 0 if existing else MIN_ENTRIES
+    min_importance = SUPPLEMENT_IMPORTANCE if existing else MIN_IMPORTANCE
     if not items or max_entries <= 0:
         print("[summarize] 새로 요약할 항목이 없거나 오늘 항목이 가득 차 건너뜁니다.")
         return 0
     covered = [e.title for e in store.published_entries(day, include_today=True)]
     try:
-        result = summarize(day, items, covered=covered, max_entries=max_entries, min_entries=min_entries)
+        result = summarize(day, items, covered=covered, max_entries=max_entries, min_importance=min_importance)
     except LLMError as e:
         print(f"[summarize] 실패: {e}")
         return 1
@@ -99,13 +99,13 @@ def cmd_summarize(day: str, force: bool = False) -> int:
     counts = {n: sum(1 for c in result.candidates if c.importance == n) for n in (5, 4, 3)}
     print(f"[summarize] 후보 {len(result.candidates)}개 채점 (5점 {counts[5]}, 4점 {counts[4]}, 3점 {counts[3]})"
           f" → 발행 {len(result.entries)}개")
-    if result.capped_urls:
+    if result.capped_urls and not existing:  # 보탬 모드의 5개 제한은 의도된 것이라 경고하지 않는다
         # GitHub Actions 경고로 표시된다. 자주 뜨면 점수가 부풀려졌다는 신호라 기준을 점검한다
-        print(f"::warning::중요도 4점 이상 {len(result.entries) + len(result.capped_urls)}개 중"
+        print(f"::warning::중요도 {min_importance}점 이상 {len(result.entries) + len(result.capped_urls)}개 중"
               f" 상한 {max_entries}개만 발행했습니다 ({len(result.capped_urls)}개 제외)."
               f" content/state/selection/{day}.json 에서 확인하세요.")
     if not result.entries:
-        print("[summarize] 발행 기준(중요도 4점 이상)을 넘는 새 소식이 없습니다.")
+        print(f"[summarize] 발행 기준(중요도 {min_importance}점 이상)을 넘는 새 소식이 없습니다.")
         return 0
 
     # 이미 다른 주체가 쓴 다이제스트가 있으면 헤드라인은 유지하고 항목만 보탠다

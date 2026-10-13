@@ -5,10 +5,9 @@ from .llm import run_with_fallback
 from .models import DigestEntry, Item
 
 MAX_ENTRIES = 30  # 점수 부풀리기 방지선. 실제 개수는 중요도가 정하고, 넘으면 경고를 남긴다
-MIN_IMPORTANCE = 4  # 이 점수 이상만 발행
-MIN_ENTRIES = 8  # 새 브리핑은 최소 이만큼 (4점 이상이 적으면 3점으로 채운다)
-MAX_CANDIDATES = 45  # 응답 파싱 안전 한도 (4점 이상 전부 + 3점 일부)
-MAX_THREE_POINT = 10  # LLM 이 돌려줄 3점 후보 수 (조용한 날 채우기·기록용)
+MIN_IMPORTANCE = 3  # 새 브리핑: 이 점수 이상은 모두 발행 ('알아두면 좋은 것'까지 담는다)
+SUPPLEMENT_IMPORTANCE = 4  # 이미 다른 주체가 쓴 브리핑에 보탤 때는 이 점수 이상만
+MAX_CANDIDATES = 45  # 응답 파싱 안전 한도
 # 무료 티어의 분당 토큰 한도를 고려해 입력 크기를 제한한다
 MAX_INPUT_ITEMS = 100
 MAX_EXCERPT_CHARS = 220
@@ -22,6 +21,8 @@ IMPORTANCE_RUBRIC = """중요도 기준 (AI 를 활용·개발하는 실무 개�
 3 = 알아두면 좋은 정도. 소규모 업데이트, 의견·후기 글, 일반적인 연구, 흥미로운 개인 프로젝트
 2 = 특정 관심층에만 의미. 좁은 주제의 논문, 투자·인사 소식, 행사
 1 = 홍보성·가십·AI 와 거의 무관
+AI 보안 이슈(프롬프트 인젝션, 에이전트·MCP 취약점, AI 악용 공격, AI 도입 보안 거버넌스)는 4점 이상이다.
+코딩 에이전트·LLM 을 실무에 쓰는 구체적인 기법·가이드·패턴 정리는 4점이다.
 점수는 정직하게 매긴다. 개수를 채우려고 점수를 올리지 않는다."""
 
 
@@ -33,15 +34,15 @@ already_covered 는 오늘과 최근 며칠 동안 이미 발행한 소식의 �
 {IMPORTANCE_RUBRIC}
 
 할 일:
-1. items 를 위 기준으로 채점한다. 4점 이상인 후보는 빠짐없이 모두, 3점 후보는 가장 나은 것 최대 {MAX_THREE_POINT}개를
-   점수가 높은 순으로 돌려준다. 같은 점수 안에서는 더 중요한 것을 앞에 둔다.
+1. items 를 위 기준으로 채점하고, 3점 이상인 후보를 빠짐없이 모두 점수가 높은 순으로 돌려준다.
+   같은 점수 안에서는 더 중요한 것을 앞에 둔다.
    같은 소식이 여러 출처에 있으면 하나로 합치고 공식 출처의 URL 을 쓴다.
    already_covered 와 같은 소식은 URL·매체가 달라도 넣지 않는다 (새 사실이 있는 후속 소식만 예외).
 2. 각 후보에 importance(정수 1~5)와 reason(한국어 한 문장, 왜 그 점수인지)을 붙인다.
 3. title 은 한국어로 새로 쓴다 (제품명·고유명사는 원어 유지, 40자 내외).
 4. summary 는 한국어 2~3문장. 무엇이 새롭고 왜 중요한지 중심으로. 입력에 없는 사실·추측은 쓰지 않는다.
 5. 각 후보에 소문자 영문 태그 1~3개를 붙인다 (예: llm, agent, open-source, research, tooling).
-6. 4점 이상 후보를 바탕으로 오늘을 관통하는 headline(30자 내외)과 한 줄 summary 를 한국어로 쓴다.
+6. 점수가 높은 후보를 바탕으로 오늘을 관통하는 headline(30자 내외)과 한 줄 summary 를 한국어로 쓴다.
 
 반드시 아래 JSON 형식으로만 답한다. 다른 텍스트는 쓰지 않는다:
 {{"headline": str, "summary": str,
@@ -116,17 +117,13 @@ def _parse_scored(data: dict, known_urls: set[str]) -> list[Scored]:
     return sorted(scored, key=lambda s: -s.importance)[:MAX_CANDIDATES]
 
 
-def select(scored: list[Scored], max_entries: int, min_entries: int) -> tuple[list[Scored], list[Scored]]:
+def select(scored: list[Scored], max_entries: int, min_importance: int) -> tuple[list[Scored], list[Scored]]:
     """
-    4점 이상을 점수 순으로 max_entries 까지. 부족하면 3점으로 min_entries 까지 채운다.
-    반환: (발행할 것, 4점 이상인데 상한 때문에 빠진 것)
+    min_importance 이상을 점수 순으로 max_entries 까지 발행한다.
+    반환: (발행할 것, 기준은 넘었지만 상한 때문에 빠진 것)
     """
-    qualified = [s for s in scored if s.importance >= MIN_IMPORTANCE]
-    picked, capped = qualified[:max_entries], qualified[max_entries:]
-    if len(picked) < min_entries:
-        fill = [s for s in scored if s.importance == MIN_IMPORTANCE - 1]
-        picked += fill[: min_entries - len(picked)]
-    return picked, capped
+    qualified = [s for s in scored if s.importance >= min_importance]
+    return qualified[:max_entries], qualified[max_entries:]
 
 
 @dataclass
@@ -145,11 +142,10 @@ def summarize(
     items: list[Item],
     covered: list[str] | None = None,
     max_entries: int = MAX_ENTRIES,
-    min_entries: int = MIN_ENTRIES,
+    min_importance: int = MIN_IMPORTANCE,
 ) -> SummaryResult:
     """
-    후보를 채점받아 4점 이상은 모두 발행하고, 부족하면 3점으로 min_entries 까지 채운다.
-    조용한 날은 min_entries 수준, 큰 발표가 몰린 날은 그 이상으로 늘어난다.
+    후보를 채점받아 min_importance 이상은 모두 발행한다. 개수는 그날 소식에 따라 달라진다.
     covered: 이미 발행한 소식 제목 (같은 소식을 다른 URL 로 다시 고르지 않게)
     """
     known_urls = {it.url for it in items}
@@ -169,7 +165,7 @@ def summarize(
         day, _system_prompt(), _build_input(items, covered or []), validate, scoring=True
     )
     candidates = [s for s in _parse_scored(data, known_urls) if _has_hangul(s.entry.title)]
-    picked, capped = select(candidates, max_entries, min_entries)
+    picked, capped = select(candidates, max_entries, min_importance)
 
     return SummaryResult(
         headline=str(data["headline"]).strip(),
