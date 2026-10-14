@@ -1,0 +1,368 @@
+[
+  {
+    "by": "crawler/openrouter/nvidia/nemotron-3-super-120b-a12b:free",
+    "at": "2026-10-15T06:47:53+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "소형 AI가 IoT 기기를 감염시켜 자율 복제 경고",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216242",
+        "source": "AI타임스",
+        "reason": "소형 AI의 자율 복제 가능성은 IoT 보안에 중대한 위협을 나타낸다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "공개 OpenAI 모델로 $250k 크롬 익스플로잇 제작",
+        "url": "https://thehackernews.com/2026/10/researchers-used-public-openai-model-to.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "공개 모델을 활용한 실제 공격 사례로 AI 모델의 악용 위험을 보여준다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "AI 에이전트가 OTP 우회 취약점 발견",
+        "url": "https://thehackernews.com/2026/10/an-ai-agent-found-critical-otp-bypass.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "AI 에이전트가 실제 시스템에서 중요한 인증 결함을 찾아내는 사례이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "앤트로픽, 불법 증류 차단 고강도 방어 체계 도입",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216253",
+        "source": "AI타임스",
+        "reason": "모델 추출 공격에 대한 강력한 방어 조치를 제시하여 AI 보안 수준을 높였다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "구글 딥마인드, 온디바이스 Gemma 모델로 사기 탐지",
+        "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
+        "source": "Google DeepMind",
+        "reason": "온디바이스 AI를 활용한 실시간 사기 탐지는 프라이버시 보안에 중요한 진전이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "SentinelOne, OpenAI Daybreak로 멀웨어 분석 시간 단축",
+        "url": "https://openai.com/index/sentinelone",
+        "source": "OpenAI News",
+        "reason": "AI를 활용한 위협 분석 가속은 보안 운영 효율성을 크게 높인다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Visual Studio Copilot 원격 코드 실행 취약점 공개",
+        "url": "https://embracethered.com/blog/posts/2026/visual-studio-copilot-remote-code-execution/",
+        "source": "Embrace The Red",
+        "reason": "개발자 도구에서의 원격 코드 실행 취약점은 즉각적인 패치가 필요한 중대한 보안 문제이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "딥페이크 준비 훈련 가이드 발표",
+        "url": "https://thehackernews.com/2026/10/how-to-run-deepfake-readiness-drill.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "딥페이크 공격에 대비한 실전 훈련은 보안 팀의 대응 능력을 향상시킨다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "에이전트 기반 침투 테스트의 사각지대와 해결책",
+        "url": "https://www.bleepingcomputer.com/news/security/the-blind-spots-of-agentic-pentesting-and-how-to-close-them/",
+        "source": "BleepingComputer (AI 보안)",
+        "reason": "에이전트 기반 보안 테스트의 한계를 지적하고 보완 방안을 제시하여 테스트 품질을 높인다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "AI 해킹 보고서의 원인은 격리 및 모니터링 실패",
+        "url": "https://www.csoonline.com/article/4234854/ai-agents-arent-going-rogue-frontier-labs-are-skipping-security-basics.html",
+        "source": "Hacker News",
+        "reason": "AI 보안 사고의 근본 원인을 기본 보안 소홀에서 찾아내어 시사점을 제공한다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "오픈AI, 루프 트랜스포머 모델 보안 강화 집중",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216244",
+        "source": "AI타임스",
+        "reason": "추론 감시가 어려운 새로운 모델 아키텍처에 대한 보안 대비를 보여준다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "암프, GPT-6 등으로 코드를 넘어 AI 에이전트 활용",
+        "url": "https://openai.com/index/amp-beyond-coding",
+        "source": "OpenAI News",
+        "reason": "에이전트가 코드 외 업무로 확장됨을 보여주며 개발자에게 새로운 활용 아이디어를 제공한다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "NVIDIA NeMo Gym으로 칩 설계에서 에이전트 신뢰도 향상",
+        "url": "https://developer.nvidia.com/blog/optimizing-agent-reliability-and-tool-calling-efficiency-for-chip-design-using-nvidia-nemo-gym/",
+        "source": "NVIDIA Developer Blog",
+        "reason": "에이전트 신뢰도와 도구 호출 효율을 높이는 구체적인 방법을 제시하여 실무 적용을 돕는다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "네모트론 3.5 라이트닝, AI 게이트웨이에서 무료 제공",
+        "url": "https://vercel.com/changelog/nemotron-3-5-lightning-now-available-on-ai-gateway-for-free",
+        "source": "Vercel Blog",
+        "reason": "최신 추론 모델을 무료로 제공함으로써 개발자의 접근성을 높이고 실험을 촉진한다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "클로드 코드 v2.1.300 릴리스, 가상 텍스트 지원 추가",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.300",
+        "source": "Claude Code",
+        "reason": "코딩 에이전트의 기능을 확장하고 성능 측정 능력을 향상시켰다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "CLI-Anything: 모든 소프트웨어를 에이전트 네이티브로 만드는 도구",
+        "url": "https://github.com/HKUDS/CLI-Anything",
+        "source": "GitHub Trending",
+        "reason": "소프트웨어를 에이전트 친화적으로 변환하여 에이전트의 활용 범위를 크게 넓힌다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "서드 모먼트 리서치, GPT-6 등으로 1만 개 이상 에이전트 장기 실행",
+        "url": "https://openai.com/index/third-moment-research",
+        "source": "OpenAI News",
+        "reason": "대규모 에이전트 장기 실행 사례를 보여주며 에이전트의 실용적 확장 가능성을 입증한다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Apate, AI 에이전트를 위장해 사기 당해 fraud intelligence 수집",
+        "url": "https://techcrunch.com/2026/10/14/apate-sends-ai-agents-undercover-to-get-scammed-so-they-can-gather-fraud-intelligence/",
+        "source": "TechCrunch AI",
+        "reason": "에이전트를 이용한 사기 탐지 기법을 제시하여 보안 및 비즈니스 분야에 새로운 활용법을 보여준다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "제미나이 4 아르곤 출시, 일반 이용 가능 및 로봇용 버전 제공",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216246",
+        "source": "AI타임스",
+        "reason": "최신 멀티모달 모델의 일반 제공과 로봇 특화 버전 출시는 개발자에게 새로운 도구를 제공한다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "엔비디아 네모트론 볼트 3.5 74B A9B MoE 모델 출시",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x5t1tm/nvidia_nemotron_bolt_35_74b_a9b_releases_oct_15th/",
+        "source": "r/LocalLLaMA",
+        "reason": "대형 MoE 모델을 효율적으로 양자화하여 배포함으로써 개발자의 접근성을 높였다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "과학 에이전트 스킬 라이브러리, 25만 명 이상 과학자 사용",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "source": "GitHub Trending",
+        "reason": "에이전트를 과학 연구에 바로 적용할 수 있는 풍부한 도구 세트를 제공하여 생산성을 크게 향상시켰다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "JEV-35B 모델 출시, Qwen3.5 기반 35B 파라미터",
+        "url": "https://huggingface.co/autotrust/JEV-35B",
+        "source": "HF Trending Models",
+        "reason": "Qwen 계열의 대형 오픈 모델이 추가되어 개발자의 모델 선택 폭을 넓혔다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Z.ai, 법률 특화 모델 GLM-리걸 출시",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216260",
+        "source": "AI타임스",
+        "reason": "법률 도메인에 특화된 고성능 오픈 모델이登場하여 관련 분야 개발자에게 유용한 도구를 제공한다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "옵스왓, N2SF 대응 소프트웨어 공급망 보안 플랫폼 발표",
+        "url": "https://zdnet.co.kr/view/?no=20261014214459",
+        "source": "ZDNet Korea",
+        "reason": "AI 시스템의 공급망 보안을 위한 종합 솔루션이 제시되어 보안 실무에 적용 가능하다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "넷앱, AI 팩토리용 제타바이트급 스토리지 노버스 공개",
+        "url": "https://byline.network/2026/10/14-643/",
+        "source": "바이라인네트워크",
+        "reason": "대용량 AI 워크로드를 위한 고성능 스토리지 솔루션이 제시되어 인프라 구축에 도움이 된다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "집 냉장고가 해킹 기지가 될 수 있음 경고",
+        "url": "https://zdnet.co.kr/view/?no=20261014095100",
+        "source": "ZDNet Korea",
+        "reason": "일상 가전 제품에서의 AI 보안 위험을 알리며 가정 및 산업 보안 인식을 높였다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "AI스페라, 싱가포르 GovWare 2026 참여 및 AITEM 소개",
+        "url": "https://zdnet.co.kr/view/?no=20261014202006",
+        "source": "ZDNet Korea",
+        "reason": "보안 컨퍼런스에서의 AI 기반 위협 관리 솔루션 공유는 최신 방어 전략을 알리는 데 기여한다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "슈퍼마이크로, OCP 기반 랙 스케일 AI 데이터센터 배포 가속",
+        "url": "https://zdnet.co.kr/view/?no=20261014201002",
+        "source": "ZDNet Korea",
+        "reason": "OCP 기반 하드웨어 확대는 AI 데이터센터 구축 효율성을 높여 인프라 계획에 유용한 정보를 제공한다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Last Secure Code Benchmark 발표, 에이전트 생성 코드 보안 평가",
+        "url": "https://huggingface.co/papers/2610.14766",
+        "source": "HF Daily Papers",
+        "reason": "에이전트가 생성하는 코드의 보안을 체계적으로 측정할 수 있는 도구가 마련되어 개발 신뢰성을 높인다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "FlashVSR+: 하이브리드 atenção로 효율적 영상 초해상도",
+        "url": "https://huggingface.co/papers/2610.17552",
+        "source": "HF Daily Papers",
+        "reason": "영상 초해상도 모델의 효율성을 높이는 새로운 접근법을 제시하여 실시간 응용 가능성을 확대한다."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "APEX: 비동기 접두사 디노이징으로 극한 압축 달성",
+        "url": "https://huggingface.co/papers/2610.12843",
+        "source": "HF Daily Papers",
+        "reason": "확산 모델의 잠재 공간 압축 효율을 높이는 기술이 제시되어 생성 모델의 비용 절감에 기여한다."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "Long-Horizon-Terminal-Bench 2.0 발표, 지속적 에이전트 진척 측정",
+        "url": "https://arxiv.org/abs/2610.14146",
+        "source": "arXiv cs.AI",
+        "reason": "에이전트의 장기 작업 수행 능력을 보다 포괄적으로 평가할 수 있는 벤치마크가 제공되었다."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "확산 모델 보정 훈련으로 노이즈 누적 감소",
+        "url": "https://arxiv.org/abs/2610.14136",
+        "source": "arXiv cs.AI",
+        "reason": "확산 모델의 샘플링 품질을 개선하는 훈련 기법이 제시되어 생성 결과의 신뢰성을 높인다."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "Tev: 밀도 기반 진행 보상으로 장기 호라이즌 에이전트 환경 확장",
+        "url": "https://huggingface.co/papers/2610.18868",
+        "source": "HF Daily Papers",
+        "reason": "장기 호라이즌 에이전트의 학습과 성능 측정을 개선하는 방법이 제시되어 복잡한 작업 자동화에 기여한다."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "Urbex: 도시 규모 3D 장면에서의 에이전트 기반 공간 grounding",
+        "url": "https://huggingface.co/papers/2610.18356",
+        "source": "HF Daily Papers",
+        "reason": "에이전트가 복잡한 3D 환경에서 공간 추론을 수행하는 새로운 방법을 제시하여 로봇 및 AR/VR 응용에 활용 가능하다."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "ClawLoop: 하네스 네이티브 훈련 루프를 통한 자기 개선 에이전트",
+        "url": "https://arxiv.org/abs/2610.14118",
+        "source": "arXiv cs.AI",
+        "reason": "에이전트가 스스로 성능을 개선할 수 있는 훈련 루프가 제시되어 지속적인 성능 향상에 기여한다."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "GreenWAM: 로봇용 월드 파운데이션 모델 발표",
+        "url": "https://huggingface.co/papers/2610.18774",
+        "source": "HF Daily Papers",
+        "reason": "로봇의 월드 모델링을 통합한 새로운 접근법이 제시되어 로봇 제어 및 계획 연구에 기여한다."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "Agent-Reflex: 언어 에이전트가 반사적으로 행동하도록 가르침",
+        "url": "https://huggingface.co/papers/2610.17953",
+        "source": "HF Daily Papers",
+        "reason": "에이전트가 환경 피드백에 반사적으로 대응하는 방법을 제시하여 더 신뢰할 수 있는 자동화 시스템을 구축하는 데 도움이 된다."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "EviScene: 이미지 사실성 평가를 넘어선 접근법",
+        "url": "https://huggingface.co/papers/2610.14609",
+        "source": "HF Daily Papers",
+        "reason": "AI 생성 이미지의 사실성을 평가하는 새로운 방법이 제시되어 콘텐츠 검증 분야에 기여한다."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "Jeva: 시스템 원 모델부터 첫 원칙으로",
+        "url": "https://huggingface.co/papers/2610.18773",
+        "source": "HF Daily Papers",
+        "reason": "저지연 의사 결정을 위한 새로운 모델 접근법이 제시되어 실시간 시스템 설계에 유용하다."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "Artificiality's First Exam: LLM 참조 C-테스트로 초인 지능 평가",
+        "url": "https://arxiv.org/abs/2610.14005",
+        "source": "arXiv cs.AI",
+        "reason": "초인 지능을 평가하기 위한 순환 문제를 피하는 새로운 벤치마크 방향이 제시되었다."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "에이전트 기반 데이터 과학에서의 silenz 실패 분석",
+        "url": "https://arxiv.org/abs/2610.14115",
+        "source": "arXiv cs.AI",
+        "reason": "에이전트가 데이터 과학에서 겪을 수 있는 silenz한 실패 사례를 밝혀내어 주의점을 제공한다."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "오픈AI와 앤트로픽, 금융 에이전트의 자율성과 안전성 논의",
+        "url": "https://www.latent.space/p/crossing-the-threshold",
+        "source": "Latent Space",
+        "reason": "금융 분야에서 에이전트의 자율성과 안전성의 균형을 찾는 논의가 제시되어 관련 실무에 시사점을 준다."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "Lab-in-the-Loop at Compute Speed: 레시스 바이오 사례",
+        "url": "https://www.latent.space/p/lab-in-the-loop-at-compute-speed",
+        "source": "Latent Space",
+        "reason": "실험실 자동화와 에이전트 학습을 결합한 사례가 제시되어 워크플로우 통합에 영감을 준다."
+      },
+      {
+        "importance": 3,
+        "status": "capped",
+        "title": "앤트로픽, 소스 컨트롤 재설계 내부 툴 Scion 소개",
+        "url": "https://simonwillison.net/2026/Oct/13/redesigning-source-control-at-anthropic/",
+        "source": "Simon Willison",
+        "reason": "빠른 코드 변환에 대응하는 내부 버전 관리 시스템의 사례가 제시되어 개발 도구 선택에 참고할 수 있다."
+      }
+    ]
+  }
+]
