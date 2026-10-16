@@ -275,8 +275,11 @@ def cmd_telegram_chats() -> int:
 
 
 def cmd_check(day: str) -> int:
-    """키가 설정된 제공자마다 짧은 요청을 보내 동작 여부를 확인한다."""
-    from .llm import chat_json, load_providers, rotation_order
+    """
+    키가 설정된 제공자마다 짧은 요청을 보내 동작 여부를 확인한다.
+    이 키로 쓸 수 있는 모델 이름 목록도 출력한다 (providers.yaml 에 넣을 모델이 실제로 있는지 확인용).
+    """
+    from .llm import chat_json, list_models, load_providers, rotation_order
 
     providers = load_providers()
     active = [p for p in providers if p.api_key]
@@ -292,6 +295,13 @@ def cmd_check(day: str) -> int:
                 print(f"  [ok]   {p.name}/{model}")
             except Exception as e:
                 print(f"  [fail] {p.name}/{model}: {str(e)[:120]}")
+        try:
+            ids = list_models(p)
+            if p.name == "openrouter":  # 유료 모델까지 수백 개라 무료만
+                ids = [i for i in ids if i.endswith(":free") or i == "openrouter/free"]
+            print(f"  [models] {p.name} ({len(ids)}개): {', '.join(ids)}")
+        except Exception as e:
+            print(f"  [models] {p.name}: 목록 조회 실패 ({str(e)[:80]})")
 
     order = " → ".join(p.name for p in rotation_order(day, active)) or "(없음)"
     print(f"\n{day} 시도 순서: {order}")

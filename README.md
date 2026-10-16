@@ -57,8 +57,9 @@ npm run dev          # 사이트 로컬 실행 (http://localhost:4321)
 시각은 예약 시각이다. GitHub 예약 실행은 몇 시간씩 늦게 시작하기도 해서 자체 크롤링이 에이전트보다 늦게 올 수 있고,
 그래도 순서와 상관없이 동작한다. 보조 실행은 앞 실행이 빠진 날만 실제로 일한다.
 
-- **자체 크롤링**: 무료 LLM 여러 개(Gemini, Groq, OpenRouter, Mistral)를 쓰고 실패하면 자동 폴백한다.
-  채점(하루 한 번)은 고정 순서의 지정 모델로, 상세 작성은 날짜·항목마다 시작 제공자를 돌려 한도를 골고루 쓴다.
+- **자체 크롤링**: 무료 LLM 여러 개(Gemini, Groq, OpenRouter)를 쓰고 실패하면 자동 폴백한다.
+  채점(하루 한 번)은 고정 순서의 지정 모델로 하고, 서버 과부하 같은 일시적 실패는 1분 쉬고 다시 한다.
+  상세 작성은 날짜·항목마다 시작 제공자를 돌려 한도를 골고루 쓴다.
   상세 작성은 20분 예산을 넘으면 남은 항목을 요약만 발행한다. 제공자·모델은 `services/collector/providers.yaml`에서 관리한다.
 - **고르는 기준**: 후보마다 중요도 1~5점을 매겨 **3점 이상은 모두** 싣는다(2점 이하는 제외). 개수는 고정이 아니라
   그날 소식의 무게에 따라 달라진다 (상한 30개는 점수 부풀리기 방지선, 걸리면 Actions 경고). 채점 기록은 `content/state/selection/<날짜>.json`.
@@ -85,7 +86,7 @@ npm run images     # 오늘 항목의 대표 이미지(og:image 주소) 채우�
 ## 배포 설정
 
 1. GitHub 저장소 → Settings → Secrets and variables → Actions
-   - Secrets: `GEMINI_API_KEY`, `GROQ_API_KEY`, `OPENROUTER_API_KEY`, `MISTRAL_API_KEY`
+   - Secrets: `GEMINI_API_KEY`, `GROQ_API_KEY`, `OPENROUTER_API_KEY`
      (있는 것만 등록하면 된다)
    - Settings → Actions → General → Workflow permissions: **Read and write**
    - 키 동작 확인: Actions → **llm-check** → Run workflow (키 값은 출력하지 않고 ok/fail 만 표시)

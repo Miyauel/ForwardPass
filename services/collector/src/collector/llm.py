@@ -6,6 +6,7 @@
 import json
 import os
 import re
+import time
 from dataclasses import dataclass
 from datetime import date
 
@@ -48,7 +49,13 @@ class Provider:
 
 
 class LLMError(Exception):
-    pass
+    def __init__(self, message: str, retryable: bool = False):
+        super().__init__(message)
+        # 잠깐 뒤 같은 모델로 다시 하면 풀릴 수 있는 실패 (서버 과부하 5xx, 빈 응답, 깨진 JSON)
+        self.retryable = retryable
+
+
+RETRYABLE_STATUS = {500, 502, 503, 504}
 
 
 def load_providers() -> list[Provider]:
@@ -72,15 +79,18 @@ def rotation_order(day: str, providers: list[Provider], offset: int = 0) -> list
 
 
 def extract_json(text: str) -> dict:
-    """코드펜스나 앞뒤 설명이 붙은 응답에서도 JSON 객체를 꺼낸다."""
+    """
+    코드펜스나 앞뒤 설명이 붙은 응답에서도 JSON 객체를 꺼낸다.
+    strict=False: 문자열 안에 줄바꿈 같은 제어 문자를 그대로 넣는 모델이 많아 허용한다
+    """
     text = _FENCE_RE.sub("", text.strip())
     try:
-        return json.loads(text)
+        return json.loads(text, strict=False)
     except json.JSONDecodeError:
         start, end = text.find("{"), text.rfind("}")
         if start == -1 or end <= start:
             raise
-        return json.loads(text[start : end + 1])
+        return json.loads(text[start : end + 1], strict=False)
 
 
 def chat_json(provider: Provider, model: str, system: str, user: str, timeout: float = 120) -> dict:
@@ -102,17 +112,39 @@ def chat_json(provider: Provider, model: str, system: str, user: str, timeout: f
         timeout=timeout,
     )
     if resp.status_code >= 400:
-        raise LLMError(f"HTTP {resp.status_code}: {resp.text[:200]}")
+        raise LLMError(f"HTTP {resp.status_code}: {resp.text[:200]}", retryable=resp.status_code in RETRYABLE_STATUS)
 
     content = resp.json()["choices"][0]["message"].get("content") or ""
+    if not content.strip():
+        raise LLMError("빈 응답", retryable=True)
     try:
         return extract_json(content)
     except json.JSONDecodeError as e:
-        raise LLMError(f"JSON 파싱 실패: {e}") from e
+        raise LLMError(f"JSON 파싱 실패: {e}", retryable=True) from e
+
+
+def list_models(provider: Provider) -> list[str]:
+    """제공자가 지금 이 키로 제공하는 모델 id 목록 (providers.yaml 에 넣을 이름 확인용)"""
+    resp = httpx.get(
+        f"{provider.base_url.rstrip('/')}/models",
+        headers={"Authorization": f"Bearer {provider.api_key}"},
+        timeout=30,
+    )
+    resp.raise_for_status()
+    # Gemini 는 "models/gemini-..." 형태로 준다. providers.yaml 에는 접두사 없이 쓴다
+    return sorted(str(m.get("id", "")).removeprefix("models/") for m in resp.json().get("data", []))
 
 
 def run_with_fallback(
-    day: str, system: str, user: str, validate, scoring: bool = False, timeout: float = 120, offset: int = 0
+    day: str,
+    system: str,
+    user: str,
+    validate,
+    scoring: bool = False,
+    timeout: float = 120,
+    offset: int = 0,
+    retries: int = 0,
+    retry_wait: float = 60,
 ) -> tuple[dict, str]:
     """
     제공자·모델을 차례로 시도해 첫 성공 결과를 돌려준다.
@@ -120,6 +152,8 @@ def run_with_fallback(
     scoring=True (선별 채점): 날짜 순환 없이 providers.yaml 순서대로, scoring_models 를 쓴다.
       채점 기준이 날마다 흔들리지 않게 하려는 것이다.
     scoring=False (상세 작성 등): 날짜 + offset 으로 시작 제공자를 순환해 무료 한도를 골고루 쓴다.
+    retries: 일시적 실패(LLMError.retryable)면 retry_wait 초 쉬고 같은 모델로 최대 이만큼 더 시도한다.
+      한도 초과(429)·시간 초과는 기다려도 잘 안 풀려 바로 다음 모델로 넘어간다.
     반환: (data, "provider/model")
     """
     providers = available_providers()
@@ -133,14 +167,19 @@ def run_with_fallback(
     for provider in order:
         for model in provider.models_for(scoring):
             label = f"{provider.name}/{model}"
-            try:
-                data = chat_json(provider, model, system, user, timeout=timeout)
-                validate(data)
-                print(f"  [ok]   {label}")
-                return data, label
-            except Exception as e:
-                msg = str(e).replace("\n", " ")[:160]
-                print(f"  [fail] {label}: {msg}")
-                errors.append(label)
+            for attempt in range(retries + 1):
+                try:
+                    data = chat_json(provider, model, system, user, timeout=timeout)
+                    validate(data)
+                    print(f"  [ok]   {label}")
+                    return data, label
+                except Exception as e:
+                    msg = str(e).replace("\n", " ")[:160]
+                    again = attempt < retries and getattr(e, "retryable", False)
+                    print(f"  [fail] {label}: {msg}" + (f" → {retry_wait:.0f}초 뒤 다시 시도" if again else ""))
+                    if not again:
+                        break
+                    time.sleep(retry_wait)
+            errors.append(label)
 
     raise LLMError(f"모든 제공자 실패: {', '.join(errors)}")
