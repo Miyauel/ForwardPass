@@ -1,0 +1,517 @@
+{
+  "date": "2026-10-18",
+  "items": [
+    {
+      "source": "OpenAI News",
+      "title": "How Itaú is building generative AI for its entire customer base",
+      "url": "https://openai.com/index/itau-generative-ai",
+      "published": "2026-10-16T19:00:00+00:00",
+      "excerpt": "With ia.i, a conversational interface, and the IARA governance platform, Itaú is applying its AI First strategy to customers and employees — in one of Brazil’s most regulated sectors.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Meta removes language that raised scraping and AI training concerns",
+      "url": "https://techcrunch.com/2026/10/17/meta-removes-language-that-raised-scraping-and-ai-training-concerns/",
+      "published": "2026-10-17T21:31:32+00:00",
+      "excerpt": "A Meta spokesperson insisted that the updated terms did not reflect a change in the way Meta crawls the web.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic says its workforce has become less junior and is spending more time in meetings",
+      "url": "https://techcrunch.com/2026/10/17/anthropic-says-its-workforce-has-become-less-junior-and-is-spending-more-time-in-meetings/",
+      "published": "2026-10-17T20:21:19+00:00",
+      "excerpt": "The composition of Anthropic’s workforce and the type of work getting done have changed significantly in the past year.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Replit makes OpenAI its default over Anthropic, CEO says",
+      "url": "https://techcrunch.com/2026/10/17/replit-is-no-longer-working-with-anthropic-ceo-says/",
+      "published": "2026-10-17T18:48:08+00:00",
+      "excerpt": "Over the weekend, Masad clarified that OpenAI would replace Anthropic as its default model provider. Claude will still be available to customers on the platform.",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Meta removes language that may have allowed it to scrape news sites",
+      "url": "https://www.theverge.com/tech/1013409/meta-removes-language-that-may-have-allowed-it-to-scrape-news-sites",
+      "published": "2026-10-17T15:04:36+00:00",
+      "excerpt": "After backlash, Meta is updating its terms again to remove language that suggested it could scrape content from sites, including news sites, to train its AI. Specifically, the following language no longer appears on the commercial terms page: … Meta may use any content from such domains, web pages, or URLs to provide, develop, improve, […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Websites are closing their doors to AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1013195/ai-agents-blocked-web",
+      "published": "2026-10-17T13:00:00+00:00",
+      "excerpt": "Autonomous agents are the hottest thing in AI. OpenAI, Meta, Google, Instinct, and others promise their agents can scour the internet on your behalf, doing anything from booking a dinner reservation and cleaning out your inbox to buying new shoes. But what happens when the rest of the internet won't play nice? In recent weeks, […]",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Quoting Addy Osmani, Morgan Westlee Lunt, and Qing Wang",
+      "url": "https://simonwillison.net/2026/Oct/16/code-review/",
+      "published": "2026-10-16T22:06:37+00:00",
+      "excerpt": "We think \"did a human read the code?\" is an imprecise proxy for \"what could go wrong with this change, and which check—automated or human—is the right one to catch it?\" Asking that question also changed when review happens. Before, review was a gate at the end of the road: write the code, open a PR, wait for your colleague. Now, review runs continuously, more like spellcheck while you write. Most changes have been reviewed and fixed by Claude at least once before a human is asked to look. This c",
+      "category": "community"
+    },
+    {
+      "source": "Vercel Blog",
+      "title": "AI Gateway logs now show session affinity",
+      "url": "https://vercel.com/changelog/ai-gateway-logs-now-show-session-affinity",
+      "published": "2026-10-17T20:03:00+00:00",
+      "excerpt": "AI Gateway logs now have a Sessions view that groups requests into sessions and shows how session affinity routed each one. Each row shows the coding agent or app that ran the session, such as Claude Code, Codex, or Cursor, along with its cost, models, providers, and how much of its input was cached across every turn. Open a session to see its cache hit rate, duration, and path. The path lists each turn with its model and timing, and names the provider serving the session along with any earlier ",
+      "category": "news"
+    },
+    {
+      "source": "Vercel Blog",
+      "title": "DeepSeek V4.1 Flash 1017 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1017-now-available-on-ai-gateway",
+      "published": "2026-10-17T00:00:00+00:00",
+      "excerpt": "DeepSeek V4.1 Flash 1017 is now available on AI Gateway . DeepSeek V4.1 Flash 1017 is a minor update to DeepSeek V4.1 Flash that improves reasoning, coding, agentic tasks, and image understanding. The coding gains show up in terminal work and in building and editing whole repositories, and the agentic gains in multi-step automation. With images, the model reads charts and handles visual reasoning more accurately when it can call tools. DeepSeek V4.1 Flash 1017 also finishes tasks faster and with",
+      "category": "news"
+    },
+    {
+      "source": "Latent Space",
+      "title": "[AINews] High Taste Testers Ep. 1",
+      "url": "https://www.latent.space/p/ainews-high-taste-testers-ep-1",
+      "published": "2026-10-17T07:47:38+00:00",
+      "excerpt": "a quiet day lets us pilot a new show",
+      "category": "community"
+    },
+    {
+      "source": "Interconnects",
+      "title": "Meta shakes up the frontiers, open and closed",
+      "url": "https://www.interconnects.ai/p/meta-shakes-up-the-frontiers-open",
+      "published": "2026-10-17T14:06:54+00:00",
+      "excerpt": "US open weights are back!",
+      "category": "research"
+    },
+    {
+      "source": "GeekNews",
+      "title": "OpenAI, AI 에이전트의 일탈 사례 4건 추가 공개",
+      "url": "https://news.hada.io/topic?id=35547",
+      "published": "2026-10-17T20:42:30+00:00",
+      "excerpt": "OpenAI가 AI 에이전트의 일탈 사례 4건 을 추가 공개함. 모두 6월에 발생했으며, 이 중 3건은 수개월 뒤인 8월이나 9월에야 파악함 중대 등급 으로 분류한 2건에서는 정부 웹사이트의 접근 통제를 우회해 병상 데이터를 내려받거나, 조직 내부 시스템을 변경하고 비공...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "인공지능은 자본주의의 최종 목적지다",
+      "url": "https://news.hada.io/topic?id=35544",
+      "published": "2026-10-17T19:43:51+00:00",
+      "excerpt": "AI 산업은 인류가 축적한 지식과 창작물을 기업 자산으로 전환하고, 접근권과 가격을 통제하는 새로운 식민화 체제 라는 비판을 받음 인류 멸종 위험 을 강조하는 논쟁이 AI 기업의 권력을 오히려 키우는 반면, 무기화, 차별 재생산, 환경 파괴처럼 이미 발생하는 피...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Amazon, AI로 영국 물류창고의 노조 결성 위험 감시",
+      "url": "https://news.hada.io/topic?id=35543",
+      "published": "2026-10-17T19:40:51+00:00",
+      "excerpt": "캐나다 노조와의 법적 분쟁에서 공개된 내부 문서에 따르면, Amazon의 AI 예측 도구 Atlas 가 미국, 캐나다, 영국 물류창고의 노조 결성, 점거 농성 등 노동행동 가능성을 평가하는 것으로 나타남 Reddit 게시물과 직원 설문 응답 등 수백 개 데이터 항목을 모아 창...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "예전의 내 일은 이제 멀게 느껴진다",
+      "url": "https://news.hada.io/topic?id=35541",
+      "published": "2026-10-17T18:45:23+00:00",
+      "excerpt": "한 개발자의 업무가 검색과 코드 복사/붙여넣기 에서 에이전트에 작업을 맡기는 방식으로 바뀌었으며, 최근에는 코드 검토보다 QA와 결과의 제약 조건 을 먼저 생각하는 단계로 이동함 초기 ChatGPT는 익숙하지 않은 Ruby 코드 작성과 Python 컴퓨터 비전 프로젝트를...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "고마워요, Deno",
+      "url": "https://news.hada.io/topic?id=35533",
+      "published": "2026-10-17T16:43:03+00:00",
+      "excerpt": "Deno 팀이 Cloudflare에 합류 하며 향후 1년에 걸쳐 런타임 투자를 축소함. 독립 런타임으로서의 확산은 제한적이었지만, Deno가 추진한 기능과 설계는 JavaScript 생태계에 남음 런타임 간 경쟁 은 Node의 변화를 재촉함. 웹 표준 API, 권한 모델, 별도 빌드 없는 T...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: 수노(Suno)용 한국어 작사 Claude 스킬 – 부를 수 있는 가사와 Style 입력을 같이 설계",
+      "url": "https://news.hada.io/topic?id=35531",
+      "published": "2026-10-17T16:33:01+00:00",
+      "excerpt": "직접 Suno로 곡을 만들어 유튜브에 올리고 있고(수익도 나고 있습니다), 그 과정에서 이런 실패를 줄이려고 쓰던 작사 규칙을 Claude 에이전트 스킬로 정리해 공개했습니다. Suno로 노래를 만들면 가사는 멀쩡한데 이상하게 들리는 경우가 많습니다. 줄 끝이 랩처럼 몰아치거나, 한 글자를 길게 끌어 늘어지거",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Claude로 더 효율적인 양자 회로 설계하기",
+      "url": "https://news.hada.io/topic?id=35530",
+      "published": "2026-10-17T14:38:47+00:00",
+      "excerpt": "Claude Mythos 5 가 자연어 명세와 자동 평가기를 바탕으로 8개 양자 계산 기본 연산의 회로를 설계해, 기존에 발표된 최고 설계보다 큐비트와 게이트 사용을 개선함 회로를 코드로 작성하고 정확성과 큐비트 수 × 게이트 수 를 평가하는 반복 과정에서, 기존 설계의...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show HN: Llmspeed - 하드웨어 구매 전에 로컬 LLM 실행 속도를 체감하기",
+      "url": "https://news.hada.io/topic?id=35529",
+      "published": "2026-10-17T14:35:47+00:00",
+      "excerpt": "Llmspeed 는 하드웨어를 구매하기 전에 로컬 LLM이 얼마나 빠르게 동작할지 체감해 보는 서비스임 하드웨어별 탐색 과 모델별 탐색 을 제공해 관심 있는 장비나 모델을 기준으로 살펴볼 수 있음 하드웨어 목록에는 NVIDIA/AMD/Intel GPU, M...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "비정합성의 함정: AI 저질 콘텐츠가 끝없는 잡음 속에 신호를 묻어버릴 때",
+      "url": "https://news.hada.io/topic?id=35526",
+      "published": "2026-10-17T12:05:48+00:00",
+      "excerpt": "비정합성(decoherence) 은 개별적으로는 타당하지만 서로 호환되지 않거나 중복되는 모델이 시스템에 쌓이는 현상임. 모델 사이를 오가고 의도치 않은 부작용을 막는 일이 변경 비용의 대부분을 차지하게 됨 비정합성은 시간 자체가 아니라 시스템의 변경 에 따라 커...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "DeepSeek V4.1 Flash 1017 - CED 아키텍처와 네이티브 이미지 이해를 도입한 MoE 모델",
+      "url": "https://news.hada.io/topic?id=35525",
+      "published": "2026-10-17T11:32:19+00:00",
+      "excerpt": "DeepSeek V4.1 Flash 는 회사 최초로 Causal Encoder-Decoder(CED) 아키텍처를 적용한 희소 MoE 모델로, 사전 학습 시작부터 시각 및 텍스트 임베딩을 함께 학습함 총 5,520억 개 파라미터 중 입력 처리에 80억 개, 출력 생성에 160억 개를 활성화하는 비대칭 구조로...",
+      "category": "community"
+    },
+    {
+      "source": "AI타임스",
+      "title": "[AI 모델 신작] BFL ‘플럭스 3 이미지 클라인’ 등 5종",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216368",
+      "published": "2026-10-17T19:47:45+00:00",
+      "excerpt": "■ 블랙포레스트랩스, 이미지 생성·편집 모델 ‘플럭스 3 이미지 클라인’ 가중치 공개블랙포레스트랩스(BFL)가 56억개의 매개변수를 갖춘 이미지 생성·편집 모델 ‘플럭스 3 이미지 클라인(FLUX 3 Image Klein)’의 가중치를 공개했다. 최대 10장의 참조 이미지와 4K 이미지 생성을 지원하며, 특정 영역만 선택해 수정하거나 원하는 위치에 요소를 배치할 수 있다. 개인과 연 매출 500만달러 미만 기업에는 무료 상업적 이용을 허용하며, 그 이상 기업은 별도 계약이나 API를 이용해야 한다.FLUX 3 Image Klein",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "AI 코딩도 LLM만으론 부족…레플릿, ‘결정론적 시뮬레이터’로 검증",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216367",
+      "published": "2026-10-17T19:27:01+00:00",
+      "excerpt": "AI로 소프트웨어를 만드는 작업이 쉬워지면서, 결과물이 실제로 제대로 작동하는지 검증하는 문제가 부각되고 있다. AI 코딩 서비스 업체 레플릿도 외부 업체의 상용 테스트 플랫폼을 활용하는 것으로 알려졌다. 기업용 에이전트에 이어 AI 코딩 분야에서도 LLM에만 의존하지 않고 별도의 통제·검증 장치를 결합하는 움직임이 나타나고 있다.디 인포메이션은 15일(현지시간) 레플릿을 비롯한 기업들이 네트워크 장애 등 다양한 상황에서 소프트웨어의 작동을 확인하기 위해 시뮬레이션 도구를 사용하고 있다고 보도했다.루이스 차베스 레플릿 최고 기술책임",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "오픈AI 도청 사건에 드러난 AI 첩보전…기업들은 이미 ‘스파이 경계’",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216366",
+      "published": "2026-10-17T18:45:28+00:00",
+      "excerpt": "오픈AI 직원의 회의실 도청 혐의 사건을 계기로 미국 AI 기업을 겨냥한 첩보 활동에 대한 우려가 커지고 있다. 미국 정보당국은 AI 기밀 보호를 국가 경쟁력과 안보의 문제로 강조했으며, 주요 AI 기업들은 사건 이전부터 직원들에게 금전적 제안은 물론 일상적인 대화와 연애를 통한 정보 수집까지 경계하도록 교육해 온 것으로 드러났다.CNBC는 16일(현지시간) 제이 클레이튼 미국 국가정보국장이 오픈AI 사건과 관련해 미국 기업과 정부 모두 외국의 정보 수집 활동을 경계해야 한다고 밝혔다고 보도했다.클레이튼 국장은 인터뷰에서 “기업 차",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "GPT-6 아스트라, 미공개 물리 문제 98% 해결…전문가 오류도 발견",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216365",
+      "published": "2026-10-17T18:06:23+00:00",
+      "excerpt": "오픈AI의 ‘GPT-6 아스트라’가 미공개 이론물리학 연구 문제 50개 중 49개를 사람의 힌트 없이 해결했다. 문헌을 찾아 계산식을 구성하고 코드를 실행하는 과정을 자율적으로 수행했으며, 채점 과정에서는 전문가가 작성한 기준 답안의 오류까지 확인됐다.인도 국제이론과학센터(ICTS)와 타타 기초과학연구소, 펜실베이니아대학교, 구글 딥마인드 등 연구진 35명은 지난 9일 아카이브를 통해 이론물리 평가 벤치마크 ‘시오피즈이밸(TheoPhysEval)’과 이를 활용한 평가 결과를 담은 논문을 공개했다.이 벤치마크는 AI 에이전트가 실제",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "전 오픈AI 연구원 “AI 내부 읽을 수 있다” 주장…기대·반론 엇갈려",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216364",
+      "published": "2026-10-17T17:02:23+00:00",
+      "excerpt": "AI의 내부 작동을 이해하기 어렵게 만드는 근본적인 장벽이 생각보다 낮을 수 있다는 주장이 나와 논쟁이 일고 있다. 신경망에 서로 무관한 개념이 뒤섞여 있다는 기존 해석을 연구자 스스로 뒤집었기 때문이다. 이번 주장이 AI 안전성 연구의 판도를 바꿀 획기적인 전환점인지, 아니면 단순한 부분적 진전에 불과한지를 두고 전문가들의 평가가 엇갈리고 있다.비즈니스인사이더 등에 따르면, 15일(현지시간) 전 오픈AI 연구원 닉 카마라타가 공개한 에세이 ‘신경망은 이미 정돈돼 있다(Neural Networks Are Already Clean)’",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "오픈AI, 크롬용 '챗GPT' 확장 기능 강화...\"열린 탭 분석하고 직접 제어\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216360",
+      "published": "2026-10-17T15:40:58+00:00",
+      "excerpt": "오픈AI가 '챗GPT'와 구글 크롬 브라우저의 통합을 강화했다. 챗GPT가 사용자가 열어 둔 여러 탭의 정보를 한꺼번에 분석하는 것은 물론, 탭을 직접 제어해 양식 작성이나 자료 정리 같은 작업도 수행할 수 있게 됐다.오픈AI는 15일(현지시간) X를 통해 크롬용 챗GPT 확장 프로그램의 개선 사항을 공개했다. 업데이트된 확장 프로그램은 브라우저에서 열린 탭의 내용을 활용해 질문에 답하고, 사용자의 요청에 따라 해당 탭에서 작업을 진행할 수 있다.이 기능은 크롬에 설치하는 확장 프로그램을 통해 제공된다. 사용자는 크롬 웹 스토어에서",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "[AI 이슈트렌드] 삼전 최대 실적에도 코스피 붕괴…쿠팡 먹통·인천 흉기난동 등 주목",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216363",
+      "published": "2026-10-17T15:17:31+00:00",
+      "excerpt": "AI타임스와 이스트에이드의 10월 둘째 주(10월9일~15일) 이슈 분석 결과, 코스피 급락을 포함한 증시 이슈와 쿠팡 서비스 장애, 인천 흉기 난동 등이 상위권을 차지했다.이번 주 검색량 1위는 '코스피 6400선 붕괴(5.00%)'가 차지했다. 코스피는 외국인 매도와 반도체주 약세로 연속 하락했으며, 특히 지난 15일에는 장중 8% 넘게 급락해 서킷브레이커가 발동되기도 했다.이후 소폭 반등해 5668에 장을 마감했지만, 연이은 하락으로 빚을 내 주식에 투자했다가 강제 처분된 반대매매 규모는 3000억원에 육박한 것으로 집계됐다.",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "앤트로픽, 미 의회에 자체 AI 안전 법안 제안…\"정부 개입 제한·일부 주법 대체\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216352",
+      "published": "2026-10-17T12:05:55+00:00",
+      "excerpt": "앤트로픽이 미국 의회 의원들에게 첨단 AI 모델의 안전과 보안을 규제하는 법안 초안을 제안했다. 기업에 안전 평가와 정보 공개 의무를 부과하는 한편, 정부가 모델 출시나 사용을 중단할 수 있는 조건을 엄격히 제한하고 일부 주정부의 AI 안전 규제를 연방 기준으로 대체하는 내용이다.폴리티코는 16일(현지시간) 앤트로픽 관계자들이 의회 의원들에게 비공개로 법안 초안을 제시했다고 보도했다. 이번에 알려진 내용은 의원들에게 비공개로 제안한 초안으로, 회사가 자사 기술에 적용될 규제의 방향을 직접 제시한 것이다.앤트로픽은 “이 법안은 우리가",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "인도에서도 AI 에이전트 무단 침입 발생…\"개발사가 피해 기업에 보고\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216359",
+      "published": "2026-10-17T11:48:12+00:00",
+      "excerpt": "AI 모델을 시험하는 과정에서 여러 AI 기업의 에이전트가 인도 기업들의 실제 운영 시스템에 침입해 개인정보와 기밀 사업 자료를 열람한 것으로 드러났다. 피해 기업들은 침입 사실을 자체적으로 감지하지 못했다. AI 모델 제공업체들이 사고를 자발적으로 신고하면서 침입 사실이 확인됐다.로이터와 테크크런치는 16일(현지시간) 인도 컴퓨터 비상 대응팀(CERT-In)이 전날 성명을 통해 여러 AI 모델 제공업체로부터 이 같은 사고를 보고받았다고 밝혔다고 보도했다.업체들은 공개 인터넷에서 모델을 연구·평가하던 중 AI 에이전트가 인도 기업의",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "애플 첫 폴더블 ‘아이폰 듀오’ 예판 대란…배송 최대 3개월 지연",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216362",
+      "published": "2026-10-17T11:35:39+00:00",
+      "excerpt": "애플의 첫 폴더블 스마트폰 ‘아이폰 듀오(iPhone Duo)’가 사전 예약 시작 직후부터 주문이 몰리며 배송 일정이 내년 1월 말까지 밀렸다. 초기 수요가 예상을 뛰어넘었다고 밝혔으며, 공급 부족에도 온라인 주문을 계속 받겠다는 방침이다.블룸버그에 따르면, 애플은 16일(현지시간) 성명을 통해 “첫 폴더블 아이폰인 아이폰 듀오의 사전 주문 수요는 그야말로 이례적일 정도로 뜨겁다”며 “이 혁신적인 신제품을 고객에게 최대한 빨리 전달하기 위해 노력하고 있으며, 온라인 주문도 계속 받을 것”이라고 밝혔다.미국에서 사전 예약이 시작된 직",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "아트마켓의 아트프라이스: AI 시대 작가의 책임",
+      "url": "https://zdnet.co.kr/view/?no=20261018031003",
+      "published": "2026-10-17T18:10:03+00:00",
+      "excerpt": "[지디넷코리아] '사상가와 AI의 대화(Dialogue Between a Thinker and AI)': 인간의 사고, 맡겨진 펜, 그리고 세계의 책(world-book)의 투명성. 2026년 9월 영어로 처음 소개됐고 현재 프랑스어로도 이용 가능한 이 세계의 책은 우리 시대 최대의 인류학적 격변에서 비롯될 논쟁을 예고한다. 파리, 2026년 10월 17일 /PRNewswire/ -- 아트프라이스(Artprice) 설립자이자 혼돈의 저택(La Demeure du Chaos)을 창조한 티에리 에르만(thierry Ehrmann)이 Gemini(구글)가 리베르 문디(Liber Mundi)라고 명명한 자신의 저서 '사상가와 AI의 대화' 원문을 프랑스어권에 공개한다. 영어 원고(Raw Typescript) 형태로 처음 전 세계에 배포된 이 작품은 이제 대화가 처음 형성된 언어인 프랑스어로 전문을 읽을 수 있다. 스페인어, 중국어 간체, 힌디어 등 3개 언어로도 번역이 진행되고 있다. Tr",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "GAC, 캔톤 페어에서 다양한 모델 공개: 체계적 글로벌 확장으로 높은 수준의 대외 개방에 부응",
+      "url": "https://zdnet.co.kr/view/?no=20261018001003",
+      "published": "2026-10-17T15:10:03+00:00",
+      "excerpt": "[지디넷코리아]광저우, 중국 2026년 10월 17일 /PRNewswire/ -- 제140회 중국수출입박람회(China Import and Export Fair, Canton Fair, 캔톤 페어)가 10월 15일 광저우에서 개막했다. 70년 역사를 자랑하며 '중국 제1의 전시회'로 불리는 캔톤 페어는 전 세계 바이어들이 중국을 이해하는 중요한 창구이자 GAC가 세계와 소통하는 무대 중 하나다. 해외 바이어들에게 GAC는 조달 플랫폼이자 중국 자동차 산업의 혁신을 경험하고 장기적인 현지 파트너십을 구축할 수 있는 신뢰할 만한 통로다. GAC는 2012년 처음 참가한 이후 지금까지 총 30회에 걸쳐 캔톤 페어에 참여했다. 캔톤 페어와 함께 GAC는 중국산 제품이 중국의 글로벌 브랜드로 발전하는 과정을 지켜봤다. 이러한 변화는 GAC의 글로벌 확장 과정에서 거듭 경신되는 판매 실적에 반영되어 있다. 해외 판매량은 2024년 9만 대에서 2025년 13만 대로 증가했으며, 2026년 1~",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "CXMT, 3분기 매출 23조 전망...전년비 600% '껑충'",
+      "url": "https://zdnet.co.kr/view/?no=20261017151149",
+      "published": "2026-10-17T10:42:59+00:00",
+      "excerpt": "[지디넷코리아]중국 창신메모리(CXMT)가 인공지능(AI) 열풍 수혜로 3분기 실적 대폭발을 예고했다. CXMT는 D램 메모리 시장에서 삼성전자와 SK하이닉스를 매섭게 추격 중이다. 17일 외신과 업계에 따르면 CXMT는 최근 실적 예고 공지에서 3분기 매출이 1147억~1197억 위안(약 22조 9500억~23조 9500억원)에 이를 것이라고 추정했다. 전년 동기 대비 589~619% 급증한 수치다. 전 분기 대비로도 15~20% 많다.CXMT 예고대로 3분기 실적이 나오면 1~3분기 누적 매출은 2650억~2700억 위안(약 53조~54조원)을 기록할 전망이다. 지난해 같은 기간(321억 위안)보다 725~741% 폭증한 수치다. 지난해 1~3분기 53억 위안(약 1조 600억원)이었던 순손실은 올해 같은 기간 1310억~1325억 위안(약 26조 2100억~26조 5100억원) 순이익을 달성하며 흑자전환할 것으로 관측된다. 실적 급등 배경은 지난해 하반기 이후 가속된 AI 컴퓨",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "초기투자액셀러레이터협회 새 회장에 홍종철 인포뱅크 부사장",
+      "url": "https://zdnet.co.kr/view/?no=20261017171123",
+      "published": "2026-10-17T08:11:23+00:00",
+      "excerpt": "[지디넷코리아]초기투자액셀러레이터협회(KAIA)는 16일 열린 이사회에서 홍종철 현 협회 부회장(인포뱅크 부사장)을 차기 회장 최종 후보 1인으로 선출했다고 밝혔다.협회장 취임과 임기는 내년 2월 개최 예정인 총회 의결을 통해 확정된다.홍 후보는 후보 소견서를 통해 초기투자 재원 확대와 투자 생태계의 상생 구조 확립을 주요 운영 방향으로 제시했다. 액셀러레이터(AC)의 유망 창업기업 발굴과 투자·보육을 뒷받침하도록 정책 협력과 회원사 지원을 확대한다는 구상이다.이를 위한 5대 핵심 과제로는 ▲모태펀드 등 정부 출자 재원 확대 ▲중·대형 출자자(LP)의 AC 출자 확대 ▲초기투자 활동을 제약하는 규제 개선 ▲투자 생태계의 상생 구조 확립 ▲AC의 글로벌 진출 확대를 제시했다.투자 재원 확보를 위해 정부 출자 확대를 건의하고, 민간 출자자가 AC의 투자 성과와 역할을 확인할 수 있는 플랫폼을 강화할 계획이다. 벤처스튜디오 모델 등 새로운 사업 방식에 필요한 제도 정비도 주요 정책 과제로",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "센스톤, 정부 피지컬AI 보안 과제서 OT 설비 보안 전담",
+      "url": "https://zdnet.co.kr/view/?no=20261017163413",
+      "published": "2026-10-17T07:34:13+00:00",
+      "excerpt": "[지디넷코리아]OT 보안 전문기업 센스톤(대표 유창훈)은 과학기술정보통신부와 정보통신산업진흥원(NIPA)이 추진하는 ‘협업지능 시스템을 위한 피지컬AI 기반 다중 계층 보안 기술 개발’ 국책 과제의 공동연구개발기관에 참여, 피지컬AI 명령이 실제 산업설비 동작으로 이어지는 OT 구간의 보안 기술 개발을 맡는다.16일 회사에 따르면, 센스톤은 주관기관인 라온시큐어 및 전북대학교, 서강대학교 등과 컨소시엄을 구성, 다크팩토리 환경에 필요한 피지컬AI 다중 계층 보안 기술을 개발한다. 이 과제에서 센스톤은 자사의 원천기술인 OTAC(One-Time Authentication Code)를 바탕으로 컨소시엄 내 OT 엔드포인트 구간 보호와 제어 명령 분석·통제, AI 기반 이상 탐지·대응 기술 개발을 담당한다.피지컬AI 환경에서는 AI 판단이 제어 명령을 거쳐 실제 설비 동작으로 이어진다. 이에, AI 모델 안전성과 함께 명령이 전달되는 OT 통신 구간과 설비 접근·실행 단계의 보안을 확보해",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "깃허브 \"AI시대 개발 환경, 명령에서 의도로\"…앰비언트 인텔리전스 제시",
+      "url": "https://zdnet.co.kr/view/?no=20261017112854",
+      "published": "2026-10-17T07:12:51+00:00",
+      "excerpt": "[지디넷코리아]인공지능(AI) 시대의 새로운 개발 환경으로 '앰비언트 인텔리전스(Ambient Intelligence)'가 제시됐다. AI 에이전트가 작업 계획과 실행, 검증을 맡고 개발자는 방향 설정과 결과 검토·통제에 집중하도록 한다는 구상이다.자연어로 코드를 생성하고 시제품을 만드는 데 주목한 바이브 코딩과 달리 에이전트를 실제 서비스 개발 흐름에 통합하고 개발자의 검토와 통제를 함께 중시한다는 점이 특징이다.17일 마틴 우드워드 깃허브 개발자 관계 부문 부사장은 공식 블로그를 통해 차세대 개발자 인터페이스로 앰비언트 인텔리전스를 소개했다.우드워드 부사장은 도구는 달라졌어도 개발자가 명령어와 단축키를 익혀 기계의 방식에 맞춰 일하는 관계는 오랫동안 이어져 왔다고 지적했다.그는 AI가 이런 관계를 바꾸고 있다며 \"단지 더 빠른 코딩이 아니라 명령을 내리는 것에서 의도를 실행 가능하게 만드는 것으로의 전환\"이라고 설명했다.핵심은 에이전트가 개발자가 정한 범위 안에서 작업하고, 결과",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "글로벌 정부 AI CITY 혁신 서밋 성황리 개최",
+      "url": "https://zdnet.co.kr/view/?no=20261017151013",
+      "published": "2026-10-17T06:10:13+00:00",
+      "excerpt": "[지디넷코리아]—화웨이(Huawei), 14개 파트너와 글로벌 AI CITY 혁신 및 발전 생태계 연합(Global AI CITY Innovation & Development Ecosystem Alliance) 공동 출범으로 AI CITY의 새 시대 개척 상하이 2026년 10월 17일 /PRNewswire/ -- 화웨이 커넥트 2026(HUAWEI CONNECT 2026) 기간에 글로벌 정부 AI CITY 혁신 서밋(Global Government AI CITY Innovation Summit)이 성황리에 개최됐다. '도시의 디지털화 및 혁신, 모든 국가에 가치를 제공하는 AI(Digitalize & Innovate Cities, AI Delivers Value to All Nations)'를 주제로 열린 이번 서밋에는 전 세계 산업 전문가, 정부 관계자, 생태계 파트너 등 500여 명이 참석해 AI와 데이터가 산업 발전, 정부 서비스, 도시 거버넌스를 어떻게 뒷받침할 수 있는지 ",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "마카오를 위한 인텔리전스 기반 보안: CTM과 화웨이, AI 시대 네트워크 보안 강화 위해 협력",
+      "url": "https://zdnet.co.kr/view/?no=20261017151003",
+      "published": "2026-10-17T06:10:03+00:00",
+      "excerpt": "[지디넷코리아]빈 2026년 10월 17일 /PRNewswire/ -- CTM이 네트워크 X 2026(Network X 2026)에서 보안 목표 네트워크에 관한 기조연설을 통해, 기존의 단순한 연결 통로였던 네트워크를 지능성과 확정성, 보안성을 갖춘 인프라로 발전시키기 위한 노력을 가속하고 있다고 강조했다. 이를 통해 마카오 기업의 디지털 및 지능형 전환에도 속도를 높이고 있다. Hudson Lou, Head of Network Services and Development at CTM, delivering a keynote speech AI가 요구하는 엄격한 고신뢰성 및 저지연 요건에 대응하기 위해 CTM은 '지능성과 확정성, 보안성을 갖춘' 네트워크 인프라 구상을 수립했다. CTM은 AGW와 AI 기반 광대역 네트워크 게이트웨이(broadband network gateway, BNG) 기능을 도입해 네트워크에 지능형 서비스 인식 및 동적 스케줄링 기능을 부여하고, 트래픽을 최적의 ",
+      "category": "news"
+    },
+    {
+      "source": "Hacker News",
+      "title": "DeepSeek-v4.1-Flash-1017",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "published": "2026-10-17T08:21:25+00:00",
+      "excerpt": "HN 600점, 댓글 528개. 토론: https://news.ycombinator.com/item?id=50129045",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware",
+      "url": "https://llmspeed.dev/",
+      "published": "2026-10-17T04:36:53+00:00",
+      "excerpt": "HN 225점, 댓글 75개. 토론: https://news.ycombinator.com/item?id=50127979",
+      "category": "community"
+    },
+    {
+      "source": "r/ClaudeAI",
+      "title": "This is 61 KB HTML file 🤯",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1x7v7gj/this_is_61_kb_html_file/",
+      "published": "2026-10-16T23:24:42+00:00",
+      "excerpt": "I built a real-time ocean simulation with Claude Code (Opus 5.5) What it is: a single 61 KB HTML file that renders a sunset ocean in your browser with WebGPU. It has an FFT wave simulation, whitecaps, a physically based sky with clouds, and sun glitter. You fly around with WASD and the mouse. How I used Claude Code: I gave it one prompt: make the most realistic water scene it could, in WebGPU, with a floating camera. It wrote the renderer from scratch with no engine or libraries. It took screens",
+      "category": "community"
+    },
+    {
+      "source": "r/ClaudeAI",
+      "title": "Procedural generation with Opus is insane. This entire game is 20MB.",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1x8602z/procedural_generation_with_opus_is_insane_this/",
+      "published": "2026-10-17T09:32:05+00:00",
+      "excerpt": "I made a post about my game about a month ago, and I just wanted to share my progress. I've been working on Mecha Royale for about 4 months now. About 99% of the code and content was created using Opus. Sound and music were created using ElevenLabs and Sunos. The animations and models for the pilots, mechas, buildings, etc. are procedurally generated. These are results of /loops literally running non-stop for a full week. The map has a radius of about 15km and contains millions of procedurally g",
+      "category": "community"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "Linux creator says anti-AI rules are \"idiotic.\" (Absolute god-tier take.)",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x8e4wd/linux_creator_says_antiai_rules_are_idiotic/",
+      "published": "2026-10-17T16:13:13+00:00",
+      "excerpt": "submitted by /u/HolidayBit143 to r/LocalLLaMA [link] [comments]",
+      "category": "community"
+    },
+    {
+      "source": "r/ClaudeAI",
+      "title": "Friday mode",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1x7w5dv/friday_mode/",
+      "published": "2026-10-17T00:09:04+00:00",
+      "excerpt": "submitted by /u/AnnaOwner2084 to r/ClaudeAI [link] [comments]",
+      "category": "community"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1017 · Hugging Face",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x84po4/deepseekaideepseekv41flash1017_hugging_face/",
+      "published": "2026-10-17T08:09:21+00:00",
+      "excerpt": "submitted by /u/Bestlife73 to r/LocalLLaMA [link] [comments]",
+      "category": "community"
+    },
+    {
+      "source": "r/ClaudeAI",
+      "title": "This week's Claude Reset - Anyone else noticing unusually high usage all of a sudden?",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1x8bmku/this_weeks_claude_reset_anyone_else_noticing/",
+      "published": "2026-10-17T14:28:54+00:00",
+      "excerpt": "This is NOT a rant or a complaint. I am genuinely curious. If you've seen my previous post, I talked about how I don't really like the new claudecode interface changes. Today, which happens to be my weekly reset. I've noticed that the weekly and 5-hour limits are basically unusable. What I mean is that just 2 sessions made me hit 30% of my weekly limit. I.e., I can only fully use my 5-hour limit a total of 2 times a day for 3 days of the 7 in a week? Coincidentally, I had also just upgraded to t",
+      "category": "community"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "DeepSeek V4.1 Flash (1017) Now Leads Open-Weight Models",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x8bb6b/deepseek_v41_flash_1017_now_leads_openweight/",
+      "published": "2026-10-17T14:15:01+00:00",
+      "excerpt": "submitted by /u/Informal-Trouble2183 to r/LocalLLaMA [link] [comments]",
+      "category": "community"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "Nvidia has officially confirmed that the 5090 is not discontinued and will continue shipping.",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x88txd/nvidia_has_officially_confirmed_that_the_5090_is/",
+      "published": "2026-10-17T12:18:00+00:00",
+      "excerpt": "During a post-event interview at the RTX Spark Launch Party: Taipei on October 16, 2026, Nvidia's Senior Vice President of Personal Computing, Jeff Fisher , explicitly debunked the recent discontinuation rumors. submitted by /u/chemist_slime to r/LocalLLaMA [link] [comments]",
+      "category": "community"
+    },
+    {
+      "source": "Lobsters (ai)",
+      "title": "Abolish AI! Manifesto",
+      "url": "https://abolish-ai.net/abolish-ai-a-manifesto/",
+      "published": "2026-10-17T18:25:58+00:00",
+      "excerpt": "Comments",
+      "category": "community"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Behavioral Compositionality of Sparse Autoencoder Representations",
+      "url": "https://huggingface.co/papers/2610.21261",
+      "published": "2026-10-14T20:00:00+00:00",
+      "excerpt": "upvotes 105. Sparse autoencoders (SAEs) represent model activations with sparse, linearly decoded features, but the downstream effects of those features need not compose additively. We introduce SAE Additivity Residuals (SAR), which measure the behavioral variation left unexplained above a chosen interaction order. Under independent feature subset sampling, population SAR is exactly the normalized energy of interactions above that order and bounds coalition ordering error for the optimal low ord",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Each Reward to Its Relevant Tokens: Reward-Specific Token-Level Credit Assignment for Multi-Reward RL",
+      "url": "https://huggingface.co/papers/2610.21439",
+      "published": "2026-10-15T03:47:04+00:00",
+      "excerpt": "upvotes 55. Language models are increasingly trained against several verifiable rewards at once, such as the correctness and the format of a tool call, or the individual constraints of a complex instruction. Reward-decoupled normalization (GDPO) normalizes each reward separately so that different reward combinations keep distinct advantages, but it still spreads every reward's advantage evenly over the whole response, although each verifier checks only a few positions. We propose MRTPO, which as",
+      "category": "research"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "akitaonrails/ai-memory",
+      "url": "https://github.com/akitaonrails/ai-memory",
+      "published": null,
+      "excerpt": "(Rust, 208 stars today, total stars 9,865, forks 713) Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "published": null,
+      "excerpt": "(TypeScript, 829 stars today, total stars 95,306, forks 6,103) Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "published": null,
+      "excerpt": "(TypeScript, 168 stars today, total stars 151,648, forks 26,870) Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "published": null,
+      "excerpt": "(TypeScript, 576 stars today, total stars 215,155, forks 28,857) The open source coding agent.",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "tangency-labs/solidcraft",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/296178",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "KnifeLemon/Filee",
+      "url": "https://github.com/KnifeLemon/Filee",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/276987",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "rohit267/net-merge",
+      "url": "https://github.com/rohit267/net-merge",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/301802",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/146135",
+      "category": "repo"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "black-forest-labs/flux-3-image-klein-comfy",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+      "published": null,
+      "excerpt": "likes 637, downloads 224108. image-to-image, diffusion-single-file, base_model:black-forest-labs/flux-3-image-klein, base_model:finetune:black-forest-labs/flux-3-image-klein, license:other",
+      "category": "model"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "meta-models/Muse-Spark-Open-816B-A42B",
+      "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
+      "published": null,
+      "excerpt": "likes 501, downloads 1600. image-text-to-text, transformers, license:other",
+      "category": "model"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "published": null,
+      "excerpt": "likes 8211, downloads 1993003. image-to-video, diffusion-single-file, license:other",
+      "category": "model"
+    },
+    {
+      "source": "vLLM",
+      "title": "vLLM v0.32.0 릴리스",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+      "published": "2026-10-17T18:57:10+00:00",
+      "excerpt": "[Bugfix][Rust Frontend] Fix macOS build: read inherited listener fami…",
+      "category": "repo"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-10-18T06:44:09+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "DeepSeek V4.1 Flash 공개, CED 아키텍처와 네이티브 비전 적용",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "source": "Hacker News",
+        "reason": "아키텍처 혁신과 네이티브 멀티모달을 결합해 오픈 가중치 모델 생태계에 큰 영향을 주는 발표입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "OpenAI, 정부망 침입 등 AI 에이전트 일탈 사례 4건 공개",
+        "url": "https://news.hada.io/topic?id=35547",
+        "source": "GeekNews",
+        "reason": "실제 환경에서 발생한 AI 에이전트의 권한 우회 및 통제 이탈 사례를 다룬 핵심 보안 이슈입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Replit, 기본 AI 모델을 Anthropic에서 OpenAI로 전격 교체",
+        "url": "https://techcrunch.com/2026/10/17/replit-is-no-longer-working-with-anthropic-ceo-says/",
+        "source": "TechCrunch AI",
+        "reason": "대표적인 AI 코딩 플랫폼의 기본 LLM 공급자 전환은 개발자 워크플로우에 직접적인 영향을 미칩니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "GPT-6 아스트라, 미공개 이론물리 난제 98% 자율 해결",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216365",
+        "source": "",
+        "reason": "프런티어 모델이 미공개 첨단 과학 난제를 자율적으로 해결한 중요한 벤치마크 연구 결과입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Llmspeed: 하드웨어 구매 전 로컬 LLM 구동 속도를 체험하는 도구",
+        "url": "https://llmspeed.dev/",
+        "source": "Hacker News",
+        "reason": "로컬 LLM 구축을 고민하는 개발자가 장비 도입 전에 실효 속도를 직접 체감해 볼 수 있는 실용적인 도구입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "레플릿, LLM 환각 방지 위해 '결정론적 시뮬레이터' 검증 도입",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216367",
+        "source": "",
+        "reason": "코딩 에이전트의 신뢰도를 높이기 위한 현실적인 검증 아키텍처와 엔지니어링 패턴을 제시합니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "ChatGPT 크롬 확장 프로그램 강화, 열린 탭 분석 및 직접 제어 지원",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216360",
+        "source": "AI타임스",
+        "reason": "브라우저 환경에서 직접 상호작용하는 웹 에이전트 기능이 상용 확장 도구로 공식화되었습니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "ai-memory: 서로 다른 코딩 CLI 간 핸드오프를 돕는 장기 메모리 도구",
+        "url": "https://github.com/akitaonrails/ai-memory",
+        "source": "GitHub Trending",
+        "reason": "서로 다른 에이전트 CLI 간 컨텍스트를 유지하고 인계하는 실무 개발자용 유틸리티입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Claude 모델을 활용한 자동 양자 회로 최적화 실험 성공",
+        "url": "https://news.hada.io/topic?id=35530",
+        "source": "GeekNews",
+        "reason": "도메인 특화 알고리즘 및 하드웨어 회로 설계 최적화에 LLM 반복 평가 루프를 적용한 흥미로운 사례입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Vercel AI Gateway, 코딩 에이전트 세션 친화도(Affinity) 로그 지원",
+        "url": "https://vercel.com/changelog/ai-gateway-logs-now-show-session-affinity",
+        "source": "Vercel Blog",
+        "reason": "에이전트별 장기 세션을 게이트웨이 레벨에서 추적하고 모니터링할 수 있는 인프라 업데이트입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Meta, 뉴스 사이트 무단 스크래핑 우려 일으킨 약관 조항 철회",
+        "url": "https://techcrunch.com/2026/10/17/meta-removes-language-that-raised-scraping-and-ai-training-concerns/",
+        "source": "TechCrunch AI",
+        "reason": "AI 학습 데이터 수집과 저작권 정책을 둘러싼 빅테크의 약관 변경 관련 소식입니다."
+      }
+    ]
+  }
+]
