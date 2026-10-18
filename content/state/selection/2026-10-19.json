@@ -1,0 +1,88 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-10-19T06:44:08+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "CVE-2026-99999: 리눅스 커널 결함으로 AI 샌드박스 VM 탈출 가능",
+        "url": "https://news.hada.io/topic?id=35568",
+        "source": "GeekNews",
+        "reason": "AI 에이전트의 코드 실행 샌드박스 격리 체계를 직접 무너뜨릴 수 있는 치명적 보안 취약점이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "DeepSeek, 에이전트·RAG용 실시간 웹 검색 및 본문 추출 API 출시",
+        "url": "https://api-docs.deepseek.com/guides/search/",
+        "source": "Hacker News",
+        "reason": "개발자가 에이전트와 RAG 구축 시 즉시 도입할 수 있는 고가성비의 공식 웹 검색 인프라 API다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "오픈AI, GPT-6 아스트라 프로에 '에이전트 병렬 실행' 기능 도입",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216375",
+        "source": "AI타임스",
+        "reason": "주요 프런티어 모델 서비스에서 멀티에이전트 병렬 처리 기능이 기본 지원되는 중요한 사용성 변화다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "context-mode: 코딩 에이전트 출력 토큰을 98% 줄이는 최적화 도구",
+        "url": "https://github.com/mksglu/context-mode",
+        "source": "GitHub Trending (Weekly)",
+        "reason": "코딩 에이전트의 컨텍스트 초과와 비용 폭증 문제를 실무적으로 해결하는 도구로 깃허브에서 큰 호응을 얻고 있다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Sphinx: AI 생성 코드 배포 전 개발자 이해도를 점검하는 Git 훅",
+        "url": "https://sphinx-six-theta.vercel.app/",
+        "source": "Hacker News",
+        "reason": "AI 코딩 에이전트를 실무에 도입할 때 발생하는 품질 저하와 환각 코드를 방어하는 구체적인 실천 도구다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "리퀴드 AI, 고신뢰도 멀티모달 의사결정 모델 'd1-울트라' 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216371",
+        "source": "AI타임스",
+        "reason": "에이전트의 상황 판단 및 의사결정에 특화된 새로운 고성능 멀티모달 모델의 출시 소식이다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "구글 딥마인드 제미나이 4 아르곤, 에이전트 협업으로 마인크래프트 클리어",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216379",
+        "source": "AI타임스",
+        "reason": "사람의 개입 없이 복수의 멀티모달 에이전트가 장기 목표를 달성한 흥미로운 연구 결과다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "주요 웹사이트, AI 에이전트의 자동화 접근 및 스크래핑 전면 차단 확산",
+        "url": "https://news.hada.io/topic?id=35590",
+        "source": "GeekNews",
+        "reason": "웹 기반 자동화 에이전트 개발 및 실무 배포 시 반드시 고려해야 할 환경적 제약 이슈다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "중국, 2조 파라미터 이상 첨단 AI 및 자율 에이전트 기술 수출 제한 추진",
+        "url": "https://zdnet.co.kr/view/?no=20261018095644",
+        "source": "ZDNet Korea",
+        "reason": "대규모 파라미터 모델과 첨단 에이전트에 대한 국가 간 기술 블록화 움직임을 보여준다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "앤트로픽, 대규모 재난 수준 위험 시 출시 차단하는 AI 안전 법안 제안",
+        "url": "https://zdnet.co.kr/view/?no=20261018093724",
+        "source": "ZDNet Korea",
+        "reason": "주요 AI 연구소가 구체적 피해 수치를 제시하며 의회 규제 프레임워크를 주도하려는 행보다."
+      }
+    ]
+  }
+]
