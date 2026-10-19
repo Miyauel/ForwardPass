@@ -1,0 +1,96 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-10-20T06:44:33+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "자율 AI 에이전트 군단 동원해 대기업 100여 곳 침해한 해커 적발",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1013643/ai-agents-hack-john-deere-shark-ninja-cummins",
+        "source": "The Verge AI",
+        "reason": "AI 에이전트 군단을 실제 대규모 사이버 공격 무기로 악용한 대표적인 실증 사례이기 때문이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "AI 코딩 도구 OpenCode 해킹으로 주요 LLM 제공업체 API 키 유출",
+        "url": "https://techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts/",
+        "source": "TechCrunch AI",
+        "reason": "코딩 에이전트 플랫폼 보안 침해로 인해 개발자의 핵심 API 키와 자산이 탈취된 심각한 공급망 보안 사고이기 때문이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Inception, 초당 1,000토큰 처리하는 대규모 확산 LLM 'Mercury 3' 공개",
+        "url": "https://www.inceptionlabs.ai/blog/introducing-mercury-3",
+        "source": "Hacker News",
+        "reason": "확산 모델 기반 텍스트 생성의 스케일업을 통해 극단적인 추론 속도 개선 가능성을 입증한 모델이기 때문이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "미스트랄 AI, 시계열 데이터 분석 파운데이션 모델 'Timestral' 발표",
+        "url": "https://mistral.ai/news/timestral/",
+        "source": "Hacker News",
+        "reason": "텍스트 중심을 넘어 산업 및 금융 현장의 핵심 자산인 시계열 분석을 겨냥한 주요 AI 연구소의 전용 모델이기 때문이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "MiniMax, 비용을 70% 낮춘 에이전트·코딩 특화 모델 'M3.1 Flash' 공개",
+        "url": "https://vercel.com/changelog/minimax-m3-1-flash-now-available-on-ai-gateway-for-free",
+        "source": "Vercel Blog",
+        "reason": "장문 맥락과 에이전트 실행에 필요한 성능을 대폭 낮아진 지연 시간과 비용으로 제공하는 실무형 모델이기 때문이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Cloudflare, 프롬프트 캐싱과 지능형 라우팅으로 AI 추론 비용 68% 절감",
+        "url": "https://blog.cloudflare.com/obsessive-inference-optimization/",
+        "source": "Cloudflare Blog (AI)",
+        "reason": "에이전트 및 LLM 도구를 프로덕션에서 운영할 때 직면하는 토큰 비용 문제를 구체적으로 해결한 실무 가이드이기 때문이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "headroom: 에이전트 도구 출력과 로그 토큰을 최대 95% 줄이는 라이브러리",
+        "url": "https://github.com/headroomlabs-ai/headroom",
+        "source": "GitHub Trending",
+        "reason": "에이전트 실행 시 가장 큰 병목인 도구 출력 토큰 낭비를 획기적으로 줄여주는 유용한 개발자 도구이기 때문이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "악성 npm 패키지로 AI 에이전트 트래픽 탈취하는 공급망 공격 포착",
+        "url": "https://thehackernews.com/2026/10/fake-web3-accelerator-uses-npm-packages.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "오픈소스 패키지 생태계를 통해 AI 에이전트의 통신과 프롬프트 데이터를 직접 노리는 최신 AI 보안 공격 수법이기 때문이다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Hugging Face와 AWS, Trainium 칩 구동 돕는 새 TorchNeuron 지원",
+        "url": "https://huggingface.co/blog/hf-torchneuron",
+        "source": "Hugging Face Blog",
+        "reason": "비엔비디아 AI 가속기 생태계에서 오픈소스 모델 서빙을 간소화하는 인프라 업데이트이기 때문이다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Cloudflare, 비정형 데이터 추출 전용 모델 'Clairic' 공개",
+        "url": "https://blog.cloudflare.com/clairic-extraction-model/",
+        "source": "Cloudflare Blog (AI)",
+        "reason": "무거운 생성 모델 대신 특정 추출 및 정제 작업에 특화된 초경량 서빙 모델의 실무적 대안이기 때문이다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "CERN과 미스트랄 AI, 입자물리학 파운데이션 모델 개발 위해 제휴",
+        "url": "https://home.cern/cern-and-mistral-join-forces-to-accelerate-ai-for-science/",
+        "source": "Hacker News",
+        "reason": "순수 과학 시뮬레이션 데이터를 전용 파운데이션 모델로 구축하는 의미 있는 대형 연구 제휴이기 때문이다."
+      }
+    ]
+  }
+]
