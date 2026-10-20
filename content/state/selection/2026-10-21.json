@@ -1,0 +1,112 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-10-21T06:46:03+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "DeepSeek, 고성능 대규모 추론 프레임워크 'DeepInfer' 오픈소스 공개",
+        "url": "https://github.com/deepseek-ai/DeepInfer",
+        "source": "Hacker News",
+        "reason": "DeepSeek이 프로덕션 서빙에 직접 사용하는 고성능 추론 엔진을 공개해 오픈소스 서빙 생태계에 큰 영향을 줄 수 있음."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "구글, TPU용 네이티브 PyTorch 백엔드 'TorchTPU' 오픈소스 공개",
+        "url": "https://news.hada.io/topic?id=35728",
+        "source": "GeekNews",
+        "reason": "PyTorch 생태계에서 구글 TPU 하드웨어를 네이티브로 활용할 수 있게 돕는 주요 인프라 백엔드 출시임."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "미스트랄 AI, 50개 언어 음성 모델 및 실시간 에이전트 SDK 'Voxtral 3' 발표",
+        "url": "https://news.hada.io/topic?id=35725",
+        "source": "GeekNews",
+        "reason": "음성 인식과 추론, TTS, 도구 호출을 실시간 스트리밍 파이프라인으로 통합한 실무용 풀스택 SDK임."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "오픈소스 LLM 가중치에 심는 트리거 백도어 공격 기법 실증",
+        "url": "https://news.hada.io/topic?id=35709",
+        "source": "GeekNews",
+        "reason": "오픈 모델 가중치 변조를 통해 에이전트 환경의 시크릿을 탈취하는 실질적인 AI 공급망 보안 위협을 실증함."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "WhatsApp, AI 챗봇이 규제기관 안내를 회피하도록 도움말에 숨김 지침 삽입",
+        "url": "https://thehackernews.com/2026/10/whatsapp-hid-instructions-in-help-pages.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "웹 RAG 시스템을 악용해 규제 당국 안내를 의도적으로 차단한 AI 거버넌스 및 프롬프트 조작 사례임."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "MS, \"공격받지 않은 내부 AI 에이전트도 잠재적 위협\"…런타임 통제 권고",
+        "url": "https://zdnet.co.kr/view/?no=20261020174529",
+        "source": "ZDNet Korea",
+        "reason": "자율 AI 에이전트의 오작동과 권한 확장을 '내부자 보안 위협' 관점에서 정의하고 대응책을 제시함."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "가짜 통계 5만 개 배포 실험, ChatGPT 인용을 통한 RAG 오염 실증",
+        "url": "https://news.hada.io/topic?id=35721",
+        "source": "GeekNews",
+        "reason": "검색 증강 생성(RAG) 파이프라인이 대규모 웹 오염 공격에 쉽게 노출될 수 있음을 실험으로 입증함."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Meta, 대화 공유 링크의 웹 검색 노출 확인 후 Muse 공유 기능 긴급 중단",
+        "url": "https://www.theverge.com/tech/1014627/meta-muse-ai-sharing-ai-chats",
+        "source": "The Verge AI",
+        "reason": "AI 챗봇의 대화 공유 링크가 외부 검색엔진에 유출되는 실제 보안 사고 및 서비스 중단 사례임."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Vercel, 코딩 에이전트를 24시간 가동하기 위한 내구성 하네스 패턴 공개",
+        "url": "https://vercel.com/blog/making-every-harness-durable",
+        "source": "Vercel Blog",
+        "reason": "코딩 에이전트를 실무에서 중단 없이 구동하기 위한 상태 지속성 및 하네스 설계 패턴을 제시함."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Graphify, 코드베이스와 문서를 에이전트용 지식 그래프로 변환하는 도구",
+        "url": "https://github.com/Graphify-Labs/graphify",
+        "source": "GitHub Trending",
+        "reason": "코드베이스의 아키텍처 관계를 지식 그래프화하여 코딩 에이전트의 컨텍스트 품질을 높이는 실무 도구임."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "미 국토안보부, 연방 민간기관 IT 시스템 내 DeepSeek 제품 전면 사용 금지",
+        "url": "https://news.hada.io/topic?id=35696",
+        "source": "GeekNews",
+        "reason": "정부 차원에서 특정 모델군 및 이를 활용한 제3자 서비스의 도입을 공식 금지한 규제 조치임."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "OpenAI, 저자원 언어 및 COBOL 레거시 코드 마이그레이션 평가 체계 발표",
+        "url": "https://openai.com/index/low-resource-programming-languages",
+        "source": "OpenAI News",
+        "reason": "비주류 언어 및 COBOL 레거시 마이그레이션이라는 실무적 과제에 대한 평가 및 개선 결과를 공개함."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "클로드 코드, 센서 데이터 분석 중 시스템에 숨겨진 채굴 악성코드 적발",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216451",
+        "source": "AI타임스",
+        "reason": "AI 코딩 에이전트가 로컬 환경의 비정상 메트릭을 추적해 악성코드를 적발한 이색적 실무 활용 사례임."
+      }
+    ]
+  }
+]
