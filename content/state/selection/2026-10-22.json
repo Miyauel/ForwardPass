@@ -1,0 +1,104 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-10-22T06:44:28+09:00",
+    "candidates": [
+      {
+        "importance": 5,
+        "status": "selected",
+        "title": "미스트랄 AI, 차세대 플래그십 프런티어 모델 'Mistral Large 4' 발표",
+        "url": "https://mistral.ai/news/mistral-large-4/",
+        "source": "Hacker News",
+        "reason": "업계 주요 프런티어 모델의 최신 메이저 버전 출시 소식으로 생태계 전반에 미치는 영향력이 큽니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "앤트로픽, 업무 자동화를 위한 신규 자율형 에이전트 'Claude Duet' 공개",
+        "url": "https://claude.com/product/claude-duet",
+        "source": "Hacker News",
+        "reason": "주요 모델 제공사인 앤트로픽의 공식 완제품형 자율 에이전트 서비스 출시입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "오픈AI, 구글 클라우드 마켓플레이스 진출…3대 클라우드 생태계 완성",
+        "url": "https://openai.com/index/openai-models-google-cloud",
+        "source": "OpenAI News",
+        "reason": "클라우드 벤더 종속 없이 오픈AI 모델을 도입할 수 있도록 인프라 접근성을 넓힌 대형 제휴입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "오픈AI, 에이전트 기반 취약점 탐지 대응 체계 'Patch the Planet' 발족",
+        "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
+        "source": "OpenAI News",
+        "reason": "AI 에이전트의 제로데이 취약점 탐지 가속화에 대응하는 산업 전반의 핵심 보안 거버넌스 소식입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "크래프톤, MoE 기반 30B 자체 개발 언어 모델 'Raon-1 mini' 프리뷰 공개",
+        "url": "https://news.hada.io/topic?id=35752",
+        "source": "GeekNews",
+        "reason": "국내 기업이 사전 학습부터 독자 기술로 구현해 공개한 오픈웨이트 30B급 고효율 모델입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Trail of Bits, AI 에이전트의 패치 검증을 돕는 보안 플러그인 2종 공개",
+        "url": "https://blog.trailofbits.com/2026/10/21/your-ai-agent-fixed-the-bug-but-what-else-did-it-change/",
+        "source": "Trail of Bits (AI 보안)",
+        "reason": "코딩 에이전트의 배포 안정성과 공급망 오염 방지를 실질적으로 돕는 실무 보안 툴링입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "NVIDIA, 에이전트 런타임 보안 방어 프레임워크 'Sentry' 공개",
+        "url": "https://developer.nvidia.com/blog/inside-nvidia-sentry-secure-ai-agents-at-runtime/",
+        "source": "NVIDIA Developer Blog",
+        "reason": "에이전트 시스템 배포 시 필수적인 실시간 런타임 통제 및 보안 거버넌스 기술입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "PyTorch 역전파 과정 악용 튜링 완전 악성코드 실행 취약점 실증",
+        "url": "https://elonlit.com/scrivings/how-to-run-turing-complete-malware-in-pytorchs-backward-pass/",
+        "source": "Lobsters (ai)",
+        "reason": "머신러닝 파이프라인 심층 런타임을 겨냥한 새로운 보안 위협 실증 사례입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "당근 백엔드 개발기: 모델 마이그레이션 후 LLM 비용이 3배 급증한 이유",
+        "url": "https://medium.com/daangn/%EB%AA%A8%EB%8D%B8%EB%A7%8C-%EB%B0%94%EA%BF%A8%EB%8A%94%EB%8D%B0-llm-%EB%B9%84%EC%9A%A9%EC%9D%B4-3%EB%B0%B0%EA%B0%80-%EB%90%9C-%EC%9D%B4%EC%9C%A0-5ae60ab5108b?source=rss----4505f82a2dbd---4",
+        "source": "당근 테크",
+        "reason": "프로덕션 환경에서 LLM 모델 교체 시 겪는 실무적 비용 함정과 해결 방안을 다룬 양질의 후기입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Cloudflare & Commerce.com, 10만 쇼핑몰 대상 WebMCP 에이전트 도구 구축",
+        "url": "https://blog.cloudflare.com/webmcp-commerce/",
+        "source": "Cloudflare Blog (AI)",
+        "reason": "MCP 프로토콜을 대규모 실서비스 커머스 환경에 웹 표준 수준으로 전면 적용한 사례입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Recursive, AI 자가 연구로 개발한 로컬 코딩 모델 'Flint' 공개",
+        "url": "https://techcrunch.com/2026/10/21/recursive-launches-flint-a-laptop-coding-model-it-says-was-largely-built-by-ai/",
+        "source": "TechCrunch AI",
+        "reason": "AI 자가 개선 프로세스로 제작된 경량 코딩 특화 모델의 오픈소스 공개입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "카카오, 독자 비전 인코더 'Kanana-2-vision-encoder' 기술 구조 공개",
+        "url": "https://tech.kakao.com/posts/840",
+        "source": "카카오 테크",
+        "reason": "자체 멀티모달 모델 인코더 구축 과정과 설계 기법을 상세히 기술한 개발 공유 글입니다."
+      }
+    ]
+  }
+]
