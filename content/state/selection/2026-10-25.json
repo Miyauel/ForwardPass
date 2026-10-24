@@ -1,0 +1,96 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-10-25T06:44:45+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "구글 클라우드, 마이크로VM 기반 '에이전트 컴퓨트 엔진' 출시",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216608",
+        "source": "AI타임스",
+        "reason": "AI 에이전트의 코드 실행과 보안 격리를 마이크로VM 수준에서 해결하는 주요 클라우드 플랫폼의 핵심 인프라 기능이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "앤트로픽, 서브에이전트 의존 줄이는 에이전트 아키텍처 가이드 공개",
+        "url": "https://www.reddit.com/r/ClaudeAI/comments/1xdwquj/anthropics_new_guide_oct_22_argues_most_agents/",
+        "source": "r/ClaudeAI",
+        "reason": "Claude Code 운영 노하우를 바탕으로 에이전트 시스템 프롬프트를 축소하고 루프를 단순화하는 구체적인 실무 설계 지침이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "AWS, 에이전트 구축용 공식 오픈소스 'Agent Toolkit for AWS' 공개",
+        "url": "https://github.com/aws/agent-toolkit-for-aws",
+        "source": "GitHub Trending",
+        "reason": "AWS 공식 지원 MCP 서버 및 에이전트 플러그인 모음으로 실무 개발자가 즉시 연동 가능한 도구다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "구글, 터미널 제어용 에이전트 도구 'Gemini API CLI' 오픈소스 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216607",
+        "source": "AI타임스",
+        "reason": "터미널 환경에서 Gemini API의 멀티모달 역량을 바로 호출하고 스크립트에 통합할 수 있는 공식 오픈소스 CLI 도구다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "앤트로픽, 클로드 정형 검증으로 오픈소스 라이브러리 123개 버그 검증",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216612",
+        "source": "AI타임스",
+        "reason": "AI를 활용해 주요 오픈소스 소프트웨어의 수학적 무결성을 증명하고 장기 미해결 버그를 발굴한 선도적 보안 성과다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Block, 텍스트 토큰을 거치지 않는 실시간 전이중 음성 AI 'Dessa' 공개",
+        "url": "https://techcrunch.com/2026/10/24/blocks-new-voice-model-sounds-eerily-human/",
+        "source": "TechCrunch AI",
+        "reason": "텍스트 변환을 거치지 않는 엔드투엔드 전이중 음성 모델로 로컬 기기에서 실시간 음성 상호작용을 구현했다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "구글, AI 검색·Gemini 연동 Gmail 및 사진 데이터 광고 활용 정책 명시",
+        "url": "https://thehackernews.com/2026/10/google-says-gmail-and-photos-data.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "AI 개인화 기능에 연동된 민감 이메일 및 클라우드 데이터를 광고 타깃팅에 활용할 수 있도록 개정한 주요 보안 거버넌스 사안이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Sebastian Raschka, '추론 모델 직접 구축하기' 11시간 실무 강의 공개",
+        "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+        "source": "Ahead of AI",
+        "reason": "추론 특화 LLM의 스케일링, RL, 지식 증류를 밑바닥부터 구현하는 개발자 실무 튜토리얼이다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "오픈AI 연구원 해고, 차세대 '순환 깊이' 추론 기술 유출 조사서 비롯",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216616",
+        "source": "AI타임스",
+        "reason": "차세대 프런티어 추론 아키텍처 기밀 유출과 내부 보안 조사에 관한 업계 주요 정황 소식이다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Claude Code v2.1.310 릴리스, 클라우드 환경 모니터 도구 추가",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.310",
+        "source": "Claude Code",
+        "reason": "기업용 클라우드 런타임에서 Claude Code의 모니터링과 세션 제어를 보강한 마이너 릴리스다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Hallmark, 코딩 에이전트의 획일적 디자인 생성을 방지하는 오픈소스 스킬",
+        "url": "https://github.com/Nutlope/hallmark",
+        "source": "GitHub Trending",
+        "reason": "AI 코딩 에이전트가 생성하는 UI 코드의 완성도와 심미성을 통제하는 실용적인 커스텀 스킬이다."
+      }
+    ]
+  }
+]
