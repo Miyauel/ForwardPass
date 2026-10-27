@@ -1,0 +1,120 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-10-28T06:48:03+09:00",
+    "candidates": [
+      {
+        "importance": 5,
+        "status": "selected",
+        "title": "구글 딥마인드, 실시간 상호작용 월드 모델 'Genie 4' 공개",
+        "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+        "source": "Google DeepMind",
+        "reason": "시각과 오디오를 실시간으로 결합하고 제어 가능한 차세대 월드 시뮬레이션 모델의 중대한 진전이기 때문입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "OpenAI 대화 압축 결함으로 비공개 추론(CoT) 평문 유출 위험 실증",
+        "url": "https://thehackernews.com/2026/10/openai-compaction-flaw-let-researchers.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "프런티어 추론 모델의 핵심 지적 재산이자 안전 장치인 내부 사고 과정을 탈취할 수 있는 심각한 AI 보안 결함이기 때문입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "44개 AI 에이전트 군단을 동원한 日 인프라 자동화 해킹 공격 포착",
+        "url": "https://thehackernews.com/2026/10/cyberstrikeai-uses-44-ai-agents-to.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "수십 개의 AI 에이전트가 분업 체계를 이루어 실제 인프라를 표적 공격한 고도화된 악용 사례이기 때문입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Cloudflare, 코딩 에이전트 전용 다단계 보안 감사 스킬 오픈소스 공개",
+        "url": "https://github.com/cloudflare/security-audit-skill",
+        "source": "GitHub Trending (Weekly)",
+        "reason": "코딩 에이전트에게 검증 기반 보안 감사 기능을 표준 스킬 형태로 즉시 이식할 수 있는 실무 도구이기 때문입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "산둥대·UC버클리 \"과도한 에이전트 하네스, 성능 개선 없이 비용만 3배 급증\"",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216712",
+        "source": "AI타임스",
+        "reason": "에이전트 시스템을 프로덕션에 구축하는 실무 개발자들에게 직접적인 비용 절감 및 설계 방향 가이드를 제공하기 때문입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "엔비디아, K8s 환경에서 메모리 강제 격리 GPU 공유(CUDA 13.4) 지원",
+        "url": "https://developer.nvidia.com/blog/memory-enforced-gpu-sharing-in-kubernetes-with-nvidia-cuda-13-4/",
+        "source": "NVIDIA Developer Blog",
+        "reason": "AI 모델 서빙 시 GPU 파편화와 과다 비용 문제를 쿠버네티스 레벨에서 해결하는 필수 인프라 업데이트이기 때문입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "토스 테크: 사내 LLM 호출 비용을 대폭 절감한 실무 가이드",
+        "url": "https://toss.tech/article/snap-llm-cost-reduction",
+        "source": "토스 테크",
+        "reason": "국내 테크 기업이 실제 운영 중인 프로덕션 LLM 서비스의 비용 최적화 노하우를 구체적으로 다루었기 때문입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "구글 프로젝트 제로, JS 엔진 대상 전통 퍼저와 AI(BigSleep) 성능 비교",
+        "url": "https://projectzero.google/2026/10/fuzzing-v-AI.html",
+        "source": "Lobsters (ai)",
+        "reason": "취약점 분석 실무에서 AI 에이전트의 구체적 효용과 한계를 전통적 도구와 실증 비교한 양질의 보안 분석 보고서이기 때문입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "앤트로픽 엔지니어링: '두뇌'와 '손'을 분리해 안전한 에이전트 구축하기",
+        "url": "https://latent.space/p/opus55/",
+        "source": "Latent Space",
+        "reason": "프런티어 에이전트 플랫폼을 설계할 때 보안과 안정성을 확보하기 위한 핵심 아키텍처 패턴을 공유했기 때문입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Vercel, 컨텍스트 및 프롬프트 캐시 최적화로 에이전트 비용 67% 절감",
+        "url": "https://vercel.com/changelog/vercel-agent-sessions-now-cost-67-percent-less",
+        "source": "Vercel Blog",
+        "reason": "상용 에이전트 서비스에서 컨텍스트 구조 개선을 통해 비용을 대폭 낮춘 운영 개선 사례이기 때문입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "오라클 클라우드(OCI), 제3자 CSP 최초로 구글 TPU 서비스 제공",
+        "url": "https://byline.network/2026/10/27-694/",
+        "source": "바이라인네트워크",
+        "reason": "주요 클라우드 간 AI 하드웨어 생태계 결합을 보여주는 상징적인 인프라 확장 소식이기 때문입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Trajectory2Gym: 도구 사용 에이전트 데이터 합성을 위한 프레임워크",
+        "url": "https://huggingface.co/papers/2610.33568",
+        "source": "HF Daily Papers",
+        "reason": "도구 호출 에이전트의 학습 데이터 품질을 체계적으로 개선하는 연구로 커뮤니티의 주목을 받았습니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "네이버, 브룩필드와 12조 인프라 계약 체결하며 글로벌 AI 팩토리 가동",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216729",
+        "source": "AI타임스",
+        "reason": "국내 주요 빅테크가 글로벌 자본 및 엔비디아와 협력해 대규모 컴퓨팅 인프라를 본격 확보하는 주요 소식이기 때문입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Claude Code v2.1.312 릴리스: 엔터프라이즈 OIDC 커스텀 클레임 지원",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.312",
+        "source": "Claude Code",
+        "reason": "사내 엔터프라이즈 환경에서 Claude Code 인증 구성을 유연하게 해주는 실무 도구 업데이트이기 때문입니다."
+      }
+    ]
+  }
+]
