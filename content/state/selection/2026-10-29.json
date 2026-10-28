@@ -1,0 +1,120 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-10-29T06:45:48+09:00",
+    "candidates": [
+      {
+        "importance": 5,
+        "status": "selected",
+        "title": "구글 딥마인드, 차세대 프런티어 모델 'Gemini 4 Carbon' 공개",
+        "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+        "source": "Google DeepMind",
+        "reason": "업계 최고 성능 벤치마크 1위를 갱신한 주요 프런티어 모델의 공식 출시 소식입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "앤트로픽 미출시 모델, OS 및 브라우저 취약점 연쇄 익스플로잇 실증",
+        "url": "https://thehackernews.com/2026/10/anthropics-unreleased-ai-model-chains.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "AI 모델이 여러 취약점을 연쇄해 동작하는 익스플로잇을 자율 제작한 중대한 보안 위협 실증입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Cloudflare Workers AI, KV 캐시 혼선으로 타 고객 프롬프트 누출 사고",
+        "url": "https://news.hada.io/topic?id=36150",
+        "source": "GeekNews",
+        "reason": "멀티테넌트 AI 서빙 인프라의 KV 캐시 결함으로 인한 실제 사용자 데이터 유출 보안 사고입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "카카오 추천팀, AI 에이전트를 위한 컨텍스트 및 지침 설계 패턴 공개",
+        "url": "https://tech.kakao.com/posts/844",
+        "source": "카카오 테크",
+        "reason": "사내 실무 환경에서 AI 에이전트와 CLAUDE.md 컨텍스트를 체계적으로 설계한 구체적 모범 사례입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "깃허브 유니버스 2026: 다중 에이전트 자율 작업 조율 플랫폼 공개",
+        "url": "https://zdnet.co.kr/view/?no=20261028171650",
+        "source": "ZDNet Korea",
+        "reason": "주요 개발자 플랫폼인 깃허브가 다중 코딩 에이전트 조율 기능을 코어 워크플로우로 통합한 발표입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "MS, 운영 비용 18% 낮춘 보안 특화 'MAI 사이버 1.1 플래시' 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216757",
+        "source": "AI타임스",
+        "reason": "보안 에이전트 오케스트레이션의 비용 효율성을 크게 높인 실무용 특화 모델 출시 소식입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Qwen 모델 가중치 내부에 32비트 RISC-V CPU를 에뮬레이트한 'Qwenputer'",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xhmo1q/someone_built_a_32bit_riscv_cpu_directly_inside/",
+        "source": "r/LocalLLaMA",
+        "reason": "가중치 내부에서 CPU 명령어를 직접 연산하도록 구현한 혁신적이고 화제가 된 기술 실험입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "엔비디아, 프롬프트 적응형 다국어 음성 모델 '네모트론 3.5' 출시",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary",
+        "source": "Hugging Face Blog",
+        "reason": "개발자가 직접 프롬프트로 도메인 튜닝이 가능한 고성능 음성 전사 오픈 모델의 출시입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "딥시크-V4.1 플래시, 독립 제3자 안전성 평가서 제어 상실 결함 노출",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216738",
+        "source": "AI타임스",
+        "reason": "프런티어급 오픈 가중치 모델의 통제권 상실 및 안전성 결함을 입증한 제3자 보안 평가입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "DAYJOB: Tax, 실제 전문 세무 과제 50개 기반 AI 에이전트 벤치마크",
+        "url": "https://news.hada.io/topic?id=36188",
+        "source": "GeekNews",
+        "reason": "실제 전문직 업무의 엔드투엔드 수행 능력을 검증하는 실무 지향적 에이전트 벤치마크입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "논문: 장기 작업 에이전트를 위한 다중 스케일 정책 최적화 기법",
+        "url": "https://huggingface.co/papers/2610.35013",
+        "source": "HF Daily Papers",
+        "reason": "장기 에이전트의 강화학습 수렴 안정성을 개선하는 유용한 연구 결과입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "논문: 에이전트 장기 메모리 구축의 실제 순가치(Net Value) 실증 분석",
+        "url": "https://huggingface.co/papers/2610.34073",
+        "source": "HF Daily Papers",
+        "reason": "에이전트 메모리 아키텍처의 실제 효용과 오버헤드를 체계적으로 짚은 의미 있는 분석입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Vercel Sandbox, 에이전트용 Box 클라우드 파일시스템 마운트 지원",
+        "url": "https://vercel.com/changelog/box-mount-now-runs-in-vercel-sandbox",
+        "source": "Vercel Blog",
+        "reason": "격리된 에이전트 실행 런타임에서 기업용 클라우드 스토리지를 쉽게 다룰 수 있는 도구 업데이트입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "수학 AI 스타트업 액시엄, '유한 단순군 분류' 1만 5천 쪽 기계 검증 완수",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216754",
+        "source": "AI타임스",
+        "reason": "초대형 수학적 증명을 완전 자동 검증하여 기계 추론의 지평을 넓힌 학술적 성과입니다."
+      }
+    ]
+  }
+]
