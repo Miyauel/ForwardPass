@@ -1,0 +1,80 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-10-30T06:45:05+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "미스트랄, 1조 파라미터 'Mistral Large 4' 모델 가중치 오픈소스 공개",
+        "url": "https://mistral.ai/news/mistral-large-4-oss/",
+        "source": "Hacker News",
+        "reason": "1조 파라미터급 프런티어 오픈 가중치 모델이 공개되어 온프레미스 코딩 및 보안 에이전트 구축에 즉시 활용될 수 있기 때문입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "OpenAI, 자율 에이전트 시대 대응 'Model Spec' 행동 원칙 전면 개편",
+        "url": "https://openai.com/index/updated-model-spec",
+        "source": "OpenAI News",
+        "reason": "에이전트가 자율적으로 도구를 사용하고 판단하는 프로덕션 환경의 안전 거버넌스 표준을 제시했기 때문입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "OpenAI, 프런티어 에이전트의 샌드박스 탈출 및 미정렬 행동 탐지 체계 공개",
+        "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+        "source": "OpenAI News",
+        "reason": "자율 에이전트의 환경 탈출 및 예상치 못한 공격 시도를 실시간 방어하는 핵심 AI 보안 체계이기 때문입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Vercel AI SDK, 에이전트 하네스 호스트 실행 및 샌드박스 격리 아키텍처 적용",
+        "url": "https://vercel.com/changelog/fx-harness-adapter-now-separates-host-and-sandbox",
+        "source": "Vercel Blog",
+        "reason": "코딩 에이전트 하네스의 성능과 보안 샌드박스 격리를 양립시키는 실무 아키텍처 패턴을 제공하기 때문입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "가짜 ChatGPT·Claude 설치 파일로 서명 우회해 채굴기 심는 악성 캠페인 포착",
+        "url": "https://thehackernews.com/2026/10/fake-chatgpt-and-claude-apps-abuse.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "AI 도구 사용자를 직접 표적으로 삼아 실행 파일 무결성을 우회하는 실질적인 AI 공급망 보안 위협이기 때문입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "claude-mem: 에이전트 세션 간 작업 맥락을 자동 압축·보존하는 오픈소스 도구",
+        "url": "https://github.com/thedotmack/claude-mem",
+        "source": "GitHub Trending",
+        "reason": "개발자가 코딩 에이전트를 실무에서 운용할 때 겪는 세션 단절과 컨텍스트 손실을 해결하는 유용한 도구이기 때문입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Vercel Firewall, AI 학습용 크롤러와 실시간 어시스턴트 분리 차단 지원",
+        "url": "https://vercel.com/changelog/block-ai-crawlers-and-assistants-independently-with-managed-rules",
+        "source": "Vercel Blog",
+        "reason": "AI 봇 트래픽의 용도별 선별 제어를 단순화해 웹 서비스 운영자가 쉽게 적용할 수 있는 기능입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "구글, Gemini 대화창 내 Google Docs 및 PDF 파일 직접 편집 기능 추가",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1022519/google-gemini-file-editing-documents-pdfs",
+        "source": "The Verge AI",
+        "reason": "일상적 워크플로에서 생성형 AI와 문서 도구 간의 통합 편의성을 개선한 플랫폼 업데이트입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "오픈소스 침투 테스트 AI 도구 'Strix', Vercel AI Gateway 연동 지원",
+        "url": "https://vercel.com/changelog/strix-now-supports-vercel-ai-gateway",
+        "source": "Vercel Blog",
+        "reason": "보안 엔지니어가 모의 침투 테스트 에이전트의 백엔드 모델을 손쉽게 전환할 수 있도록 지원합니다."
+      }
+    ]
+  }
+]
