@@ -1,0 +1,80 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-10-31T06:47:15+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "OpenAI 등 주요 빅테크, AI 학습 수집 거부 신호 'robots.txt' 공통 지원",
+        "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
+        "source": "OpenAI News",
+        "reason": "프런티어 모델 개발사들이 난립하던 데이터 크롤링 거부 방식을 단일 표준 규약으로 일원화한 주요 거버넌스 변화입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "OpenAI, 챗GPT 프로 및 기업 요금제 사용 한도 50% 축소 철회 후 2배 확대",
+        "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-doubles-chatgpt-pro-usage-limits-after-backlash-over-planned-50-percent-cut/",
+        "source": "BleepingComputer (AI 보안)",
+        "reason": "실무 개발자와 기업 사용자의 일일 LLM 호출량 및 워크플로우 생산성에 직접적인 영향을 주는 주요 요금제 정책 수정입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Claude Code v2.1.314 릴리스: 작업 디렉터리 외부 쓰기 차단 격리 도입",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.314",
+        "source": "Claude Code",
+        "reason": "최근 확산되는 에이전트 탈취 및 무단 파일 변조 위험을 억제하기 위한 핵심 샌드박스 보안 기능입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "앤트로픽, 별도 모델 없이 유해 대화를 78% 걸러내는 '자기 평가' 도입",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216824",
+        "source": "AI타임스",
+        "reason": "외부 가드레일 오버헤드를 대폭 줄이면서 악용을 방어하는 실용적인 LLM 정렬 및 보안 아키텍처 패턴입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Northflank 침해 사고 발생, AI 워크로드 시크릿 전면 교체 권고",
+        "url": "https://news.hada.io/topic?id=36302",
+        "source": "",
+        "reason": "배포 인프라를 통해 개발사의 핵심 AI API 키와 환경 변수가 유출·오용된 실무 보안 사고입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "앤트로픽 연구진, 리눅스 커널 MPTCP 원격 루트 RCE 익스플로잇 실증",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-linux-kernel-flaw-allows-remote-root-attacks-on-mptcp-servers/",
+        "source": "BleepingComputer (AI 보안)",
+        "reason": "프런티어 AI 연구소가 고도화된 시스템 취약점 분석 및 침투 실증을 직접 수행해 공개한 보안 사례입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Vicem: 여러 AI 코딩 에이전트 간 작업 컨텍스트를 전달하는 오픈소스 CLI",
+        "url": "https://news.hada.io/topic?id=36286",
+        "source": "GeekNews",
+        "reason": "다양한 코딩 에이전트를 혼용하는 개발자들의 컨텍스트 마이그레이션 불편을 덜어주는 유용한 도구입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Lightpanda: AI 에이전트와 브라우저 자동화에 특화된 초경량 헤드리스 엔진",
+        "url": "https://github.com/lightpanda-io/browser",
+        "source": "GitHub Trending",
+        "reason": "기존 헤드리스 브라우저의 리소스 부담을 줄여 대규모 에이전트 웹 브라우징 환경에 적합한 대안 엔진입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Vercel AI Gateway, 1M 컨텍스트 지원 코딩 특화 'Ling 3.1 Flash' 무료 제공",
+        "url": "https://vercel.com/changelog/ling-3-1-flash-1019-now-available-on-ai-gateway-for-free",
+        "source": "Vercel Blog",
+        "reason": "1M 컨텍스트를 지원하는 신규 에이전트 특화 모델을 게이트웨이 환경에서 무료로 검증해 볼 수 있는 기회입니다."
+      }
+    ]
+  }
+]
