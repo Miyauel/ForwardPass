@@ -1,0 +1,565 @@
+{
+  "date": "2026-11-01",
+  "items": [
+    {
+      "source": "Meta AI Blog",
+      "title": "Introducing Muse Spark 1.1",
+      "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+      "published": null,
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "Meta AI Blog",
+      "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
+      "url": "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+      "published": null,
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "Meta AI Blog",
+      "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects",
+      "url": "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+      "published": null,
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "Meta AI Blog",
+      "title": "Introducing Muse Image and Muse Video",
+      "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+      "published": null,
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "Meta AI Blog",
+      "title": "From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery",
+      "url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+      "published": null,
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Apple CEO says the company doesn’t ‘want to ship AI for AI’s sake’",
+      "url": "https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake/",
+      "published": "2026-10-31T21:41:00+00:00",
+      "excerpt": "Apple's new CEO defended the company's current position in the AI landscape.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "4 days left: How TechCrunch Founder Summit helps you make more useful connections to scale",
+      "url": "https://techcrunch.com/2026/10/31/4-days-left-how-techcrunch-founder-summit-helps-you-make-more-useful-connections-to-scale/",
+      "published": "2026-10-31T21:36:07+00:00",
+      "excerpt": "On November 4 at Boston’s SoWa Power Station, get ready for a full day packed with meaningful networking opportunities, actionable insights, and connections that could change the trajectory of your idea and startup. Register before all prices go up at the door.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Judge allows NAACP lawsuit over xAI data center pollution to move forward",
+      "url": "https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/",
+      "published": "2026-10-31T21:17:03+00:00",
+      "excerpt": "An NAACP lawsuit accuses the SpaceX-owned AI company of violating the Clean Air Act.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI reportedly lowers funding target for new round",
+      "url": "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/",
+      "published": "2026-10-31T16:12:55+00:00",
+      "excerpt": "OpenAI’s latest funding round doesn't seem to be living up to expectations.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia weighs playing the cosigner for Nscale’s AI data center in West Virginia",
+      "url": "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/",
+      "published": "2026-10-31T01:20:05+00:00",
+      "excerpt": "When investors get nervous about AI spending, it helps to have the chipmaker that sells the chips offer to cosign the loan.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Ollie, a privacy-focused AI assistant, is shutting down",
+      "url": "https://techcrunch.com/2026/10/30/ollie-a-privacy-focused-ai-assistant-is-shutting-down/",
+      "published": "2026-10-30T22:56:13+00:00",
+      "excerpt": "As an increasing number of AI assistants flood the market, the founder of Ollie, an assistant that respected its users' privacy, says it will be shutting down in a week.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Intel’s stock crashes, knocking $12B from government’s stake",
+      "url": "https://techcrunch.com/2026/10/30/intels-stock-crashes-knocking-12b-from-governments-stake/",
+      "published": "2026-10-30T21:54:34+00:00",
+      "excerpt": "Intel is being hurt by PC sales as the AI industry gobbles memory and other components causing PC prices to rise.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic expected to receive high ‘junk’ rating from credit agencies following IPO, FT report says",
+      "url": "https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/",
+      "published": "2026-10-30T21:52:03+00:00",
+      "excerpt": "Blackstone's forecast is just a prediction, but naturally, a high junk rating would make it more difficult and costlier for Anthropic to raise the money to keep funding its massive spending that has undergirded its business.",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "I built an AI Tamagotchi before Meta could",
+      "url": "https://www.theverge.com/gadgets/1013375/muse-charm-gadgets-preview-waveshare-esp32-claude-vibe-code",
+      "published": "2026-10-31T16:05:00+00:00",
+      "excerpt": "Mark Zuckerberg's Meta made AI look so stinking cute by giving it a squishy little face - and this holiday season, he wants to sell you a Muse Charm so you can carry your jolly AI helper around like a Tamagotchi. But I won't be buying one, because we have Muse Charm at home. It […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Apple Intelligence is finally coming to China with iOS 27.3",
+      "url": "https://www.theverge.com/tech/1023974/apple-intelligence-china-ios-27-3",
+      "published": "2026-10-30T22:32:53+00:00",
+      "excerpt": "Apple will launch Apple Intelligence in China with iOS 27.3, the company announced on its Chinese newsroom website, as reported by MacRumors. The Apple Intelligence features will be available first in an iOS 27.3 beta that's set to launch on November 4th, with a full iOS 27.3 release scheduled for December. This launch doesn't bring […]",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "dbreunig/nesformer",
+      "url": "https://simonwillison.net/2026/Oct/30/nesformer/",
+      "published": "2026-10-30T21:59:22+00:00",
+      "excerpt": "dbreunig/nesformer Inspired by qwenputer by Divyansh Agrawal, Drew Breunig baked a working emulator for a Nintendo Entertainment System 6502 CPU into the weights of Qwen3.5-4B. You can now play NES ROMs such as Super Mario Bros (very slowly) running inside Qwen! In a comment on Hacker News Drew reveals the Opus 5.5 prompts he used to build this system: Read this article and any relevant source code: https://divagr.com/blog/qwenputer. Then explore if you could emulate the chip and ram in a Ninten",
+      "category": "community"
+    },
+    {
+      "source": "Latent Space",
+      "title": "Agents Prompt People: Using Agents for Long-Horizon Financial Work",
+      "url": "https://latent.space/p/arca/",
+      "published": "2026-10-31T16:05:00+00:00",
+      "excerpt": "Arca's head of AI discusses persistent memory, the benefits of a custom harness, and agentic workflows that span days.",
+      "category": "community"
+    },
+    {
+      "source": "Latent Space",
+      "title": "[AINews] Google admits AI Mode hurts Search revenue; -15% $500B drop worst since 2004 IPO. AI Bear Market coming?",
+      "url": "https://latent.space/p/ainews-google-admits-ai-mode-hurts-search-revenue-15-500b-drop-worst-since-2004-ipo-ai-bear-market-c/",
+      "published": "2026-10-31T05:00:48+00:00",
+      "excerpt": "It turns out you cannot have your cake AND eat it",
+      "category": "community"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "Chainalysis Confirms Intrusion Into Internal Tools and Exposure of Customer Identity Data",
+      "url": "https://thehackernews.com/2026/10/chainalysis-confirms-intrusion-into.html",
+      "published": "2026-10-31T12:01:56+00:00",
+      "excerpt": "American blockchain analysis firm Chainalysis said it was the target of a cybersecurity incident in which an external actor accessed non-sensitive customer data. However, the company noted that the breach did not result in unauthorized access to its investigation content, authentication credentials, or session tokens. \"This month, Chainalysis detected an external actor using offensive agentic",
+      "category": "security"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "A Shared ChatGPT Link Could Run Attacker Code in Your Session and Read Private Chats",
+      "url": "https://thehackernews.com/2026/10/a-shared-chatgpt-link-could-run.html",
+      "published": "2026-10-31T05:33:41+00:00",
+      "excerpt": "A malicious ChatGPT share link could run an attacker's code in the logged-in session of anyone who opened it, allowing them to read their private conversations, researchers at the security firm Parameter showed. The researchers reported the flaw through OpenAI's bug bounty program on October 18, and OpenAI fixed it eight days later and rated it P1, its most serious category.",
+      "category": "security"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "Northflank security breach leads to abuse of customers' AI API keys",
+      "url": "https://www.bleepingcomputer.com/news/security/northflank-security-breach-leads-to-abuse-of-customers-ai-api-keys/",
+      "published": "2026-10-31T18:01:12+00:00",
+      "excerpt": "Cloud application hosting platform Northflank is warning customers to rotate all credentials and secrets stored on its platform after a security breach led to unauthorized use of customers' AI API keys. [...]",
+      "category": "security"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "From Beginner to Bug Hunter: Learning Cybersecurity in the AI Era.",
+      "url": "https://www.bleepingcomputer.com/news/security/from-beginner-to-bug-hunter-learning-cybersecurity-in-the-ai-era/",
+      "published": "2026-10-31T13:10:19+00:00",
+      "excerpt": "AI-generated vulnerability reports are overwhelming some bug bounty programs, making it harder for aspiring security researchers to know where to start. TryHackMe explains how beginners can build practical cybersecurity skills, use AI responsibly, and produce reproducible findings that stand up to scrutiny. [...]",
+      "category": "security"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "Chainalysis discloses data breach from \"offensive agentic techniques\"",
+      "url": "https://www.bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques/",
+      "published": "2026-10-31T12:50:09+00:00",
+      "excerpt": "Blockchain analytics firm Chainalysis disclosed a data breach after attackers used \"offensive agentic techniques\" to access internal systems and tools, exposing customer names, email addresses, user IDs, and organizational roles. [...]",
+      "category": "security"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Prospero - 경량 설계와 원격 실행을 지원하는 새로운 코딩 하네스",
+      "url": "https://news.hada.io/topic?id=36346&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-10-31T17:49:44+00:00",
+      "excerpt": "Prospero 는 C++와 Dear ImGui로 만든 코딩 하네스로, 개발자에 따르면 기능을 희생하지 않으면서 다른 하네스보다 약 100배 적은 자원을 사용함 서브에이전트와 원격 실행 을 지원하며, 시각 기능이 있는 모델은 데스크톱을 직접 조작해 GUI 애플리케이션을 테스트하...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Ask HN: 여러분도 AI 시대에 피로를 느끼시나요?",
+      "url": "https://news.hada.io/topic?id=36335&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-10-31T14:38:04+00:00",
+      "excerpt": "AI 덕분에 훨씬 많은 일을 할 수 있지만, 이전보다 피로감 이 상당히 커졌다고 느낌 동시에 진행되는 여러 일을 추적하고 방대한 생성 텍스트를 읽는 데 더해, 끊임없는 통제와 의사결정 , 맥락 전환으로 정신적 과부하를 겪고 있음 다른 사람들도 비슷한 경...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: AI Usage - 여러 Claude Code·Codex 계정의 사용 한도를 보여 주는 macOS 바탕화면 위젯",
+      "url": "https://news.hada.io/topic?id=36332&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-10-31T13:48:08+00:00",
+      "excerpt": "Claude Code와 Codex 계정을 여러 개 번갈아 쓰다 보니, 어느 계정에 한도가 남았는지 확인하려고 터미널을 여는 일이 잦아서 만들었습니다. 계정마다 5시간·주간 한도를 활동 링으로 바탕화면 위젯에 보여 줍니다. 주요 기능 계정당 게이지 1개, 링 3개 (Claude: 5시간 / 주간 / 주간 Fable, Co",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "OpenAI, 45조원 조달 목표의 절반에도 못 미치는 투자 약정 확보",
+      "url": "https://news.hada.io/topic?id=36330&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-10-31T13:38:28+00:00",
+      "excerpt": "OpenAI 가 최신 투자 라운드에서 약 110억 달러($11b)의 투자 약정을 확보해, 목표인 300억 달러($30b)의 절반에 못 미침 사안에 정통한 관계자들에 따른 규모로, 현재까지 확보한 투자 약정 기준 임 이번 거래의 기업가치는 1조 ...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "AI 네이티브 엔지니어링 조직 만들기",
+      "url": "https://news.hada.io/topic?id=36328&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-10-31T12:38:15+00:00",
+      "excerpt": "FurtherAI는 코드 작성부터 테스트, 리뷰, CI, 버그 접수, 병합까지 개발 과정 전체를 개선 해 1월 이후 엔지니어당 하루 병합 건수를 약 5배 늘렸으며, 변경 되돌림 비율은 0.5% 미만으로 유지함 엔지니어만 알던 규칙을 자동 검사 로 전환하고 테스트와 AI 리뷰를 ...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Cisco, 27세 엔지니어에게 AI 토큰 무제한 제공하여 레거시 코드 98% 리팩터링 추진",
+      "url": "https://news.hada.io/topic?id=36324&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-10-31T08:37:11+00:00",
+      "excerpt": "Cisco 가 27세 엔지니어 Krishnamurthy에게 레거시 코드 리팩터링을 맡기고 AI 토큰을 무제한 제공 함 Krishnamurthy는 2인 팀 으로 코드 재작성이 가능하다고 판단했으며, 24개월 내 레거시 코드 98% 리팩터링 을 목표로 검증에 나...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show HN: 약 1GB의 Qwen 가중치 안에서 작동하는 Nintendo",
+      "url": "https://news.hada.io/topic?id=36318&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-10-31T01:36:38+00:00",
+      "excerpt": "nesformer 는 NES의 6502 CPU, 2KB RAM, 카트리지 프로그램 ROM을 표준 Qwen3.5 체크포인트 안에서 실행함. 가중치는 학습하지 않고 컴파일러로 계산했으며, 모델이 CPU 실행 기록을 토큰 단위로 생성함 Gated DeltaNet 상태를 메모리로 사용 해 CPU 레지스터와 RAM,...",
+      "category": "community"
+    },
+    {
+      "source": "AI타임스",
+      "title": "삼성 사장단 50명 만난 알트먼 \"AI 활용 속도가 기업 경쟁력 결정\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216852",
+      "published": "2026-11-01T05:10:51+00:00",
+      "excerpt": "샘 알트먼 오픈AI CEO가 삼성그룹 주요 관계사 사장단 50여명과 만나 AI 시대의 경영 전략을 논의했다. 그는 단순히 AI를 도입하는 것만으로는 경쟁력을 확보하기 어렵다며, AI를 활용해 얼마나 빠르게 움직이고 더 나은 제품을 만드느냐가 기업의 경쟁력을 결정할 것이라고 강조했다. 삼성은 31일 경기도 용인 삼성인력개발원에서 알트먼 CEO를 초청해 'AI가 바꿀 다음 10년, 기업의 선택'을 주제로 간담회를 개최했다고 밝혔다. 이날 행사에는 전영현 삼성전자 반도체(DS) 부문장 부회장과 노태문 디바이스경험(DX) 부문장 사장 등",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "머스크, 놀란에 맞서 AI판 '오디세이' 공개…평가 엇갈려",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216851",
+      "published": "2026-10-31T19:58:00+00:00",
+      "excerpt": "일론 머스크 CEO가 크리스토퍼 놀란 감독의 영화 '오디세이'에 대항해 제작하겠다고 선언한 AI 영화의 첫 번째 영상을 공개했다. 자체 영상 생성 AI '그록 이매진(Grok Imagine)'을 활용한 7분짜리 작품으로, 소규모 제작진이 짧은 기간에 실사 영화에 가까운 장면을 구현했다. 그러나 어색한 연기와 부족한 서사 등으로 혹평도 나왔다. 제작진은 AI 영화 제작에 사용한 프롬프트와 작업 과정까지 공개하며 기술 개선에 활용하겠다고 밝혔다.머스크의 스페이스XSI는 23일(현지시간) X를 통해 '오디세이' 시리즈의 첫 번째 영상 '",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "알트먼 \"AI 수학 연구에 수억달러 투입…공개 안 한 성과도 많아\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216850",
+      "published": "2026-10-31T18:53:02+00:00",
+      "excerpt": "샘 알트먼 오픈AI CEO가 AI를 활용한 수학 연구에 수억달러의 컴퓨팅 자원을 투입했다고 밝혔다. 나비에-스토크스 문제의 해법을 찾는 연구에 한때 약 1000만달러(약 134억원)가 들었지만, AI 성능과 연구 방법이 빠르게 개선되면서 비용이 크게 낮아졌다는 설명이다. 그는 아직 공개하지 않은 연구 성과도 상당수 있다고 밝혔으며, 세계적인 메모리 공급 부족과 초지능의 발전 방향에 대해서도 견해를 제시했다.알트먼 CEO는 29일(현지시간) 공개된 스트라이프 공동 창업자 존 콜리슨의 팟캐스트 '치키 파인트(Cheeky Pint)'에",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "한국인 챗GPT 활용, 문서 편집 1위 유지…시각 자료 제작 1년 새 2배",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216834",
+      "published": "2026-10-31T18:16:47+00:00",
+      "excerpt": "국내 이용자들이 업무에서 챗GPT를 가장 많이 활용하는 분야는 여전히 문서·글 편집인 것으로 나타났다. 그러나 이미지와 디자인 등 시각 자료 제작 비중이 1년 사이 두 배 이상 늘어나며 주요 활용 분야로 떠올랐다. 정보 검색이나 문서 작성뿐 아니라 실제 업무 결과물을 만드는 데 AI를 활용하는 사례가 늘어나는 것으로 분석된다.오픈AI가 26일(현지시간) 공개한 챗GPT 이용 통계 '시그널스(OpenAI Signals)'의 한국 데이터를 분석한 결과, 올해 3분기 개인용 챗GPT 계정의 업무 관련 메시지 가운데 문서·글 편집 비중은",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "구글, 우주 데이터센터 위성에서 첫 AI 추론 성공…시 생성해 지구 전송",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216837",
+      "published": "2026-10-31T18:05:26+00:00",
+      "excerpt": "구글이 지구 궤도에 발사한 위성에서 데이터센터급 AI 반도체인 TPU를 가동하고, AI 모델의 추론 결과를 지상으로 전송하는 데 성공했다. 우주에서 데이터센터급 TPU로 실제 AI 작업을 수행한 첫 사례로, 지상 데이터센터의 연산 기능을 우주로 옮기려는 장기 프로젝트가 첫 기술적 성과를 거뒀다. 첫 실험에서는 AI 모델 '젬마 4(Gemma 4)'를 이용해 우주를 주제로 한 시를 생성했다.구글은 30일(현지시간) 공식 블로그를 통해 지난 10월1일 발사한 '프로젝트 선캐처(Project Suncatcher)' 시제품 위성이 초기 점",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "구글, 인터넷 없이 작동하는 '제미나이 라이브' 개발 중",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216841",
+      "published": "2026-10-31T17:55:40+00:00",
+      "excerpt": "구글이 인터넷 연결 없이도 실시간 AI 음성 대화를 지원하는 '제미나이 라이브(Gemini Live)' 오프라인 모드를 개발 중인 것으로 나타났다. 스마트폰에 탑재된 온디바이스 AI 모델을 활용해 네트워크 연결이 어려운 환경에서도 음성 기반 AI 비서 기능을 제공하려는 움직임으로 풀이된다.안드로이드 어소리티는 29일(현지시간) 구글 안드로이드 앱 최신 버전(v17.71.17)의 코드를 분석한 결과, 제미나이 라이브의 오프라인 모드와 관련된 문구를 발견했다고 보도했다.발견된 코드에는 인터넷 연결 없이 제미나이 라이브를 사용할 수 있다",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "구글, 제미나이 채팅에서 문서·PDF 직접 편집 기능 추가",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216845",
+      "published": "2026-10-31T17:38:01+00:00",
+      "excerpt": "구글이 '제미나이'에서 구글 문서와 PDF, 스프레드시트, 프레젠테이션 등을 직접 생성하고 편집할 수 있는 기능을 추가했다. 기존에는 파일을 생성하거나 내려받는 기능을 제공했지만, 이제는 채팅을 벗어나지 않고 내용을 수정하고 AI에 추가 작업을 요청할 수 있다.구글은 29일(현지시간) 공식 블로그를 통해 제미나이 앱에서 문서와 PDF, 프레젠테이션, 스프레드시트, 코드 파일 등을 생성하고 미리 보거나 편집할 수 있도록 기능을 확대했다고 밝혔다.사용자는 채팅창에서 파일을 만든 뒤 전체 화면으로 확장해 직접 내용을 수정할 수 있다. 특",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "독일 엔비전, 유기 분자로 양자 컴퓨팅 칩 개발…OLED 제조 기술 활용",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216849",
+      "published": "2026-10-31T17:29:54+00:00",
+      "excerpt": "독일 양자 기술 스타트업 엔비전(NVision)이 유기 분자 하나를 양자 정보의 기본 단위인 큐비트로 활용하고, 빛으로 상태를 읽어내는 기술을 개발했다. 특히 스마트폰 OLED 디스플레이 제조에 쓰이는 박막 기술을 이용해 기존 광자 반도체 칩에 큐비트를 구현할 가능성을 제시했다. 복잡한 전용 제조 공정에 대한 의존도를 낮추고 대규모 양자 컴퓨터를 개발할 수 있는 새로운 접근법으로 평가된다.엔비전은 28일(현지시간) 자사의 연구 결과를 국제 학술지 '네이처(Nature)'에 발표했다. 논문 제목은 '단일 분자 스핀-광자 인터페이스(A",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "오픈AI, 청소년 챗GPT 무기 정보 제한...폭력 징후 땐 대화 중단",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216847",
+      "published": "2026-10-31T17:09:05+00:00",
+      "excerpt": "오픈AI가 청소년의 폭력 행위를 예방하기 위해 챗GPT에서 무기 관련 정보 제공을 제한한다. 폭력 의도가 드러나지 않은 질문이라도 실제 악용할 수 있는 구체적인 무기·보안 시스템 정보는 청소년에게 제공하지 않기로 했다. 폭력에 대한 집착이 감지되면 대화를 자동으로 종료하고, 반복될 경우 계정을 일시 정지하는 조치도 도입한다.오픈AI는 30일(현지시간) 커뮤니티 안전 보고서를 발표하고 이 같은 내용을 담은 새로운 청소년 보호 조치를 공개했다.특히 2026년 3분기 동안 200건 이상의 위협 사례를 사법기관에 신고했으며, 향후 반기별",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "중국 GPU, 엔비디아 H200과 성능 대등 주장…AI 추론서 일부 앞서",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=216844",
+      "published": "2026-10-31T17:01:47+00:00",
+      "excerpt": "중국 AI 칩 제조업체 일루바타르 코어엑스(Iluvatar CoreX)가 자체 개발한 GPU ‘톈가이 300(Tiangai 300)’이 엔비디아의 ‘H200’과 대등하거나 일부 AI 작업에서 앞서는 성능을 보였다고 밝혔다.사우스차이나모닝포스트(SCMP)에 따르면, 일루바타르는 28일 중국 상하이에서 열린 '2026 미디어 오픈데이'에서 톈가이 300의 실제 작동 모습을 언론에 처음 공개했다.현장에서는 엔비디아 H200과 나란히 이미지·동영상 생성 작업을 실행하고, Z.ai의 'GLM-5.3' 등 최신 모델을 활용한 추론 성능을 비교",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "삼성 사장단, 올트먼과 'AI 미래전략' 논의",
+      "url": "https://zdnet.co.kr/view/?no=20261031160238",
+      "published": "2026-10-31T07:08:02+00:00",
+      "excerpt": "[지디넷코리아]삼성이 31일 경기도 용인 삼성인력개발원에서 삼성전자 등 주요 관계사 사장단을 대상으로 샘 올트먼 오픈AI 최고경영자(CEO) 초청 간담회를 개최했다고 밝혔다.간담회 주제는 '인공지능(AI)이 바꿀 다음 10년, 기업의 선택'이었다. 간담회에 전자·금융·바이오 등 관계사 사장단 50여명이 참석했다. 삼성 사장단과 샘 올트먼 CEO는 AI 기술 발전 방향과 활용 가능성을 살펴보고, 미래 시장과 사업기회 의견을 교환했다. AI가 기업 의사결정과 조직 운영에 미칠 영향을 전망하고, 새로운 경영환경에서 경영진에 필요한 역량에 대해 소통했다. 삼성은 \"전사 AI 전환(AX) 추진을 위한 사장단 교육 일환으로 경영진 AI 이해도를 높이고 미래 경영전략을 모색하기 위해 간담회를 마련했다\"고 설명했다. 이어 \"AI 시대 경쟁력이 경영진 판단과 실행에서 비롯된다는 인식 아래, 사장단이 AI를 배우고 활용하는 문화를 확산하고 있다\"고 덧붙였다. 삼성전자와 오픈AI는 지난해 10월 글로벌",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "[기고] 대학·공공연 R&D에 19.2조원 쓰고 기술료 수입 2800억원 그쳐",
+      "url": "https://zdnet.co.kr/view/?no=20261031154116",
+      "published": "2026-10-31T06:41:16+00:00",
+      "excerpt": "[지디넷코리아]우리나라 대학과 공공연구기관이 한 해 쓰는 연구개발비는 19조 2000억원이다. 같은 기간 이들이 기술을 팔아 거둔 기술료는 2780억원이다. 1억원을 투자해 연간 140만원 수익을 돌려받았다. 1.4%에 그친다. 이는 지식재산처와 과학기술정보통신부가 지난달 30일 제13회 과학기술관계장관회의에서 의결한 '지식재산(IP) 기반 연구개발(R&D) IP 사업화 혁신지원방안'에 담긴 숫자다. 다른 숫자도 크게 다르지 않다. 2024년 국가 R&D에서 나온 특허출원 4만 4079건 가운데 87%(3만 8444건)가 국내출원이었다. 응용·개발 단계 연구과제 중 IP 전략과 연계된 과제는 3.2%에 그쳤다. 특허는 쌓이는데 그 특허가 해외 시장이나 기업 매출로 이어지는 통로는 좁다. 정부 처방은 세 갈래다. 연구 초기부터 IP 전략을 수립하고, 해외·표준특허를 확보하고, 대학·공공연 사업화 생태계를 키운다는 것이다. 올해 하반기 실물 인공지능(AI) 분야부터 '국가 특허전략 지도",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "[AI는 지금] 나스닥 급락에 오픈AI도 '흔들'…AI 투자 열기 식나",
+      "url": "https://zdnet.co.kr/view/?no=20261031124538",
+      "published": "2026-10-31T03:48:45+00:00",
+      "excerpt": "[지디넷코리아]인공지능(AI) 인프라 투자에 대한 우려가 커지면서 미국 뉴욕 증시에서 기술주를 중심으로 매도세가 확산하고 있다. AI 투자 열풍을 주도했던 기업들의 수익성에 대한 의구심이 커지는 가운데 챗GPT 개발사 오픈AI도 자금조달 목표를 대폭 낮춘 것으로 알려졌다. 내년 기업공개(IPO)를 앞두고 높은 기업가치를 내세워 투자 유치에 나섰지만 일부 투자자들이 투자 규모를 줄이면서 당초 계획에 차질이 생긴 분위기다.31일 파이낸셜타임스(FT)에 따르면 오픈AI는 최근 외부 자금조달 목표액을 기존 300억 달러에서 200억 달러로 100억 달러 줄였다. 기업가치 평가액도 1조 4000억 달러에서 1조 2500억 달러로 낮췄다.앞서 오픈AI는 지난달 이번 투자 유치를 내년 IPO 이전에 지분을 확보할 수 있는 마지막 기회로 홍보한 바 있다. 특히 지난 7월 이후 매출이 급증했다는 점을 내세워 기존 8520억 달러였던 기업가치를 1조 4000억 달러까지 높여 제시했으나 최근 기술주 매",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "디에스앤지, 고대 해커톤 '2026 InThon' B300 서버 지원",
+      "url": "https://zdnet.co.kr/view/?no=20261031121310",
+      "published": "2026-10-31T03:13:10+00:00",
+      "excerpt": "[지디넷코리아]AI 인프라 전문기업 디에스앤지(DS&G, 대표 서정열)는 10월 31일부터 11월 1일까지 고려대학교 정보대학이 개최하는 ‘2026 InThon’ 해커톤·데이터톤 대회에 엔비디아 'HGX B300 8-GPU' 서버 2대를 후원한다.올해 4회째를 맞은 ‘2026 InThon’은 고려대학교 정보대학, 정보대학 학생회, AI 중심대학이 공동 주관한다. SW·AI 전공 학생 약 150명이 해커톤과 데이터톤에 나눠 참가하며, 해커톤 팀은 무박 2일 24시간 안에 주제에 맞춰 실제로 동작하는 앱이나 웹 서비스를 만들어 제출한다.디에스앤지는 엔비디아의 파트너(NPN, NVIDIA Partner Network) 중 엘리트 파트너이자 슈퍼마이크로 국내 최대 총판이기도 하다. 엔비디아는 자사 파트너를 Registered, Preferred, Elite로 구분해 운영하고 있다. 엘리트(Elite)가 가장 높은 등급이다. Registered는 기본적인 엔비디아 파트너 단계고, Prefer",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "엔비전의 톈지 기상 파운데이션 모델, ECMWF AI 웨더 퀘스트 1위로 물리-AI 융합 예측의 새로운 글로벌 기준 제시",
+      "url": "https://zdnet.co.kr/view/?no=20261031121003",
+      "published": "2026-10-31T03:10:03+00:00",
+      "excerpt": "[지디넷코리아]상하이 2026년 10월 31일 /PRNewswire/ -- 친환경 기술 분야의 글로벌 선도 기업 엔비전(Envision)이 자체 개발한 기상 파운데이션 모델 엔비전 톈지(Envision Tianji)가 유럽 중기 예보 센터(European Centre for Medium-Range Weather Forecasts, ECMWF)가 주관하는 AI 기상 경진대회인 AI 웨더 퀘스트(AI Weather Quest)의 최신 평가에서 종합 1위를 차지했다고 이날 발표했다. 톈지는 전 세계 약 20개의 최정상급 참가팀을 제치고, 19~25일 후 예보 구간에서 전체 변수 평균과 지표 부근 기온, 평균 해수면 기압, 강수량 등 모든 평가 지표에서 1위를 기록했다. Envision's Tianji tops the team ranking under the codename Arcana, meaning “mysteries” or “knowledge.” AI 웨더 퀘스트는 지속적인 실시간 예",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "알티베이스 \"일본 시장 공략\"...‘DB 테크 쇼케이스 2026' 참가",
+      "url": "https://zdnet.co.kr/view/?no=20261031114349",
+      "published": "2026-10-31T02:43:49+00:00",
+      "excerpt": "[지디넷코리아]국내 대표 데이터베이스(DBMS) 전문기업 알티베이스(ALTIBASE)가 오는 5~6일 이틀간 일본 도쿄에서 열리는 'DB테크 쇼케이스 2026(DB TECH SHOWCASE 2026)’에 골드 스폰서(Gold Sponsor)로 참여한다. 행사에서 알티베이스는 자사의 차세대 DBMS ‘알티베이스 v8(ALTIBASE v8)’과 주요 산업 분야의 구축 사례를 소개한다.‘DB TECH SHOWCASE’는 일본 데이터베이스 전문기업 인사이트 테크놀로지(Insight Technology)가 주최하는 데이터 기술 전문 콘퍼런스다. 데이터베이스 및 AI 분야 최신 기술과 활용 사례를 공유하는 행사다.알티베이스는 이번 행사에서 메모리와 디스크 DBMS 장점을 결합한 '하이브리드 DBMS' 기술을 소개한다. 또 자사 핵심 솔루션인 '알티베이스 v8'에 추가할 예정인 RTC(Real-Time Cluster)와 벡터 데이터 타입 및 HNSW(Hierarchical Navigable Sm",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "[포토] 서울대 AI연구원 '제 5회 회장배 골프대회' 개최",
+      "url": "https://zdnet.co.kr/view/?no=20261031104528",
+      "published": "2026-10-31T01:45:28+00:00",
+      "excerpt": "[지디넷코리아]서울대 AI연구원(AIIS, 원장 이재욱 서울대 컴퓨터공학부 교수)이 운영하는 최고경영자과정(SNU AICEO) 원우들이 참여한 '제 5회 회장배 골프대회'가 30일 양주CC에서 열렸다.이날 행사에는 1~5기 원우 70여명이 참석했다. 2022년 3월 개설한 '서울대 AI 최고경영자 과정'은 AI 본질과 산업 변화를 이해하고 경영 판단에 활용하도록 만든 최고위 과정이다. CEO·기업 임원·공공기관 고위 관계자·전문직 등이 함께 공부하며 AI를 매개로 교류한다. 서울대 여러 학과의 AI 연구 교수진과 AI기업 대표와 임원이 강사로 참여한다. 수료하면 서울대 총장 명의 이수증을 받고, 서울대 총동창회 동문 자격 및 SNU AICEO 총동창회 활동을 할 수 있다. 최근 5기가 과정을 마치고 수료했다. 6기 과정은 내년 3월 시작한다..",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "손 안 대고 '눈짓'으로 켠다…55g 괴물 AI 안경 등장",
+      "url": "https://zdnet.co.kr/view/?no=20261031070437",
+      "published": "2026-10-31T01:06:17+00:00",
+      "excerpt": "[지디넷코리아]중국 스마트 안경 업체 로키드(Rokid)가 컬러 디스플레이를 탑재한 첫 스마트 안경 ‘로키드 컬러(Rokid Color)’를 공개했다고 기즈모도 등 외신이 최근 보도했다.이 제품은 메타의 디스플레이 탑재 스마트 안경 ‘메타 레이밴 디스플레이’처럼 안경에 화면을 탑재한 것이 특징이다. 마이크로 LED 디스플레이를 적용했으며, 무게는 55g에 불과하다. 디스플레이를 통해 각종 알림을 확인하거나 동영상을 시청할 수 있으며, 사진 촬영 시 뷰파인더로도 활용할 수 있다.로키드 컬러가 메타 레이밴 디스플레이와 차별화되는 점은 입력 방식이다. 터치 컨트롤뿐 아니라 시선 추적 기능까지 지원해 손을 사용하지 않고도 기기를 조작할 수 있다.로키드는 시선 추적 기능을 지원한다는 사실 외에 구체적인 작동 방식은 공개하지 않았다. 다만 소형 시선 추적 모듈이 사용자의 동공 움직임을 감지해 손을 쓰지 않고도 메뉴를 탐색하거나 원하는 항목을 선택할 수 있도록 할 것으로 보인다.시선 추적 기능을",
+      "category": "news"
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI, Lean, and the Future of Formal Verification, with Lean Creator Leo de Moura",
+      "url": "https://thedataexchange.media/leo-de-moura-lean-aws/",
+      "published": "2026-10-29T15:29:48+00:00",
+      "excerpt": "HN 179점, 댓글 39개. 토론: https://news.ycombinator.com/item?id=50290652",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "GPT-5.6 Sol can beat Factorio on peaceful mode",
+      "url": "https://ryanmadden.net/gpt-56-beats-factorio/",
+      "published": "2026-10-31T18:50:34+00:00",
+      "excerpt": "HN 126점, 댓글 128개. 토론: https://news.ycombinator.com/item?id=50318871",
+      "category": "community"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "Fable 5.gguf when?",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjwtrv/fable_5gguf_when/",
+      "published": "2026-10-31T01:00:26+00:00",
+      "excerpt": "submitted by /u/speedb0at to r/LocalLLaMA [link] [comments]",
+      "category": "community"
+    },
+    {
+      "source": "r/ClaudeAI",
+      "title": "Security engineer here. The anti-AI hate is getting ridiculous",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1xkg97u/security_engineer_here_the_antiai_hate_is_getting/",
+      "published": "2026-10-31T17:34:29+00:00",
+      "excerpt": "Every time someone shares a project built with AI, the top comment is the same: \"vibe coded.\" Doesn't matter how much work went into it. The second AI shows up, people stop reading and start sneering. I've been in software and security for 10+ years. I build with Claude Code now, and everything gets planned, reviewed by a second agent, then reviewed and tested by me before it ships. Still gets called vibe coded. Here's the thing. Vibe coding has a definition. Karpathy coined it: \"fully give in t",
+      "category": "community"
+    },
+    {
+      "source": "r/ClaudeAI",
+      "title": "Claude Opus 5.5 can generate images even though it will initially say it can't.",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1xjxl4s/claude_opus_55_can_generate_images_even_though_it/",
+      "published": "2026-10-31T01:36:26+00:00",
+      "excerpt": "submitted by /u/mothh9 to r/ClaudeAI [link] [comments]",
+      "category": "community"
+    },
+    {
+      "source": "r/ClaudeAI",
+      "title": "Anthropic updates Claude to 'steer it away' from letting users clone games following weeks of Steam being inundated with AI slop",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1xkdcto/anthropic_updates_claude_to_steer_it_away_from/",
+      "published": "2026-10-31T15:38:03+00:00",
+      "excerpt": "submitted by /u/Mplayer-Weered to r/ClaudeAI [link] [comments]",
+      "category": "community"
+    },
+    {
+      "source": "r/ClaudeAI",
+      "title": "If you’re letting Claude Code clean up your smart TV, do these things first",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1xk8apo/if_youre_letting_claude_code_clean_up_your_smart/",
+      "published": "2026-10-31T11:56:02+00:00",
+      "excerpt": "Saw a lot of the “gave Claude Code my TV model and it removed 25 bloatware apps” posts last week, and also a few people who bricked their TV doing it. So I put together the safe version of the process. Some stuff that’s easy to skip but really matters: Start in manual mode, not auto. You want to see and approve every adb command before it runs on your TV. claude --permission-mode default Back up before anything. Have Claude save the full package list, which ones are enabled, and which app is the",
+      "category": "community"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "Betelgeuse: Running Qwen 3.8 Flash Next at 22 tok/s sustained (spiking to 48 tok/s) on an RTX 3060 12GB + 16GB DDR4 RAM 100% bit-exact!",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xk8s6z/betelgeuse_running_qwen_38_flash_next_at_22_toks/",
+      "published": "2026-10-31T12:20:02+00:00",
+      "excerpt": "About two months ago I posted here about trying to predict which MoE experts get used on the next token to speed up CPU/GPU offload on Qwen 3.6 35B. Quick confession on that older post before anything else: I ended up throwing that prototype away. To get the big numbers I was seeing back then, I was basically cheating with gate pruning (dropping cold experts when their router weights were low). It made the tok/s counter go brrr, but on an already low-bit quant it quietly degraded output quality ",
+      "category": "community"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "First memory, storage, and now PCBsss: AI Boom Triggers Massive PCB Shortage With Orders Booked Until 2030, Posing Big Challenges For Consumer Hardware Vendors",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xk17m0/first_memory_storage_and_now_pcbsss_ai_boom/",
+      "published": "2026-10-31T04:45:10+00:00",
+      "excerpt": "submitted by /u/chemist_slime to r/LocalLLaMA [link] [comments]",
+      "category": "community"
+    },
+    {
+      "source": "r/ClaudeAI",
+      "title": "Has Opus 5.5 Been Nerfed? LiveNerf Update: Day 38",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1xkdxwo/has_opus_55_been_nerfed_livenerf_update_day_38/",
+      "published": "2026-10-31T16:01:48+00:00",
+      "excerpt": "Over a month ago, we began a quest in trying to answer a simple question: Does model performance degrade silently without the user being aware of this change? We’re now 38 days into collecting data through LiveNerf’s methodology, so far, no degradation has been detected. We’re able to detect a 7% change or more as of now but I’m aiming to get that to under 1% for Fable 5.5, not a promise, just a goal. If you’re interested in tracking model performance of Opus 5.5, here’s the repo: https://github",
+      "category": "community"
+    },
+    {
+      "source": "Lobsters (ai)",
+      "title": "Let’s Build a Brain",
+      "url": "https://aatishb.com/myriad/lets-build-a-brain/",
+      "published": "2026-10-31T15:09:27+00:00",
+      "excerpt": "Comments",
+      "category": "community"
+    },
+    {
+      "source": "Lobsters (ai)",
+      "title": "Building fine-grained version control for agents with Rust and Durable Objects",
+      "url": "https://delta.dev/blog/fine-grained-version-control-for-agents",
+      "published": "2026-10-30T16:50:44+00:00",
+      "excerpt": "Comments",
+      "category": "community"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "VibeGame: Prompt-to-Game Development with AI-Native Engine and Self-Evolving Adversarial Agent Team",
+      "url": "https://huggingface.co/papers/2610.33106",
+      "published": "2026-10-21T20:00:00+00:00",
+      "excerpt": "upvotes 22. Large language model agents have enabled software development through natural-language interaction, but extending this paradigm to end-to-end game development remains challenging. Building a playable game requires coordinating code, scenes, assets, animations, physics, and configurations, while allowing developers to validate their integrated behavior through interactive testing. We introduce VibeGame, a framework for creating complete 2D game projects from natural-language prompts a",
+      "category": "research"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "THU-MAIC/OpenMAIC",
+      "url": "https://github.com/THU-MAIC/OpenMAIC",
+      "published": null,
+      "excerpt": "(TypeScript, 115 stars today, total stars 42,156, forks 6,510) Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/22711",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "vercel-labs/agent-desktop",
+      "url": "https://github.com/vercel-labs/agent-desktop",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/111178",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "heydamir/unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/327085",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "wangzan101/Mika",
+      "url": "https://github.com/wangzan101/Mika",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/326940",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "deepseek-ai/dsh-superagent-prototype",
+      "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/328842",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "patch-gg/pixelfx",
+      "url": "https://github.com/patch-gg/pixelfx",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/326863",
+      "category": "repo"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "ccore/Qwen3.5-4B-3D-Coder",
+      "url": "https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder",
+      "published": null,
+      "excerpt": "likes 387, downloads 29615. base_model:Qwen/Qwen3.5-4B, base_model:finetune:Qwen/Qwen3.5-4B, license:apache-2.0",
+      "category": "model"
+    },
+    {
+      "source": "Claude Code",
+      "title": "Claude Code v2.1.316 릴리스",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.316",
+      "published": "2026-10-31T01:01:35+00:00",
+      "excerpt": "What's changed Added CLAUDE_CODE_DISABLE_ULTRATHINK , which turns the ultrathink keyword off Added pooled group budgets to the Claude apps gateway: one monthly budget that a group's members share, on top of each member's own limit, set with pooled_budget on the spend limits admin API Added CLAUDE_CODE_DISABLE_LOOPED_CROSS_CERT_DROP to keep system cross-certificates that certify each other in a loop, for servers whose private CA needs one Added CLAUDE_CODE_SUBAGENT_EFFORT to set the effort level ",
+      "category": "repo"
+    }
+  ]
+}
