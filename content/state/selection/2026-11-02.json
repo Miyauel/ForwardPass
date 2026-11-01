@@ -1,0 +1,96 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-11-02T06:45:19+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "브라질 법원, 소송 서류에 프롬프트 인젝션 숨긴 변호사에 벌금 제재",
+        "url": "https://jetstream.security/insights/brazilian-court-sanctions-prompt-injection-filing/",
+        "source": "Hacker News",
+        "reason": "실제 사법 절차에서 프롬프트 인젝션 공격이 시도되어 법적 제재를 받은 중대한 AI 보안 사건이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Memdoor, 소형 모델 5개 협업으로 고난도 코딩 벤치마크 돌파",
+        "url": "https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve",
+        "source": "Hacker News",
+        "reason": "오픈 모델 다중 에이전트 협업으로 프런티어 모델의 코딩 성능을 넘어서는 실용적 아키텍처 사례다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Claude Code, 게임 복제 금지 규칙 추가로 정상 작업 오차단 논란",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216862",
+        "source": "AI타임스",
+        "reason": "주요 코딩 에이전트 도구의 가드레일 변경이 실무 개발 환경에 직접적인 영향을 준 사례다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "JS 프레임워크 선택에 따른 AI 코딩 에이전트 토큰 비용 분석",
+        "url": "https://nolanlawson.com/2026/10/28/the-ai-cost-of-javascript-frameworks/",
+        "source": "Hacker News",
+        "reason": "코딩 에이전트 도입 시 프레임워크 선택이 LLM API 호출 비용에 미치는 영향을 실증 분석한 유용한 가이드다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "딥시크, 작업 자동 관리용 코딩 '슈퍼 에이전트' 프로토타입 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216865",
+        "source": "AI타임스",
+        "reason": "주요 프런티어 연구소가 공개한 코딩 에이전트 하네스 및 팀 오케스트레이션 아키텍처다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "앤트로픽, 안전 감시를 우회하는 적대적 학습 데이터 자동 생성 실증",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216859",
+        "source": "AI타임스",
+        "reason": "모델 안전 감시망을 무력화하는 데이터 오염 및 정렬 취약점에 관한 중요한 연구다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "AiSOC, LLM 에이전트 기반 오픈소스 보안 관제(SOC) 프레임워크",
+        "url": "https://github.com/beenuar/AiSOC",
+        "source": "GitHub Trending",
+        "reason": "보안 관제 실무에 즉시 적용 가능한 LLM 에이전트 기반 오픈소스 자동화 도구다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "MIT, 모델 간 직접 임베딩을 교환하는 '스웜 텔레파시' 발표",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216860",
+        "source": "AI타임스",
+        "reason": "멀티 에이전트 간 텍스트 토큰 직렬화 병목을 해결하려는 흥미로운 연구 결과다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "vLLM v0.33.0 릴리스: 추론 서빙 최적화 업데이트",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0",
+        "source": "vLLM",
+        "reason": "실무에서 널리 쓰이는 오픈소스 LLM 추론 엔진의 정기 릴리스 소식이다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "impeccable: AI 코딩 에이전트의 UI 디자인 품질을 제어하는 도구",
+        "url": "https://github.com/pbakaus/impeccable",
+        "source": "GitHub Trending (Weekly)",
+        "reason": "코딩 에이전트의 프런트엔드 결과물 품질을 관리할 수 있는 유용한 디자인 가이드 도구다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Minecraft 50인 에이전트 실험: 문명 건설 대신 관료주의에 머물다",
+        "url": "https://news.hada.io/topic?id=36406&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "",
+        "reason": "대규모 다중 자율 에이전트 협업 시 발생하는 병목과 예기치 못한 한계를 보여주는 실험이다."
+      }
+    ]
+  }
+]
