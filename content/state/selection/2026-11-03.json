@@ -1,0 +1,88 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-11-03T06:48:40+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Langflow, 비인가 원격 코드 실행(RCE) 가능한 치명적 취약점 노출",
+        "url": "https://thehackernews.com/2026/11/critical-langflow-flaws-could-let.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "AI 에이전트 빌더에서 발생한 치명적인 비인가 RCE 취약점으로 즉각적인 보안 조치가 필요한 사안이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Claude·Gemini 악용해 탈취 데이터 가치 매기는 신종 악성코드 발견",
+        "url": "https://thehackernews.com/2026/11/new-volta-infostealer-uses-claude.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "상용 대형 언어 모델을 사이버 공격의 자동화 파이프라인에 악용한 구체적 위협 사례다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Astra, 가중치 직접 편집으로 역전파 없이 Qwen 벤치마크 6배 향상",
+        "url": "https://rikiyat.github.io/blog/weight-space-programming/",
+        "source": "Hacker News",
+        "reason": "가중치를 직접 조작해 소형 모델을 획기적으로 개선한 참신한 접근으로 개발자 커뮤니티에서 큰 반향을 일으켰다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "MS·UC버클리, AI 코딩 에이전트 비용을 31% 줄이는 오픈소스 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216915",
+        "source": "AI타임스",
+        "reason": "코딩 에이전트 도입 시 가장 큰 문제인 토큰 비용을 구조적으로 절감해 주는 실무 도구다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "앤트로픽 내부 AI 토큰 사용액, 정가 환산 시 직원 급여 추월",
+        "url": "https://www.businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11",
+        "source": "Hacker News",
+        "reason": "프런티어 AI 기업의 개발 방식이 AI 중심으로 전면 전환되었음을 증명하는 구체적인 수치다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Vercel MCP, ChatGPT 내 대화형 배포 모니터링 카드 렌더링 지원",
+        "url": "https://vercel.com/changelog/monitor-vercel-deployments-in-chatgpt",
+        "source": "Vercel Blog",
+        "reason": "에이전트 인터페이스(MCP)에서 클라우드 배포 모니터링의 사용성을 높인 유용한 기능 추가다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Colibri, 디스크 스트리밍 기반 프런티어 MoE 구동용 순수 C 엔진",
+        "url": "https://github.com/JustVugg/colibri",
+        "source": "GitHub Trending",
+        "reason": "소비자용 GPU나 PC 환경에서 대형 MoE 모델을 로컬로 구동할 수 있게 돕는 실용적 오픈소스다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Worktrunk, 병렬 AI 에이전트 워크플로를 위한 Git 워크트리 CLI",
+        "url": "https://github.com/max-sixty/worktrunk",
+        "source": "GitHub Trending",
+        "reason": "코딩 에이전트를 실무에서 다수 운영할 때 겪는 Git 충돌 문제를 완화하는 도구다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "중국 상무부, 10^26 FLOPs 이상 프런티어 AI 모델 수출 통제 추진",
+        "url": "https://news.hada.io/topic?id=36465&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "글로벌 프런티어 모델 및 오픈 가중치 생태계에 직접적인 영향을 주는 국가 단위 규제 소식이다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "OpenAI, 일상 과업 보조 능력 측정 벤치마크 'LifeVal' 발표",
+        "url": "https://openai.com/index/lifeval",
+        "source": "OpenAI News",
+        "reason": "AI의 실생활 문제 해결 능력을 객관적으로 검증하기 위해 새롭게 마련된 기준이다."
+      }
+    ]
+  }
+]
