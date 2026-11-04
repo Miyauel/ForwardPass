@@ -1,0 +1,72 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-11-05T06:44:27+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "GitBook 침해 사고 발생, AI 에이전트를 활용한 표적 공격 확인",
+        "url": "https://news.hada.io/topic?id=36604&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "AI 에이전트를 악용한 고도화된 인프라 침해 및 API 시크릿 탈취 실사례로 실무 보안 관점에서 매우 중요합니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Kimi K3.1 Pro 오픈소스 공개, 2.8조 파라미터 가중치 배포",
+        "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+        "source": "Hacker News",
+        "reason": "100만 컨텍스트와 초대형 파라미터를 갖춘 프런티어급 모델의 가중치가 공개되어 개발자가 직접 활용할 가치가 큽니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "OpenAI Codex 탈옥 툴킷에서 프롬프트 변조 '애드웨어' 발견",
+        "url": "https://thehackernews.com/2026/11/researchers-uncover-prompt-adware.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "프롬프트 인젝션 및 지침 탈취를 상업적 애드웨어에 악용한 새로운 공격 벡터로 AI 보안 지침상 4점입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Gemini 개인 유료 구독자도 채팅 기록 모델 학습에 활용 논란",
+        "url": "https://news.ycombinator.com/item?id=50363461",
+        "source": "Hacker News",
+        "reason": "유료 AI 도구를 사용하는 개발자 및 기업의 민감 데이터 유출 및 프라이버시 거버넌스 관련 핵심 이슈입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "MCPGuard: 공식 MCP SDK의 명세 구현 공백과 취약점 분석 논문",
+        "url": "https://arxiv.org/abs/2611.03662",
+        "source": "arXiv cs.AI",
+        "reason": "에이전트 확장의 표준으로 자리 잡은 MCP 환경의 SDK 보안 및 명세 취약점을 다룬 시의적절한 연구입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "OpenAI, 코딩 에이전트 기능 강화를 위해 Pierre 인수 발표",
+        "url": "https://openai.com/index/openai-to-acquire-pierre",
+        "source": "OpenAI News",
+        "reason": "OpenAI의 코딩 에이전트 제품군 생태계 확장 흐름을 파악할 수 있는 유의미한 인수 소식입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "클라우드플레어, 사이트 관리자를 위한 AI 개인 에이전트 가시성 제어 도구 출시",
+        "url": "https://blog.cloudflare.com/personal-agents-visibility-control/",
+        "source": "Cloudflare Blog (AI)",
+        "reason": "웹사이트 운영자 입장에서 급증하는 개인 AI 에이전트 트래픽을 관제하고 제어할 수 있는 실용적 인프라 업데이트입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Ripple-65B 프리뷰 공개: 코딩 에이전트 특화 오픈 가중치 모델",
+        "url": "https://www.ricursive.com/ripple",
+        "source": "Hacker News",
+        "reason": "코딩 에이전트 파이프라인에 로컬로 연결해 테스트해 볼 만한 새로운 오픈 가중치 모델입니다."
+      }
+    ]
+  }
+]
