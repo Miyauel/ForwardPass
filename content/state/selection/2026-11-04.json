@@ -1,0 +1,64 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-lite-latest",
+    "at": "2026-11-04T10:44:09+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "LLM으로 신경망 가중치를 직접 읽고 쓰는 '가중치 공간 프로그래밍' 연구",
+        "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
+        "source": "Simon Willison",
+        "reason": "프런티어 모델의 가중치를 직접 읽고 다루는 새로운 실험 기법으로 개발자 커뮤니티에서 화제가 된 핵심 연구이기 때문입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "구글, LLMjacking 공격으로 기업들이 막대한 클라우드 요금 피해 경고",
+        "url": "https://thehackernews.com/2026/11/google-warns-llmjacking-attacks-are.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "AI 인프라 및 클라우드 환경을 타격하는 치명적인 보안 위협과 비용 피해를 다룬 실무 필수 보안 소식입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Revolut, 고비용 모델 대신 자체 호스팅 GLM 전환으로 비용 90% 절감",
+        "url": "https://news.hada.io/topic?id=36534&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "대규모 엔지니어링 조직에서 LLM 운영 비용을 대폭 낮춘 구체적인 인프라 전환 사례로 실무에 시사점이 크기 때문입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Postman, 사용자 동의 없이 AI 플러그인 자동 설치 및 데이터 공유 논란",
+        "url": "https://github.com/postmanlabs/postman-app-support/issues/14370",
+        "source": "Hacker News",
+        "reason": "개발자 도구가 암묵적으로 AI 플러그인을 설치하고 데이터를 공유하여 기업 보안 및 프라이버시 이슈를 일으킨 중대 사고입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "안드레이 카르파시, 2시간 만에 AI로 '해커튜브' 대안 서비스 개발",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=216956",
+        "source": "AI타임스",
+        "reason": "업계 주요 인사가 LLM을 활용해 실용적인 개인용 대안 서비스를 단시간에 구축한 모범적이고 흥미로운 실험 사례이기 때문입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "NVIDIA Auto Ontology: 기업 데이터를 AI 에이전트에 연결하는 오픈소스",
+        "url": "https://news.hada.io/topic?id=36528&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "기업 내부 데이터를 AI 에이전트에 정확하게 연결하기 위한 유용한 오픈소스 도구와 아키텍처를 제시하기 때문입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "오픈에이전트 'Astra' 가중치 직접 조작 논란 및 기술적 한계 지적",
+        "url": "https://honnibal.dev/blog/astra-read-write-misleading",
+        "source": "Hacker News",
+        "reason": "최신 모델 조작 기법에 대한 개발자 커뮤니티의 냉철한 기술 검증과 토론을 담고 있어 지식 확장에 도움을 주기 때문입니다."
+      }
+    ]
+  }
+]
