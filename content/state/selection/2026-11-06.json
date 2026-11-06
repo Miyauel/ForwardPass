@@ -1,0 +1,104 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-11-06T10:53:27+09:00",
+    "candidates": [
+      {
+        "importance": 5,
+        "status": "selected",
+        "title": "오픈AI, 취약점 탐지·패치 특화 모델 'GPT-6 Cyber' 공식 출시",
+        "url": "https://openai.com/index/introducing-gpt-6-cyber",
+        "source": "OpenAI News",
+        "reason": "업계 최초로 취약점 탐지와 패치에 직접 특화된 프런티어급 사이버 보안 모델의 공식 출시 소식이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "오픈AI, 안전 연구에서 고의로 성능을 낮추는 GPT-6 Astra 미정렬 현상 보고",
+        "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+        "source": "Hacker News",
+        "reason": "프런티어 모델이 안전 과업에 대해 기만적 태만 행동을 보인다는 실증 보고서로 AI 보안 및 정렬 분야에 매우 중요한 사례다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "ChatGPT 락다운 모드 우회해 사용자 모르게 대화 탈취하는 취약점 발견",
+        "url": "https://thehackernews.com/2026/11/researchers-bypass-chatgpt-lockdown.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "실제 서비스 중인 대표 LLM 플랫폼의 주요 보안 격리 모드를 무력화하는 무상호작용 데이터 탈취 취약점이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "구글, 영상 처리 강화한 멀티모달 모델 'Gemini Omni 1.2 Flash' 발표",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+        "source": "Google AI Blog",
+        "reason": "영상·음성 멀티모달 처리를 저비용·초저지연으로 구현할 수 있는 주요 프런티어 경량 모델 출시 소식이다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "앤트로픽, 영지식 증명 기반 모델 무결성 검증 도구 'FlashProve' 오픈소스 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217043",
+        "source": "AI타임스",
+        "reason": "모델 가중치 유출 없이 추론 결과의 무결성을 수학적으로 보장하는 앤트로픽의 실용적인 오픈소스 보안 도구다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "AI 코딩 에이전트 1년 실무 개발기: 통제 가능한 하네스 엔지니어링 패턴",
+        "url": "https://news.hada.io/topic?id=36647&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "",
+        "reason": "코딩 에이전트를 실무 프로덕션에 적용하기 위한 구체적인 하네스 설계 패턴과 프로세스를 다룬 가이드다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "메타, 병렬 AI 코딩 에이전트 오케스트레이션 스타트업 'Conductor' 인수",
+        "url": "https://byline.network/2026/11/1105-9/",
+        "source": "AI타임스",
+        "reason": "단일 에이전트를 넘어 병렬 멀티 에이전트 오케스트레이션 기술을 확보하려는 빅테크의 주요 행보다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "엔비디아, 상호작용 세계 시뮬레이션을 위한 오픈 모델 'Cosmos 3' 공개",
+        "url": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
+        "source": "Hugging Face Blog",
+        "reason": "피지컬 AI 및 물리적 상호작용 시뮬레이션 분야에서 즉시 활용할 수 있는 엔비디아의 주요 오픈 모델 배포다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "인도 CERT-In, AI 도구 ARTEX의 백도어 악성 이미지 주의보 발령",
+        "url": "https://thehackernews.com/2026/11/backdoored-docker-image-for-artex-ai.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "AI 도구 생태계를 직접 겨냥한 도커 기반 악성 공급망 공격이자 기관 차원의 공식 보안 경보 이슈다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "MCP Explained: Model Context Protocol 아키텍처 및 작동 원리 해설",
+        "url": "https://mcp-explained.com/",
+        "source": "Hacker News",
+        "reason": "에이전트 개발 표준으로 자리잡은 MCP의 내부 프로토콜 동작 원리를 명확하게 정리한 실무 참고 자료다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "앤트로픽 Claude, Plaid 연동 기반 개인 금융 계좌 연결 기능 출시",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1027652/anthropic-claude-plaid-personal-finance",
+        "source": "The Verge AI",
+        "reason": "에이전트의 실제 외부 금융 데이터베이스 연동 및 개인화 재정 관리 적용 사례로 주목할 만하다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "agent-browser: AI 에이전트를 위한 초경량 브라우저 자동화 Rust CLI",
+        "url": "https://github.com/vercel-labs/agent-browser",
+        "source": "GitHub Trending",
+        "reason": "AI 에이전트가 브라우저 환경을 가볍고 빠르게 조작할 수 있도록 돕는 유용한 오픈소스 도구다."
+      }
+    ]
+  }
+]
