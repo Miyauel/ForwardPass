@@ -1,0 +1,72 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-11-09T06:45:08+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Replit, 자율 에이전트 보안 강화를 위해 microVM 격리 엔진 도입",
+        "url": "https://news.hada.io/topic?id=36828&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "AI 코딩 에이전트가 임의 코드를 실행할 때 발생하는 치명적 호스트 탈취 위험을 방어하는 실무 인프라 보안 개선 사례입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "ChatGPT 커넥터 간 무통보 데이터 전달 버그 발견",
+        "url": "https://news.hada.io/topic?id=36832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "MCP 및 커넥터 연동 환경에서 사용자 모르게 민감 인증 정보가 교차 전달되는 AI 보안 취약점 이슈입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "AWS, 다중 AI 에이전트 조율·관리 도구 '키로 봇' 출시",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217141",
+        "source": "AI타임스",
+        "reason": "클라우드 주요 사업자가 실무 개발 워크플로를 위한 다중 에이전트 오케스트레이션 및 영속성 관리 도구를 정식 출시한 소식입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "골드만삭스, 트레이더와 은행원의 Claude Code 사용 제한 조치",
+        "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
+        "source": "Hacker News",
+        "reason": "대형 금융권이 자율 코딩 에이전트의 운영 및 보안 위험을 이유로 비엔지니어 직군의 사용을 공식 제한한 기업 거버넌스 사례입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "llama-modchip: GPU 없이 64GB RAM으로 284B 모델 구동",
+        "url": "https://github.com/synchopate/llama-modchip",
+        "source": "Hacker News",
+        "reason": "개발자가 일반 하드웨어에서 초대형 오픈 가중치 모델을 로컬로 구동해 볼 수 있도록 진입 장벽을 낮춘 실용적인 오픈소스 프로젝트입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "앤트그룹, 비전 성능 강화한 멀티모달 모델 'Ling 3.2 Flash' 출시",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217146",
+        "source": "AI타임스",
+        "reason": "100만 토큰 컨텍스트와 시각 처리를 지원하는 가성비 멀티모달 신규 모델 출시 소식입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "AI 에이전트 메모리 표준화 필요성: OpenTelemetry 모델 도입 제안",
+        "url": "https://www.lorekit.io/blog/open-agent-memory-format",
+        "source": "Hacker News",
+        "reason": "에이전트 아키텍처의 핵심 요소인 영속 메모리 표준화에 대한 실무적 논의와 제안입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "스탠포드 CS146S 강의를 통해 본 AI 네이티브 엔지니어링 교육법",
+        "url": "https://latent.space/p/cs146s/",
+        "source": "Latent Space",
+        "reason": "AI 코딩 에이전트 보편화에 대응해 소프트웨어 엔지니어링 실습 패러다임을 바꾼 주목할 만한 사례입니다."
+      }
+    ]
+  }
+]

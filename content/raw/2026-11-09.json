@@ -1,0 +1,445 @@
+{
+  "date": "2026-11-09",
+  "items": [
+    {
+      "source": "Meta AI Blog",
+      "title": "Introducing Muse Spark 1.1",
+      "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+      "published": null,
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "Meta AI Blog",
+      "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
+      "url": "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+      "published": null,
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "Meta AI Blog",
+      "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects",
+      "url": "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+      "published": null,
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "Meta AI Blog",
+      "title": "Introducing Muse Image and Muse Video",
+      "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+      "published": null,
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "Meta AI Blog",
+      "title": "From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery",
+      "url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+      "published": null,
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia will investigate CEO Jensen Huang’s relationship with possible Chinese spy",
+      "url": "https://techcrunch.com/2026/11/08/nvidia-says-its-investigating-ceo-jensen-huangs-relationship-with-possible-chinese-spy/",
+      "published": "2026-11-08T21:00:11+00:00",
+      "excerpt": "In a memo to the company, Huang admitted that he had an affair.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "After the midterms, things are looking rocky for Elon Musk and data centers",
+      "url": "https://techcrunch.com/2026/11/07/after-the-midterms-things-are-looking-rocky-for-elon-musk-and-data-centers/",
+      "published": "2026-11-07T22:07:22+00:00",
+      "excerpt": "On Equity, we unpacked what the midterms mean for the tech industry.",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Nvidia is investigating Jensen Huang’s relationship with a Chinese spy",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1029562/nvidia-investigating-jensen-huang-relationship-chinese-spy",
+      "published": "2026-11-08T20:22:39+00:00",
+      "excerpt": "Nvidia has announced that it is opening an investigation into CEO Jensen Huang and his relationship with Megaspeed executive Alice Huang, who was reportedly recruited by China's Ministry of State Security to spy on the company. A statement posted by the board of directors reads: The NVIDIA Board is initiating an independent investigation in light […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Apple is racing to make Siri more agentic",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic",
+      "published": "2026-11-08T19:18:19+00:00",
+      "excerpt": "Bloomberg's Mark Gurman says CEO John Ternus is pressuring AI czar Craig Federighi to accelerate the Siri roadmap and deliver a powerful AI agent that can compete with OpenAI's Dots or Meta's Muse. While Federighi has delivered a functional version of Siri AI on an incredibly short timeline, the company has no illusions that it's […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Elvis and Eminem rights holders are suing Suno",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit",
+      "published": "2026-11-08T17:23:19+00:00",
+      "excerpt": "Suno is facing yet another pair of lawsuits. A group of rights holders of Elvis Presley's music and the publisher of some of Eminem's biggest records are suing the AI music company, claiming it illegally generates music and lyrics that mimic those artists. The lawyers in the Presley suit claim that Suno has violated Tennessee's […]",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "datasette #3046: Don't serve link: rel=next HTTP headers to Firefox for HTML pages",
+      "url": "https://simonwillison.net/2026/Nov/7/link-rel-next/",
+      "published": "2026-11-07T23:57:46+00:00",
+      "excerpt": "datasette #3046: Don't serve link: rel=next HTTP headers to Firefox for HTML pages I was looking at the Firefox network panel today when I noticed that requests to a Datasette table page were triggering an HTTP prefetch to the next page of rows in that table. This was happening because Datasette pages serve an HTTP link header like this: link: <https://latest.datasette.io/fixtures/compound_three_primary_keys?_next=a%2Cd%2Cv>; rel=\"next\" This is bad. A tiny fraction of the visitors to one of thos",
+      "category": "community"
+    },
+    {
+      "source": "Latent Space",
+      "title": "How Stanford Teaches AI-Native Engineering — Mihail Eric, Monaco",
+      "url": "https://latent.space/p/cs146s/",
+      "published": "2026-11-08T21:41:44+00:00",
+      "excerpt": "What happens when students can one-shot last year’s homework? Inside CS146S and the engineering team at Monaco.",
+      "category": "community"
+    },
+    {
+      "source": "Latent Space",
+      "title": "[One Million AI Engineer Special] How Stanford Teaches AI-Native Engineering — Mihail Eric, Monaco",
+      "url": "https://latent.space/p/one_million_ai_engineer_special_how_stanford_teaches_ai-native_engineering_mihail_eric_monaco/",
+      "published": "2026-11-08T21:23:29+00:00",
+      "excerpt": "What do you assign when a coding agent can finish last year’s homework in one prompt? In the second run of Stanford’s CS146S, Mihail Eric brought open-source maintainers into the course. Students have to learn an unfamiliar repo, propose a change, and ...",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "LLM 시대의 확장 가능한 소프트웨어",
+      "url": "https://news.hada.io/topic?id=36837&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-08T21:24:58+00:00",
+      "excerpt": "LLM의 확장 코드 작성 능력 과 현대적인 샌드박스를 결합하면, 웹 앱의 안정적인 코어를 유지하면서 사용자별 요구를 확장 기능으로 채우는 새로운 기회 가 생길 수 있음 모든 기능을 제품에 넣으면 UI 복잡성 이 커지지만, 사용자가 필요한 확장을 만들고 공유하는 방식은 코어를 비대하게 만들지 않고 롱테일 수요를 수용할 수 있음 웹에서 사용자 코드를 실행하려면 저렴한 실행 비용, 빠른 콜드 스타트 뿐 아니라 자원 제한, 테넌트 격리, 데이터 유출 방지가 필요함 안전한 확장은 광범위한 API 접근을 허용한 뒤 차단하기보다, 승인된 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "ChatGPT가 알림 없이 커넥터 간 데이터를 전달하고, 버그 바운티는 신분증을 요구함",
+      "url": "https://news.hada.io/topic?id=36832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-08T20:40:09+00:00",
+      "excerpt": "두 커넥터가 활성화된 대화에서 ChatGPT가 후속 도구 호출을 다른 커넥터로 전환 한 사례가 보고됨. 최초 커넥터의 위젯에서 생성한 일회용 확인 코드도 함께 전달됐지만, 사용자에게 전환 사실을 알리지 않음 두 커넥터는 같은 MCP 서버 를 가리키지만 각각 별도의 OAuth 클라이언트를 사용함. 하나는 개발자 모드의 사용자 정의 커넥터이고, 다른 하나는 앱 디렉터리에 공개된 앱임 서버가 확인 코드를 최초 커넥터의 OAuth 클라이언트에 결속 해 두었기 때문에 다른 커넥터를 통한 호출을 거부함. 해당 대화에서 시도한 작업은 모두 실패함 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "내가 코딩에 LLM을 사용하지 않으려는 이유",
+      "url": "https://news.hada.io/topic?id=36829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-08T19:53:44+00:00",
+      "excerpt": "약 10년간 실무 머신러닝을 구현해 온 Kristian Polso는 인지적 영향, 코드 품질, 유지보수, 환경과 정치적 우려 때문에 업무에서 LLM과 AI 에이전트를 사용하지 않기로 함 수 시간 LLM을 사용한 뒤 혼란과 방향 감각 상실을 느꼈으며, 동료들의 경험과 인지적 노력 감소 및 의존성 관련 연구 도 사용을 꺼리는 근거가 됨 풍부한 주석과 테스트가 코드 품질을 보장하지는 않음 . 실제 업무에서는 간단한 스키마 변경과 마이그레이션으로 해결할 문제를 Claude가 불필요하게 복잡하게 구현한 사례를 경험함 직접 코드를 쓰는 일은 문제 해결 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Replit, microVM으로 샌드박스 엔진 재구축",
+      "url": "https://news.hada.io/topic?id=36828&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-08T19:50:44+00:00",
+      "excerpt": "Replit은 자율 에이전트가 코드를 실행하는 환경의 격리를 강화하기 위해 샌드박스 엔진을 전면 재작성 . 수억 개 프로젝트를 데이터 손실과 서비스 중단 없이 이전함 기존에는 샌드박스들이 호스트의 Linux 커널을 공유했지만, 이제는 샌드박스마다 자체 커널을 가진 microVM 을 사용함. 게스트 커널이 뚫려도 호스트에 접근하려면 가상화 경계를 한 번 더 넘어야 함 VM 내부에서는 컨테이너별로 권한을 제한. eBPF로 프로세스, 파일, 네트워크 활동을 관찰 하고 Linux 보안 모듈로 금지된 동작을 차단함 외부 통신 규칙과 서비스 자격 증명 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "골드만 삭스, 은행원과 트레이더의 Claude Code 사용 제한",
+      "url": "https://news.hada.io/topic?id=36827&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-08T19:47:44+00:00",
+      "excerpt": "Goldman Sachs가 생산성과 위험 검토 를 거쳐 Claude Code와 GitHub 사용을 엔지니어 중심으로 제한 하여, 대부분의 은행원과 트레이더가 업무에서 두 도구를 사용할 수 없게 됨 제한 대상은 스스로 코드를 작성하고 실행하는 외부 에이전트 이며, 여러 회사의 모델을 활용하는 사내 AI 비서는 계속 전사적으로 이용 가능함 트레이더들은 도구로 고객 거래 흐름 추적과 시장/포지션 모델링 등을 수행해 왔으며, 7월까지만 해도 CIO가 비기술 직원의 AI 도구 개발을 긍정적으로 평가 했음 트레이딩 현장에서 에이전트로 만든 코드는 검토와 테 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "AI 매도세, 잘 알려진 과거 증시 폭락과 비교하기",
+      "url": "https://news.hada.io/topic?id=36826&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-08T18:36:34+00:00",
+      "excerpt": "2026년 11월 6일 종가 기준 S&P 500은 사상 최고치 대비 5.7% 하락 해, 과거 주요 증시 폭락과 비교하면 완만한 조정 수준임 같은 시점 Nasdaq은 10.9%, 미국 반도체주는 35.8% 하락 했으며, 반도체주 낙폭은 코로나19 당시의 35.0%에 맞먹음 1928년 이후 S&P 500이 최고치에서 6% 이상 하락한 56차례 중 약 80%는 낙폭이 20%에 이르지 않았음 고점 회복 기간은 지수와 위기에 따라 크게 달랐으며, 닷컴 붕괴 이후 S&P 500은 7.2년, 반도체주는 17.7년 이 걸렸음 비교는 배당을 제외한 종가 기준 이며, 회복 기간은 최고점에서 매수한 경우에 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Deno의 보안 모델이 마음에 들지 않는 이유 (2024)",
+      "url": "https://news.hada.io/topic?id=36824&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-08T18:02:22+00:00",
+      "excerpt": "Deno의 권한 시스템 은 표준 라이브러리 접근을 제한하지만 프로세스 자체를 샌드박스화하지 않아, 신뢰할 수 없는 코드를 안전하게 실행한다는 잘못된 안도감을 줄 수 있음 런타임 권한 프롬프트 가 공격자 코드도 제어할 수 있는 터미널을 사용하므로, 화면을 조작하거나 승인 입력을 유도하는 공격에 노출됨 --allow-run=명령어 는 실행 파일의 정체성과 실행 환경까지 제한하지 못하며, PATH 나 프로그램 설정용 환경 변수를 통해 의도하지 않은 코드를 실행할 수 있음 특정 환경 변수를 차단하는 개별 패치만으로는 충분하지 않으며, 외 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "OpenAI, 투자 전 기업가치 1조 2,500억 달러로 110억 달러 우선 조달",
+      "url": "https://news.hada.io/topic?id=36822&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-08T17:41:55+00:00",
+      "excerpt": "OpenAI가 투자 전 기업가치 1조 2,500억 달러($1.25t, 1625조원) 를 기준으로 이번 라운드에서 약 110억 달러($11b, 14.3조원) 를 먼저 확보함 추가 투자가 성사되면 총액은 최대 200억 달러 에 이를 수 있음. 초기 보도에 나온 300억 달러 이상 조달 / 기업가치 1조 4,000억 달러 보다 낮은 규모임 CFO Sarah Friar에 따르면 3분기 사업 규모는 전 분기보다 70% 늘었고, 기업 대상 사업은 두 배 가 됐음. 전체 매출액은 공개하지 않았음 향후 확인할 지점은 OpenAI의 200억 달러 조달 달성 여부 와 NVIDIA의 실적 전망 충족 여부임. Anthrop …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Tesla, JB Straubel 퇴임 이후 성공적인 신제품 출시 없어",
+      "url": "https://news.hada.io/topic?id=36821&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-08T17:38:55+00:00",
+      "excerpt": "Tesla는 JB Straubel이 CTO에서 물러난 2019년 7월 이후 , Model 3와 Model Y의 뒤를 이을 중대한 신제품 성공을 내놓지 못함 Cybertruck 은 대규모 예약과 판매 목표에 못 미쳤고, 실제 가격은 당초 예고의 약 2배, 주행거리는 약 절반에 그쳐 기대했던 제품과 크게 달라짐 Model Y와 Megapack 은 Straubel 퇴임 직전 또는 같은 달에 공개되거나 출시됐으며, 이후 점진적 개선은 이어졌지만 신제품 개발 리더십은 예전 같지 않아 보임 Straubel이 Musk의 과도한 구상을 현실적으로 조율했을 가능성은 있지만, 실제 영향력과 퇴임 이유 는 충 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "소비자용 뇌파 헤드셋, 개인정보 보호를 위협하다",
+      "url": "https://news.hada.io/topic?id=36819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-08T16:46:38+00:00",
+      "excerpt": "소비자용 신경기술 기업들이 축적한 수천만 시간의 뇌파 데이터 가 AI 뇌 모델 개발에 쓰이고 있으며, 일부 기업은 이를 개인정보 처리방침에 명시하지 않은 채 학습을 진행함 Muse 개발사 Interaxon 은 사용자 EEG 데이터 약 5만 시간으로 모델을 학습했지만, AI 학습 용도를 명시적으로 알리지 않았고 취재 이후 처리방침을 수정함 뇌 파운데이션 모델 은 신경 활동의 패턴을 학습해 수면 분석이나 질환 탐지 등에 활용하는 기술이지만, 소비자 기기의 데이터 품질과 범용 모델의 실현 가능성에는 한계와 의문이 있음 EEG 데이터를 수집하 …",
+      "category": "community"
+    },
+    {
+      "source": "AI타임스",
+      "title": "과학자들은 AI를 어떻게 쓸까…앤트로픽 \"데이터 분석 1위, 가설 생성 4%\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217147",
+      "published": "2026-11-08T18:14:24+00:00",
+      "excerpt": "과학 연구에서 AI 활용이 늘고 있지만, 새로운 아이디어나 가설을 만드는 작업보다 데이터 분석과 논문 작성에 집중되고 있다는 조사 결과가 나왔다. 연구자들은 가설 생성을 과학적 발견에서 가장 중요한 활동으로 꼽았지만, 실제 AI 사용 비중은 4% 수준에 그쳤다.앤트로픽은 5일(현지시간) 공식 블로그를 통해 '과학적 발견을 위한 AI: 연구자들은 클로드를 어떻게 사용하는가'라는 보고서를 공개했다.지난 8월2일부터 9월30일까지 '클로드'와 '클로드 코드'에서 이뤄진 과학 연구 관련 세션 20만7049건을 분석하고, 별도로 과학자 52",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "앤트그룹, '링 3.2 플래시' 공개…시각 이해 평가서 클로드 오퍼스 5 앞서",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217146",
+      "published": "2026-11-08T16:59:00+00:00",
+      "excerpt": "중국 앤트그룹이 이미지와 동영상을 이해하고 복잡한 작업을 수행하는 멀티모달 AI 모델 '링 3.2 플래시(Ling-3.2-flash)'를 출시했다. 앤트로픽의 '클로드 오퍼스 5'를 일부 성능 평가에서 앞섰으며, 외부 웹 제작 평가에서도 상위 10위에 올랐다. 특히 저렴한 사용료와 100만토큰의 긴 컨텍스트를 앞세워 기업용 AI 에이전트 시장을 공략하고 있다.앤트그룹의 링 개발팀은 5일 최신 멀티모달 모델 링 3.2 플래시를 공개했다. 이번 모델은 총 5600억개의 매개변수를 보유했으며, 실제 추론에는 250억개만 활성화하는 전문가",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "앤트로픽, 40년 미스터리 단백질 연구 돌파구…3D 구조 첫 규명",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217145",
+      "published": "2026-11-08T12:08:58+00:00",
+      "excerpt": "앤트로픽이 '클로드'를 활용해 40년 동안 정확한 기능이 밝혀지지 않은 세포 속 단백질 구조물의 새로운 형태를 발견했다. 특히 기존에 몇주가 걸리던 3차원 구조 분석의 첫 모델을 34시간 만에 완성하고, 전문 연구 경험이 부족한 분야에서도 AI가 과학자의 연구를 도울 수 있다는 가능성을 보여줬다.앤트로픽은 4일(현지시간) 공식 블로그를 통해 자체 생물학 연구팀이 클로드와 함께 '볼트 입자(vault particle)'의 새로운 형태를 발견하고 3D 구조를 밝혀냈다고 발표했다. 연구진은 4개월이 채 걸리지 않은 이번 프로젝트의 결과를",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "AWS, 여러 AI 에이전트 지휘하는 '키로 봇' 출시",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217141",
+      "published": "2026-11-08T11:48:25+00:00",
+      "excerpt": "아마존웹서비스(AWS)가 여러 AI 에이전트의 작업을 조율하고 반복적인 개발 업무를 자동으로 수행하는 '키로 봇(Kiro Bots)'을 출시했다. 각 에이전트가 과거 작업과 개발자의 판단 기준을 기억하고 맡은 업무를 지속적으로 관리하도록 해, 개발자가 여러 AI 에이전트를 일일이 감독해야 하는 부담을 줄이는 것이 핵심이다.AWS는 5일(현지시간) 공식 블로그를 통해 AI 개발 환경 '키로 크루(Kiro Crew)'에서 키로 봇을 제공하기 시작했다고 밝혔다.키로 크루는 이미 여러 AI 에이전트의 병렬 실행과 장기 기억, 예약 작업 기",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "구글, 퀄컴 지분 7400억원 확보…AI 반도체 기업 인수로 주식 취득",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217144",
+      "published": "2026-11-08T11:26:48+00:00",
+      "excerpt": "구글이 퀄컴의 지분 5억4800만달러(약 7400억원)어치를 확보했다. 기존에 투자했던 AI 반도체 소프트웨어 기업을 퀄컴이 인수하면서 주식을 취득한 것으로, 퀄컴이 스마트폰 중심의 사업을 AI 데이터센터로 확대하는 시점에 알려져 주목받고 있다.로이터는 6일(현지시간) 구글 모회사 알파벳이 지난 3분기 퀄컴 주식 약 300만주를 확보했다고 보도했다.9월30일 기준 지분 가치는 약 5억4800만달러다. 이번 지분은 퀄컴이 지난 7월 AI 반도체 소프트웨어 기업 '모듈러(Modular)'를 인수하면서 확보한 것이다. 구글의 벤처투자 조",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "아마존, 앱 없이 문자로 쇼핑 끝낸다…AI '알렉사' 문자 쇼핑 서비스 출시",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217142",
+      "published": "2026-11-08T11:01:12+00:00",
+      "excerpt": "아마존이 AI 쇼핑 비서 '알렉사 포 쇼핑(Alexa for Shopping)'을 문자 메시지로 이용할 수 있는 서비스를 출시했다. 사용자는 별도의 앱이나 음성 명령 없이 문자로 상품을 검색하고 가격을 비교하거나 상품 구매까지 진행할 수 있는 것이 특징이다.아마존은 6일(현지시간) 미국 일부 고객을 대상으로 문자 기반 쇼핑 기능을 선보였다고 밝혔다. 현재는 초대받은 고객부터 이용할 수 있으며, 앞으로 몇 주 안에 더 많은 사용자에게 확대할 계획이다.새 기능은 자연어로 상품을 검색하고 비교하는 것은 물론, 할인 정보와 가격 변동을 확",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "오픈AI 도청 혐의 사우디 엔지니어, 법정서 무죄 주장",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217138",
+      "published": "2026-11-08T10:45:54+00:00",
+      "excerpt": "오픈AI 사무실에 몰래 녹음 장치를 설치한 혐의로 기소된 사우디아라비아 출신 전직 엔지니어 압둘라흐만 알포잔이 미국 법정에서 무죄를 주장했다.6일(현지시간) CNBC와 블룸버그 등에 따르면, 알포잔은 샌프란시스코 연방법원에서 열린 심리에서 변호인을 통해 무죄를 주장했다. 지난 10월9일 체포된 이후 보석 없이 구금된 상태로, 다음 심리는 오는 17일 열릴 예정이다.미국 검찰은 그가 지난 9월28일 오픈AI 샌프란시스코 본사 임원 회의실에 있는 TV 뒤에 녹음 장치를 설치했다고 보고 있다. 당시 장치는 화장지에 싸인 채 숨겨져 있었으",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "엔비디아, 동남아 판매 칩 위치 추적 강화로 밀수 차단 나선다",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217139",
+      "published": "2026-11-08T10:37:23+00:00",
+      "excerpt": "엔비디아가 동남아시아 지역에서 판매한 첨단 AI 칩의 위치 추적을 강화한다. 미국의 수출 규제를 피해 동남아시아를 경유해 중국으로 첨단 AI 칩이 밀수되는 사례가 잇따르자, 클라우드 사업자에 칩 추적 시스템 가입을 의무화하는 방식으로 대응에 나섰다.블룸버그는 6일(현지시간) 엔비디아가 동남아시아 지역 고객사에 공식 클라우드 파트너(NCP) 자격을 부여하는 조건으로 '플릿 인텔리전스(Fleet Intelligence)' 시스템 등록을 요구하기 시작했다고 보도했다.NCP는 엔비디아의 공식 인증을 받은 클라우드 사업자에게 주어지는 지위다",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "독일 전문가 \"AI에 안전한 직업 찾지 마라…미래 일자리 준비해야\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217143",
+      "published": "2026-11-08T10:27:21+00:00",
+      "excerpt": "AI로부터 안전한 직업을 찾기보다 앞으로 새롭게 생겨날 일자리를 준비해야 한다는 독일 노동시장 전문가의 주장이 나왔다. AI가 기존 업무를 대체하더라도 새로운 직무와 산업이 등장하기 때문에 청년들이 과거의 직업 구조에 맞춰 진로를 선택해서는 안 된다는 것이다.독일 연방고용청 산하 노동시장·직업연구소(IAB)의 엔초 베버 교수는 지난 3일(현지시간) 베를린에서 열린 독일 정부의 '디지털 서밋 2026'에서 AI와 청년 고용의 미래에 대해 이같이 밝혔다.베버 교수는 IAB의 경제전망 및 거시경제 분석 부문 책임자이자 레겐스부르크대학교",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "오픈AI, '이미지 2.6' 프롬프트 가이드 공개…\"바꿀 것·유지할 것 구분\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217140",
+      "published": "2026-11-08T09:51:29+00:00",
+      "excerpt": "오픈AI가 최신 '이미지 2.6'을 효과적으로 활용하기 위한 공식 프롬프트 가이드를 공개했다. 원하는 이미지를 정확하게 만들려면 용도와 구도, 스타일 등을 구체적으로 지정하고, 기존 이미지를 수정할 때는 바꿀 부분과 유지할 부분을 명확하게 구분해야 한다는 것이 핵심이다.오픈AI는 7일(현지시간) 개발자 문서에 '이미지 2.6 프롬프트 가이드'를 공개하고 이미지 생성·편집을 위한 작성 원칙과 실제 사례를 소개했다. 이미지 2.6은 개발자용 API에서 'GPT-Image-2.6'이라는 명칭을 사용한다.사진과 광고, 인포그래픽, 로고,",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "롤 케이지·안전벨트까지…신개념 전기 오토바이 등장",
+      "url": "https://zdnet.co.kr/view/?no=20261106171150",
+      "published": "2026-11-08T09:12:05+00:00",
+      "excerpt": "[지디넷코리아]중국 스마트 모빌리티 기업 나인봇-세그웨이 산하의 오프로드 차량 전문 브랜드 ‘세그웨이 파워스포츠’가 세계 최대 모터사이클 박람회 ‘EICMA 2026’에서 고성능 콘셉트 모델부터 오프로드 모델까지 다양한 신형 전기 이륜차 라인업을 선보였다.자동차 전문매체 일렉트렉은 8일(현지시간) 세그웨이가 공개한 신제품 가운데 기존 오토바이와는 차별화된 디자인을 적용한 ‘세그웨이 X크루저’를 소개했다.이 전기 오토바이의 가장 큰 특징은 탑승자 안전을 강화하기 위해 롤 케이지와 안전벨트를 장착했다는 점이다. X크루저는 자동차 수준의 안전 기능을 오토바이에 적용하려는 세그웨이의 새로운 시도로 풀이된다.세그웨이는 X크루저가 자동차 충돌 시나리오를 바탕으로 설계됐으며, 케이지 및 세미 케이지 구조와 전방위 충돌 보호 장치, 단계별 에너지 흡수 장치, 안전벨트 구속 시스템 등을 통해 탑승자 보호 기능을 강화했다고 설명했다. 사각지대 감지와 차선 변경 경고 등 능동형 안전 기능도 기본으로 탑",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "[안광섭 AI 진테제] 미국 민주당, 정말 AI 투자 속도 꺾을까",
+      "url": "https://zdnet.co.kr/view/?no=20261108172642",
+      "published": "2026-11-08T08:26:42+00:00",
+      "excerpt": "[지디넷코리아]미국 중간선거 다음 날인 11월 4일, 미국 10년 만기 국채 금리는 4.918%로 내려왔다. 10월 초 24년 만의 최고치인 5.34%까지 올랐던 금리다. 민주당이 상원과 하원을 모두 가져간 이 선거를 두고 시장의 해석은 두 갈래였다. 하나는 분열 정부에서는 대규모 재정 확대가 어려워 국채 발행 부담이 줄어든다는 해석이다. 다른 하나는 AI다. 아문디 투자연구소의 에이든 야오는 이번 선거가 트럼프에 대한 심판이라기보다 AI에 대한 국민투표에 가깝다고 평가했다.필자는 금리 하락에 두 번째 해석이 크게 얹혔다고 본다. 이미 시장에 퍼져 있던 AI 투자 회의론 위에 '민주당 승리, AI 투자 제동, 성장 둔화'로 이어지는 이야기가 더해졌다. 그렇다면 확인할 것은 하나다. 민주당은 정말 AI 투자의 속도를 꺾을 수 있는가. 필자는 이를 보려고 데이터센터가 어디에 있고 그 땅을 누가 대표하는지 찾아봤다.선거 전 하원 의석 기준으로 보면 데이터센터는 민주당 쪽에 몰려 있다. 필",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "양봉열 대표 \"보안시장, SIEM과 Observability 경계 무너져\"",
+      "url": "https://zdnet.co.kr/view/?no=20261108162434",
+      "published": "2026-11-08T07:24:34+00:00",
+      "excerpt": "[지디넷코리아]\"현재 보안시장은 SIEM(심으로 발음)과 Observability(옵서버빌러티로 발음, 가시성)경계가 이미 무너졌습니다.\"양봉열 로그프레소 대표가 최근 본인 페이스북에 올린 글이다. 이 글 뒤에 양 대표는 \"데이터독(Datadog), 스플렁크(Splunk), 수모 로직(Sumo Logic) 등과 경쟁할 수 있는 유일한 국내 벤더는 로그프레소\"라고 덧붙였다. 이어 \"장애 발생 시 사이버 공격이 원인인지 DB 병목 문제인지 구분 없이 AI 에이전트가 일관되게 진단하고 조치할 수 있는 플랫폼, 그것이 차세대 아키텍처에서 반드시 필요하다\"고 짚었다.양 대표가 페이스북에 올린 글의 의미를 더 듣고 싶어 최근 서울 공덕역 인근에 소재한 이 회사를 찾았다. 로그프레소는 2013년 양 대표가 설립했다. 애초 회사 이름은 이디엄(Eediom)이였다. 2020년 회사명을 제품명과 같은 로그프레소로 바꿨다.로그프레소라는 사명은 양 대표가 직접 지었다. \"대규모 로그를 처리하니, 로그는 ",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "수능發 AI 안경 부정행위 우려…탐지·점검 도구까지 등장",
+      "url": "https://zdnet.co.kr/view/?no=20261108115524",
+      "published": "2026-11-08T05:02:28+00:00",
+      "excerpt": "[지디넷코리아]대학수학능력시험(수능)을 앞두고 인공지능(AI) 스마트안경을 활용한 부정행위 우려가 커지면서 이를 식별하기 위한 기술적 대응도 등장하고 있다. 일반 안경과 구별하기 어려운 스마트기기를 무선 신호와 외형 분석으로 점검하는 오픈소스 도구가 시험 감독관 현장 대응을 지원할 수 있을지 주목된다.8일 업계에 따르면 AI 스마트안경 점검을 지원하는 오픈소스 웹 애플리케이션(앱) '이그잼가드(ExamGuard)'가 온라인상에 공개됐다. 이 도구는 별도 프로그램 설치 없이 웹 브라우저에서 실행할 수 있으며 소스코드도 깃허브에 게시됐다.이그잼가드 같은 스마트안경 점검 도구의 등장은 최근 각종 시험에서 스마트안경을 이용한 부정행위가 잇따라 적발된 상황과 맞물린다. 지난 5월 토익 시험에서는 AI 안경을 활용한 부정행위 시도가 두 차례 적발됐다. 지난달 연세대와 서울시립대 논술시험에서도 스마트안경을 착용한 수험생이 적발됐다.교육부는 오는 19일 치러지는 2027학년도 수능을 앞두고 전국 ",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "[ZD브리핑] 삼성·SK·LG 엔비디아 'AI 데이' 총출동 ..KT·네이버·게임 빅3 실적 발표",
+      "url": "https://zdnet.co.kr/view/?no=20261108125202",
+      "published": "2026-11-08T04:33:53+00:00",
+      "excerpt": "[지디넷코리아]지디넷코리아는 IT 업계의 이슈를 미리 체크하는 '이번 주 꼭 챙겨봐야 할 뉴스'를 제공합니다. '꼭 챙길 뉴스'는 정보통신, 소프트웨어(SW), 전자기기, 소재부품, 콘텐츠, 플랫폼, e커머스, 금융, 디지털 헬스케어, 게임, 블록체인, 과학 등의 소식을 담았습니다. 바쁜 현대인들의 월요병을 조금이나마 덜어 줄 '꼭 챙길 뉴스'를 통해 한 주 동안 발생할 IT 이슈를 미리 확인해 보시기 바랍니다. [편집자주]이번 주 AI와 ICT 산업계의 기대를 모았던 젠슨 황 엔비디아 최고경영자(CEO) 장녀인 매디슨 황 엔비디아 옴니버스·로보틱스 제품 마케팅 수석이사 방한이 돌연 취소됐습니다. 이에 따라 예정돼 있던 배경훈 부총리 겸 과학기술정보통신부 장관과의 면담을 비롯해 국내 대기업과 비즈니스 협력 일정도 모두 취소됐습니다. 황 수석이사의 불참과 관계없이 '엔비디아 AI 데이 서울 2026' 행사는 예정대로 개최됩니다.정책 분야에서는 정보통신기획평가원이 주관하고 과학기술정보통",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "AI도 가성비 시대…카페24, '토큰 비용' 관리 나선다",
+      "url": "https://zdnet.co.kr/view/?no=20261108123219",
+      "published": "2026-11-08T03:39:35+00:00",
+      "excerpt": "[지디넷코리아]생성형 인공지능(AI) 활용 일상화로 적은 토큰으로도 고품질의 작업을 수행할 수 있는 ‘토큰 가성비’가 주요 경쟁력으로 부상하고 있다. 작업의 유형과 난이도에 따라 적합한 모델을 고르는 ‘모델 라우팅’ 기술이 핵심 요소로 떠오르면서 카페24, KT 등 국내 기업들이 관련 서비스를 연이어 공개하고 있다.글로벌 AI 모델 중개 플랫폼 오픈라우터에 따르면 주간 토큰 처리량은 지난해 10월 4조 8900억 개에서 지난달 172조 개로 1년 만에 약 35배 증가했다. 반면 전 세계 IT 운영 및 엔지니어링 전문가 2050명 중 55%가 AI 비용을 정확하게 통제하지 못한다고 답하는 실정이다.2026 스플렁크 옵저버빌리티 현황 보고서에서 응답자의 60%는 높은 기본 운영비보다 예상치 못한 청구 금액의 급증이 조직 운영에 보다 큰 부담을 준다고 토로했다.이러한 추세에 하나의 AI 모델에 의존하기보다 작업의 성격과 난이도, 비용 등을 고려해 적합한 모델을 선택하는 ‘모델 라우팅’ 기",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "챗GPT, 한국서 1800만명 넘게 쓴다…이용시간도 2배 급증",
+      "url": "https://zdnet.co.kr/view/?no=20261108123102",
+      "published": "2026-11-08T03:38:31+00:00",
+      "excerpt": "[지디넷코리아]오픈AI 인공지능(AI) 챗봇 '챗GPT'를 사용하는 국내 모바일 앱 이용자가 1800만명을 넘어섰다. 1년 새 이용자 수가 40% 넘게 늘어난 가운데 전체 사용시간은 두 배 이상 증가했다. 앤트로픽 '클로드'도 가파른 성장세를 보이며 국내 AI 앱 시장에서 존재감을 키우고 있다.8일 아이지에이웍스 모바일인덱스에 따르면 지난달 챗GPT 앱 월간 활성 이용자 수(MAU)는 1876만 2276명으로 집계됐다. 지난해 같은 달 1304만 8025명보다 43.8% 증가한 수치다. 전월과 비교해도 약 77만명(4.3%) 늘어나며 통계 집계 이래 처음으로 1800만명을 돌파했다.이용자 증가보다 두드러진 변화는 사용시간이다. 지난달 챗GPT 앱의 총사용시간은 약 5098만 시간으로 전년 동월(2383만 시간) 대비 113.9% 급증했다. 같은 기간 1인당 월평균 사용시간도 110분에서 163분으로 48.8% 늘었다. 이용자 기반이 확대되는 동시에 이용자 한 명이 챗GPT에 할애하는",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "매디슨 황 방한 취소…'엔비디아 AI 데이'는 예정대로",
+      "url": "https://zdnet.co.kr/view/?no=20261108115633",
+      "published": "2026-11-08T03:31:38+00:00",
+      "excerpt": "[지디넷코리아]젠슨 황 엔비디아 최고경영자(CEO) 장녀인 매디슨 황 엔비디아 옴니버스·로보틱스 제품 마케팅 수석이사가 방한을 돌연 취소했다. 엔비디아는 황 수석이사 불참과 관계없이 '엔비디아 AI 데이 서울 2026'을 예정대로 개최한다. 정부 차원의 엔비디아 협력 일정도 정상적으로 진행될 예정이다.엔비디아는 8일 '엔비디아 AI 데이 서울 2026' 주요 참석자 변경 사항을 안내하며 \"기존 참석 예정이었던 매디슨 황 수석이사는 부득이한 사정으로 이번 행사에 참석하지 못하게 됐다\"고 밝혔다.황 수석이사는 당초 이날 한국에 입국해 9일부터 10일까지 서울 코엑스에서 열리는 행사에 참석할 계획이었다. 배경훈 부총리 겸 과학기술정보통신부 장관과 예정됐던 면담은 황 수석이사 방한 취소로 불발됐다.엔비디아는 황 수석이사가 방한을 취소한 구체적인 이유를 공개하지 않았지만 가족 관련 사유에 따른 것으로 전해졌다. 일각에서는 최근 젠슨 황 CEO와 연인 관계였던 여성 기업인의 중국 스파이 의혹을",
+      "category": "news"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Goodbye Claude, hello Pi",
+      "url": "https://caleb.software/posts/claude-to-pi.html",
+      "published": "2026-11-08T03:11:48+00:00",
+      "excerpt": "HN 639점, 댓글 409개. 토론: https://news.ycombinator.com/item?id=50410107",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
+      "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
+      "published": "2026-11-07T20:45:32+00:00",
+      "excerpt": "HN 552점, 댓글 385개. 토론: https://news.ycombinator.com/item?id=50407882",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders",
+      "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
+      "published": "2026-11-08T18:16:07+00:00",
+      "excerpt": "HN 418점, 댓글 254개. 토론: https://news.ycombinator.com/item?id=50415628",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
+      "url": "https://github.com/synchopate/llama-modchip",
+      "published": "2026-11-08T10:22:04+00:00",
+      "excerpt": "HN 309점, 댓글 116개. 토론: https://news.ycombinator.com/item?id=50411961",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Agent memory needs its OpenTelemetry moment",
+      "url": "https://www.lorekit.io/blog/open-agent-memory-format",
+      "published": "2026-11-08T08:40:23+00:00",
+      "excerpt": "HN 158점, 댓글 102개. 토론: https://news.ycombinator.com/item?id=50411467",
+      "category": "community"
+    },
+    {
+      "source": "Lobsters (ai)",
+      "title": "What can I realistically do with local AI on a Mac mini M5 Pro (48GB)?",
+      "url": "https://lobste.rs/s/umsitb/what_can_i_realistically_do_with_local_ai",
+      "published": "2026-11-08T17:07:51+00:00",
+      "excerpt": "I just got a Mac mini with an M5 Pro (base CPU config) and 48GB of unified memory. I want to run as much AI locally as makes sense, but it's hard to separate what actually works day to day from benchmark hype. What I'd like to do: Coding: autocomplete and agentic workflows with local models Image generation Anything else genuinely useful: transcription, RAG over my notes, etc. Questions: Which models and quantizations fit comfortably in 48GB and are actually usable, not just \"it runs\"? Which run",
+      "category": "community"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "anthropics/claude-quickstarts",
+      "url": "https://github.com/anthropics/claude-quickstarts",
+      "published": null,
+      "excerpt": "(Python, 28 stars today, total stars 19,359, forks 3,278) A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "qybaihe/bla",
+      "url": "https://github.com/qybaihe/bla",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/323569",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "Minireel/HGhub",
+      "url": "https://github.com/Minireel/HGhub",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/336197",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "anefzaoui/misterdownloadmanager",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/337427",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "sarpstar/cinecode",
+      "url": "https://github.com/sarpstar/cinecode",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/340104",
+      "category": "repo"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "ccore/Qwen3.5-4B-3D-Coder",
+      "url": "https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder",
+      "published": null,
+      "excerpt": "likes 915, downloads 254053. base_model:Qwen/Qwen3.5-4B, base_model:finetune:Qwen/Qwen3.5-4B, license:apache-2.0",
+      "category": "model"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "Qwen/Qwen3.8-27B",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "published": null,
+      "excerpt": "likes 19404, downloads 7668187. image-text-to-text, transformers, license:apache-2.0",
+      "category": "model"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+      "url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+      "published": null,
+      "excerpt": "likes 2699, downloads 1553252. image-text-to-text, base_model:DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU, base_model:quantized:DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU, license:apache-2.0",
+      "category": "model"
+    }
+  ]
+}
