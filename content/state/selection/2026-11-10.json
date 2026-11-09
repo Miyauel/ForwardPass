@@ -1,0 +1,88 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-11-10T06:49:14+09:00",
+    "candidates": [
+      {
+        "importance": 5,
+        "status": "selected",
+        "title": "앤트로픽, 차세대 플래그십 'Claude Fable 5.2' 및 Mythos 5.2 출시",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "source": "Hacker News",
+        "reason": "최상위 프런티어 모델의 세대교체와 함께 가격 인하까지 단행되어 업계 생태계에 직접적인 영향을 미치는 주요 발표입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "ChatGPT Desktop, 로컬 SSH 에이전트를 원격 머신으로 전달하는 보안 문제 노출",
+        "url": "https://news.hada.io/topic?id=36887&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "개발자 로컬 자격 증명 유출 및 비인가 인프라 접근으로 이어질 수 있는 중대한 클라이언트 보안 이슈입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "메타, 초경량·고효율 에이전트 전용 추론 모델 'Muse Ember' 공개",
+        "url": "https://research.meta.ai/blog/muse-ember",
+        "source": "Hacker News",
+        "reason": "에이전트 서브태스크 및 도구 호출 비용을 획기적으로 낮출 수 있는 실무 최적화 경량 모델입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "타이완 해커, AI 에이전트 악용해 타이베이 긴급 출동 기록 탈취",
+        "url": "https://thehackernews.com/2026/11/taiwan-based-hacker-used-bossai-ai.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "실제 공공 인프라 침해에 자율 AI 에이전트가 악용된 최신 위협 사례로 보안 경각심이 필요합니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "구글, AI 코딩 전 설계 편향 잡는 '코끼리-금붕어 모델' 플러그인 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217179",
+        "source": "AI타임스",
+        "reason": "코딩 에이전트 도입 시 발생하는 아키텍처 오류와 할루시네이션을 줄이는 실무 검증 패턴 도구입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "FCaptcha: 브라우저 조작 AI 에이전트를 차단하는 오픈소스 CAPTCHA",
+        "url": "https://news.hada.io/topic?id=36895&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "컴퓨터 사용(Computer Use) 에이전트의 오남용을 방어하기 위한 실용적인 웹 보안 솔루션입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Flide, 상태 분기 기술로 의사결정 모델 추론 속도 9.5배 가속",
+        "url": "https://news.hada.io/topic?id=36894&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "의사결정 및 다중 경로 추론 환경에서 서빙 인프라 비용과 지연 시간을 대폭 개선할 수 있는 기술입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Decision Context: 세션 간 교정 사항을 지속 학습하는 AI 에이전트 메모리 연구",
+        "url": "https://arxiv.org/abs/2611.08644",
+        "source": "arXiv cs.AI",
+        "reason": "단기 컨텍스트에 갇혀 매 세션 동일한 지도를 요구하는 에이전트 메모리의 한계를 해결하려는 시도입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Vercel AI Gateway 11월 리포트: 의사결정 모델 트래픽 점유율 26% 돌파",
+        "url": "https://vercel.com/blog/ai-gateway-production-index-november-2026",
+        "source": "Vercel Blog",
+        "reason": "대규모 실무 배포 환경에서 엔터프라이즈 AI 모델 사용 흐름과 시장 점유율 변화를 확인할 수 있는 자료입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "엔비디아, 피지컬 AI 경로 계획 속도 5배 높이는 'V플래시' 기술 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217176",
+        "source": "AI타임스",
+        "reason": "로봇 및 자율주행 분야 실시간 제어 모델의 추론 지연을 줄이는 데 유용한 기술적 진전입니다."
+      }
+    ]
+  }
+]
