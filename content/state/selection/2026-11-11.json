@@ -1,0 +1,120 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-11-11T06:48:26+09:00",
+    "candidates": [
+      {
+        "importance": 5,
+        "status": "selected",
+        "title": "구글, 복잡한 엔지니어링과 에이전트 작업을 위한 'Gemini 4 Carbon' 일반 공개",
+        "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+        "source": "Google DeepMind",
+        "reason": "소프트웨어 엔지니어링과 자율 에이전트 워크로드를 정조준한 구글의 최신 플래그십 추론 모델이 정식 출시되었습니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "SGLang RCE 취약점 익스플로잇 발생, NEAR AI 추론 서버 및 에이전트 데이터 탈취",
+        "url": "https://thehackernews.com/2026/11/sglang-rce-exploit-breaches-near-ai.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "오픈소스 추론 엔진의 핵심 취약점이 실제 클라우드 환경에서 악용되어 에이전트 데이터 유출로 이어진 중대한 AI 보안 사고입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Fireworks AI 침해 사고 확대, 고객 데이터셋과 모델 가중치 노출 확인",
+        "url": "https://thehackernews.com/2026/11/fireworks-ai-breach-widens-to-expose.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "AI 인프라 플랫폼의 침해로 인해 기업 고객의 모델 가중치와 데이터셋이라는 핵심 자산이 직접 노출되었습니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "DeepMind, Signal 암호화 프로토콜을 기계어 수준에서 형식 검증한 'AlphaProof Code' 발표",
+        "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+        "source": "Google DeepMind",
+        "reason": "AI 코딩 에이전트가 고난도 암호화 시스템의 기계어 바이너리를 완전 무결하게 형식 검증하는 새로운 패러다임을 열었습니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "앤트로픽, 업무 협업용 'Claude Whiteboards', 'Sheets', 'Data' 제품군 출시",
+        "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+        "source": "Hacker News",
+        "reason": "단순 프롬프트 입출력 인터페이스를 벗어나 비즈니스 문서와 분석을 직접 다루는 캔버스 형태의 AI 협업 환경으로 진화했습니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "토스 테크: 망분리 금융 환경을 위한 AI 에이전트 플랫폼 격리 및 세션 설계기",
+        "url": "https://toss.tech/article/agent-platform-foundation",
+        "source": "토스 테크",
+        "reason": "망분리와 규제 환경에서 AI 에이전트를 실무 시스템에 프로덕션으로 배포하기 위한 구체적인 인프라 설계 패턴을 제시합니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "네이버 D2: AI 스킬 만들기 10계명과 Figma-Code 자동화 오픈소스",
+        "url": "https://d2.naver.com/helloworld/8562180",
+        "source": "네이버 D2",
+        "reason": "코딩 에이전트의 반복 작업과 환각을 줄이기 위해 재사용 가능한 스킬 인터페이스를 정의하는 실무 패턴 가이드입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "해커원 평가: 프런티어 AI 모델의 취약점 85% 발견과 실전 공격의 한계",
+        "url": "https://byline.network/2026/11/10-733/",
+        "source": "바이라인네트워크",
+        "reason": "실제 사이버 보안 현장에서 프런티어 모델들이 보여주는 취약점 자동 탐색 성능과 공격 검증의 현실적 한계를 정량 제시했습니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "엔비디아, GPU 워크로드를 초 단위로 시작·복원하는 'NVIDIA Snapshot' 오픈소스 공개",
+        "url": "https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot/",
+        "source": "NVIDIA Developer Blog",
+        "reason": "서버리스 추론 및 에이전트 실행 시 가장 큰 병목인 GPU 콜드 스타트 지연 시간을 크게 줄여주는 유용한 인프라 도구입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "오픈AI, 위험 워크로드를 즉각 추적·중단하는 인프라 시스템 'Control Room' 공개",
+        "url": "https://openai.com/index/control-room",
+        "source": "OpenAI News",
+        "reason": "프런티어 모델 개발 인프라에서 발생할 수 있는 이상 행동과 안전 위협을 실시간 통제하기 위한 거버넌스 시스템 사례입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "오픈AI, ChatGPT 내 기업용 프로필 및 '검증된 비즈니스 에이전트' 출시",
+        "url": "https://openai.com/index/introducing-businesses-chatgpt",
+        "source": "OpenAI News",
+        "reason": "ChatGPT가 정보 검색을 넘어 기업 인증 에이전트 기반의 상거래 및 비즈니스 플랫폼으로 영역을 확장했습니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "\"AI 사용은 취약한 코드베이스를 만든다\": 무분별한 에이전트 코딩에 대한 기술적 성찰",
+        "url": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/",
+        "source": "Hacker News",
+        "reason": "AI 코딩 에이전트를 프로덕션에 도입할 때 발생할 수 있는 기술 부채와 코드 품질 저하 문제를 실무적으로 짚어냈습니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "구글 크롬팀, 코딩 에이전트를 위한 모던 웹 표준 작성 프롬프트 가이드 공개",
+        "url": "https://github.com/GoogleChrome/modern-web-guidance",
+        "source": "Hacker News",
+        "reason": "에이전트가 구식 문법 대신 최신 브라우저 표준 기술을 사용하도록 교정하는 유용한 실무 가이드라인입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "구글, AI 에이전트 워크로드 메모리 병목을 해소하는 신형 8세대 TPU 2종 공개",
+        "url": "https://byline.network/2026/11/10-724/",
+        "source": "바이라인네트워크",
+        "reason": "에이전트 워크로드 특유의 긴 컨텍스트와 메모리 대역폭 요구를 해결하기 위한 전용 하드웨어 업데이트입니다."
+      }
+    ]
+  }
+]
