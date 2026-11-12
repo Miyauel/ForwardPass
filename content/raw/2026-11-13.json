@@ -1,0 +1,621 @@
+{
+  "date": "2026-11-13",
+  "items": [
+    {
+      "source": "OpenAI News",
+      "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
+      "url": "https://openai.com/index/amplitude",
+      "published": "2026-11-12T20:00:00+00:00",
+      "excerpt": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
+      "category": "news"
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Holiday Extras is rethinking what it can build with Codex",
+      "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
+      "published": "2026-11-12T09:30:00+00:00",
+      "excerpt": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
+      "category": "news"
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Supporting research on AI and children’s safety",
+      "url": "https://openai.com/index/children-first-declaration",
+      "published": "2026-11-12T00:00:00+00:00",
+      "excerpt": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
+      "category": "news"
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+      "published": "2026-11-12T18:00:00+00:00",
+      "excerpt": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI",
+      "category": "news"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Introducing Gemini 4 Hydrogen",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "published": "2026-11-12T18:00:50+00:00",
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/11/12/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "published": "2026-11-12T21:35:00+00:00",
+      "excerpt": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nebius tests the neocloud playbook with $40 billion in planned spending",
+      "url": "https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/",
+      "published": "2026-11-12T21:27:10+00:00",
+      "excerpt": "Nebius plans to fund its $40 billion AI infrastructure expansion through customer prepayments and loans, even as delays at a Microsoft data center raise questions about its financing model.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang was having a third affair, Reuters reports",
+      "url": "https://techcrunch.com/2026/11/12/jensen-huang-was-having-a-third-affair-reuters-reports/",
+      "published": "2026-11-12T20:26:47+00:00",
+      "excerpt": "Reuters is withholding the name of the new employee linked to Huang, but says she is an employee of Nvidia.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Google’s latest Search upgrade promises better answers to your most complicated questions",
+      "url": "https://techcrunch.com/2026/11/12/googles-latest-search-upgrade-promises-better-answers-to-your-most-complicated-questions/",
+      "published": "2026-11-12T19:27:45+00:00",
+      "excerpt": "Powered by Gemini 4 Hydrogen, Google's AI Mode is getting better at understanding complex queries, surfacing relevant links, and delivering richer visual responses.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
+      "url": "https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/",
+      "published": "2026-11-12T19:11:00+00:00",
+      "excerpt": "Nectar's new AI agent automates influencer marketing, helping brands discover creators, manage outreach and partnerships, and track campaign results.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang’s exit puts Nvidia’s support for open source in question",
+      "url": "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/",
+      "published": "2026-11-12T18:39:23+00:00",
+      "excerpt": "Jensen Huang’s resignation raises questions about Nvidia’s commitment to open source AI, including its Hugging Face acquisition, open-weight models, and advocacy against restrictions, as the company navigates a leadership transition.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit",
+      "url": "https://techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit/",
+      "published": "2026-11-12T17:36:40+00:00",
+      "excerpt": "Hugging Face's CEO pledged to keep fighting for open source AI after Huang's exit, raising questions about Nvidia's $12.9 billion acquisition.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "United Airlines blocks AI agents from booking flights, citing cybersecurity risks",
+      "url": "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/",
+      "published": "2026-11-12T17:17:58+00:00",
+      "excerpt": "The airline said it will not allow customers to use AI agents to book flights and manage reservations.",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "No, AI agents did not discover a previously unknown Maya site",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1032125/ai-agents-maya-site-archeology-discovery",
+      "published": "2026-11-12T19:42:40+00:00",
+      "excerpt": "Armed with a team of AI agents, Google researcher Pietro Miotti claimed earlier this week to have discovered a potentially unmapped Maya site in Mexico. There was just one problem: The site had already been discovered and was published in an academic journal last year. The incident, which sparked criticism among archeologists online, underscores a […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Oh, Palantir is ‘progressive’ now, is it?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1032126/alex-baby-you-were-recorded-on-video",
+      "published": "2026-11-12T18:06:54+00:00",
+      "excerpt": "I had other things to do today, but Alex Karp's pathetic attempt to pivot back to the left gave me no choice but to put them on hold. Last week's elections were a bloodbath for the right, a problem for all the wannabe fash founders who had tied their political fortunes to a \"vibe shift\" […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The Jensen Huang scandal is hardly over",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1032069/jensen-huang-resignation-affair-chips-smuggling",
+      "published": "2026-11-12T17:44:33+00:00",
+      "excerpt": "I was certain, until the story of Jensen Huang's second affair hit, that Huang was bulletproof. After all, why wouldn't he be? He's placed himself indispensably at the center of the AI industry and famously had no succession plan at Nvidia. In fact, he's the only CEO Nvidia has ever had. L'état c'est moi. Then […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "AI chatbots are recommending fake retail websites, study finds",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1032020/gemini-chatgpt-perplexity-shopping-test-risky-fake-websites-citations",
+      "published": "2026-11-12T17:00:00+00:00",
+      "excerpt": "Shoppers using AI chatbots to research products or find places to buy items could be directed to imposters and other risky websites, a new study found. The study conducted by IP protection firm Podqi and shared exclusively with The Verge prompted ChatGPT, Gemini, and Perplexity with a handful of shopping-related questions involving a selection of […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "More game developers are starting to use generative AI",
+      "url": "https://www.theverge.com/games/1032085/gdc-festival-of-gaming-annual-survey-ai-layoffs",
+      "published": "2026-11-12T17:00:00+00:00",
+      "excerpt": "More video game developers are using generative AI tools in their jobs compared to last year, according to the GDC Festival of Gaming's latest annual industry survey. Forty percent of developers surveyed say they use it \"as part of their job,\" an increase from 36 percent in 2025. Usage was higher with game developers that […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Jensen Huang is out. What did China want from him?",
+      "url": "https://www.theverge.com/podcast/1031260/nvidia-jensen-huang-resign-china-spy-scandal-ai-chips-trump",
+      "published": "2026-11-12T16:30:00+00:00",
+      "excerpt": "Today, we’re talking about the Jensen Huang scandal at Nvidia, which is developing so quickly that we had to do an emergency update of this intro minutes before publishing this episode. Huang just resigned from his position as CEO of Nvidia as news of his affairs, including with an alleged Chinese spy, threatened to engulf […]",
+      "category": "news"
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
+      "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
+      "published": "2026-11-12T20:16:24+00:00",
+      "excerpt": "Representatives from Nvidia told Illinois representative Bill Foster that it would be technically possible to implement the anti-smuggling measures called for in the Chip Security Act, Foster told MIT Technology Review in an interview on Thursday, even while an industry group claimed they were “potentially infeasible.” Foster, a Democrat who serves on the Committee on…",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Gemini Decisions API",
+      "url": "https://simonwillison.net/2026/Nov/11/gemini-decisions-api/",
+      "published": "2026-11-11T22:03:25+00:00",
+      "excerpt": "Gemini Decisions API Google join Jev and OpenAI in the decision model category with \"Gemini Decision 1\". This new model API is almost identical to Jev: it supports the same three types of questions (yes/no, choice, and rubric-scoring) and even reuses Jev's term \"Noul\" for a yes/no question. It's priced the same as the GPT-6 Luna decision model: 10 cents per million input tokens, and output is free. Jev remains the cheapest of the three, at 4.2 cents per million. Jev is text (and JSON) only. Open",
+      "category": "community"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+      "published": "2026-11-12T19:07:35+00:00",
+      "excerpt": "",
+      "category": "model"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+      "url": "https://huggingface.co/blog/3d-lora-finetuning",
+      "published": "2026-11-12T00:00:00+00:00",
+      "excerpt": "",
+      "category": "model"
+    },
+    {
+      "source": "Vercel Blog",
+      "title": "Gemini 4 Hydrogen now available on AI Gateway",
+      "url": "https://vercel.com/changelog/gemini-4-hydrogen-now-available-on-ai-gateway",
+      "published": "2026-11-12T00:00:00+00:00",
+      "excerpt": "Gemini 4 Hydrogen from Google is now available on AI Gateway. Gemini 4 Hydrogen succeeds Gemini 3.8 Flash, improving agentic coding, knowledge work, and tool use while staying in the same latency class. It handles longer engineering tasks and produces better-researched documents, spreadsheets, and presentations in fewer agent steps. Hydrogen follows system instructions, formatting requirements, and task boundaries more closely, with more reliable tool orchestration across long conversations. Imp",
+      "category": "news"
+    },
+    {
+      "source": "Latent Space",
+      "title": "[AINews] D-Day (Decision Models Day)",
+      "url": "https://latent.space/p/ainews-d-day-decision-models-day/",
+      "published": "2026-11-12T05:26:54+00:00",
+      "excerpt": "November 11, 2026 — Google enters the decision model market. At AI Engineer, Cloudflare showed which parts of a build failure a classifier could handle. TypeSafe AI showed off their production customers.",
+      "category": "community"
+    },
+    {
+      "source": "Latent Space",
+      "title": "The Jev Revolution: What Engineers Are Already Building with System One Models",
+      "url": "https://latent.space/p/jev-revolution/",
+      "published": "2026-11-12T05:08:20+00:00",
+      "excerpt": "At AI Engineer Code Summit, lead Jev creator Diogo Almeida called on developers to automate everything. Also, Glean and others showed how they’re using Jev.",
+      "category": "community"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "Webinar: See How Identity Blind Spots Put Your SOC at Risk and How to Close Them",
+      "url": "https://thehackernews.com/2026/11/your-soc-sees-alert-but-does-it-know.html",
+      "published": "2026-11-12T18:07:15+00:00",
+      "excerpt": "Security teams have more alerts, logs, and monitoring tools than ever. Yet when an attack happens, one simple question can still take too long to answer: Who or what is behind this activity, and what can they access? A suspicious login might belong to an employee. An unusual API call could come from a machine account. Or an AI agent might be accessing sensitive systems using permissions nobody",
+      "category": "security"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "ThreatsDay: 59 Linux Kernel Bugs, Falcon Spyware, GSocket Backdoors + 17 More Stories",
+      "url": "https://thehackernews.com/2026/11/threatsday-59-linux-kernel-bugs-falcon.html",
+      "published": "2026-11-12T18:02:51+00:00",
+      "excerpt": "A search result isn't always safe. An access request isn't always harmless. And a familiar account doesn't always mean a familiar person is using it. Simple things to remember. Yet a surprising amount of this week's trouble starts right there. Attackers are using fake websites, stolen access, and trusted tools to get into places they shouldn't be. AI is helping them build attacks faster, while",
+      "category": "security"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "186 Fake AI Domains Redirect Users to ClickFix Lures, Browser Malware, and Search Hijackers",
+      "url": "https://thehackernews.com/2026/11/186-fake-ai-domains-redirect-users-to.html",
+      "published": "2026-11-12T15:15:40+00:00",
+      "excerpt": "Cybersecurity researchers have found that lookalike domains masquerading as artificial intelligence (AI) tools are being used to serve ClickFix-style lures, browser-hijacking malware, and a set of extensions that hijack user searches. This delivery pattern has been codenamed TypoPrompting by Island. \"AI-app lookalikes that turn an attempt to reach a familiar tool into a prompt to verify,",
+      "category": "security"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "Massive Microsoft 365 outage disrupts Outlook, Teams, Copilot worldwide",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/massive-microsoft-365-outage-disrupts-outlook-teams-copilot-worldwide/",
+      "published": "2026-11-12T20:15:16+00:00",
+      "excerpt": "Microsoft is investigating a widespread outage affecting multiple Microsoft 365 services, including Outlook, Microsoft Teams, and Copilot, as users report connectivity problems worldwide. [...]",
+      "category": "security"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Jane Street의 소프트웨어 엔지니어링 면접이 조금 달라집니다",
+      "url": "https://news.hada.io/topic?id=37075&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-12T21:21:12+00:00",
+      "excerpt": "Jane Street 가 대학생 지원자의 현장 면접에서 코드 작성 비중을 줄이고, 소프트웨어 설계와 코드 검증, LLM 활용을 평가하는 새 면접 유형을 시험 중임 코드 생성 비용이 낮아지면서 무엇을 만들지 판단하는 안목 , 오래 유지할 수 있는 추상화 선택, 구현의 정확성 확인이 더욱 중요해졌다는 판단에 따른 변화임 대부분의 면접 라운드 는 LLM 도움 없이 진행하는 기존 코딩 면접을 유지하며, 나머지 채용 절차도 바뀌지 않음 지원자에게 정교한 에이전트 활용 방법론 이나 특정 도구 구성을 요구하지 않으며, 모든 작업에 LLM을 사용하기를 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "작고 오래된 기기에서도 LLM이 돌아가게 만들고 있습니다",
+      "url": "https://news.hada.io/topic?id=37071&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-12T19:52:37+00:00",
+      "excerpt": "smolmaxxing 은 TV 박스와 오래된 iPad에서 실행 가능한 최대 규모의 언어 모델을 찾고, 맞춤형 커널과 메모리 최적화, 가중치 스트리밍으로 성능을 끌어올리는 프로젝트임 실사용 RAM이 약 1GB인 Xiaomi TV Box S 3세대 에서 Qwen3.5-2B는 실제 채팅 기준 7.7 tok/s, 8B MoE 모델은 7.2 tok/s, 16B MoE 모델은 5.1 tok/s로 실행됨 2013년형 iPad Air 에서는 CPU만으로 Bonsai-1.7B가 23.7~25.8 tok/s에 도달함. 다만 iOS 12.5.7 탈옥이 필요하며, 긴 대화에서는 18~22 tok/s 수준임 RAM보다 큰 모델은 플래시 대역폭 이 속도를 제한함. MoE …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Gemini 4 Hydrogen - 일상적인 코딩과 에이전트 작업을 위한 빠른 실행 모델",
+      "url": "https://news.hada.io/topic?id=37068&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-12T19:43:36+00:00",
+      "excerpt": "Google이 Gemini 4 Hydrogen 을 공개함. 깊고 장기적인 추론에 집중하는 Carbon과 Argon을 보완하면서, 일상적인 코딩과 다양한 에이전트 작업을 단독으로도 수행하도록 설계함 기본 추론 설정에서 Artificial Analysis Intelligence Index 51점 으로 Argon의 50점을 넘어섰으며, 100만 토큰 컨텍스트 전체에 입력 100만 토큰당 1.50달러, 출력 100만 토큰당 7.50달러의 동일 요금을 적용함 Google Antigravity의 Orchestrator 가 세션 안에서 Carbon과 Hydrogen 등을 자동 전환함. Terminal-Bench 4.0에서 Carbon에 가까운 성공률을 유지하면서 평균 할당량 소모를 24%, 완료 시간을 19% 줄임 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Jensen Huang, Nvidia CEO직 즉시 사임",
+      "url": "https://news.hada.io/topic?id=37061&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-12T15:34:05+00:00",
+      "excerpt": "Jensen Huang 이 Nvidia CEO와 이사회에서 물러나고, CFO Colette Kress 가 정식 후임자를 찾는 동안 임시 CEO를 맡음 사임에 앞서 두 건의 혼외관계 의혹 이 불거졌으며, 상대 중 한 명은 미국 당국이 중국 정보기관과의 연계를 의심하는 인물임 Nvidia 주가는 장전 거래에서 10% 넘게 하락 하며 전체 시장에도 부담을 줌 경영 공백의 핵심 위험은 실행력과 생태계 조율 에 있음. Huang은 주요 AI 기업에 자금을 재투자하며 복잡한 사업망을 이끌어 왔음 중국 시장 접근을 유지하려던 Huang의 활동과 Donald Trump 미국 대통령과의 관계를 고 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: RefDaily - 매일 아침 새 논문을 찾아 오고, 읽고 쓰는 일까지 옆에서 챙겨 주는 AI 연구 매니저",
+      "url": "https://news.hada.io/topic?id=37056&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-12T13:45:27+00:00",
+      "excerpt": "박사과정을 하면서 제일 힘들었던 건 할 일이 너무 많아서 논문을 읽고 내 연구로 쌓아 갈 시간이 없다는 거였습니다. 도구는 많고 다들 좋다고 하는데, GPT로 논문을 찾아도 한계가 있었고 찾은 논문이 머릿속에 남지 않았습니다. 그래서 논문을 찾는 일부터 내 연구로 쌓는 일까지 한곳에서 맡아 주는 AI 연구 매니저를 만들었습니다. 전반적으로 구조는 '키워드 기반 자동 수집/요약 ➡️ (깊게 읽고싶은 부분은 자동하이라이트/요약/메모) ➡️ 논문들 간의 관계파악 및 논문비교 ➡️ 수집된 논문들 기반 자동 작성' 입니다 🔍수집: 아침에는 새 논문을 찾아 옵니다. 키워드나 연구 질문을 한 번 적어 두면, 정한 요일 아침마다 새로 나온 논문 중 내 주제에 맞는 몇 편을 골라 요약과 함께 메일로 보내 줍니다. 뿐만 아니라 원하는 키워드나 연구질문으로 원하는 만큼의 논문 수집도 가능하고, 고전연구도 탐색 가능합니다. …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "추론은 어떤 목적함수를 풀고 있는가?",
+      "url": "https://news.hada.io/topic?id=37055&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-12T13:43:01+00:00",
+      "excerpt": "추론을 토큰 공간의 경로 탐색 으로 보면, 강화학습은 정답에 도달하는 경로를 생성할 확률을 높이지만 개별 사고 과정이 정답으로 수렴하도록 보장하지는 않음 더 긴 사고 과정 이 본질적으로 더 좋은 것은 아님. 성공한 긴 경로를 학습할 수는 있지만, 학습된 모델의 사고를 강제로 늘리면 정확도 향상이 멈추거나 오히려 낮아질 수 있음 정확한 검증기가 있다는 가정에서 best-of-k 샘플링 은 성공 확률이 0보다 큰 모델의 성공 가능성을 단조롭게 높임. 이는 개별 경로의 길이가 아니라 샘플 수를 늘리는 계산량 확장임 이진 보상을 사용 …",
+      "category": "community"
+    },
+    {
+      "source": "AI타임스",
+      "title": "미국, 중국의 해외 GPU 임대 규제 추진…중국 기업들 확보 서둘러",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217351",
+      "published": "2026-11-13T06:33:23+00:00",
+      "excerpt": "미국이 중국 기업의 첨단 AI 반도체 접근을 차단하기 위해 해외 데이터센터의 GPU 임대까지 규제하는 방안을 추진하고 있다. 젠슨 황 엔비디아 CEO의 사임으로 규제 강화 가능성이 커지자, 중국 AI 기업들은 해외 컴퓨팅 자원 확보를 서두르는 것으로 알려졌다.디 인포메이션은 11일(현지시간) 사안에 정통한 관계자 2명을 인용해 미국 상무부가 중국 AI 기업의 해외 데이터센터 원격 접근을 제한하는 규정을 마무리하고 있다고 보도했다. 이르면 이달 중 발표될 수 있으며, 현재 다른 정부 부처들과 협의 중인 것으로 전해졌다.새 규정은 싱가",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "젠슨 황 떠난 엔비디아, '실질적 2인자' 크레스가 임시 CEO 맡아",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217350",
+      "published": "2026-11-13T05:56:23+00:00",
+      "excerpt": "젠슨 황 CEO의 사임으로 경영 공백이 발생한 엔비디아가 새로운 경영 체제를 가동했다. 13년간 회사의 재무와 사업 전략을 담당해 온 콜레트 크레스가 임시 CEO를 맡고, 창업 초기부터 이사회에 참여한 하비 존스가 초대 의장에 선임됐다. 두 사람은 직원들에게 회사의 미래에 대한 확신을 강조하며 경영 안정화에 나섰다.CNBC는 12일(현지시간) 크레스 임시 CEO와 존스 의장이 황 전 CEO의 사임 직후 직원들에게 보낸 이메일을 입수해 공개했다. 존스 의장이 먼저 인사 내용을 설명했으며, 크레스 CEO도 곧바로 직원들에게 메시지를 전",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "젠슨 황 사임 후폭풍…백악관, 상무장관 경질 논의",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217349",
+      "published": "2026-11-13T05:36:17+00:00",
+      "excerpt": "젠슨 황 엔비디아 CEO의 사임을 촉발한 중국 간첩 연루 의혹이 미국 정치권으로 번지고 있다. 백악관 고위 관계자들이 하워드 러트닉 상무장관의 경질 문제를 논의하는 것으로 알려졌으며, 미국 의회에서도 대중국 AI 반도체 수출 통제에 대한 책임을 묻는 목소리가 커지고 있다.로이터는 12일(현지시간) 사안에 정통한 관계자 2명을 인용해 백악관 고위 관리들이 러트닉 장관의 경질 여부를 논의하고 있다고 보도했다.러트닉 장관은 중국 기업 수십 곳을 미국의 수출 제한 대상 명단에 추가하지 않고, 엔비디아의 중국 반도체 수출도 제대로 감독하지",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "젠슨 황, 엔비디아 CEO 사임…주가 14% 급락·후임 선정 착수",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217348",
+      "published": "2026-11-13T04:47:53+00:00",
+      "excerpt": "젠슨 황 엔비디아 CEO가 사생활 논란 끝에 사임했다. 33년간 회사를 이끈 창업자의 퇴진으로 엔비디아 주가가 장중 14% 넘게 급락했으며, AI 산업 전반의 투자와 공급망에도 불확실성이 커지고 있다.엔비디아는 12일(현지시간) 공식 발표를 통해 황 CEO가 사장과 CEO, 이사회 이사직에서 즉시 물러났다고 밝혔다. 후임자가 결정될 때까지 콜레트 크레스 최고재무책임자(CFO)가 임시 CEO를 맡으며, 이사회는 내부와 외부에서 정식 후임자를 물색하기로 했다. 이사회 의장에는 하비 존스가 선임됐다.황 CEO의 사임은 최근 불거진 두 건",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "구글·삼성, AI 안경 시장 출사표… 12월10일 메타와 정식 격돌",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217346",
+      "published": "2026-11-12T23:00:00+00:00",
+      "excerpt": "메타가 선점했던 AI 안경 시장에 구글과 삼성전자가 가세하면서 경쟁을 예고했다.구글은 삼성전자·젠틀몬스터·와비파커와 협업한 제미나이 기반 '인텔리전트 아이웨어' 라인업을 공개하고 12일(현지 시간)부터 한국과 미국에서 사전 예약판매에 들어 간다고 밝혔다.정식 출시일은 오는 12월10일이다. 젠틀몬스터 컬렉션은 한국과 미국에서, 와비파커 컬렉션은 미국에서만 판매된다.이 제품은 지난 5월 '구글 I/O 2026'에서 처음 공개됐고, 삼성전자는 7월 '갤럭시 언팩'에서 추가 디자인을 선보였다. 삼성전자의 하드웨어 기술에 구글 제미나이가",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "구글 '알파게놈 2', 유전자 변이 영향 세포별 예측…원인 변이 2배 찾아",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217309",
+      "published": "2026-11-12T18:14:17+00:00",
+      "excerpt": "구글 딥마인드가 DNA 변이가 어떤 세포에서 유전자 활동에 영향을 미치는지 예측하는 AI 모델 '알파게놈 2(AlphaGenome 2)'를 공개했다. 기존 모델이 주로 조직 단위로 유전자 활동을 분석했다면, 새 모델은 개별 세포의 유형과 상태까지 구분하며 원인 변이 식별 성능도 약 2배 높였다.구글 딥마인드는 11일(현지시간) 공식 블로그를 통해 알파게놈 2를 발표했다. 지난해 공개한 첫 번째 알파게놈의 후속 모델로, DNA 염기서열의 작은 변화가 유전자 발현과 세포 기능에 미치는 영향을 예측한다.가장 큰 변화는 분석 대상을 조직",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "메타, AI 데이터 처리 최대 45배 빠르게 하는 'e-민즈' 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217327",
+      "published": "2026-11-12T18:00:53+00:00",
+      "excerpt": "메타가 기존 데이터 군집화 알고리즘보다 GPU에서 최대 45배 빠르게 작동하는 'e-민즈(e-means)'를 오픈소스로 공개했다. 대규모 데이터를 비슷한 특성끼리 묶는 데 필요한 연산 시간과 비용을 크게 줄여 AI 검색과 추천 시스템의 구축 효율을 높일 수 있다는 설명이다.메타 연구진은 6일(현지시간) 아카이브에 e-민즈 연구 논문을 공개했다. 기존 'k-민즈(k-means)'를 개선한 알고리즘으로, 데이터 군집화 속도를 높이면서도 결과의 품질을 유지하거나 개선하는 것이 특징이다.k-민즈는 유사한 특성을 가진 데이터를 여러 집단으로",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "AI 모델 가중치 0.05%만 삭제했더니…전체 미세조정 수준 성능 향상",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217321",
+      "published": "2026-11-12T17:50:46+00:00",
+      "excerpt": "대형언어모델(LLM)의 가중치를 새로 수정하지 않고 전체의 0.05%도 안 되는 가중치를 선택적으로 제거하는 것만으로 수학 추론과 도구 사용 능력을 크게 높일 수 있다는 연구 결과가 나왔다. 전체 가중치를 다시 조정하는 기존 방식과 비슷한 성능을 달성하면서도 학습 결과를 저장하는 데 필요한 용량을 크게 줄이고, 기존에 습득한 능력도 유지할 수 있다는 점에서 주목된다.뉴욕대학교(NYU)와 캐나다 캘거리대학교 공동 연구진은 지난 7일 공개한 논문 'LLM 후속학습에서 가중치 삭제의 놀라운 효과'를 통해 이 같은 결과를 발표했다. 논문은",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "앤트로픽 '미소스', 미국 전력망 보안에 활용…듀크에너지 등 도입 시험",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217329",
+      "published": "2026-11-12T17:49:47+00:00",
+      "excerpt": "미국 주요 전력회사들이 앤트로픽의 고성능 모델 '미소스'를 활용해 전력 관련 소프트웨어의 보안 취약점을 찾기 시작했다. 듀크에너지 등은 지난여름 말부터 모델을 시험하고 기존 보안 체계에 통합하는 작업을 진행하고 있다.블룸버그는 11일(현지시간) 마틴 스트라스버거 듀크에너지 최고보안책임자(CSO)를 인용, 앤트로픽이 지난여름 말부터 전력회사들에 미소스 사용을 허용했다고 보도했다. 전력회사들은 앞서 수개월 동안 미국 정부와 앤트로픽에 모델 접근을 요청해 온 것으로 알려졌다.미소스는 앤트로픽이 소프트웨어의 보안 취약점을 탐지하기 위해 제",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "배추값 42% 폭락…전남광주, 과잉 물량 3만톤 격리에 58억 투입",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217342",
+      "published": "2026-11-12T17:43:08+00:00",
+      "excerpt": "김장철 배추 공급이 늘고 소비가 줄면서 도매가격이 전년 동기 대비 42% 떨어졌다. 전남광주통합특별시는 정부가 추진하는 배추 3만톤 출하정지와 연계해 사업비 58억원을 지원한다.전남광주는 배추 가격 하락에 대응해 시장격리와 작목전환, 소비촉진 등을 포함한 수급안정 대책을 추진한다고 12일 밝혔다.11월 상순 배추 도매가격은 포기당 1900원으로 전년 같은 기간 대비 42%, 평년 대비 32% 낮은 수준이다.한국농촌경제연구원(KREI)은 올해 가을배추 생산량이 평년 대비 3%, 겨울배추는 11% 증가할 것으로 전망했다.농림축산식품부는",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "시전, AI 기반 시전 인텔리전스 선보여 브랜드가 더 많이 보고 확신을 갖고 행동하도록 지원",
+      "url": "https://zdnet.co.kr/view/?no=20261113011002",
+      "published": "2026-11-12T16:10:02+00:00",
+      "excerpt": "[지디넷코리아] 시전 MCP를 통해 첫 기능 제공, 시전 포트폴리오 전반으로 빠르게 확대할 계획 시카고, 2026년 11월 13일 /PRNewswire/ -- 소비자 및 미디어 인텔리전스와 커뮤니케이션 기술 분야의 글로벌 선도 기업 시전(Cision)이 11월 12일, 시전 포트폴리오 전반의 폭넓고 깊이 있는 데이터, 전문성, 역량을 전문 AI와 결합한 시전 인텔리전스(Cision Intelligence)를 선보였다고 밝혔다. 시전 인텔리전스는 브랜드가 변화를 더 일찍 포착하고 확신을 갖고 행동하도록 돕기 위해 설계됐으며, 이러한 강점을 하나의 에이전틱 대화형 경험으로 연결하는 것을 목표로 한다. 첫 기능은 브랜드워치 컨슈머 리서치(Brandwatch Consumer Research)를 시작으로 시전 MCP(Cision MCP)를 통해 제공된다. Cision Intelligence brings together AI with specialist data, expertise, and c",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "엔비디아 젠슨 황 CEO 사임... \"콜렛 크레스 CFO가 대행\"",
+      "url": "https://zdnet.co.kr/view/?no=20261112233500",
+      "published": "2026-11-12T14:35:25+00:00",
+      "excerpt": "[지디넷코리아]33년간 엔비디아 최고경영자(CEO)를 수행핬던 젠슨 황이 사임했다. 후임 CEO가 선임될 때까지 콜렛 크레스 최고재무책임자(CFO)가 임시 CEO를 맡는다.엔비디아 이사회는 12일(현지시간) 젠슨 황이 엔비디아 회장과 CEO, 이사회에서 물러난다고 밝혔다.콜렛 크레스 CFO는 기존 CFO 직책을 수행하면서 임시 CEO를 맡는다. 엔비디아 이사회는 정식 후임자 선임을 위한 절차에 착수했으며, 내부 및 외부 후보자를 모두 검토할 계획이다.하비 C. 존스 엔비디아 이사회 의장은 \"콜렛 크레스는 엔비디아 사업과 고객, 운영 및 재무 상황에 대한 깊은 이해를 갖추고 있다\"고 평가했다.그는 이어 \"엔비디아 이사회는 콜렛 크레스와 경영진을 신뢰하며, 회사 운영과 고객과의 약속, 제품 로드맵은 차질 없이 이어질 것\"이라고 밝혔다.콜렛 크레스 임시 CEO는 \"젠슨 황이 지난 33년간 구축한 사업 기반을 이어가겠다\"고 밝혔다. 또 \"가속 컴퓨팅과 AI 분야에서 기술 개발을 지속하고 고",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "삼성·구글·젠틀몬스터 합작 '인텔리전트 아이웨어' 뉴욕 공개",
+      "url": "https://zdnet.co.kr/view/?no=20261112162741",
+      "published": "2026-11-12T14:00:01+00:00",
+      "excerpt": "[지디넷코리아]삼성전자가 구글, 젠틀몬스터, 워비파커 등 글로벌 파트너들과 손잡고 개발한 인공지능(AI) 기반 안경의 전체 라인업이 글로벌 시장에 전격 공개됐다.삼성전자 등 4개사는 12일(현지시간) 미국 뉴욕에서 행사를 열고, 구글의 생성형 AI '제미나이'를 탑재한 '인텔리전트 아이웨어(Intelligent Eyewear)'의 전체 라인업을 공개했다.이번에 선보인 제품은 지난 5월 구글 I/O와 7월 갤럭시 언팩에서 선공개된 4종을 포함해, 젠틀몬스터 16종과 워비파커 14종 등 총 30종이다.신제품 라인업은 다음달 10일 한국과 미국에서 공식 출시된다. 미국에서는 젠틀몬스터와 워비파커 전체 라인업이 판매되며, 국내에는 젠틀몬스터 컬렉션이 출시된다. 젠틀몬스터와 워비파커는 이날부터 공식 온라인 채널을 통해 사전판매 예약에 돌입하며 뉴욕 팝업 스토어에서 제품 체험을 지원한다.국내 소비자는 12월 10일부터 젠틀몬스터 전국 매장과 삼성 강남, 삼성스토어 홍대점 등에서 제품을 만나볼 ",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "마음AI, ‘국방AX 100+ 협의체’ 회원사 참여…국방 피지컬AI 협력 확대",
+      "url": "https://zdnet.co.kr/view/?no=20261112224047",
+      "published": "2026-11-12T13:40:47+00:00",
+      "excerpt": "[지디넷코리아]피지컬 인공지능(AI) 전문기업 마음AI가 11일 ‘국방AX 100+ 협의체‘에 정식 회원사(AX-18)로 참여하며 국방 인공지능 전환(AX)을 위한 군·산·학 협력 확대에 나섰다.'국방AX 100+ 협의체'는 대한민국 국방의 인공지능 전환과 미래 국방혁신을 위해 군·산·학 간 기술 협력과 국방 AI 발전을 추진하는 협력체다. 마음AI는 아주대학교 군·산·학 AX협력센터(판교)가 수여한 회원패를 통해 협의체 참여를 공식화했다.최근 국방 분야 인공지능 전환은 문서 검색과 행정업무 자동화를 넘어, 실제 작전 및 임무 환경에서 주변 상황을 인식하고 판단하며 행동하는 피지컬 AI 영역으로 확대되고 있다.국방부는 지난달 국방 인공지능 전환 거점 운영 방향을 발표하고, 군과 민간이 보유한 데이터와 기술을 연계해 인공지능 기술 공동연구와 실증을 지원하겠다는 계획을 밝힌 바 있다.특히 육군 '판교 AX' 거점을 피지컬 AI 특화 거점으로 운영하며, 로봇과 자율체계의 학습·실증을 지원",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "알티베이스, 일본 'DB 테크 쇼케이스 2026' 참가 시선",
+      "url": "https://zdnet.co.kr/view/?no=20261112223121",
+      "published": "2026-11-12T13:31:21+00:00",
+      "excerpt": "[지디넷코리아]국내 DBMS 전문기업 알티베이스(ALTIBASE)는 지난 5일부터 6일까지 일본 도쿄에서 열린 ‘DB 테크 쇼케이스 2026(DB TECH SHOWCASE 2026)’에 골드 스폰서(Gold Sponsor)로 참가했다. 자사 차세대 DBMS 기술과 국내 실제 구축 사례를 소개하며 행사를 성공적으로 마무리했다.12일 회사에 따르면, ‘DB TECH SHOWCASE’는 일본 데이터베이스 전문기업 인사이트 테크놀로지(Insight Technology)가 주최하는 일본 대형 데이터베이스 기술 콘퍼런스다. 올해는 ‘DB First, AI Next’를 주제로 4개 트랙에서 총 86개 기술 세션이 마련됐다. 데이터베이스와 AI 분야 최신 기술 및 실제 활용 사례를 공유했다. 알티베이스는 한국 DBMS 전문기업으로 참가해 자사의 기술력과 구축 경험을 알렸다.알티베이스는 행사 기간 총 3개의 기술 세션을 진행했다. 5일에는 이 회사 배문규 부장이 ‘실시간 데이터 처리를 위한 ALTI",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "모델Y 잡아라…리비안 이어 루시드도 ‘전기 중형 SUV’ 도전장",
+      "url": "https://zdnet.co.kr/view/?no=20261112170414",
+      "published": "2026-11-12T12:42:12+00:00",
+      "excerpt": "[지디넷코리아]국내외 자동차·배터리 산업의 흐름을 읽는 시간. '세계車트'는 글로벌 완성차·배터리 업계의 주요 소식과 시장 변화, 기술 트렌드를 외신을 통해 짚어봅니다. [편집자주]전기차 수요가 가장 큰 중형 SUV 시장에서 테슬라 ‘모델Y’가 판매 호조를 지속 중인 가운데, 전기차 스타트업들도 경쟁 모델을 속속 출시해 시장에 진입하고 있다.전기차 전문 매체 인사이드EV에 따르면 루시드는 내년 하반기에 ‘코스모스 크로스오버’ 생산을 개시할 예정이라고 지난 9일 3분기 실적발표에서 밝혔다. 테슬라 모델 Y, 리비안 R2 등과 경쟁할 중형 전기 SUV 모델로 소개했다.루시드는 코스모스 크로스오버를 사우디아라비아 소재 AMP-2 공장에서 생산할 예정이다. 차량 가격은 5만 달러 미만으로 책정될 예정이다.이를 두고 그 동안 고급 전기차 위주로 사업을 전개해온 루시드가 전기차 수요가 큰 중형 SUV 시장에 진출, 규모의 경제를 키워 사업 수익성을 강화하려 한다는 평가가 나온다.루시드는 3분기",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "인텔코리아, 서울 AI 허브와 AI 스타트업 육성 협력",
+      "url": "https://zdnet.co.kr/view/?no=20261112181333",
+      "published": "2026-11-12T09:14:49+00:00",
+      "excerpt": "[지디넷코리아]인텔코리아는 12일 국내 AI 스타트업 기술 경쟁력 강화와 생태계 활성화를 위해 서울 AI 허브와 업무협약(MOU)을 체결했다고 밝혔다.이번 협약은 인텔 글로벌 스타트업 프로그램을 국내에 도입하는 첫 사례다. 양측은 국내 AI 스타트업 솔루션 개발과 검증 역량을 강화하기 위한 기술 교육, 멘토링 및 개발 자원 지원 등에 협력할 계획이다.인텔코리아는 이번 협약에 따라 협약에 따라 약 85시간 분량으로 구성된 '인텔 디지털 레디니스 프로그램' 기반 교육 커리큘럼을 국내 AI 스타트업에 무상 제공한다.인텔 디지털 레디니스 프로그램은 에이전틱 AI와 피지컬 AI를 비롯해 AI 솔루션 개발 및 실제 적용에 필요한 실무 역량 강화에 초점을 맞춘다.참여 스타트업은 솔루션 검증과 프로토타이핑에 필요한 인텔 하드웨어·소프트웨어 개발 자원과 라이브러리를 활용할 수 있다. 일부 선정 기업에는 기술 얼리 액세스와 인텔 전문가 멘토링 기회도 제공된다.인텔코리아는 2024년부터 중소벤처기업부 ",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "[신간] AI 도입했는데 조직은 그대로네…'AI 네이티브 조직' 출간",
+      "url": "https://zdnet.co.kr/view/?no=20261112181205",
+      "published": "2026-11-12T09:12:05+00:00",
+      "excerpt": "[지디넷코리아]씽킹AI의 창업자 겸 CEO 패리스 류가 신간 'AI 네이티브 조직'(에이케이커뮤니케이션즈·352쪽·1만9000원)을 출간했다. 이 책은 AI 도구를 도입하는 것만으로는 조직이 달라지지 않는다는 문제의식에서 출발해, AI 에이전트와 함께 일하기 위해 기업이 무엇을 다시 설계해야 하는지 살펴본다.이번에 출간된 책에는 저자가 AI를 회사에 도입한 이후 1년간 조직의 구조와 직무, 일하는 방식들이 어떻게 바뀌어 왔는지 그 여정이 고스란히 담겨 있다. AI 에이전트가 조직 안에서 실제 업무를 맡게 됐을 때, 회사의 지식을 어떻게 정리해 AI가 활용하도록 할 것인지, 그 권한은 어디까지로 정할 것인지, 문제가 발생했을 때 사람은 어디까지 책임질 것인지 등 다양한 조직 설계에 대한 고민과 해법이 동시에 담겨 있다.그 여정의 출발점은 씽킹AI 내부의 한 의사결정이었다. 특정 산업 고객을 위한 맞춤 기능을 개발할지 정하는 일이었다. 고객 성공 매니저가 고객과 나눈 대화는 40분 남짓",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "“CVE·패치 나오기 전 악용되는 AI 취약점 공격, ‘런타임 보안’으로 막는다” – 레이븐, 한국 진출",
+      "url": "https://byline.network/2026/11/12-683/",
+      "published": "2026-11-12T11:17:14+00:00",
+      "excerpt": "“레이븐은 코드가 실행되는 모든 라이브러리에 설치된 CCTV와 같은 역할을 한다. 실행 중인 라이브러리를 식별하고, 실제 취약점 악용 공격이 발생할 경우 CVE나 보안패치가 없더라도 코드 실행은 물론 네트워크나 파일에 접근하지 못하게 하는 즉각 조치를 수행한다.” PHP2Shell, Node2Shell, Log4Shell 2.0 취약점 공개, AI 허깅페이스 침해와 국내 금융사 해킹 등과 같은 공포스러운 보안 사건 사고가 연일 이어지는 가운데 레이븐이 한국 시장 진출을 알렸다.",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "네이버클라우드 “사이버 팬데믹, 보안 특화 AI가 살길”",
+      "url": "https://byline.network/2026/11/12-680/",
+      "published": "2026-11-12T09:06:16+00:00",
+      "excerpt": "“저희도 지금 이 순간에 저희 망이 안전한지 모르겠어요. 확신할 수 없고요.” 김진휘 네이버클라우드 전무는 12일 서울 여의도 콘래드서울에서 열린 금융정보보호 컨퍼런스 ‘FISCON 2026’ 특별강연에서 최근의 보안 위협을 ‘사이버 팬데믹’에 비유하며 이렇게 말했다. AI를 활용한 공격이 빨라지면서 네이버도 기존 방어 방식만으로는 안전을 확신하기 어렵다는 설명이다. 네이버클라우드가 보안 특화 인공지능(AI) 파운데이션 모델(보안 특파모) 개발에 나선 배경에도 이러한 위기감이 있다. 김 전무는 “보안을 잘 아는 자체 모델을 만들어야 네이버 그룹을 지킬 수 있다고 판단했다”며 “개발진과 매일 새벽까지 작업하고 있다”고 말했다.",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "IBM, 양자 프로세서 ‘나이트호크’ 1040큐비트로 확장…2027년 구축 목표",
+      "url": "https://byline.network/2026/11/1112-11/",
+      "published": "2026-11-12T08:55:59+00:00",
+      "excerpt": "IBM이 양자 프로세서 ‘나이트호크(Nighthawk)’를 내년 1040큐비트 규모로 확장한다. 차세대 모델인 나이트호크 r3는 520개의 프로그래머블 큐비트로 1만회의 양자 연산을 지원하도록 설계한다. 두 개의 프로세서를 연결해 단일 시스템으로 구성하고, 양자컴퓨팅과 고전컴퓨팅을 통합하는 플랫폼 개발도 추진한다.",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "한컴, 3분기 영업이익 97억원…AI 매출 비중 30.7%",
+      "url": "https://byline.network/2026/11/1112-10/",
+      "published": "2026-11-12T08:53:33+00:00",
+      "excerpt": "한글과컴퓨터(대표 김연수)는 올 3분기 별도 기준 영업이익 97억원을 기록했다고 12일 밝혔다. 전년 동기 대비 9.6% 증가한 수치다. 영업이익률은 20.1%로 집계됐다. 연결 기준 영업이익은 92억원, 영업이익률은 10.0%다.",
+      "category": "news"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anthropic IPO",
+      "url": "https://ipo.anthropic.com/us/",
+      "published": "2026-11-12T11:46:41+00:00",
+      "excerpt": "HN 730점, 댓글 739개. 토론: https://news.ycombinator.com/item?id=50465829",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Gemini 4 Hydrogen",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+      "published": "2026-11-12T18:01:48+00:00",
+      "excerpt": "HN 377점, 댓글 248개. 토론: https://news.ycombinator.com/item?id=50471431",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Gemini 4 Hydrogen and Orchestrator",
+      "url": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/",
+      "published": "2026-11-12T18:52:01+00:00",
+      "excerpt": "HN 168점, 댓글 31개. 토론: https://news.ycombinator.com/item?id=50472260",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Libreagi – Save OSS Models",
+      "url": "https://libreagi.com/",
+      "published": "2026-11-12T14:11:58+00:00",
+      "excerpt": "HN 105점, 댓글 21개. 토론: https://news.ycombinator.com/item?id=50467439",
+      "category": "community"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "One Table, Many Queries: Benchmarking Generalist Tabular Models Across Generation, Imputation, and Prediction",
+      "url": "https://huggingface.co/papers/2611.13001",
+      "published": "2026-11-07T19:00:00+00:00",
+      "excerpt": "upvotes 40. Generation, imputation, and prediction query different aspects of the same tabular distribution, but are usually evaluated separately. This leaves unclear which capabilities they share, how their training objectives interact, and whether one model can perform all three well. We introduce the One Table Benchmark (), spanning 56 datasets, 46 registered methods, and 20 capability axes under aligned data splits and explicit task contracts. We compare task ranks on aligned support, train ",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Scaling Mathematical Proof Supervision from Structured Textbooks",
+      "url": "https://huggingface.co/papers/2610.40394",
+      "published": "2026-10-28T20:00:00+00:00",
+      "excerpt": "upvotes 38. Mathematical supervision for language models is typically flattened into isolated problem-solution pairs, discarding the curricular organization and evidential structure of the original sources. We introduce TOME-Math (Textbook-Oriented Mathematical Evidence), a large-scale corpus that converts 2,118 textbooks spanning the core areas of university-level mathematics subjects into approximately 380K structured proof-supervision records while preserving chapter order, proposition-proof ",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "SteerDistill: Quantizing LLM Agents via Closed-Loop Teacher Steering",
+      "url": "https://huggingface.co/papers/2611.13410",
+      "published": "2026-11-09T19:00:00+00:00",
+      "excerpt": "upvotes 31. Low-bit quantization reduces the inference cost of LLM agents but can compromise task success. Examining failed rollouts, we find that quantized agents overlook task requirements or environmental conditions, producing environment transitions that diverge from successful full-precision references. Correcting these behavioral divergences remains difficult: offline data may miss the student's failure contexts, while its own rollouts may provide few correct responses in those contexts. W",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations",
+      "url": "https://huggingface.co/papers/2611.10649",
+      "published": "2026-11-06T19:00:00+00:00",
+      "excerpt": "upvotes 30. Weight-activation quantization can reduce the memory and compute cost of neural-network inference, but recent methods often require expensive optimization and architecture-specific propagation of basis transforms across layers. We introduce MACaQ, an MXFP4 W4A4 post-training quantization method that treats every linear layer independently. MACaQ applies a per-channel scale and a block-Hadamard transform online to each layer's activations, while absorbing the corresponding inverse tra",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Incentivizing Self-Learning in Large Language Models via Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2610.39671",
+      "published": "2026-10-28T20:00:00+00:00",
+      "excerpt": "upvotes 27. Large language models (LLMs) draw on parametric knowledge and retrieval-augmented generation (RAG) to solve knowledge-intensive tasks. Yet problem solving in unfamiliar domains calls for tightly coupled knowledge acquisition and reasoning, beyond factual retrieval and aggregation or learning solely from a preassembled context. We study self-learning -- autonomously retrieving, studying, and applying knowledge from long-form reference materials on the fly. To investigate this capabili",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Embodied First Exam",
+      "url": "https://huggingface.co/papers/2611.12177",
+      "published": "2026-11-08T19:00:00+00:00",
+      "excerpt": "upvotes 27. Early successes on agentic robotics point to a potential paradigm shift toward using coding agents to control robots. Existing robotics benchmarks are built around visuomotor policy learning, leaving it open whether coding agents can reliably control diverse robots under physical-world constraints. We therefore introduce the Embodied First Exam, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, c",
+      "category": "research"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "GoogleChrome/modern-web-guidance-src",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "published": null,
+      "excerpt": "(TypeScript, 799 stars today, total stars 2,759, forks 188) Keep your coding agent up to date with the latest web best practices",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "QwenLM/qwen-code",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "published": null,
+      "excerpt": "(TypeScript, 151 stars today, total stars 29,750, forks 3,391) An open-source AI coding agent that lives in your terminal.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "ashhart/TensorFold",
+      "url": "https://github.com/ashhart/TensorFold",
+      "published": null,
+      "excerpt": "(Zig, 94 stars today, total stars 1,917, forks 391) LLM Inference Engine for Metal, CUDA and Vulkan.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "published": null,
+      "excerpt": "(TypeScript, 291 stars today, total stars 11,514, forks 1,428) Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "published": null,
+      "excerpt": "(Python, 461 stars today, total stars 69,200, forks 10,750) Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "published": null,
+      "excerpt": "(C++, 287 stars today, total stars 134,491, forks 25,503) LLM inference in C/C++",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "aws/aws-emulator",
+      "url": "https://github.com/aws/aws-emulator",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/351050",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "tylertms/Stela",
+      "url": "https://github.com/tylertms/Stela",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/349939",
+      "category": "repo"
+    },
+    {
+      "source": "Codex CLI",
+      "title": "Codex CLI rust-v0.168.0 릴리스",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0",
+      "published": "2026-11-12T21:29:07+00:00",
+      "excerpt": "Release 0.168.0",
+      "category": "repo"
+    }
+  ]
+}
