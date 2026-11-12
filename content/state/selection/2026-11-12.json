@@ -1,0 +1,56 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-lite-latest",
+    "at": "2026-11-12T12:24:30+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "AntiFox AI 침해 플랫폼 악용해 AWS 프로덕션 자격증명 탈취",
+        "url": "https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "AI 에이전트가 실제 클라우드 인프라 공격에 악용된 구체적인 보안 사고 사례로 개발자와 보안 담당자의 주의가 필요합니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Railway 인프라 침해로 고객 AI 키 유출 및 74만 달러 과금 발생",
+        "url": "https://www.bleepingcomputer.com/news/apple/railway-breach-leads-to-740-000-in-fraudulent-ai-charges/",
+        "source": "BleepingComputer (AI 보안)",
+        "reason": "AI 서비스 운영에서 API 키 유출이 대규모 금전적 피해로 직결될 수 있음을 보여주는 중요한 보안 사고입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "구글 딥마인드, 휴머노이드 로봇 작업 성공률 96%의 '제미나이 로보틱스 2.5' 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217274",
+        "source": "AI타임스",
+        "reason": "피지컬 AI와 휴머노이드 로봇의 산업 현장 적용 가능성을 구체적 수치로 증명한 중요 모델 공개입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "구글 소프트웨어 엔지니어, AI 에이전트 48개로 72시간 만에 미등록 마야 유적 발견",
+        "url": "https://pietromiotti.com/latest/maya-site/?maya",
+        "source": "Hacker News",
+        "reason": "대규모 AI 에이전트를 활용하여 실제 과학적·지리학적 탐구를 성공적으로 수행한 주목받는 실무 실험 사례입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "선형계획법을 이용해 가중치 공간에서 언어 모델 반복 사고 수정",
+        "url": "https://news.hada.io/topic?id=37003&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "가중치 직접 수정을 통해 모델의 결함을 효율적으로 교정하는 실무적이고 독창적인 기법을 제시합니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "구글, 이용자가 직접 기억 관리하는 '메모리 요약' 기능 제미나이에 도입",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217297",
+        "source": "AI타임스",
+        "reason": "주요 AI 서비스들의 개인화 메모리 관리 기능 표준화 트렌드를 보여주는 업데이트입니다."
+      }
+    ]
+  }
+]
