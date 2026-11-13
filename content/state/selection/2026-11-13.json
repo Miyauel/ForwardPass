@@ -1,0 +1,64 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-lite-latest",
+    "at": "2026-11-13T11:10:57+09:00",
+    "candidates": [
+      {
+        "importance": 5,
+        "status": "selected",
+        "title": "구글, 일상적 코딩과 에이전트 작업을 위한 'Gemini 4 Hydrogen' 공개",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+        "source": "Google DeepMind",
+        "reason": "업계를 선도하는 주요 프런티어 모델의 신규 버전 출시로 개발자 생태계 전반에 큰 영향을 미침"
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "젠슨 황 엔비디아 CEO 사임, 콜레트 크레스 CFO가 임시 CEO 대행",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217348",
+        "source": "AI타임스",
+        "reason": "AI 인프라 시장의 핵심 기업인 엔비디아의 최고경영자 퇴진으로 업계 판도와 공급망에 큰 파장이 예상됨"
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "유나이티드항공, 보안 리스크 이유로 AI 에이전트 항공권 예매 차단",
+        "url": "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/",
+        "source": "",
+        "reason": "AI 에이전트의 실제 서비스 연동 과정에서 발생하는 보안 및 접근 통제 이슈를 보여주는 주요 사례임"
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Jane Street, 소프트웨어 엔지니어링 면접에 LLM 활용 평가 도입",
+        "url": "https://news.hada.io/topic?id=37075&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "",
+        "reason": "LLM 시대에 실무 개발자와 엔지니어에게 요구되는 핵심 역량의 변화를 보여주는 시사점 있는 소식임"
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "구글 딥마인드, 단일 세포 수준 유전자 변이 예측 모델 '알파게놈 2' 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217309",
+        "source": "",
+        "reason": "바이오 및 과학 분야에서 프런티어 AI 모델이 실질적인 유전체 분석 능력을 크게 끌어올린 중요 연구 성과임"
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "구글·삼성, 제미나이 탑재 '인텔리전트 아이웨어' 라인업 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217346",
+        "source": "",
+        "reason": "주요 빅테크 기업들의 온디바이스 AI 및 웨어러블 하드웨어 확장 전략을 보여주는 소식임"
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "오픈소스 LLM 추론 엔진 TensorFold",
+        "url": "https://github.com/ashhart/TensorFold",
+        "source": "GitHub Trending",
+        "reason": "개발자들이 로컬 환경에서 대형언어모델을 구동하고 최적화하는 데 참고할 만한 유용한 오픈소스 도구임"
+      }
+    ]
+  }
+]
