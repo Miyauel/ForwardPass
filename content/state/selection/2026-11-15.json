@@ -1,0 +1,48 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-lite-latest",
+    "at": "2026-11-15T06:47:54+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "커서, 인프라 침해로 악성 Claude Code 확장 프로그램 유포 확인",
+        "url": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
+        "source": "BleepingComputer (AI 보안)",
+        "reason": "AI 개발 도구 및 마켓플레이스를 겨냥한 공급망 보안 사고로 실무 개발자에게 직접적인 위협이 됩니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Claude Fable 5.2로 1천 개 에이전트 동시 구동해 수학 형식화 성공",
+        "url": "https://news.hada.io/topic?id=37159&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "수백 개 이상의 에이전트를 실무에서 협업시키는 구체적인 아키텍처와 엔지니어링 패턴을 제시했습니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Unsloth Qwen3.8-27B 양자화 모델 및 Dynamic v3.1 프리뷰 공개",
+        "url": "https://news.hada.io/topic?id=37162&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "오픈 모델의 양자화 효율을 크게 끌어올려 로컬 환경 활용도를 높여줍니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "llama.cpp 텐서 연산 라이브러리 ggml v1.0.0 출시",
+        "url": "https://news.hada.io/topic?id=37153&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "로컬 LLM 추론 및 인프라 최적화에 필수적인 라이브러리의 메이저 업데이트입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "아마존, 전 세계 상품 정보 통합하는 '월드 프로덕트 그래프' 추진",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217412",
+        "source": "AI타임스",
+        "reason": "AI 에이전트 생태계와 연계된 빅테크의 쇼핑 데이터 전략 변화를 보여줍니다."
+      }
+    ]
+  }
+]

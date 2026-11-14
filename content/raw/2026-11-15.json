@@ -1,0 +1,405 @@
+{
+  "date": "2026-11-15",
+  "items": [
+    {
+      "source": "TechCrunch AI",
+      "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
+      "url": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
+      "published": "2026-11-14T21:41:22+00:00",
+      "excerpt": "The petition had attracted more than 115,000 signatures as of Saturday afternoon.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "published": "2026-11-14T17:30:00+00:00",
+      "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Asian governments react to Nvidia CEO Jensen Huang’s exit",
+      "url": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/",
+      "published": "2026-11-14T16:34:15+00:00",
+      "excerpt": "Some governments moved to confirm chip supply commitments, while others are monitoring the impact on local projects or addressing ongoing investigations.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
+      "url": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
+      "published": "2026-11-13T22:43:00+00:00",
+      "excerpt": "Nvidia poured tens of billions into AI startups under Huang. Without him at the helm, founders and VCs are bracing for smaller checks and lower valuations.",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The OpenAI board member who fired Sam Altman says we still can’t trust AI CEOs",
+      "url": "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
+      "published": "2026-11-14T15:00:00+00:00",
+      "excerpt": "Today, I’m talking with Helen Toner, the executive director of the Center for Security and Emerging Technology at Georgetown University. This episode is part two of our series on AI in real life. Helen is a well-known figure in the AI safety and policy community, though she is perhaps best known for having served on […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Jensen Huang and the decline of the visionary showman founder CEO",
+      "url": "https://www.theverge.com/tech/1033781/nvidia-jensen-huang-last-visionary-showman-founder-ceo",
+      "published": "2026-11-14T12:00:00+00:00",
+      "excerpt": "On January 6th, 2025, Nvidia CEO Jensen Huang got his rockstar moment at last. He strode triumphantly onstage, hand raised in the air, to the claps and cheers of a 14,000-person arena absolutely packed with influencers and fans, their faces awash in blue glow, as he made his entrance in a black leather jacket that […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Amazon has a plan to index the world’s online shopping data",
+      "url": "https://www.theverge.com/tech/1033697/amazon-world-product-graph-ai-search",
+      "published": "2026-11-13T23:49:11+00:00",
+      "excerpt": "Amazon has plans to build a vault of data on every product sold anywhere on the internet, even products Amazon doesn't sell, and make the information available through its own site, according to Reuters. The project, called the \"World Product Graph,\" is meant to make it less likely that shoppers leave Amazon to do their […]",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "datasette-cluster-map 0.19",
+      "url": "https://simonwillison.net/2026/Nov/13/datasette-cluster-map/",
+      "published": "2026-11-13T23:02:45+00:00",
+      "excerpt": "Release: datasette-cluster-map 0.19 One of the oldest Datasette plugins, and still one of my favorites. It now works with Datasette 1.0a42, and depends on the new datasette-leaflet to ensure OpenStreetMap tiles are requested with a referrer header. Here's a map of power plants owned by California's PG&E , also demonstrating Datasette's recently redesigned facets : Tags: datasette , geospatial , openstreetmap",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "datasette-leaflet 0.3",
+      "url": "https://simonwillison.net/2026/Nov/13/datasette-leaflet/",
+      "published": "2026-11-13T22:30:54+00:00",
+      "excerpt": "Release: datasette-leaflet 0.3 OpenStreetMap have a very reasonable policy that hits to their hosted tile server should send a referrer header . Datasette table pages used the Referrer-Policy: no-referrer HTTP header, causing plugins that loaded tiles from OpenStreetMap to violate that policy. datasette-leaflet is the plugin that loads a bundled Leaflet so other Datasette plugins can depend on it. It now sets the referrer policy on the tile requests themselves to strict-origin-when-cross-origin ",
+      "category": "community"
+    },
+    {
+      "source": "NVIDIA Developer Blog",
+      "title": "Faster Scientific Simulations with New FP64 Algorithms in NVIDIA cuBLAS",
+      "url": "https://developer.nvidia.com/blog/faster-scientific-simulations-with-new-fp64-algorithms-in-nvidia-cublas/",
+      "published": "2026-11-13T22:13:51+00:00",
+      "excerpt": "Many scientific simulations, from molecular chemistry to materials science, spend the majority of their execution time computing high-precision dense general...",
+      "category": "news"
+    },
+    {
+      "source": "Vercel Blog",
+      "title": "Daemons can now send traces to Vercel Tracing",
+      "url": "https://vercel.com/changelog/vercel-daemons-can-now-send-traces-to-vercel-tracing",
+      "published": "2026-11-13T22:24:00+00:00",
+      "excerpt": "Vercel Daemons can now send OpenTelemetry traces to Vercel Tracing , allowing you and your agents to inspect background worker operations alongside the rest of your project's traces. Vercel provides each daemon with a Unix socket for receiving OTLP/HTTP traces and sets the socket's path in VERCEL_OTEL_SOCKET_PATH . Upgrading @vercel/otel to version 2.3.0 or later enables automatic trace export for Node.js daemons using the default configuration. The SDK detects this socket and sends the spans yo",
+      "category": "news"
+    },
+    {
+      "source": "Vercel Blog",
+      "title": "Token Pass now includes $150 in tokens for $30/month",
+      "url": "https://vercel.com/changelog/vercel-token-pass-now-includes-one-hundred-fifty-dollars-of-monthly-tokens",
+      "published": "2026-11-13T18:42:00+00:00",
+      "excerpt": "Vercel Token Pass now includes $150 of tokens per month (up from $80) for the same $30 per team per month. The credit applies to featured open-weight models served through AI Gateway , including Kimi K3, Kimi K3.1 Pro, GLM 5.3, GLM 5.3 Flash, and DeepSeek V4.1 Flash. Credit resets each billing period with no rollover. When it runs out, requests using standard AI Gateway keys or OIDC tokens fall back to the team's AI Gateway balance, while requests using Token Pass-scoped keys stop with no overag",
+      "category": "news"
+    },
+    {
+      "source": "Latent Space",
+      "title": "[AINews] The No AI Slop Manifesto",
+      "url": "https://latent.space/p/ainews-the-no-ai-slop-manifesto/",
+      "published": "2026-11-14T08:31:02+00:00",
+      "excerpt": "November 13, 2026 — AIE speakers unite to lay out how to fight slop.",
+      "category": "community"
+    },
+    {
+      "source": "Interconnects",
+      "title": "Open-source AI without Jensen",
+      "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+      "published": "2026-11-14T12:23:15+00:00",
+      "excerpt": "A decapitation. It’s time to rebuild.",
+      "category": "research"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "Cursor confirms security breach led to malicious Claude Code extension",
+      "url": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
+      "published": "2026-11-14T17:27:25+00:00",
+      "excerpt": "Cursor confirmed it suffered a security breach that let hackers distribute a malicious Claude Code extension through its marketplace after stealing credentials from AI infrastructure provider Fireworks AI. [...]",
+      "category": "security"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Google은 왜 AI를 쓰지 않는 학교의 검색 접근까지 차단하나? 몇 가지 가설",
+      "url": "https://news.hada.io/topic?id=37174&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-14T20:43:10+00:00",
+      "excerpt": "Google은 학교가 학생의 검색 결과에서 AI Overviews를 끄려면 Google Search 접근도 함께 차단해야 한다 는 방침을 밝혀 학부모와 교육계의 반발을 사고 있음 교실 내 AI 사용을 금지하는 교육구가 늘어나는 가운데, 기술 사용 축소를 요구하는 학부모들도 검색 기능 상실은 교사에게 문제가 될 것 으로 보고 있음 전직 Google 직원은 검색과 AI가 통합 제품이라는 최근 반독점 소송 판단 을 지키려는 선택일 가능성을 제기함. 다만 Google은 관련 질문에 답하지 않았고, 전문가들도 이 가설을 확신하지 않음 Common Sense Media는 안전하지 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Unsloth Qwen3.8-27B 양자화 모델, Dynamic v3.1 업데이트",
+      "url": "https://news.hada.io/topic?id=37162&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-14T15:36:16+00:00",
+      "excerpt": "Unsloth가 Dynamic V3.1 프리뷰 를 적용한 Qwen3.8-27B GGUF를 공개함. 자체 평가에서 기존 양자화 모델과 같은 크기로 대부분의 벤치마크 정확도가 5~10% 개선됨 2~6비트 양자화 모델 대부분 을 갱신했으며, 기존 UD3와 성능이 비슷해 개선 폭이 충분하지 않았던 3비트 모델은 유지함 Terminal Bench 2.1, DeepSWE v1.1 등으로 평가했으며, 컨텍스트 길이와 반복 측정 횟수 에 따라 다른 양자화 방식과의 비교 결과가 달라질 수 있음을 확인함 Qwen3.8-27B는 비전과 추론을 지원하는 270억 매개변수 밀집 모델 로, 기본 256K 컨텍스트를 제공 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Claude Fable 5.2로 에이전트 1,000개 팀 안전하게 돌리기 - 페르마의 마지막 정리 형식화 실험",
+      "url": "https://news.hada.io/topic?id=37159&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-14T14:39:02+00:00",
+      "excerpt": "Anthropic 연구진이 출시 전 Claude Fable 5.2로 리드 에이전트 1개와 헬퍼 999개를 돌려, 페르마의 마지막 정리 증명을 Lean으로 형식화하는 데 28.7시간이 걸렸음 9월 실험(에이전트 수십 개, 연구자 지휘, 11일)과 비교해 출력 토큰은 1/3, 증명 길이는 1/7 별도 협업 도구 없이 에이전트별 Git 브랜치와 공유 Postgres만 사용. 리드가 첫 10분 안에 Announce / Assign / Notes / Subtasks / Landed 다섯 개 표를 만들었고, 가장 어려운 정리(Langlands–Tunnell)는 헬퍼 약 750개가 붙어 최대 10단계, 2,418개 작업으로 쪼갬 안전 설 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "ggml v1.0.0 - 폐기 예정 API 제거, FP8 지원과 백엔드 성능 개선",
+      "url": "https://news.hada.io/topic?id=37153&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-14T08:33:02+00:00",
+      "excerpt": "llama.cpp의 텐서 연산 라이브러리 ggml이 1.0.0을 출시 함. 폐기 예정이던 공개 API와 DIAG_MASK 연산을 제거하고, YaRN 설정과 FP8 지원을 확장 RPC 프로토콜이 v9로 올라가 이전 버전과의 연결을 거부 하므로, RPC를 쓰는 환경에서는 클라이언트와 서버를 함께 업데이트해야 함 CUDA 에 OCP FP8 지원과 배치 크기 2~24에 맞춘 양자화 행렬 곱셈을 추가하고, Metal 에서는 MoE 라우팅 연산을 하나로 합침 FlashAttention과 MoE 실행 경로 를 여러 백엔드에서 확장해, Intel용 프리필 커널과 장치 측 MoE 스케줄러, Adreno용 분해형 FlashAtt …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show HN: Isometric SF - 샌프란시스코 베이 지역의 픽셀 아트 지도",
+      "url": "https://news.hada.io/topic?id=37151&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-14T07:32:32+00:00",
+      "excerpt": "Isometric SF 는 샌프란시스코 베이 지역을 아이소메트릭 픽셀 아트로 보여주는 지도임 골든게이트부터 산호세까지 베이 지역 전체를 담음 지도를 확대/축소 하며 살펴볼 수 있음 검색과 공유 기능을 지원함 모든 지도 타일은 Google Maps 3D 캡처 를 바탕으로 AI 모델 이 그렸음 지도 범위와 제작 방식 Isometric SF 는 골든게이트부터 산호세까지 베이 지역 전체를 담은 아이소메트릭 픽셀 아트 지도로, 확대/축소와 검색, 공유가 가능함 모든 타일 을 AI 모델이 Google Maps의 3D 캡처를 바탕으로 그리는 방식으로 제작함",
+      "category": "community"
+    },
+    {
+      "source": "AI타임스",
+      "title": "아마존, 전 세계 상품 정보 통합 추진…AI 쇼핑 주도권 지킨다",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217412",
+      "published": "2026-11-14T19:19:23+00:00",
+      "excerpt": "아마존이 자사에서 판매하지 않는 제품까지 전 세계 상품 정보를 모으는 방안을 검토하고 있다. 소비자가 제품을 비교하기 위해 다른 사이트로 이동하는 일을 줄이고, 구매를 대신하는 외부 AI 에이전트도 아마존을 찾도록 하려는 구상이다.로이터는 13일(현지시간) 내부 문서와 관계자들을 인용해 아마존이 ‘월드 프로덕트 그래프(World Product Graph)’라는 프로젝트를 추진하고 있다고 보도했다.브랜드에서 제공받는 정보와 다른 유통 사이트에서 수집한 데이터를 결합해 상품 간 차이와 관계를 파악하는 것이 목표다. 이용자가 최신 모델을",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "미 재무장관, 메가스피드 제재 지연에 상무부 공개 비판…러트닉 경질론까지",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217411",
+      "published": "2026-11-14T18:45:47+00:00",
+      "excerpt": "스콧 베선트 미국 재무장관이 엔비디아 AI 칩을 구매해 온 싱가포르 기업 메가스피드에 대한 수출 통제를 미뤄 온 상무부를 공개적으로 비판했다. 재무부 등 4개 정부 기관이 수개월 전부터 제재에 찬성했지만, 상무부가 조치를 취하지 않았다는 것이다. 젠슨 황 전 엔비디아 CEO의 퇴진 이후 하워드 러트닉 상무장관의 경질 가능성까지 거론되고 있으며, 러트닉 장관은 다음 달 의회에서 증언하기로 했다.베선트 장관은 13일(현지시간) CNBC 인터뷰에서 메가스피드에 대한 제재 지연 문제를 언급하며 상무부의 대응을 비판했다.그는 \"재무부와 국방",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "엔비디아 직원들 \"젠슨 황 복귀시켜라\"…사내 게시물에 댓글 1600개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217410",
+      "published": "2026-11-14T17:56:54+00:00",
+      "excerpt": "젠슨 황 전 CEO가 물러난 뒤 엔비디아 직원들 사이에서 그의 복귀를 요구하는 목소리가 나오고 있다. 이사회에 황의 거취를 결정할 때 직원들의 의견을 반영하라고 요구한 사내 게시물에는 1600개 이상의 댓글이 달렸다. 회사 밖에서도 복귀 청원이 시작됐으며, 일론 머스크 테슬라 CEO도 참여 의사를 밝혔다.와이어드는 12일(현지시간) 엔비디아 내부 문서를 입수해 황 전 CEO의 복귀를 요구하는 직원들의 움직임을 보도했다.이에 따르면, 엔비디아에서 오랫동안 근무한 한 엔지니어는 황의 사임 발표 전에 회사 내부 '건의함(suggestio",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "머스크, 젠슨 황 퇴진에 영화로 경의…앞서 \"영입하면 영광\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217409",
+      "published": "2026-11-14T17:37:48+00:00",
+      "excerpt": "일론 머스크 CEO가 엔비디아에서 물러난 젠슨 황 전 CEO에게 경의를 표하는 게시물을 올렸다. 앞서 황의 해임 가능성이 제기됐을 때는 그를 영입할 수 있다면 영광이라고 밝혔으나, 현재까지 실제 영입 제안이나 구체적인 계획이 알려진 것은 없다.머스크는 13일(현지시간) X에 영화의 한 장면을 공유하며 황 전 CEO에 대한 존경심을 드러냈다.공유한 영상은 2023년 개봉한 영화 '에어(Air)'의 약 2분짜리 장면이다. 나이키가 농구 선수 마이클 조던과 계약해 '에어 조던' 브랜드를 탄생시키는 과정을 그린 작품이다.영상에서 나이키 임",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "엔비디아, 차기 CEO로 Arm 하스 접촉설…이사회 \"공식 접촉 아직 없어\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217407",
+      "published": "2026-11-14T17:03:50+00:00",
+      "excerpt": "젠슨 황 전 CEO의 후임을 찾고 있는 엔비디아가 영국 반도체 설계 기업 Arm의 르네 하스 CEO와 접촉한 것으로 알려졌다. 그러나 엔비디아 이사회는 아직 어떤 후보와도 공식적으로 접촉하지 않았으며, 외부 헤드헌팅 업체를 선정하는 단계라고 밝혔다.파이낸셜타임스(FT)는 13일(현지시간) 복수의 소식통을 인용, 엔비디아 이사회가 황 전 CEO의 후임 후보 중 한 명으로 하스 CEO에게 접촉했다고 보도했다.하스는 이사회가 검토하는 여러 후보 중 한 명으로, 실제 영입 제안을 받을지 또는 제안을 수락할지는 불확실한 상태다. Arm은 관",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "젠슨 황 투자에 제동 걸었던 CFO가 후임으로…엔비디아 전략 바뀌나",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217406",
+      "published": "2026-11-14T16:49:31+00:00",
+      "excerpt": "젠슨 황 전 엔비디아 CEO가 대규모 AI 투자에 제동을 걸었던 콜레트 크레스 최고재무책임자(CFO)를 회의에서 공개적으로 깎아내렸던 사실이 드러났다. 황의 공격적인 투자 전략을 견제해 온 크레스가 임시 CEO에 오르면서, 엔비디아의 AI 산업 투자 방식에도 변화가 생길지 주목된다.월스트리트저널(WSJ)과 로이터는 13일(현지시간) 복수의 소식통을 인용, 황 전 CEO와 크레스 임시 CEO가 엔비디아의 대규모 AI 투자와 고객사 금융 지원 문제를 놓고 여러 차례 충돌했다고 보도했다.이에 따르면, 황 전 CEO는 지난 8월 주요 재무",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "말레이시아, 메가스피드 AI 칩 재수출 의혹 조사 착수",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217405",
+      "published": "2026-11-14T15:53:09+00:00",
+      "excerpt": "말레이시아 정부가 싱가포르 클라우드 컴퓨팅 기업 메가스피드의 현지 계열사가 수입한 엔비디아 AI 칩의 재수출 여부를 조사하고 있다. 젠슨 황 전 엔비디아 CEO와 관련된 의혹으로 주목받은 메가스피드가 미국의 반도체 수출 통제를 우회하는 데 활용됐을 가능성이 제기되자, 말레이시아 정부도 직접 칩 유통 경로 확인에 나선 것이다.말레이시아 투자통상산업부는 13일(현지시간) 세관 당국과 함께 메가스피드 계열사인 스피드매트릭스(Speedmatrix)가 수입한 AI 칩과 서버가 다른 국가로 재수출됐는지, 관련 거래가 자국 법률을 준수했는지 조",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "딥시크·문샷 등 중국 4개사, 수출 통제 '블랙웰' 사용 흔적 발견",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217397",
+      "published": "2026-11-14T11:18:31+00:00",
+      "excerpt": "딥시크와 문샷 AI 등 중국 주요 AI 기업들이 미국의 수출 통제를 받는 엔비디아 최신 '블랙웰' GPU를 AI 모델 개발에 사용한 정황이 발견됐다. 공개된 모델 가중치에서 블랙웰 특유의 숫자 배열을 찾아낸 것으로, 중국 기업들의 첨단 GPU 사용 의혹을 뒷받침하는 구체적인 기술적 증거가 제시됐다.비영리 연구단체 언엠플로이먼트 랩스(Unemployment Labs)의 윌 드퓌 연구원은 12일(현지시간) 연구 보고서를 통해 중국 AI 기업 4곳이 공개한 모델 6종에서 엔비디아 블랙웰 GPU와 일치하는 초기 가중치 패턴을 발견했다고 밝",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "[기고] AI 시대, ‘검색되는 브랜드’에서 ‘추천되는 브랜드’로",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217392",
+      "published": "2026-11-14T11:15:00+00:00",
+      "excerpt": "생성 AI의 확산은 기업의 업무 방식뿐 아니라 소비자가 제품과 브랜드를 탐색하는 방식까지 바꾸고 있다.포털이나 이커머스 플랫폼에서 키워드를 검색하고 여러 결과를 직접 비교하던 과정에 AI에게 자신의 상황과 조건을 설명하고 적합한 제품을 제안받는 방식이 더해지고 있다.AI 마케팅 솔루션 기업의 전략을 총괄하는 입장에서 이 변화에 주목하는 이유는 명확하다.AI가 업무 생산성을 높이는 도구를 넘어 소비자와 브랜드를 연결하고 구매 결정에 영향을 미치는 새로운 접점으로 부상하고 있기 때문이다.이러한 변화와 함께 주목받는 개념이 AEO(답변",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "앤트로픽 IPO, 중국·홍콩 투자자 공모주 배정 제한…미국 안보 규제 영향",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217402",
+      "published": "2026-11-14T10:53:41+00:00",
+      "excerpt": "앤트로픽의 기업공개(IPO)에서 중국 본토와 홍콩 기관투자자들이 공모주를 배정받기 어려운 것으로 알려졌다. 미국의 방산 기술 수출 통제 규정이 제한 근거로 거론되면서, 미국과 중국의 AI 기술 경쟁이 첨단 AI 기업의 투자 시장에도 영향을 미치고 있다.블룸버그는 13일(현지시간) 소식통들을 인용해 일부 투자은행이 앤트로픽 IPO에 참여하려는 중국과 홍콩 기관투자자의 주문을 거절하거나 실제 주식을 배정받기 어려울 것이라고 안내했다고 보도했다. 미국의 국제무기거래규정(ITAR)이 이러한 제한의 근거 중 하나로 거론됐다.ITAR는 미국의",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "바닷물로 전기 만들고 열 식힌다...해상 AI 데이터센터 나온다",
+      "url": "https://zdnet.co.kr/view/?no=20261114222214",
+      "published": "2026-11-14T21:00:02+00:00",
+      "excerpt": "[지디넷코리아]스타트업 드로그(Drogue)가 바다의 열로 전력을 생산하고 해수로 냉각하는 해상 AI 데이터센터 개발에 나섰다. 육상 전력망에 의존하지 않고 AI 추론에 필요한 전력과 냉각 수요를 바다에서 해결한다는 구상이다.14일 씨넷재팬에 따르면 드로그가 2000만달러를 조달했으며, 2028년 초 시제품 선박을 가동할 계획이다. 도요타자동차의 벤처캐피털인 도요타벤처스 드로그에 투자했다.도요타벤처스의 투자기업 소개에 따르면 드로그는 해양 열에너지를 활용해 해상에서 전력을 생산하는 시스템을 개발하고 있다. 육상 송전망 연결을 기다리는 문제를 피하고 기존 연료 공급망에 대한 의존도를 낮추는 것이 목표다. 해수 냉각으로 데이터센터 운영 부담도 줄일 계획이다.해수면 부근의 따뜻한 바닷물과 심해의 차가운 바닷물 사이 온도 차로 전기를 생산한다는 점이 핵심이다. 일본 사가대학교 해양에너지연구소에 따르면 해양온도차발전(OTEC)은 따뜻한 해수로 암모니아 등의 작동유체를 증발시켜 터빈을 돌리고,",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "운전대 없는 테슬라 '사이버캡', 개인도 산다…가격은 4000만원",
+      "url": "https://zdnet.co.kr/view/?no=20261114234839",
+      "published": "2026-11-14T15:00:03+00:00",
+      "excerpt": "[지디넷코리아]테슬라가 운전대와 페달이 없는 완전자율주행 차량 '사이버캡'을 일반 소비자에게 판매하기 시작했다. 차량 가격은 3만 달러(약 4000만원) 수준이지만, 실제 운행하려면 매달 299달러(약 40만원)의 자율주행 서비스 구독료를 별도로 내야 한다.14일(현지시간) 로이터통신 등에 따르면 테슬라는 전날 사회관계망서비스(SNS) 엑스(X)를 통해 일부 고객에게 사이버캡을 개인용으로 구매할 수 있는 초청장을 발송했다고 밝혔다. 그동안 로보택시 서비스에 활용해 온 자율주행 전용 차량을 개인 소비자에게도 판매하는 것이다.사이버캡은 테슬라가 2024년 처음 공개한 2인승 자율주행 전기차다. 황금색 차체에 위로 열리는 버터플라이 도어를 적용했으며, 운전대와 가속·브레이크 페달이 없는 것이 특징이다. 운전자가 직접 차량을 조작하는 대신 인공지능(AI)이 주행을 담당하도록 설계됐다.테슬라가 제시한 차량 가격은 2만9990달러다. 구매를 원하는 고객은 환불되지 않는 예약금 1000달러를 내",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "VKAISS 2026, 베트남과 한국의 AI 및 반도체 협력 강화",
+      "url": "https://zdnet.co.kr/view/?no=20261114191001",
+      "published": "2026-11-14T10:10:01+00:00",
+      "excerpt": "[지디넷코리아]하노이, 베트남 2026년 11월 14일 /PRNewswire/ -- 제1회 베트남-한국 AI-반도체 서밋(Vietnam – Korea AI – Semiconductor Summit, VKAISS 2026)에 50개가 넘는 양국의 반도체 기업과 연구기관, 대학, 지방정부를 대표하는 400명 이상의 관계자가 참석했다. 베트남 과학기술부(Ministry of Science and Technology), 주베트남 대한민국대사관, 박닌시, 한국팹리스산업협회(Korea AI Semiconductor Fabless Industry Association, KAISA), FPT 등의 주요 인사도 자리를 함께했다. Nearly 100 direct business matchmaking sessions were held between Vietnamese and South Korean companies 이 행사는 과학기술부의 후원 아래 디지털 기술 및 인공지능국(Department of D",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "MS 365 대규모 장애 근본 원인 해결…일부 고객·지역 복구 지속",
+      "url": "https://zdnet.co.kr/view/?no=20261114164446",
+      "published": "2026-11-14T09:22:59+00:00",
+      "excerpt": "[지디넷코리아]마이크로소프트는 장애를 일으킨 근본적인 문제를 해결하고 서비스 복구를 완료했다고 밝혔다. 복구 과정에서 누적된 이메일 처리 상황 등을 지속적으로 점검하고 있다.14일 관련 업계에 따르면 마이크로소프트는 공식 X 계정을 통해 마이크로소프트 365 서비스 장애의 원인과 복구 상황을 공개하고 고객과 파트너에게 사과했다.회사 측은 이번 장애가 사이버 공격이나 인공지능(AI) 에이전트와 관련된 사고가 아닌 기술적 문제로 발생했다고 설명했다. 과거 네트워크 용량 업그레이드 과정에서 발생한 문제가 최근 네트워크 변경 이후 표면화되면서 서비스 장애로 이어졌다는 것이다. 문제가 처음 발생한 시점과 최근 네트워크 변경 작업 등 구체적인 내용은 공개하지 않았다.이번 장애는 한국시간 13일 새벽부터 아웃룩과 팀즈 등 주요 업무용 서비스에 영향을 미쳤다. 익스체인지 온라인을 비롯해 셰어포인트 온라인, 마이크로소프트 365 코파일럿, 디펜더 XDR 등에서도 접속 장애가 발생했다.마이크로소프트는",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "과기정통부, MS365 장애 대응 비상대응반 구성",
+      "url": "https://zdnet.co.kr/view/?no=20261114181913",
+      "published": "2026-11-14T09:19:13+00:00",
+      "excerpt": "[지디넷코리아]과학기술정보통신부가 마이크로소프트(MS)의 글로벌 서비스 장애에 따른 국내 이용자 불편을 최소화하기 위해 한국마이크로소프트와 비상대응반을 구성했다.과기정통부는 14일 MS365 서비스 복구 현황과 국내 이용자 불편·피해 신고 상황을 점검하고 있다고 밝혔다.지난 13일 한국시간 기준으로 MS365 서비스에 장애가 발생하면서 국내 일부 기업에서도 이메일 송수신에 차질을 빚었다.MS에 따르면 장애는 앞선 네트워크 용량 업그레이드 과정에서 잠재된 문제가 이후 네트워크 변경으로 드러나면서 발생했다. 사이버 공격이나 AI 관련 문제는 아니라는 설명이다.과기정통부는 한국마이크로소프트를 통해 서비스 복구 현황과 국내 피해 신고 상황을 확인했다. 국내 주요 플랫폼 사업자에도 장애 예방을 위한 자체 시스템 점검을 실시하도록 조치했다.이날부터 가동한 비상대응반을 통해 서비스 복구 현황과 국내 이용자 불편 상황을 지속적으로 점검할 계획이다.",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "줌라이언, 바우마 차이나 2026에서 AI 장비 및 로보틱스 전시",
+      "url": "https://zdnet.co.kr/view/?no=20261114181002",
+      "published": "2026-11-14T09:10:02+00:00",
+      "excerpt": "[지디넷코리아]상하이 2026년 11월 14일 /PRNewswire/ -- 줌라이언 중공업 과학기술(Zoomlion Heavy Industry Science & Technology Co., Ltd., 이하 '줌라이언' 또는 '회사')이 올해 11월 상하이에서 열리는 바우마 차이나 2026(bauma CHINA 2026)에서 60종이 넘는 AI, 신에너지 기술과 장비를 선보이며 AI가 건설 장비와 작업 방식을 어떻게 변화시키고 있는지 보여준다. 줌라이언은 'AI가 이끄는 더 스마트한 미래(AI-Driven, Smarter Future)'를 주제로 건설 기계, 지능형 제조, 자율 작업, 로봇 분야를 아우르는 5개 AI 전시 구역을 마련한다. Zoomlion to Showcase AI-Powered Equipment and Robotics at bauma CHINA 2026 11월 24일부터 27일까지 상하이 신국제엑스포센터 내 2개 전시장에 마련된 A63, A65, A66, A67, A",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "美상무부 차관, '스캔들 퇴진' 젠슨 황 연사 초청 추진 논란…정경유착 의혹 확산",
+      "url": "https://zdnet.co.kr/view/?no=20261114132902",
+      "published": "2026-11-14T07:30:01+00:00",
+      "excerpt": "[지디넷코리아]미국 상무부에서 수출통제 정책을 총괄하는 제프리 케슬러 산업안보 차관이 최근 불륜·중국 스파이 연루 의혹으로 불명예 퇴진한 젠슨 황 전 엔비디아 최고경영자(CEO)를 상무부 연례 콘퍼런스 주요 연사로 초청하려 했던 사실이 뒤늦게 드러나 논란이 일고 있다. 피규제 기업인 엔비디아 수장을 규제 당국 행사의 간판 연사로 세우려 했다는 점에서 부적절한 유착 의혹이 불거지며 미 의회의 집중 추궁 대상이 됐다.블룸버그 통신은 복수의 관계자를 인용해 케슬러 차관이 내년 1월 10일 워싱턴에서 열리는 상무부 산업안보국(BIS) 연례 콘퍼런스에 젠슨 황을 연사로 초빙하는 방안을 추진했다고 14일(현지시간) 보도했다. 케슬러 차관은 주변에 황 전 CEO를 행사에 참석시킬 수 있다고 공언했으나, 최근 스캔들로 황이 갑작스럽게 사임하면서 무산된 것으로 전해졌다. BIS는 엔비디아의 첨단 인공지능(AI) 반도체의 해외 수출을 직접 통제하고 단속하는 핵심 규제 기관이다. 규제 대상 기업의 경영",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "런타임 코드 전문 레이븐, 한국시장 진출",
+      "url": "https://zdnet.co.kr/view/?no=20261114160051",
+      "published": "2026-11-14T07:00:51+00:00",
+      "excerpt": "[지디넷코리아]이스라엘계 미국 보안 기업으로 런타임 코드 전문 레이븐(Raven.io)이 한국시장에 진출했다. 런타임은 프로그램이 실행되는 시점 또는 실행 환경을 뜻한다. 레이븐이 말하는 런타임 코드는 소프트웨어(SW)가 실제로 실행하는 환경과 그 환경에서 작동하는 프로그램 코드를 의미한다.이 회사는 12일 서울 서초구 신반포로에 위치한 JW 메리어트 호텔 서울에서 국내 첫 기자간담회를 한국 진출을 공식 알렸다. 이날 간담회에서 레이븐은 한국 시장 비즈니스 전략과 애플리케이션 보호 접근 방식을 소개했다. 최근 세계적으로 문제가 된 AI 기반 취약점 악용 공격에서 기업 자산과 정보 등을 보호하는 기술을 제공한다고 밝혔다.레이븐은 싱가포르 비즈니스 컨설팅 및 서비스 기업인 디 이그제큐티브 액션(The executive Action)과의 파트너십을 통해 금융을 비롯한 규제가 엄격한 산업을 우선 공략하며, 양사의 전문성과 기술력을 바탕으로 고객과의 협력을 추진할 계획이다.한국 진출 3개월 ",
+      "category": "news"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Generative AI uses more energy on non-English text",
+      "url": "https://news.umich.edu/generative-ai-uses-more-energy-on-non-english-text/",
+      "published": "2026-11-10T15:07:28+00:00",
+      "excerpt": "HN 150점, 댓글 89개. 토론: https://news.ycombinator.com/item?id=50441444",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax",
+      "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
+      "published": "2026-11-14T15:04:15+00:00",
+      "excerpt": "HN 107점, 댓글 7개. 토론: https://news.ycombinator.com/item?id=50497589",
+      "category": "community"
+    },
+    {
+      "source": "Lobsters (ai)",
+      "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
+      "url": "https://arxiv.org/abs/2605.29713",
+      "published": "2026-11-14T04:51:14+00:00",
+      "excerpt": "Comments",
+      "category": "community"
+    },
+    {
+      "source": "Lobsters (ai)",
+      "title": "You could have invented transformers from memory",
+      "url": "https://alexwang.ai/posts/associative-memory/",
+      "published": "2026-11-14T04:49:47+00:00",
+      "excerpt": "Comments",
+      "category": "community"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "dream-num/univer",
+      "url": "https://github.com/dream-num/univer",
+      "published": null,
+      "excerpt": "(TypeScript, 495 stars today, total stars 24,431, forks 2,223) Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "published": null,
+      "excerpt": "(TypeScript, 9 stars today, total stars 17,317, forks 1,663) AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "published": null,
+      "excerpt": "(Go, 227 stars today, total stars 120,013, forks 7,000) 🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "RoutineMiku/apkstart",
+      "url": "https://github.com/RoutineMiku/apkstart",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/354080",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "libracoder/kiri",
+      "url": "https://github.com/libracoder/kiri",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/335608",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "deepseek-ai/chat-demo",
+      "url": "https://github.com/deepseek-ai/chat-demo",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/353981",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "cloudflare/kitesurf",
+      "url": "https://github.com/cloudflare/kitesurf",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/354685",
+      "category": "repo"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "Comfy-Org/MiniMax-H3-Image",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image",
+      "published": null,
+      "excerpt": "likes 381, downloads 1615613. text-to-image, diffusion-single-file, base_model:MiniMaxAI/MiniMax-H3-Image, base_model:finetune:MiniMaxAI/MiniMax-H3-Image, license:other",
+      "category": "model"
+    }
+  ]
+}
