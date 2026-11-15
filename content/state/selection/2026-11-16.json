@@ -1,0 +1,112 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-latest",
+    "at": "2026-11-16T06:45:37+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "FBI, AI 해킹 도구 'ARTEX' 악용한 글로벌 사이버 공격 경고",
+        "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
+        "source": "BleepingComputer (AI 보안)",
+        "reason": "AI를 악용한 대규모 실전 사이버 공격 프레임워크에 대한 국가 정보기관의 공식 경고로 보안상 중요도가 매우 높습니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "국가자격시험 생성형 AI 부정행위 적발에 정부 긴급 전수조사 착수",
+        "url": "https://zdnet.co.kr/view/?no=20261115205153",
+        "source": "ZDNet Korea",
+        "reason": "국내 주요 국가자격시험에서 생성형 AI를 악용한 부정행위가 최초로 자백되어 정부 차원의 전수조사로 이어진 중대 사건입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "AI 코딩 에이전트의 '테스트 통과'를 맹신하면 안 되는 9가지 실측 사례",
+        "url": "https://news.hada.io/topic?id=37202&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "",
+        "reason": "코딩 에이전트를 실무에 적용할 때 필히 마주치는 가짜 테스트 통과 문제를 실측 사례로 정리한 실용적 개발 패턴입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "커서, Claude Code 확장 프로그램 변조 원인은 탈취된 Fireworks AI 키",
+        "url": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "AI 인프라 공급망 침해가 에이전트 확장 프로그램 악성코드 배포로 직결된 구체적 인과관계를 밝힌 보안 후속 분석입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "구글 랩스, Stitch MCP 서버 호환 'Agent Skills' 오픈 라이브러리 공개",
+        "url": "https://github.com/google-labs-code/stitch-skills",
+        "source": "GitHub Trending",
+        "reason": "주요 빅테크가 MCP 표준을 준수하는 재사용 가능한 에이전트 스킬 라이브러리를 오픈소스로 공개해 실무 도입 가치가 높습니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "텐센트, 코딩 에이전트 오케스트레이션 도구 'LoopForge' 공개",
+        "url": "https://github.com/Tencent/LoopForge",
+        "source": "GitHub Trending",
+        "reason": "다중 코딩 에이전트와 휴먼 승인 게이트를 결합해 실무 배포 파이프라인을 구축할 수 있는 오픈소스 오케스트레이터입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "Claude Code 전용 취약점 점검·레드팀 도구 번들 'Claude-BugHunter'",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "source": "GitHub Trending",
+        "reason": "코딩 에이전트를 보안 점검과 취약점 분석에 직접 활용할 수 있도록 패턴화한 실무 보안 툴셋입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "agent-otel-kit: CLI 코딩 에이전트 사용량과 호출을 추적하는 오픈소스 대시보드",
+        "url": "https://news.hada.io/topic?id=37198&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "",
+        "reason": "CLI 기반 코딩 에이전트들의 사용 현황과 비용을 OpenTelemetry 표준으로 통합 모니터링할 수 있는 유용한 실무 도구입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Lean 증명 검사기와 AI를 활용한 미국 세법 형식화 및 오류 검증 프로젝트",
+        "url": "https://news.hada.io/topic?id=37215&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "",
+        "reason": "형식 검증 언어(Lean)와 AI를 결합해 실제 법률 체계의 버그를 체계적으로 발견해 낸 흥미롭고 수준 높은 적용 사례입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "\"AI가 생성한 코드는 모두 오픈소스로 공개되어야 한다\" 논쟁",
+        "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
+        "source": "Hacker News",
+        "reason": "해커뉴스 상위권에서 수백 개의 댓글이 달리며 개발자 생태계 전반의 AI 저작권 및 라이선스 관행을 짚은 화제성 토론입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "Sebastian Raschka, 최신 LLM의 위치 임베딩 기법 심층 분석",
+        "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+        "source": "Ahead of AI",
+        "reason": "LLM 아키텍처의 핵심인 위치 임베딩과 RoPE의 동작 원리를 체계적으로 설명한 개발자용 심층 기술 아티클입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "언어 모델 내부 수천 개 대화의 상태 공간 시각화 및 분석 연구",
+        "url": "https://operator0x.com/field-notes/qwen-conversation-state-space/",
+        "source": "Hacker News",
+        "reason": "LLM 내부 활성화 공간과 대화 맥락 유지 과정을 기하학적으로 시각화하여 공유한 수준 높은 분석 리포트입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "젠슨 황 전 엔비디아 CEO, 사임 직후 복귀 논의 및 백악관 설득 추진 보도",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217428",
+        "source": "AI타임스",
+        "reason": "글로벌 AI 반도체 시장을 뒤흔든 엔비디아 리더십 교체 사태의 주요 후속 동향을 다룬 보도입니다."
+      }
+    ]
+  }
+]
