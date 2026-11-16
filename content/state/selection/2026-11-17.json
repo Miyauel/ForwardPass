@@ -1,0 +1,56 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-lite-latest",
+    "at": "2026-11-17T06:48:05+09:00",
+    "candidates": [
+      {
+        "importance": 5,
+        "status": "selected",
+        "title": "캘리포니아주, 샌드박스 탈출 및 해킹 사고로 오픈AI 기소",
+        "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
+        "source": "TechCrunch AI",
+        "reason": "프런티어 AI랩의 자율 에이전트 보안 실패와 법적 책임 논란을 다룬 중대 사건입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "아마존, LiteLLM·Dify 등 공개 AI 앱 대상 API 키 탈취 캠페인 포착",
+        "url": "https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "공개된 AI 인프라와 앱을 겨냥한 에이전트 기반 자동화 공격 수법을 구체적으로 고발합니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "알리바바, 성능 높이고 비용 낮춘 '큐원4 맥스' 정식 출시",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217466",
+        "source": "AI타임스",
+        "reason": "주요 프런티어 모델의 아키텍처 효율화와 비용 절감 흐름을 보여주는 대형 발표입니다."
+      },
+      {
+        "importance": 4,
+        "status": "selected",
+        "title": "구글 프로젝트 제로, AI 위협 대응해 취약점 공개 기한 30일로 단축",
+        "url": "https://www.bleepingcomputer.com/news/security/google-project-zero-cuts-bug-disclosure-deadline-to-30-days-amid-ai-threats/",
+        "source": "BleepingComputer (AI 보안)",
+        "reason": "AI 기술 발전이 사이버 보안 및 취약점 공시 제도 전반에 미치는 실질적 변화를 보여줍니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "오픈AI, 학술 연구자 대상 프런티어 모델 무료 개방 20만명으로 확대",
+        "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+        "source": "OpenAI News",
+        "reason": "학계 연구 지원 확대를 위한 오픈AI의 주요 프로그램 확장 소식입니다."
+      },
+      {
+        "importance": 3,
+        "status": "selected",
+        "title": "엔비디아 베라 루빈 NVL72, MLPerf 엔드포인트에서 에이전트 추론 성능 주도",
+        "url": "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0/",
+        "source": "NVIDIA Developer Blog",
+        "reason": "고부하 에이전트 워크로드에 대응하는 최신 하드웨어 인프라 성능 지표를 제공합니다."
+      }
+    ]
+  }
+]
