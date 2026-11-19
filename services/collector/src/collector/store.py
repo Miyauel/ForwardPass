@@ -204,6 +204,12 @@ def selection_path(day: str):
     return config.CONTENT_DIR / "state" / "selection" / f"{day}.json"
 
 
+def selection_is_partial(day: str) -> bool:
+    path = selection_path(day)
+    runs = json.loads(path.read_text("utf-8")) if path.exists() else []
+    return bool(runs and runs[-1].get("partial"))
+
+
 def save_selection(day: str, result, by: str) -> None:
     """
     채점 결과를 남긴다 (뽑힌 것·빠진 것 모두, 점수와 이유 포함). 기준을 조정할 때 근거로 쓴다.
@@ -215,10 +221,14 @@ def save_selection(day: str, result, by: str) -> None:
     runs = json.loads(p.read_text("utf-8")) if p.exists() else []
     runs.append({
         "by": by,
+        "partial": result.partial,
+        "scored_count": result.scored_count,
+        "input_count": result.input_count,
         "at": datetime.now(config.KST).isoformat(timespec="seconds"),
         "candidates": [
             {
                 "importance": c.importance,
+                "by": c.entry.by,
                 # selected = 발행, capped = 4점 이상인데 상한으로 제외, below = 기준 미달
                 "status": (
                     "selected" if c.entry.url in result.selected_urls
@@ -311,7 +321,7 @@ def merge_entries(
         elif len(digest.entries) >= config.MAX_DAILY_ENTRIES:
             skipped.append((e.title, f"하루 최대 {config.MAX_DAILY_ENTRIES}개 초과"))
         else:
-            e.by = by
+            e.by = e.by or by
             e.tags = [t.lower().strip() for t in e.tags if t.strip()][:3]
             if e.importance >= 5:
                 digest.entries.insert(top, e)

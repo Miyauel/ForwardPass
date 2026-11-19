@@ -78,15 +78,21 @@ def cmd_summarize(day: str, force: bool = False) -> int:
 
     existing = store.load_digest(day)
     # 보조 예약 실행·수동 재실행이 같은 raw 로 항목을 또 보태지 않게 한다
-    if existing and any(e.by.startswith("crawler/") for e in existing.entries):
+    recovering = bool(existing and store.selection_is_partial(day))
+    if existing and not recovering and any(e.by.startswith("crawler/") for e in existing.entries):
         print("[summarize] 오늘 크롤러 항목이 이미 있어 건너뜁니다 (--force 로 다시 요약).")
         return 0
     taken = {store.normalize_url(e.url) for e in existing.entries} if existing else set()
     items = [it for it in store.load_raw(day) if store.normalize_url(it.url) not in taken]
     # 새 브리핑은 3점 이상 모두, 다른 주체가 이미 쓴 날엔 4점 이상인 빠진 소식만 조금 보탠다
     room = config.MAX_DAILY_ENTRIES - (len(existing.entries) if existing else 0)
-    max_entries = min(SUPPLEMENT_ENTRIES, room) if existing else min(MAX_ENTRIES, room)
-    min_importance = SUPPLEMENT_IMPORTANCE if existing else MIN_IMPORTANCE
+    if recovering:
+        crawler_count = sum(e.by.startswith("crawler/") for e in existing.entries)
+        max_entries = min(room, MAX_ENTRIES - crawler_count)
+        min_importance = MIN_IMPORTANCE
+    else:
+        max_entries = min(SUPPLEMENT_ENTRIES if existing else MAX_ENTRIES, room)
+        min_importance = SUPPLEMENT_IMPORTANCE if existing else MIN_IMPORTANCE
     if not items or max_entries <= 0:
         print("[summarize] 새로 요약할 항목이 없거나 오늘 항목이 가득 차 건너뜁니다.")
         return 0
@@ -96,7 +102,9 @@ def cmd_summarize(day: str, force: bool = False) -> int:
     except LLMError as e:
         print(f"[summarize] 실패: {e}")
         return 1
-    store.save_selection(day, result, by=f"crawler/{result.generator}")
+    if result.partial:
+        print(f"::warning::일부 채점만 완료 ({result.scored_count}/{result.input_count}건). "
+              "검증된 소식만 발행하고 다음 실행에서 보완합니다.")
     counts = {n: sum(1 for c in result.candidates if c.importance == n) for n in (5, 4, 3)}
     print(f"[summarize] 후보 {len(result.candidates)}개 채점 (5점 {counts[5]}, 4점 {counts[4]}, 3점 {counts[3]})"
           f" → 발행 {len(result.entries)}개")
@@ -106,6 +114,7 @@ def cmd_summarize(day: str, force: bool = False) -> int:
               f" 상한 {max_entries}개만 발행했습니다 ({len(result.capped_urls)}개 제외)."
               f" content/state/selection/{day}.json 에서 확인하세요.")
     if not result.entries:
+        store.save_selection(day, result, by=f"crawler/{result.generator}")
         print(f"[summarize] 발행 기준(중요도 {min_importance}점 이상)을 넘는 새 소식이 없습니다.")
         return 0
 
@@ -115,6 +124,7 @@ def cmd_summarize(day: str, force: bool = False) -> int:
         headline=None if existing else result.headline,
         summary=None if existing else result.summary,
     )
+    store.save_selection(day, result, by=f"crawler/{result.generator}")
     _print_merge("summarize", merged)
     _write_details(day, merged.added)
     cmd_images(day)
@@ -157,6 +167,8 @@ def _write_details(day: str, entries) -> None:
     from .summarize import write_detail
 
     deadline = time.monotonic() + DETAIL_BUDGET_SECONDS
+    unavailable: set[str] = set()
+    last_request: dict[str, float] = {}
     for i, e in enumerate(entries):
         if time.monotonic() > deadline:
             print(f"  [detail skip] 시간 예산({DETAIL_BUDGET_SECONDS // 60}분) 초과로 남은 {len(entries) - i}개는 요약만 발행")
@@ -166,7 +178,7 @@ def _write_details(day: str, entries) -> None:
             print(f"  [detail skip] {e.title} — 원문 본문을 가져오지 못함")
             continue
         try:
-            detail, generator = write_detail(day, e, text, offset=i)
+            detail, generator = write_detail(day, e, text, offset=i, unavailable=unavailable, last_request=last_request)
         except Exception as ex:
             print(f"  [detail fail] {e.title} — {str(ex)[:80]}")
             continue
@@ -279,10 +291,12 @@ def cmd_check(day: str) -> int:
     키가 설정된 제공자마다 짧은 요청을 보내 동작 여부를 확인한다.
     이 키로 쓸 수 있는 모델 이름 목록도 출력한다 (providers.yaml 에 넣을 모델이 실제로 있는지 확인용).
     """
-    from .llm import chat_json, list_models, load_providers, rotation_order
+    from .llm import chat_json, list_models, load_providers
+    from .summarize import check_scoring_model
 
     providers = load_providers()
     active = [p for p in providers if p.api_key]
+    scoring_ok = False
     for p in providers:
         if not p.api_key:
             reason = "형식 오류 (공백·한글 포함)" if p.raw_key else "없음"
@@ -291,7 +305,11 @@ def cmd_check(day: str) -> int:
         # 상세용 models 와 채점용 scoring_models 를 모두 확인한다
         for model in dict.fromkeys(p.models + (p.scoring_models or [])):
             try:
-                chat_json(p, model, "JSON 으로만 답한다.", '{"ok": true} 를 그대로 출력', timeout=30)
+                if model in p.models_for(scoring=True):
+                    check_scoring_model(p, model)
+                    scoring_ok = True
+                else:
+                    chat_json(p, model, "JSON 으로만 답한다.", '{"ok": true} 를 그대로 출력', timeout=30)
                 print(f"  [ok]   {p.name}/{model}")
             except Exception as e:
                 print(f"  [fail] {p.name}/{model}: {str(e)[:120]}")
@@ -303,9 +321,9 @@ def cmd_check(day: str) -> int:
         except Exception as e:
             print(f"  [models] {p.name}: 목록 조회 실패 ({str(e)[:80]})")
 
-    order = " → ".join(p.name for p in rotation_order(day, active)) or "(없음)"
-    print(f"\n{day} 시도 순서: {order}")
-    return 0 if active else 1
+    order = " → ".join(f"{p.name}/{model}" for p in active for model in p.models_for(scoring=True))
+    print(f"\n{day} 채점 시도 순서: {order or '(없음)'}")
+    return 0 if scoring_ok else 1
 
 
 def main() -> None:

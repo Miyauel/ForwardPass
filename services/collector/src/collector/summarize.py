@@ -1,18 +1,17 @@
 import json
 from dataclasses import dataclass
 
-from .llm import run_with_fallback
+from .llm import LLMError, run_with_fallback
 from .models import DigestEntry, Item
 
 MAX_ENTRIES = 30  # 점수 부풀리기 방지선. 실제 개수는 중요도가 정하고, 넘으면 경고를 남긴다
 MIN_IMPORTANCE = 3  # 새 브리핑: 이 점수 이상은 모두 발행 ('알아두면 좋은 것'까지 담는다)
 SUPPLEMENT_IMPORTANCE = 4  # 이미 다른 주체가 쓴 브리핑에 보탤 때는 이 점수 이상만
-MAX_CANDIDATES = 45  # 응답 파싱 안전 한도
-SCORING_TIMEOUT = 300  # 3점 이상을 모두 돌려받아 응답이 길다
-SCORING_RETRIES = 2  # 채점은 하루 한 번이라 서버 과부하(503) 같은 일시적 실패는 기다렸다 같은 모델로 다시 한다
-SCORING_RETRY_WAIT = 60
-# 무료 티어의 분당 토큰 한도를 고려해 입력 크기를 제한한다
-MAX_INPUT_ITEMS = 100
+SCORING_BATCH_SIZE = 20
+SCORING_TIMEOUT = 60
+SCORING_RETRIES = 1
+SCORING_RETRY_WAIT = 20
+MAX_INPUT_ITEMS = 120
 MAX_EXCERPT_CHARS = 220
 
 IMPORTANCE_RUBRIC = """중요도 기준 (AI 를 활용·개발하는 실무 개발자 관점, 1~5점):
@@ -36,22 +35,19 @@ already_covered 는 오늘과 최근 며칠 동안 이미 발행한 소식의 �
 
 {IMPORTANCE_RUBRIC}
 
-할 일:
-1. items 를 위 기준으로 채점하고, 3점 이상인 후보를 빠짐없이 모두 점수가 높은 순으로 돌려준다.
-   같은 점수 안에서는 더 중요한 것을 앞에 둔다.
-   같은 소식이 여러 출처에 있으면 하나로 합치고 공식 출처의 URL 을 쓴다.
-   already_covered 와 같은 소식은 URL·매체가 달라도 넣지 않는다 (새 사실이 있는 후속 소식만 예외).
-2. 각 후보에 importance(정수 1~5)와 reason(한국어 한 문장, 왜 그 점수인지)을 붙인다.
-3. title 은 한국어로 새로 쓴다 (제품명·고유명사는 원어 유지, 40자 내외).
-4. summary 는 한국어 2~3문장. 무엇이 새롭고 왜 중요한지 중심으로. 입력에 없는 사실·추측은 쓰지 않는다.
-5. 각 후보에 소문자 영문 태그 1~3개를 붙인다 (예: llm, agent, open-source, research, tooling).
-6. 점수가 높은 후보를 바탕으로 오늘을 관통하는 headline(30자 내외)과 한 줄 summary 를 한국어로 쓴다.
+반드시 입력의 모든 id를 한 번씩 채점한다. 기사 개수 목표는 없다.
+이미 발행한 소식과 같거나 묶음 안에서 중복이면 대표 기사만 정상 채점하고
+나머지는 1점과 중복 사유를 적는다. 같은 소식에서는 공식 출처를 우선한다.
+모든 행에 id, importance(정수 1~5), reason(한국어 한 문장)을 넣는다.
+3점 이상이면 한국어 title, 한국어 summary(2~3문장), 영문 tags(1~3개)도 넣는다.
+입력에 없는 사실·추측은 쓰지 않는다.
+3점 이상 기사가 있으면 그 묶음의 headline과 한 줄 summary도 한국어로 쓴다.
 
-반드시 아래 JSON 형식으로만 답한다. 다른 텍스트는 쓰지 않는다:
-{{"headline": str, "summary": str,
- "entries": [{{"title": str, "url": str, "source": str, "summary": str, "tags": [str],
-               "importance": int, "reason": str}}]}}
-url 과 source 는 입력값을 그대로 쓴다. 3점 이상인 새 소식이 없으면 entries 는 빈 배열이다."""
+반드시 JSON 객체로 답한다:
+{{"headline": str, "summary": str, "entries": [
+  {{"id": int, "importance": int, "reason": str, "title": str, "summary": str, "tags": [str]}}
+]}}
+"""
 
 
 def _round_robin(items: list[Item], limit: int) -> list[Item]:
@@ -71,15 +67,19 @@ def _round_robin(items: list[Item], limit: int) -> list[Item]:
 def _build_input(items: list[Item], covered: list[str]) -> str:
     compact = [
         {
-            "source": it.source,
-            "category": it.category,
-            "title": it.title,
-            "url": it.url,
-            "excerpt": it.excerpt[:MAX_EXCERPT_CHARS],
+            "id": index,
+            "source": item.source,
+            "category": item.category,
+            "title": item.title,
+            "excerpt": item.excerpt[:MAX_EXCERPT_CHARS],
         }
-        for it in _round_robin(items, MAX_INPUT_ITEMS)
+        for index, item in enumerate(items, 1)
     ]
     return json.dumps({"already_covered": covered, "items": compact}, ensure_ascii=False)
+
+
+def _text(value) -> str:
+    return value.strip() if isinstance(value, str) else ""
 
 
 def _has_hangul(text: str) -> bool:
@@ -93,31 +93,51 @@ class Scored:
     reason: str
 
 
-def _importance(value) -> int:
-    try:
-        return max(1, min(5, int(value)))
-    except (TypeError, ValueError):
-        return 0
+def _parse_scored(data: dict, items: list[Item]) -> dict[int, Scored]:
+    rows = data.get("entries")
+    if not isinstance(rows, list):
+        raise ValueError("entries 배열 누락")
+    scored = {}
+    seen = set()
+    duplicate_ids = set()
+    for row in rows:
+        if not isinstance(row, dict):
+            continue
+        item_id = row.get("id")
+        if type(item_id) is not int or not 1 <= item_id <= len(items):
+            continue
+        if item_id in seen:
+            duplicate_ids.add(item_id)
+            continue
+        seen.add(item_id)
+        importance = row.get("importance")
+        reason = _text(row.get("reason"))
+        if type(importance) is not int or not 1 <= importance <= 5 or not reason:
+            continue
+        item = items[item_id - 1]
+        title = _text(row.get("title"))
+        summary = _text(row.get("summary"))
+        if importance >= MIN_IMPORTANCE and not (_has_hangul(title) and _has_hangul(summary)):
+            continue
+        tags = row.get("tags")
+        tags = [_text(tag).lower() for tag in tags if _text(tag)] if isinstance(tags, list) else []
+        entry = DigestEntry(title or item.title, item.url, item.source, summary, tags[:3], importance=importance)
+        scored[item_id] = Scored(entry, importance, reason)
+    return {item_id: row for item_id, row in scored.items() if item_id not in duplicate_ids}
 
 
-def _parse_scored(data: dict, known_urls: set[str]) -> list[Scored]:
-    """입력에 없는 URL(환각)·형식 오류는 버리고, 점수 높은 순으로 정렬한다."""
-    scored = []
-    for e in data.get("entries", []):
-        if not isinstance(e, dict) or e.get("url") not in known_urls:
-            continue
-        if not e.get("title") or not e.get("summary"):
-            continue
-        tags = [str(t).lower().strip() for t in e.get("tags", []) if str(t).strip()]
-        entry = DigestEntry(
-            title=str(e["title"]).strip(),
-            url=e["url"],
-            source=str(e.get("source", "")).strip(),
-            summary=str(e["summary"]).strip(),
-            tags=tags[:3],
-        )
-        scored.append(Scored(entry, _importance(e.get("importance")), str(e.get("reason", "")).strip()))
-    return sorted(scored, key=lambda s: -s.importance)[:MAX_CANDIDATES]
+def check_scoring_model(provider, model: str) -> None:
+    from .llm import chat_json
+
+    items = [
+        Item("smoke", "오픈소스 모델 추론 도구 정식 출시", "https://example.com/tool",
+             excerpt="개발자가 로컬에서 모델을 실행하는 새 CLI를 정식 공개했다."),
+        Item("smoke", "주간 날씨 예보", "https://example.com/weather"),
+    ]
+    data = chat_json(provider, model, _system_prompt(), _build_input(items, []), timeout=30)
+    rows = _parse_scored(data, items)
+    if len(rows) != len(items) or len(data["entries"]) != len(items) or rows[1].importance < 3 or rows[2].importance >= 3:
+        raise ValueError("채점 형식 또는 샘플 중요도 불일치")
 
 
 def select(scored: list[Scored], max_entries: int, min_importance: int) -> tuple[list[Scored], list[Scored]]:
@@ -137,7 +157,45 @@ class SummaryResult:
     candidates: list[Scored]  # 채점된 전체 후보 (선정 기록용)
     selected_urls: set[str]
     capped_urls: set[str]  # 4점 이상인데 상한 때문에 빠진 것
-    generator: str  # provider/model
+    generator: str  # 첫 채점 모델. 기사별 모델은 entry.by에 남긴다
+    scored_count: int
+    input_count: int
+
+    @property
+    def partial(self) -> bool:
+        return self.scored_count < self.input_count
+
+
+def _score_batch(
+    day: str, items: list[Item], covered: list[str], min_importance: int,
+    unavailable: set[str], last_request: dict[str, float],
+):
+    best_rank = (False, False, 0)
+    best = None
+
+    def validate(data: dict, label: str) -> None:
+        nonlocal best, best_rank
+        rows = _parse_scored(data, items)
+        for row in rows.values():
+            row.entry.by = f"crawler/{label}"
+        complete = len(rows) == len(items)
+        publishable = any(row.importance >= min_importance for row in rows.values())
+        rank = (complete, publishable, len(rows))
+        if rows and rank > best_rank:
+            best = rows, data, label
+            best_rank = rank
+        if not complete:
+            raise ValueError(f"유효 채점 {len(rows)}/{len(items)}건 (누락·중복·형식 오류)")
+
+    try:
+        run_with_fallback(
+            day, _system_prompt(), _build_input(items, covered), validate,
+            scoring=True, timeout=SCORING_TIMEOUT, retries=SCORING_RETRIES, retry_wait=SCORING_RETRY_WAIT,
+            unavailable=unavailable, validate_with_label=True, last_request=last_request,
+        )
+    except LLMError as exc:
+        print(f"  [score] {exc}")
+    return best
 
 
 def summarize(
@@ -147,45 +205,54 @@ def summarize(
     max_entries: int = MAX_ENTRIES,
     min_importance: int = MIN_IMPORTANCE,
 ) -> SummaryResult:
-    """
-    후보를 채점받아 min_importance 이상은 모두 발행한다. 개수는 그날 소식에 따라 달라진다.
-    covered: 이미 발행한 소식 제목 (같은 소식을 다른 URL 로 다시 고르지 않게)
-    """
-    known_urls = {it.url for it in items}
-    # 입력 8건당 1개, 최대 10개 (86건이면 10개). 정말 조용한 날은 입력 자체가 적어 기준도 낮아진다
-    min_candidates = min(10, max(1, min(len(items), MAX_INPUT_ITEMS) // 8))
+    inputs = _round_robin(items, MAX_INPUT_ITEMS)
+    if len(items) > len(inputs):
+        print(f"::warning::채점 입력 상한 {len(inputs)}건 적용 (수집 {len(items)}건)")
+    covered_titles = list(covered or [])
+    unavailable: set[str] = set()
+    last_request: dict[str, float] = {}
+    candidates: list[Scored] = []
+    headings: list[tuple[int, str, str]] = []
+    generator = ""
+    for start in range(0, len(inputs), SCORING_BATCH_SIZE):
+        batch = inputs[start : start + SCORING_BATCH_SIZE]
+        print(f"  [score] {start + 1}~{start + len(batch)}/{len(inputs)}")
+        result = _score_batch(day, batch, covered_titles, min_importance, unavailable, last_request)
+        if result is None:
+            continue
+        rows, data, label = result
+        generator = generator or label
+        candidates.extend(rows.values())
+        qualified = [row for row in rows.values() if row.importance >= min_importance]
+        if qualified:
+            covered_titles.extend(row.entry.title for row in qualified)
+            headline, summary = _text(data.get("headline")), _text(data.get("summary"))
+            if _has_hangul(headline) and _has_hangul(summary):
+                headings.append((max(row.importance for row in qualified), headline, summary))
 
-    def validate(data: dict) -> None:
-        if not data.get("headline") or not data.get("summary"):
-            raise ValueError("headline/summary 누락")
-        scored = _parse_scored(data, known_urls)
-        # 3점 항목 없이 적게 돌려준 응답은 '3점 이상 모두' 지시를 무시하고 4점 이상만 고른 것으로 보고 넘긴다.
-        # 3점이 섞여 있으면 기준대로 채점한 것이라 개수가 적어도 받는다 (엄격한 모델이 7~9개만 고르는 날이 있다)
-        if len(scored) < min_candidates and not any(s.importance == 3 for s in scored):
-            dist = ", ".join(f"{n}점 {sum(s.importance == n for s in scored)}" for n in (5, 4, 3))
-            raise ValueError(f"후보가 적고 3점 항목이 없음 ({len(scored)}개 < {min_candidates}개; {dist})")
-        if data.get("entries") and not scored:
-            raise ValueError("유효한 항목이 없음 (URL 불일치 또는 형식 오류)")
-        if scored and not any(s.importance for s in scored):
-            raise ValueError("중요도 점수 누락")
-        if scored and sum(_has_hangul(s.entry.title) for s in scored) < len(scored) / 2:
-            raise ValueError("제목이 한국어가 아님")
-
-    data, generator = run_with_fallback(
-        day, _system_prompt(), _build_input(items, covered or []), validate,
-        scoring=True, timeout=SCORING_TIMEOUT, retries=SCORING_RETRIES, retry_wait=SCORING_RETRY_WAIT,
-    )
-    candidates = [s for s in _parse_scored(data, known_urls) if _has_hangul(s.entry.title)]
-    picked, capped = select(candidates, max_entries, min_importance)
+    candidates.sort(key=lambda row: -row.importance)
+    partial = len(candidates) < len(inputs)
+    threshold = max(min_importance, SUPPLEMENT_IMPORTANCE) if partial else min_importance
+    picked, capped = select(candidates, max_entries, threshold)
+    if not candidates or (partial and not picked):
+        raise LLMError(f"발행할 수 없는 불완전한 채점 ({len(candidates)}/{len(inputs)}건)")
+    headline = summary = ""
+    if picked:
+        if headings:
+            _, headline, summary = max(headings, key=lambda heading: heading[0])
+        else:
+            headline, summary = picked[0].entry.title, picked[0].entry.summary
 
     return SummaryResult(
-        headline=str(data["headline"]).strip(),
-        summary=str(data["summary"]).strip(),
-        entries=[s.entry for s in picked],
+        headline=headline,
+        summary=summary,
+        entries=[row.entry for row in picked],
         candidates=candidates,
-        selected_urls={s.entry.url for s in picked},
-        capped_urls={s.entry.url for s in capped},
+        selected_urls={row.entry.url for row in picked},
+        capped_urls={row.entry.url for row in capped},
         generator=generator,
+        scored_count=len(candidates),
+        input_count=len(inputs),
     )
 
 
@@ -215,7 +282,10 @@ DETAIL_PROMPT = """너는 AI 기술 뉴스 에디터다.
 반드시 {"detail": "<Markdown>"} JSON 으로만 답한다."""
 
 
-def write_detail(day: str, entry: DigestEntry, article_text: str, offset: int = 0) -> tuple[str, str]:
+def write_detail(
+    day: str, entry: DigestEntry, article_text: str, offset: int = 0,
+    unavailable: set[str] | None = None, last_request: dict[str, float] | None = None,
+) -> tuple[str, str]:
     """
     원문 본문으로 상세 Markdown 을 쓴다. 반환: (detail, "provider/model")
     offset: 항목 순번. 항목마다 시작 제공자를 바꿔 한 제공자의 분당 한도에 몰리지 않게 한다.
@@ -230,7 +300,8 @@ def write_detail(day: str, entry: DigestEntry, article_text: str, offset: int = 
         if len(detail) < 200 or "## 핵심 내용" not in detail:
             raise ValueError("상세 형식 불일치")
 
-    data, generator = run_with_fallback(day, DETAIL_PROMPT, user, validate, offset=offset)
+    data, generator = run_with_fallback(day, DETAIL_PROMPT, user, validate, offset=offset,
+                                        unavailable=unavailable, last_request=last_request)
     detail = str(data["detail"]).strip()
     # 모델이 앞에 기사 제목 등을 덧붙이면 '## 핵심 내용' 앞부분을 잘라낸다
     detail = detail[detail.index("## 핵심 내용"):]

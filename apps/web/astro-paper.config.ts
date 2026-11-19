@@ -15,7 +15,7 @@ export default defineAstroPaperConfig({
     dir: "ltr",
   },
   posts: {
-    perPage: 10,
+    perPage: 20,
     perIndex: 7,
     scheduledPostMargin: 15 * 60 * 1000,
   },

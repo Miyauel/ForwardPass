@@ -1,66 +1,24 @@
-# LLM 제공자 목록 (모두 OpenAI 호환 /chat/completions)
-#
-# 동작 방식
-#   - key_env 에 해당하는 환경변수가 없는 제공자는 건너뛴다
-#   - 상세 작성: 날짜와 항목 순번에 따라 시작 제공자가 순환한다 (골고루 사용, 한 곳에 몰리지 않게)
-#   - 선별 채점(하루 한 번): 순환 없이 위에서부터, scoring_models 가 있으면 그 모델만 쓴다 (기준을 일정하게)
-#   - 실패하면(429·5xx·타임아웃·잘못된 JSON) 같은 제공자의 다음 모델 → 다음 제공자 순으로 넘어간다
-#     채점만은 일시적 실패(5xx·빈 응답·깨진 JSON)면 1분 쉬고 같은 모델로 2번까지 다시 한다
-#   - models 는 위에서부터 시도한다. 모델이 단종·유료화되면 목록만 고치면 된다
-#   - 키·모델 동작 확인: GitHub Actions 의 llm-check 워크플로 (또는 로컬 npm run llm:check)
-#     이 키로 쓸 수 있는 모델 이름 목록도 함께 출력한다. 모델을 넣기 전에 목록에 있는지 먼저 본다
-#
-# json_mode: response_format=json_object 지원 여부 (미지원이어도 응답에서 JSON 을 추출한다)
-#
-# 무료 조건은 자주 바뀐다 (2026-10 기준 확인)
-
+# 무료 경로로 구성된 LLM 제공자. API 키가 없는 제공자는 건너뛴다.
+# 채점은 지정된 순서대로, 상세 작성도 Gemini를 우선한다.
+# 새 모델은 llm-check에서 채점 응답 형식까지 확인하고 추가한다.
 providers:
   - name: gemini
     base_url: https://generativelanguage.googleapis.com/v1beta/openai
     key_env: GEMINI_API_KEY
-    # 무료 한도(2026-10): flash 분당 5회·하루 20회, flash-lite 분당 15회·하루 500회
-    # flash 는 하루 한 번인 채점에만 아껴 쓰고, 상세 작성(항목 수만큼 호출)은 lite 가 맡는다
     models: [gemini-flash-lite-latest]
     json_mode: true
-    # 채점은 flash 가 맡고, flash 가 막힌 날은 같은 계열인 lite 가 예비로 맡는다.
-    # lite 가 3점을 빼고 4점 이상만 돌려주면 summarize 의 검사에 걸려 다음 모델로 넘어간다.
-    # (gemini-2.5-flash 는 2026-10 "신규 사용자에게 더 이상 제공하지 않음" 404 라 뺐다)
     scoring_models: [gemini-flash-latest, gemini-flash-lite-latest]
 
-  # 분당 8,000 토큰 제한: 상세 작성(입력 작음)은 잘 되고, 큰 요약 입력은 실패할 수 있다
   - name: groq
     base_url: https://api.groq.com/openai/v1
     key_env: GROQ_API_KEY
     models: [openai/gpt-oss-120b, openai/gpt-oss-20b]
     json_mode: true
-    scoring_models: []  # 선별 채점 입력이 분당 한도보다 커서 채점에는 쓰지 않는다
+    scoring_models: []  # 상세 작성 예비
 
-  # openrouter/free: 그때그때 사용 가능한 무료 모델로 자동 연결 (무료 목록이 바뀌어도 동작)
   - name: openrouter
     base_url: https://openrouter.ai/api/v1
     key_env: OPENROUTER_API_KEY
-    models:
-      - openrouter/free
-      - google/gemma-4-31b-it:free
-      - nvidia/nemotron-3-super-120b-a12b:free
+    models: [openrouter/free, "google/gemma-4-31b-it:free"]
     json_mode: false
-    # 채점은 기준이 일정해야 해서 무작위로 연결되는 openrouter/free 대신 지정 모델만 쓴다
-    scoring_models:
-      - google/gemma-4-31b-it:free
-      - nvidia/nemotron-3-super-120b-a12b:free
-
-  # Mistral: 2026-10 무료 플랜은 채팅 앱용이라 API 키가 활성화되지 않아 모든 요청이 429 였다.
-  # API 는 유료(Pro·종량제)만 열려 제외. 무료 API 플랜이 다시 생기면 아래 주석을 풀면 된다.
-  # - name: mistral
-  #   base_url: https://api.mistral.ai/v1
-  #   key_env: MISTRAL_API_KEY
-  #   models: [mistral-small-latest, mistral-medium-latest]
-  #   json_mode: true
-
-  # SambaNova: 2026-10 확인 결과 무료 계정의 모든 모델이 402(결제 필요)라 제외.
-  # 무료가 다시 열리면 아래 주석을 풀면 된다.
-  # - name: sambanova
-  #   base_url: https://api.sambanova.ai/v1
-  #   key_env: SAMBANOVA_API_KEY
-  #   models: [DeepSeek-V3.1]
-  #   json_mode: true
+    scoring_models: ["google/gemma-4-31b-it:free"]

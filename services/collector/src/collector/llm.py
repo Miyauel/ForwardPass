@@ -49,13 +49,15 @@ class Provider:
 
 
 class LLMError(Exception):
-    def __init__(self, message: str, retryable: bool = False):
+    def __init__(self, message: str, retryable: bool = False, status: int | None = None):
         super().__init__(message)
         # 잠깐 뒤 같은 모델로 다시 하면 풀릴 수 있는 실패 (서버 과부하 5xx, 빈 응답, 깨진 JSON)
         self.retryable = retryable
+        self.status = status
 
 
 RETRYABLE_STATUS = {500, 502, 503, 504}
+GEMINI_REQUEST_INTERVAL = 13  # 동일 모델 요청을 분당 5회 이하로 분산
 
 
 def load_providers() -> list[Provider]:
@@ -112,7 +114,11 @@ def chat_json(provider: Provider, model: str, system: str, user: str, timeout: f
         timeout=timeout,
     )
     if resp.status_code >= 400:
-        raise LLMError(f"HTTP {resp.status_code}: {resp.text[:200]}", retryable=resp.status_code in RETRYABLE_STATUS)
+        raise LLMError(
+            f"HTTP {resp.status_code}: {resp.text[:200]}",
+            retryable=resp.status_code in RETRYABLE_STATUS,
+            status=resp.status_code,
+        )
 
     content = resp.json()["choices"][0]["message"].get("content") or ""
     if not content.strip():
@@ -145,19 +151,26 @@ def run_with_fallback(
     offset: int = 0,
     retries: int = 0,
     retry_wait: float = 60,
+    unavailable: set[str] | None = None,
+    validate_with_label: bool = False,
+    last_request: dict[str, float] | None = None,
 ) -> tuple[dict, str]:
     """
     제공자·모델을 차례로 시도해 첫 성공 결과를 돌려준다.
     validate(data) 가 예외를 던지면 실패로 보고 다음으로 넘어간다.
     scoring=True (선별 채점): 날짜 순환 없이 providers.yaml 순서대로, scoring_models 를 쓴다.
       채점 기준이 날마다 흔들리지 않게 하려는 것이다.
-    scoring=False (상세 작성 등): 날짜 + offset 으로 시작 제공자를 순환해 무료 한도를 골고루 쓴다.
+    scoring=False (상세 작성 등): Gemini 우선, 다른 제공자는 날짜 + offset 에 따라 순환한다.
     retries: 일시적 실패(LLMError.retryable)면 retry_wait 초 쉬고 같은 모델로 최대 이만큼 더 시도한다.
       한도 초과(429)·시간 초과는 기다려도 잘 안 풀려 바로 다음 모델로 넘어간다.
     반환: (data, "provider/model")
     """
     providers = available_providers()
-    order = providers if scoring else rotation_order(day, providers, offset)
+    if unavailable is None:
+        unavailable = set()
+    # Gemini를 먼저 사용하되 상세 작성의 다른 제공자 순서는 분산한다.
+    rotated = rotation_order(day, providers, offset)
+    order = providers if scoring else sorted(rotated, key=lambda provider: provider.name != "gemini")
     if not order:
         raise LLMError(
             "사용 가능한 LLM 제공자가 없습니다. .env 또는 GitHub Secrets 에 API 키를 하나 이상 넣으세요."
@@ -167,10 +180,23 @@ def run_with_fallback(
     for provider in order:
         for model in provider.models_for(scoring):
             label = f"{provider.name}/{model}"
+            if label in unavailable:
+                continue
             for attempt in range(retries + 1):
                 try:
+                    if last_request is not None and provider.name == "gemini":
+                        if label in last_request:
+                            delay = GEMINI_REQUEST_INTERVAL - (time.monotonic() - last_request[label])
+                            if delay > 0:
+                                time.sleep(delay)
+                        last_request[label] = time.monotonic()
                     data = chat_json(provider, model, system, user, timeout=timeout)
-                    validate(data)
+                    if not isinstance(data, dict):
+                        raise ValueError("JSON 객체가 아님")
+                    if validate_with_label:
+                        validate(data, label)
+                    else:
+                        validate(data)
                     print(f"  [ok]   {label}")
                     return data, label
                 except Exception as e:
@@ -178,8 +204,12 @@ def run_with_fallback(
                     again = attempt < retries and getattr(e, "retryable", False)
                     print(f"  [fail] {label}: {msg}" + (f" → {retry_wait:.0f}초 뒤 다시 시도" if again else ""))
                     if not again:
+                        status = getattr(e, "status", None)
+                        if status in RETRYABLE_STATUS | {401, 403, 404, 429} or isinstance(e, httpx.TransportError):
+                            unavailable.add(label)
                         break
                     time.sleep(retry_wait)
             errors.append(label)
 
-    raise LLMError(f"모든 제공자 실패: {', '.join(errors)}")
+    attempted = ", ".join(errors) or "시도 가능한 모델 없음"
+    raise LLMError(f"채점/작성에 성공한 모델 없음: {attempted}")

@@ -6,7 +6,7 @@ on:
     # 제시간에 돌면 10분 안팎 걸려 07:00 전에 발행된다. 다만 GitHub 예약은 몇 시간씩 늦게 시작하기도 한다
     # (2026-10-09·10 모두 3시간 반 늦게 시작)
     - cron: "43 21 * * *" # 매일 06:43 KST
-    # 보조: 위 실행이 빠진 날만 실제로 돈다 (이미 했으면 수집·요약·알림 모두 건너뜀)
+    # 보조: 발행이 없거나 일부만 채점된 날 다시 시도한다.
     - cron: "43 22 * * *" # 매일 07:43 KST
   workflow_dispatch: {}  # 수동 실행 버튼
 
@@ -35,7 +35,7 @@ jobs:
       - name: Collect
         run: uv run --package collector collector collect
 
-      # 키가 있는 제공자만 사용. 채점은 고정 순서, 상세는 순환 + 실패 시 자동 폴백
+      # 키가 있는 제공자만 사용. 채점과 상세 작성 모두 Gemini를 우선한다.
       # 오늘 다이제스트에 항목을 보탠다 (이미 있으면 중복 제외하고 추가, 크롤러가 이미 보탠 날은 건너뜀)
       - name: Summarize
         id: summarize
@@ -75,5 +75,5 @@ jobs:
       - name: Report summarize failure
         if: steps.summarize.outcome == 'failure'
         run: |
-          echo "::error::모든 LLM 제공자가 실패했습니다. raw 데이터는 커밋되었습니다."
+          echo "::error::기사 채점을 완료하지 못했습니다. Summarize 단계에서 모델별 실패 사유를 확인하세요. raw 데이터는 커밋되었습니다."
           exit 1
