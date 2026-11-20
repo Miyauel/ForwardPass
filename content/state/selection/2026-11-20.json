@@ -763,5 +763,518 @@
         "reason": "상단의 4번 기사(오픈AI 챗GPT 라이브 받아쓰기)와 완전히 동일한 소식입니다."
       }
     ]
+  },
+  {
+    "by": "crawler/gemini/gemini-flash-lite-latest",
+    "partial": true,
+    "scored_count": 56,
+    "input_count": 61,
+    "at": "2026-11-20T11:38:59+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "NVIDIA Dynamo를 통한 강화학습 훈련 병목 현상 완화",
+        "url": "https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo/",
+        "source": "NVIDIA Developer Blog",
+        "reason": "강화학습 훈련 과정에서 추론 및 병목 현상을 해결하기 위한 NVIDIA Dynamo 도구 소개로 실무 인프라에 유용합니다."
+      },
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "capped",
+        "title": "구글, 새로운 미드티어 모델 'Gemini 4 Neon' 공개",
+        "url": "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender/",
+        "source": "Latent Space",
+        "reason": "구글의 새로운 미드티어 모델 Gemini 4 Neon 출시와 업계 동향을 다룬 요약 뉴스입니다."
+      },
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "capped",
+        "title": "Claude Fable 5.2, 블랙홀 물리학의 미해결 문제 두 가지 해결",
+        "url": "https://news.hada.io/topic?id=37487&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "클로드 모델이 양자중력 연구의 미해결 문제를 해결했다는 주목할 만한 학술적 활용 사례입니다."
+      },
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "capped",
+        "title": "ALIVE: 실시간 비디오 모델을 상호작용 가능하게 만드는 프레임워크",
+        "url": "https://huggingface.co/papers/2611.21366",
+        "source": "HF Daily Papers",
+        "reason": "실시간 비디오 스트리밍 모델에 상호작용 기능을 부여하는 최신 논문입니다."
+      },
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "capped",
+        "title": "크리스마스 테마의 터미널용 Claude Code 플러그인 'SantaClaude' 공개",
+        "url": "https://news.hada.io/topic?id=37463&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "개발자가 터미널 환경에서 직접 활용해 볼 수 있는 재미있는 오픈소스 Claude Code 플러그인 도구입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "오픈AI의 Performance Factory를 통한 챗GPT 성능 유지 기법",
+        "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+        "source": "OpenAI News",
+        "reason": "오픈AI가 코덱스 기반 워크플로우를 활용해 챗탑재 성능을 유지하는 방법을 설명하는 기술 블로그 포스팅입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "최근 잇따른 글로벌 IT 시스템 장애, AI 에이전트 시대의 'Y2K'인가?",
+        "url": "https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style/",
+        "source": "TechCrunch AI",
+        "reason": "최근 항공 및 금융 플랫폼 등에서 발생한 대규모 장애가 AI 에이전트 환경과 연관되어 있을 가능성을 제기하는 보안 전문가의 분석입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "미 의회, 마이크로소프트의 바이트댄스 대상 오픈AI 모델 공급 협상 해명 요구",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217557",
+        "source": "AI타임스",
+        "reason": "마이크로소프트의 바이트댄스 대상 오픈AI 모델 클라우드 공급 추진 및 미 의회의 해명 요구를 다룬 지정학적 뉴스입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "HN 토론: AI 안전장치 우회 및 거부 반응에 대한 개발자 커뮤니티 논쟁",
+        "url": "https://ounapuu.ee/posts/2026/11/19/unsafeguards/",
+        "source": "Hacker News",
+        "reason": "AI 안전장치 및 우회 시도와 관련된 커뮤니티의 뜨거운 토론 주제입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "능력 비대칭 하에서 인간과 AI의 상호주의는 불안정하다",
+        "url": "https://arxiv.org/abs/2611.23322",
+        "source": "arXiv cs.AI",
+        "reason": "능력 비대칭에 따른 인간과 AI 간의 공생 관계의 불안정성을 다룬 이론적 연구 논문입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "애플, Wan2.1 기반 텍스트-투-비디오 모델 'FastFrames-L' 공개",
+        "url": "https://huggingface.co/apple/FastFrames-L",
+        "source": "HF Trending Models",
+        "reason": "Wan2.1 기반의 애플 텍스트-투-비디오 모델 파인튜닝 버전이 허깅페이스 트렌딩에 올랐습니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "구글, 검색 홈 화면에 AI 채팅 사이드바 기능 통합",
+        "url": "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
+        "source": "The Verge AI",
+        "reason": "구글이 검색 홈 화면에 AI 채팅 사이드바를 직접 통합하는 사용자 경험 개편 소식입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "llm-gemini 0.38 릴리스: Gemini 4 Neon 지원 추가",
+        "url": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
+        "source": "Simon Willison",
+        "reason": "llm CLI 도구의 구글 Gemini 4 계열 지원 업데이트 소식입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Show GN: Agent World - 코딩 에이전트들이 사는 3D 마을",
+        "url": "https://news.hada.io/topic?id=37472&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "개발자가 코딩 에이전트 활용 경험을 공유한 흥미로운 커뮤니티 글입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "구글 검색 AI 모드에 ‘임시 대화’ 추가…기록 저장·개인화 제외",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217572",
+        "source": "AI타임스",
+        "reason": "구글 검색 AI 모드에 대화 기록이 남지 않는 유용한 기능이 추가되었습니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "[보안칼럼] 빠른 해킹은 요란하고, 위험한 해킹은 조용하다",
+        "url": "https://zdnet.co.kr/view/?no=20261120054534",
+        "source": "ZDNet Korea",
+        "reason": "보안 칼럼에서 AI 취약점 탐지와 해킹 도구의 실상을 조명했습니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "앤트로픽, 역대 최대 규모 나스닥 상장으로 기업 평판과 책임 시험대에 올라",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure",
+        "source": "The Verge AI",
+        "reason": "앤트로픽의 나스닥 상장과 관련한 기업 가치 및 행보를 다룬 기사입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "오픈AI, 챗GPT '라이브 받아쓰기' 기능 전 세계 배포 및 10분 녹음 제한 폐지",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217580",
+        "source": "AI타임스",
+        "reason": "이미 다뤄진 챗GPT 라이브 받아쓰기 기능의 전 세계 배포 및 확대 소식입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "크롬 AI 기능의 과도한 대역폭 소모에 대한 개발자 커뮤니티 우려",
+        "url": "https://perishablepress.com/chrome-ai-wasting-much-bandwidth/",
+        "source": "Hacker News",
+        "reason": "크롬 브라우저의 AI 기능 관련 대역폭 소모 논쟁을 다룬 커뮤니티 토론입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "앤트로픽, 공모가 대비 33% 상승한 111달러로 나스닥 거래 시작",
+        "url": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
+        "source": "TechCrunch AI",
+        "reason": "앤트로픽의 나스닥 첫날 거래 가격 및 자금 조달 규모를 다룬 뉴스입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "앤트로픽 다리오 아모데이 CEO, 나스닥 개장 벨 행사서 AI 개발 속도 조절 재확인",
+        "url": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/",
+        "source": "TechCrunch AI",
+        "reason": "앤트로픽 CEO의 상장 기념 연설 및 AI 개발 속도 조절 의지를 다룬 기사입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Code World Model 2.0: 무한 제어 가능한 비디오 생성을 향하여",
+        "url": "https://huggingface.co/papers/2611.22925",
+        "source": "HF Daily Papers",
+        "reason": "비디오 생성과 제어 시뮬레이션을 다룬 최신 연구 논문으로 개발자 및 연구자에게 유용한 정보를 제공합니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Meta’s Muse Charm might cost $300",
+        "url": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
+        "source": "The Verge AI",
+        "reason": "메타의 하드웨어 기기 출시 가격 루머에 관한 소식으로 개발자 실무와는 거리가 있습니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "“이러다가 한국인끼리 달러 결제”…해시드 김서준 대표가 경고한 AI 시대",
+        "url": "https://byline.network/2026/11/19_29182773/",
+        "source": "바이라인네트워크",
+        "reason": "블록체인 및 금융 전문가의 AI 시대 경제 구조 전망 인터뷰입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "simplexai-labs/linger",
+        "url": "https://github.com/simplexai-labs/linger",
+        "source": "Trendshift",
+        "reason": "트렌드시프트 트렌딩에 오른 초기 오픈소스 저장소입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "The unfolding Jensen Huang scandal: a timeline",
+        "url": "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+        "source": "TechCrunch AI",
+        "reason": "엔비디아 CEO 관련 가십성 뉴스입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Enabling Real-Time AI for Scientific Instruments with GPU-Native Data Acquisition",
+        "url": "https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition/",
+        "source": "NVIDIA Developer Blog",
+        "reason": "과학 기기 실시간 AI 제어를 다루는 특정 분야 하드웨어 관련 소식입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Rebuilding my local voice assistant pipeline",
+        "url": "https://blog.platypush.tech/article/Rewriting-my-voice-assistant-pipeline",
+        "source": "Lobsters (ai)",
+        "reason": "로컬 음성 비서 파이프라인 구축 관련 개인 개발 프로젝트입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "PROLA: Principal-Orthogonal Low-rank Adaptation for Predictive Spatiotemporal Weather Downscaling",
+        "url": "https://huggingface.co/papers/2611.11318",
+        "source": "HF Daily Papers",
+        "reason": "날씨 예측 다운스케일링을 다룬 좁은 주제의 연구 논문입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Bodila51/gtavi-claudecode",
+        "url": "https://github.com/Bodila51/gtavi-claudecode",
+        "source": "Trendshift",
+        "reason": "특정 트렌딩 리포지토리 홍보성 소스입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Anthropic’s IPO could deliver $156 billion to charity",
+        "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
+        "source": "TechCrunch AI",
+        "reason": "앤트로픽 상장에 따른 기부금 관련 후속 소식으로 기존 상장 소식과 겹칩니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "datasette-arrows 0.1a0",
+        "url": "https://simonwillison.net/2026/Nov/18/datasette-arrows/",
+        "source": "Simon Willison",
+        "reason": "Datasette 플러그인 릴리스 소식입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "LG그룹 2027년 임원인사, AIDC·로봇·피지컬AI 인재 곳곳 발탁",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217593",
+        "source": "AI타임스",
+        "reason": "LG그룹 임원 인사의 AI 부문 강화 소식입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "앤트로픽 상장에도 웃지 못한 美 증시…AI 관련주 하락세",
+        "url": "https://zdnet.co.kr/view/?no=20261120052957",
+        "source": "ZDNet Korea",
+        "reason": "앤트로픽 상장에도 불구하고 기술주가 하락했다는 시장 동향 소식입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development",
+        "url": "https://huggingface.co/papers/2611.24154",
+        "source": "HF Daily Papers",
+        "reason": "시각 에이전트를 위한 게임 환경 공동 개발 관련 연구 논문입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "HardwareDx: A Foundational Graph Model System for Datacenter Machine Repairs",
+        "url": "https://arxiv.org/abs/2611.23398",
+        "source": "arXiv cs.AI",
+        "reason": "데이터센터 기계 수리를 위한 그래프 모델 시스템 연구입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Former Alibaba exec’s Everful raises $48.5M to connect retailers with Chinese factories",
+        "url": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/",
+        "source": "TechCrunch AI",
+        "reason": "일반 유통 및 공급망 관련 뉴스입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "슈퍼마이크로, 첫 올플래시 스토리지 서버 출하로 PCIe Gen 6 성능과 AI 학습 및 추론을 위한 폭넓은 소프트웨어 정의 스토리지 지원 제공",
+        "url": "https://zdnet.co.kr/view/?no=20261120011002",
+        "source": "ZDNet Korea",
+        "reason": "하드웨어 및 스토리지 인프라 관련 보도자료입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "CurvDelta: Low-Curvature Delta Modeling For Surgical Learning and Unlearning",
+        "url": "https://huggingface.co/papers/2611.24654",
+        "source": "HF Daily Papers",
+        "reason": "좁은 범주의 언어 모델 망각 방지 및 적응 관련 연구 논문입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "RFBench: A Simulator-Grounded Multimodal Benchmark for Passive RF Layout Design and Understanding",
+        "url": "https://arxiv.org/abs/2611.23410",
+        "source": "arXiv cs.AI",
+        "reason": "무선 주파수(RF) 레이아웃 설계에 특화된 멀티모달 벤치마크 연구 논문입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "인텔, 첨단 '18A-P' 공정 첫 외부 고객 확보…고객명 비공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217587",
+        "source": "AI타임스",
+        "reason": "일반 반도체 파운드리 사업 관련 소식입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "DXC, 시스코와 협력해 DXC OASIS를 통해 AI 기반 네트워크 인사이트를 실행으로 전환해",
+        "url": "https://zdnet.co.kr/view/?no=20261120001002",
+        "source": "ZDNet Korea",
+        "reason": "기업용 네트워크 운영 자동화 관련 보도자료입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "HINT-WAM: Hindsight-Informed Training for World Action Models",
+        "url": "https://huggingface.co/papers/2611.24789",
+        "source": "HF Daily Papers",
+        "reason": "로봇 조작 및 시각 동역학 예측 관련 연구 논문입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "메타, 주주 소송에 신주 발행 보류…AI 투자금 조달 계획 차질",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217588",
+        "source": "AI타임스",
+        "reason": "메타의 주주 소송 및 자본 구조 개편 관련 뉴스입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "LightTAR: Light and Fast Target-Aware Representations for Multimodal Tabular Learning",
+        "url": "https://huggingface.co/papers/2611.17600",
+        "source": "HF Daily Papers",
+        "reason": "멀티모달 표 형식 학습 최적화 관련 연구 논문입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "FP 마켓츠, 앤트로픽 주식 CFD 상품 추가",
+        "url": "https://zdnet.co.kr/view/?no=20261119221024",
+        "source": "ZDNet Korea",
+        "reason": "금융 중개 플랫폼의 주식 CFD 상품 추가 소식입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "WorldRuler: Interactive World Modeling under Configurable Rules",
+        "url": "https://huggingface.co/papers/2611.24869",
+        "source": "HF Daily Papers",
+        "reason": "상호작용 가능한 월드 모델 규칙 설정 관련 연구 논문입니다."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Walter Isaacson on curiosity and creativity in the AI age.",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
+        "source": "Google AI Blog",
+        "reason": "인물 인터뷰 성격의 일반적인 에세이로 실무 개발자 관점에서의 가치는 낮습니다."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "PostgreSQL 19 Released",
+        "url": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
+        "source": "Simon Willison",
+        "reason": "AI와 직접 관련 없는 데이터베이스(PostgreSQL 19) 정식 릴리스 소식입니다."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "\"전통 유통 기업 아냐\"...CJ올리브영, AI 앞세워 '글로벌 테크 플랫폼' 도약",
+        "url": "https://zdnet.co.kr/view/?no=20261119112308",
+        "source": "ZDNet Korea",
+        "reason": "기업의 글로벌 테크 플랫폼 도약을 다룬 홍보성 뉴스입니다."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "We're Experiencing a Y2K Level Event",
+        "url": "https://www.youtube.com/watch?v=zVe2aRHhGtg",
+        "source": "Lobsters (ai)",
+        "reason": "이미 3번 항목과 중복되는 커뮤니티 글입니다."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Claude solves two open problems in the physics of black holes",
+        "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+        "source": "Hacker News",
+        "reason": "이미 발행한 소식과 중복되는 내용입니다."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Anthropic, 기업공개 공모가 확정",
+        "url": "https://news.hada.io/topic?id=37465&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "이미 발행한 앤트로픽 상장 소식과 중복입니다."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "inworld/voice-isolator",
+        "url": "https://huggingface.co/inworld/voice-isolator",
+        "source": "HF Trending Models",
+        "reason": "이미 발행한 소식과 무관한 단순 모델 등록 건입니다."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "maxwell-model/Maxwell-V1-Flash",
+        "url": "https://huggingface.co/maxwell-model/Maxwell-V1-Flash",
+        "source": "HF Trending Models",
+        "reason": "단순 허깅페이스 모델 등록 건입니다."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "워너 뮤직 그룹 로버트 킨슬 CEO, CES 2027에서 음악의 미래 조명",
+        "url": "https://zdnet.co.kr/view/?no=20261119231002",
+        "source": "ZDNet Korea",
+        "reason": "행사 기조연설 예고 홍보성 기사입니다."
+      }
+    ]
   }
 ]
