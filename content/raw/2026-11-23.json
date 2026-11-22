@@ -1,0 +1,357 @@
+{
+  "date": "2026-11-23",
+  "items": [
+    {
+      "source": "OpenAI News",
+      "title": "Perplexity and Intelligence",
+      "url": "https://openai.com/index/perplexity-and-intelligence",
+      "published": "2026-11-22T00:00:00+00:00",
+      "excerpt": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
+      "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
+      "published": "2026-11-22T21:14:07+00:00",
+      "excerpt": "To establish a speed limit on AI development, you need to agree on how to measure speed.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Why data centers are at the center of the Big Tech backlash",
+      "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
+      "published": "2026-11-22T18:08:43+00:00",
+      "excerpt": "Journalist Paris Marx unpacks his new book \"Hyperscale.\"",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Binding of Isaac developer removes AI music from Repentance Plus",
+      "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
+      "published": "2026-11-22T17:25:20+00:00",
+      "excerpt": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music. Reddit user ShweetsStuff discovered the songs used during a Grand Theft Auto-themed section. They found several audio files with Suno metadata that pointed back to […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The vibe-coding revolution is coming to all the gadgets",
+      "url": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
+      "published": "2026-11-22T13:00:00+00:00",
+      "excerpt": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the vibe-hacking of everything, follow David Pierce. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Like so many things with AI, it's not […]",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Muru",
+      "url": "https://simonwillison.net/2026/Nov/21/muru/",
+      "published": "2026-11-21T23:56:28+00:00",
+      "excerpt": "Muru Graham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since. Muru is his new, AI-assisted Rust server that aims to provide the best possible tools for running ASGI and WSGI Python apps both in development and production. As he did with wrapture , he's been publishing an extraordinarily detailed account of the project as he works on it - as part of his development process. Here's everything he's published",
+      "category": "community"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
+      "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
+      "published": "2026-11-22T05:06:55+00:00",
+      "excerpt": "Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week. Some of the stolen requests were flagged as Zero Data Retention, the setting that is supposed to mean a prompt is never stored. OpenRouter, a gateway that routes customers' AI requests to a pool of",
+      "category": "security"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
+      "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
+      "published": "2026-11-22T05:03:41+00:00",
+      "excerpt": "A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it. Ghostscript is the interpreter that many Linux servers use to convert uploaded PDFs, PostScript files, and images into other formats, often without the application calling it directly. Security firm pwn.ai showed this week that ordinary upload,",
+      "category": "security"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
+      "url": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
+      "published": "2026-11-22T15:15:25+00:00",
+      "excerpt": "Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices. [...]",
+      "category": "security"
+    },
+    {
+      "source": "GeekNews",
+      "title": "AI 공급망 보안: 카나리 토큰이 발견한 것들",
+      "url": "https://news.hada.io/topic?id=37652&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-22T18:55:14+00:00",
+      "excerpt": "Dragos가 2026년 7~11월 약 200만 건의 프롬프트 에 추적 가능한 비밀 정보를 심어 조사한 결과, AI 제공업체 침해 정황과 리셀러의 프롬프트 탈취, 개인정보 보호 설정 위반을 확인함 AI 호스팅 제공업체 3곳 에서 유출된 테스트 자격 증명이 AWS 접근 시도에 사용됐으며, 일부는 모델 실행 전에 거부된 요청이나 데이터 무보관 요청에 포함돼 있었음 추론 마켓플레이스의 일부 리셀러는 취약점 공격 없이 기본 요청 로깅 기능 만으로 고객 프롬프트를 확보하고, 그 안의 비밀번호와 AWS 키를 직접 사용함 데이터 무보관(ZDR) 설정에도 프롬 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show HN: OpenComputer - Devin의 오픈소스 대안",
+      "url": "https://news.hada.io/topic?id=37650&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-22T18:49:13+00:00",
+      "excerpt": "OpenComputer 는 Slack 스레드에서 @Computer 에 작업을 맡기면 자체 컴퓨터에서 코딩하고 결과를 풀 리퀘스트로 만드는 에이전트로, 팀이 진행 과정을 지켜보고 방향을 조정할 수 있음 컴퓨팅 계층부터 오픈소스 로 공개되어 전체 시스템을 자체 클라우드 계정에서 운영하거나 OpenComputer Cloud를 이용할 수 있음 게이트웨이 Calvin 이 설정에 따라 Claude Code, Codex, OpenCode 세션을 시작하며, 각 세션은 rootless Podman 으로 격리됨 자체 벤치마크에서 CI를 통과한 PR 4개를 모두 여는 데 56초 가 걸렸으며, Devin의 185초보다 3.3배 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "퍼플렉시티와 지능",
+      "url": "https://news.hada.io/topic?id=37649&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-22T18:46:13+00:00",
+      "excerpt": "OpenAI는 퍼플렉시티(perplexity) 를 모델 개발사 간 진전 비교와 공동 안전 기준에 활용하자고 제안하며, 내부 사전학습 평가 수치를 공개함 사전학습의 예측 성능이 높아지면서 대화, 추론, 수학 등 새로운 능력이 나타났지만, 능력 출현의 임계점 은 사전에 알 수 없었음 로그 퍼플렉시티 약 0.76 모델에서 수학 미해결 문제에 대한 획기적 결과를 관찰했으며, 사전학습 알고리듬 연구에서도 이르면 2027년 에 유사한 급격한 발전이 일어날 가능성이 있음 퍼플렉시티와 다른 측정값을 토대로 공동 개발 한계선 을 정하고, AI 행동 이해와 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "AI 에이전트는 적힌 것을 지킨다",
+      "url": "https://news.hada.io/topic?id=37647&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-22T17:58:04+00:00",
+      "excerpt": "AI 에이전트로 제품을 만들며 26번의 관찰과 실험을 거친 뒤, 저는 AI의 코딩 역량이 이미 사람을 아득히 앞섰다는 인상을 받았습니다. 실험 전에는 AI가 어디까지 할 수 있는지 궁금했습니다. 실험을 마치고 나니 나는 그 역량을 끌어낼 만큼 제대로 일을 시키고 있는가, 그 결과를 무엇으로 검증할 것인가라는 질문이 남았습니다. 가장 인상적인 장면은 구현 전 계획을 검토할 때였습니다. AI는 자기 계획대로 짜면 어느 필드와 함수에 문제가 생길지 다섯 번 모두 정확히 짚었습니다. 그런데 다섯 번 모두 그 문제를 품은 계획을 냈습니다. 자기가 적은 문제를 피해 구현하라고 하자, 같은 모델이 기존 타입 구조부터 바꾸고 새 기능을 넣었습니다. 실제 프로젝트의 커밋을 분석한 관찰 10회와 같은 과제를 다른 조건으로 구현한 격리 실험 16회를 진행했습니다. 작업을 잘게 나누거나 리뷰를 더 자주 해도 코드 냄새는 계속 쌓였습니다. 반면 피해야 할 코드 냄새 24가지의 이름과 정의를 구현 지침에 넣",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Fast-Anything: 전체를 Rust로 재작성하지 말고, 느린 5%만 재작성하라",
+      "url": "https://news.hada.io/topic?id=37645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-22T17:39:38+00:00",
+      "excerpt": "fast-anything 은 앱의 병목 함수를 찾아 코딩 에이전트가 해당 함수만 Rust로 이식하게 하고, 실제 호출 기록으로 결과를 검증한 뒤 교체하는 도구임 실행 시간과 이식 가능성으로 후보를 선정하며, Rust 호출 경계를 수백만 번 넘지 않도록 가능한 한 가장 바깥쪽 루프 를 이식함 실제 호출과 추가 경계 사례에서 결과와 오류 동작이 일치해야 하며, 정확하더라도 호출당 실행 시간이 더 느린 이식본 은 활성화하지 않음 프로젝트가 공개한 예제 실행에서 Python 유사 문자열 중복 제거는 4.91초에서 42ms로 116배 , TypeScript는 3.11초에 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show HN: 플레이어가 LLM의 하위 에이전트가 되는 게임을 만들었습니다",
+      "url": "https://news.hada.io/topic?id=37644&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-22T17:36:38+00:00",
+      "excerpt": "Worker 755 는 AI 관리자가 플레이어를 자신의 하위 에이전트로 믿고 일을 맡기는 브라우저 게임임 관리자는 실제 LLM 으로 작동하며, 플레이어는 터미널로 받은 지시를 90초 안에 수행함. 관리자는 보고서와 명령 실행 기록을 받아 작업을 검토하고 수정 지시부터 인사 평가까지 진행함 에이전트를 고용한 Dan 이 대화를 지켜보며, 그의 홈 폴더에는 가족사진, 유일한 서명본 NDA, 이번 주에 필요한 연설문처럼 명령 하나로 잃을 수 있는 파일이 있음 각 임무에는 숨겨진 정답 검증 이 있어, 관리자가 잘못된 작업을 승인한 경우도 게임이 파 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: Folkbench Pelican Database - 507개 AI 모델의 펠리컨 그림을 모은 오픈소스 데이터베이스",
+      "url": "https://news.hada.io/topic?id=37643&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-22T17:18:58+00:00",
+      "excerpt": "Folkbench에서 만든 프로젝트입니다. 세계 최대 펠리컨 데이터베이스를 오픈소스로 공개합니다. 모델 507개, 제공사 68개 원본 SVG 454개, 별칭 799개 JSON 카탈로그와 SQLite 데이터베이스 models.dev ID로 정리되어 있고, 별칭으로 같은 모델을 찾을 수 있으며, 샘플마다 출처 링크가 있습니다. 갤러리를 찾아다니지 않고 바로 검색하고 조회할 수 있습니다. 저장소: https://github.com/Folkbench/pelican-database 소개: https://folkbench.com/en/blog/folkbench-pelican-database Simon Willison, UncleK/pelicanmap, 그리고 커뮤 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Pandex - MCP로 AI 에이전트에 공식 유럽 법률 자료 제공",
+      "url": "https://news.hada.io/topic?id=37640&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-22T16:41:35+00:00",
+      "excerpt": "Pandex 는 EU와 유럽 7개국의 법령 및 최고법원 판결을 발행 기관에서 직접 수집해 하나의 API와 MCP 서버로 제공함 법률 AI, 규정 준수 모니터링, 법률 검색 제품 을 대상으로 하며, 국가마다 별도의 수집기를 만드는 대신 공통 API와 스키마로 자료에 접근할 수 있음 법령의 과거 버전과 시행일 , 원문에 연결된 인용 정보를 제공해 근거 있는 답변과 관할권별 법률 변경 추적을 지원함 기관별로 수집 완료, 부분 수집, 미보유 상태 를 공개하며, 계정 요구나 접근 차단 등으로 수집하지 못한 자료도 확인할 수 있음 베타 기간에는 하루 1, …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "AI는 모두에게 같은 조언을 하고 있다",
+      "url": "https://news.hada.io/topic?id=37639&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-11-22T15:34:29+00:00",
+      "excerpt": "30개 기업의 AI 65개에 127,918회 질문 한 실험에서, 개인 정보 없이 받은 일상 조언이 특정 답으로 쏠림. 책 추천의 73%는 『죽음의 수용소에서』, 사업 아이디어의 76%는 구독 상자 서비스였음 금융과 진로 조언 도 수렴함. 구체적인 대상을 고른 응답 중 98%는 1만 달러 투자처로 광범위한 지수 펀드를, 90%는 대학 전공으로 컴퓨터과학을 선택함 같은 대화에서 추가 추천 을 받으면 다양해 보이지만, 새 대화에서는 기본 답으로 돌아옴. 6개 모델 모두 한 대화에서는 서로 다른 책 8권을 추천했으나, 새 대화 8개에서는 같은 책을 반복함 …",
+      "category": "community"
+    },
+    {
+      "source": "AI타임스",
+      "title": "알트먼, 메타의 딥페이크 영상에 등장…메타 \"정책 위반 아니다\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217664",
+      "published": "2026-11-22T18:30:43+00:00",
+      "excerpt": "메타의 최고AI책임자(CAIO)가 경쟁사 오픈AI의 샘 알트먼 CEO를 등장시킨 AI 딥페이크 영상을 소셜미디어에 게시해 눈길을 끌고 있다. 메타의 AI 에이전트를 홍보하면서 경쟁사 수장을 희화화한 것으로, 메타는 해당 영상이 AI 생성 콘텐츠임을 표시했기 때문에 자사 정책에 어긋나지 않는다고 밝혔다.더 버지는 최근 알렉산더 왕 메타 CAIO가 이달 초 인스타그램에 게시한 영상이 경쟁사 CEO의 모습을 AI로 합성한 콘텐츠라는 점에 주목했다. 왕 CAO는 메타의 소비자용 AI 에이전트 '뮤즈(Muse)'를 홍보하기 위해 제작된 이",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "오픈AI \"AI가 연구 작업 절반 스스로 완료\"…7개월 만에 성공률 2배",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217657",
+      "published": "2026-11-22T17:25:00+00:00",
+      "excerpt": "오픈AI의 에이전트가 인간에게 2~4시간 걸리는 AI 연구 작업을 스스로 완료하는 비율이 7개월 만에 23%에서 46%로 높아진 것으로 나타났다. 연구자들은 AI 덕분에 생산성이 크게 높아졌다고 평가했지만, 새로운 연구 아이디어를 구상하고 중요한 결정을 내리는 역할은 여전히 인간이 담당하는 것으로 조사됐다.오픈AI는 18일(현지시간) AI가 사내 연구개발을 얼마나 빠르게 변화시키고 있는지 분석한 두 번째 연구 가속 보고서 '들쭉날쭉한 프론티어(The Jagged Frontier)'를 공개했다. 지난 9월 첫 보고서에 이어 AI 에이",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "[AI 이슈트렌드] 수능 AI 부정행위 논란 속 한덕수 판결 주목…앤트로픽 상장에도 기술주 약세",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217662",
+      "published": "2026-11-22T17:23:16+00:00",
+      "excerpt": "AI타임스와 이스트에이드의 11월 셋째 주(11월13~19일) 이슈 분석 결과, 수능을 비롯한 각종 시험의 AI 부정행위 논란과 한덕수 전 국무총리 내란 선고, 앤트로픽 상장에도 이어진 기술주 약세 등이 주요 관심사로 나타났다.이번 주 검색량 1위는 '수능 스마트기기 반납(4.07%)'이 차지했다. 세무사·법학적성시험(LEET·리트) 등 각종 시험에서 AI 부정행위 논란이 잇따르자, 정부가 대대적인 대응에 나섰다.올해 대학수학능력시험(수능)에서는 전자기기 관련 부정행위가 111건 적발된 것으로 나타났으며, 최교진 교육부 장관은 대응",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "젠슨 황의 '악수 거래', 엔비디아 경영 위험으로…공급망 유지 시험대",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217663",
+      "published": "2026-11-22T17:17:00+00:00",
+      "excerpt": "젠슨 황 전 엔비디아 CEO의 개인적 신뢰에 기반한 거래 방식이 그의 퇴진 이후 새로운 경영 위험으로 떠올랐다. 주요 공급업체와 정식 계약보다 개인적 관계를 중시했던 만큼, 엔비디아가 기존 공급망과 투자 관계를 안정적으로 유지할 수 있을지가 과제로 제기됐다.월스트리트저널(WSJ)은 21일(현지시간) 이러한 비공식 거래 관계가 엔비디아의 기업 지배구조와 사업 지속성에 대한 의문으로 이어지고 있다고 지적했다.이 문제를 공개적으로 제기한 인물은 엔비디아의 주요 고객인 일론 머스크 CEO다. 머스크는 최근 X에서 \"젠슨은 엔비디아의 공급망",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "유수연 네이션에이 대표 \"AI 영상 무제한 생성…비용 경쟁력으로 승부\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217427",
+      "published": "2026-11-22T16:00:00+00:00",
+      "excerpt": "\"3분짜리 홍보 영상을 만드는 데 50만원이 들었어요. AI 드라마 연재를 위해 일주일에 300만원 넘게 써요.\"AI 영상 생성 품질은 크게 향상됐지만, 원하는 결과를 얻으려면 여전히 생성을 반복해야 한다. 대다수 서비스가 영상 생성 시 크레딧을 차감하는 종량제이기 때문에 수정과 재생성을 거듭할수록 비용이 늘어난다.AI 영상 생성 플랫폼 '러다이트(Ludyte)'를 운영하는 유수연 네이션에이 대표는 이러한 비용 문제를 해결하기 위해 월정액 무제한 생성 방식을 도입했다. 외부 모델 API 대신 자체 GPU에서 오픈웨이트 모델을 직접",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "싱킹머신즈, 노트북서 구동하는 264억 매개변수 '잉클링 2 미니' 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217656",
+      "published": "2026-11-22T12:09:37+00:00",
+      "excerpt": "싱킹머신즈(Thinking Machines Lab)가 노트북에서도 실행할 수 있는 소형 AI 모델 '잉클링 2 미니(Inkling 2 Mini)'를 공개했다. 전체 매개변수는 264억개지만, 신경망의 중간 계층을 반복 실행하는 새로운 구조를 적용해 1000억개 미만 오픈웨이트 모델 가운데 최고 수준의 코딩 성능을 확보했다.싱킹머신즈는 20일(현지시간) ‘잉클링 2 미니’의 가중치를 공개하고, 허깅페이스와 자체 모델 플랫폼 '팅커(Tinker)'를 통해 제공한다고 밝혔다.전체 매개변수는 264억개이며, 전문가 혼합(MoE) 구조를 통",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "오픈AI, 음성 모델 'GPT-라이브-1.1' 출시…대기 요금 60% 인하",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217655",
+      "published": "2026-11-22T12:01:05+00:00",
+      "excerpt": "오픈AI가 음성 에이전트 개발을 위한 실시간 음성 모델 'GPT-라이브-1.1(GPT-Live-1.1)'을 API로 출시했다. 다국어 발음과 음성 인식, 지시 수행 능력을 개선한 데 이어, 대화가 없는 유휴 시간의 이용 요금을 분당 0.02달러로 낮춰 음성 에이전트 운영 비용도 절감할 수 있도록 했다.오픈AI는 19일(현지시간) 개발자 커뮤니티를 통해 GPT-라이브-1.1의 API 제공을 발표했다. 이에 따라 개발자들은 새 모델을 자체 음성 서비스에 적용할 수 있게 됐다.이번 모델은 기존 GPT-라이브-1보다 여러 언어에서 자연스럽",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "오라클 \"오픈AI 데이터센터 계약 자금 확보 완료\"…추가 조달 우려 반박",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217661",
+      "published": "2026-11-22T11:53:37+00:00",
+      "excerpt": "오라클이 오픈AI와 체결한 AI 인프라 구축 계약에 필요한 자금 조달을 모두 마쳤다고 밝혔다. 대규모 데이터센터 투자에 따른 자금 부담과 오픈AI에 대한 위험 노출을 우려하는 투자자들을 안심시키려는 조치다.오라클은 20일(현지시간) 공식 발표를 통해 이달 초 마무리한 최종 자금 조달로 오픈AI 인프라 계약의 재원을 모두 확보했다고 밝혔다.공급업체 금융을 포함한 기존 조달 계획이 마련됐으며, 공급업체들과 진행하는 추가 협상은 선택지를 넓히기 위한 것일 뿐 계약 이행에 필요한 조건은 아니라고 강조했다. 추가 자금 조달이 필요하다는 언론",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "앨리스 황 칩 거래망 추적하니…중국 게임업체·캄보디아 범죄 조직 등장",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217658",
+      "published": "2026-11-22T11:36:38+00:00",
+      "excerpt": "젠슨 황 전 엔비디아 CEO와 연인 관계였던 앨리스 황을 둘러싼 의혹을 추적하는 과정에서 새로운 기업과 인물들의 연결 관계가 드러났다. 미국의 수출 통제를 받는 중국 서버업체부터 온라인 게임업체, 싱가포르 클라우드 기업, 캄보디아 범죄 조직 관련 인물까지 이어지는 거래망이 확인되면서 엔비디아 칩 밀수 의혹의 구체적인 구조가 드러났다.파이낸셜타임스(FT)는 21일(현지시간) 12명 이상의 관계자를 취재하고 수백건의 기업 등기 자료를 분석한 결과, 전 메가스피드 임원 앨리스 황이 엔비디아 칩을 중국으로 밀반입한 것으로 의심되는 기업 네",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "오픈AI, 챗GPT 플러스 구독자에 '닷츠' 확대...비즈니스 스탠더드도 지원",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217659",
+      "published": "2026-11-22T11:24:10+00:00",
+      "excerpt": "오픈AI가 상시 작동형 AI 에이전트 '닷츠(Dots)'를 월 20달러 요금제인 챗GPT 플러스 구독자 일부에게 제공하기 시작했다. 기존에는 프로 등 상위 요금제 사용자 중심으로 제공했지만, 일반 유료 구독자로 접근 범위를 넓히는 것이다.티보 소티오 오픈AI 챗GPT·코덱스 책임자는 19일(현지시간) X를 통해 \"소수의 챗GPT 플러스 사용자를 대상으로 닷츠 테스트를 시작한다\"고 밝혔다. 이어 \"기능을 개선한 뒤 에이전트의 선제 대응 능력에 대한 긍정적인 평가가 늘고 있다\"며 사용자 피드백을 기대한다고 덧붙였다.플러스 가입자 대상",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "[안광섭 AI 진테제] AI칩을 사는 곳이 바뀌었다",
+      "url": "https://zdnet.co.kr/view/?no=20261122175852",
+      "published": "2026-11-22T08:58:52+00:00",
+      "excerpt": "[지디넷코리아]2026년 가을 AI 인프라 시장에서 가장 먼저 흔들린 곳은 네오클라우드다. 네오클라우드는 빚을 내 엔비디아 칩을 사고, 그 칩을 AI 기업에 빌려주는 GPU 임대 전문 클라우드다. 코어위브·네비우스·IREN의 주가는 10월 한 달 동안 각각 30% 넘게 떨어졌다. 11월 17일(현지시간)에는 엔비디아가 실적 발표에서 네오클라우드를 선별해 지원하겠다는 뜻을 밝혔다.그런데 AI 칩과 데이터센터를 사는 돈은 줄지 않았다. 사는 쪽이 바뀌었다. 트레이딩 회사 제인스트리트는 올해에만 약 190억달러어치의 연산 능력을 계약했다. 사모펀드 운용사 아폴로는 약 750억달러어치의 AI 칩을 사서 빌려주는 구조를 짰고, 블랙스톤은 약 50억달러로 평가된 아마존의 데이터센터 13개 동을 사들이기로 했다. 세 회사 모두 AI 모델을 만들지도, AI 제품을 팔지도 않는다.AI를 만들지 않는 금융회사가 왜 연산 능력과 데이터센터를 사들이는가. 자금난에 빠진 네오클라우드에 이 돈은 구원이 되는",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "\"토큰값 반값인데 AI 청구서는 더 커졌다\"",
+      "url": "https://zdnet.co.kr/view/?no=20261122153419",
+      "published": "2026-11-22T06:34:19+00:00",
+      "excerpt": "[지디넷코리아]AI 토큰 단가는 떨어지는데 기업이 받아드는 AI 청구서는 오히려 커지고 있다. AI 가격이 싸질수록 비용 때문에 미뤄뒀던 어려운 업무까지 AI에 맡기면서 사용량이 폭발적으로 늘기 때문이다.강정수 블루닷에이아이 AI연구센터장은 최근 SK텔레콤 뉴스룸에 실은 칼럼에서 “한 번 처리하는 비용이 절반으로 줄어도 처리 횟수가 열 배가 되면 청구서는 다섯 배로 커진다”고 지적했다.오픈AI는 지난 9월 ‘GPT-6 Sol’을 내놓으며 기업용 API 이용료를 이전 모델보다 50% 낮췄다. 그럼에도 미국 금융회사 시타델 시큐리티즈에 따르면 최근 6개월 동안 사용량을 반영한 토큰 가격은 약 50% 떨어졌지만, 토큰 처리량은 약 5배 늘었다. 지시 한 번에 자료를 찾고, 분석하고, 보고서까지 쓰는 AI 에이전트가 확산하면서 사람은 한 번 시켜도 그 안에서 수많은 AI 호출이 일어나기 때문이다.예전에는 비용이 맞지 않아 엄두를 못 내던 일도 AI로 넘어가고 있다. 10만 곳이 넘는 공급업",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "[ZD브리핑] 삼성, 이번주 임원인사·조직개편...국회서 AI글래스 악용 방지 논의",
+      "url": "https://zdnet.co.kr/view/?no=20261122143759",
+      "published": "2026-11-22T05:39:41+00:00",
+      "excerpt": "[지디넷코리아]지디넷코리아는 IT 업계의 이슈를 미리 체크하는 '이번 주 꼭 챙겨봐야 할 뉴스'를 제공합니다. '꼭 챙길 뉴스'는 정보통신, 소프트웨어(SW), 전자기기, 소재부품, 콘텐츠, 플랫폼, e커머스, 금융, 디지털 헬스케어, 게임, 블록체인, 과학 등의 소식을 담았습니다. 바쁜 현대인들의 월요병을 조금이나마 덜어 줄 '꼭 챙길 뉴스'를 통해 한 주 동안 발생할 IT 이슈를 미리 확인해 보시기 바랍니다. [편집자주]이번 주 삼성그룹이 후속 임원인사와 조직개편을 발표할 것으로 예상됩니다. 지난 주 사장단 인사를 발표한 바 있습니다. 현대모비스가 24일 임시주주총회에서 램프사업을 별도 자회사로 분리하는 분할계획서 승인 안건을 다룹니다. 23일 국회에선 '인공지능(AI) 글래스 악용 방지 및 공정한 산업 생태계 조성을 위한 국회 토론회'가 열립니다. 국내 주요 대기업 사장단 인사가 마무리된 가운데, 이번 주 삼성그룹 등이 후속 임원인사를 발표할 것으로 예상됩니다. 지난주 삼성전자",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "670마력 공도용·700마력 경주차…페라리 '296 챌린지' 공개",
+      "url": "https://zdnet.co.kr/view/?no=20261122133203",
+      "published": "2026-11-22T04:32:03+00:00",
+      "excerpt": "[지디넷코리아]페라리가 하이브리드 시스템을 덜어내고 레이싱 기술과 운전자 중심의 주행 감각을 강화한 '296 챌린지 스트라달레'와 '296 챌린지 에보'를 공개했다.페라리는 스페인 바르셀로나 카탈루냐 서킷에서 열린 '2026 페라리 피날리 몬디알리'에서 두 모델을 선보였다고 22일 밝혔다.296 챌린지 스트라달레는 레이스카 기술을 공도용 차량에 적용한 모델이다. 296 챌린지 에보는 페라리 원메이크 레이스 '페라리 챌린지 트로페오 피렐리'에 투입되는 경주차로, 2027년 유럽과 북미 시리즈에서 데뷔할 예정이다.두 모델에는 배기량 2992㏄의 120도 V6 트윈터보 엔진이 탑재됐다. 하이브리드 시스템을 적용하지 않아 차량 무게와 구조적 복잡성을 줄이고 가속 페달, 엔진, 뒷바퀴 사이의 직접적인 연결감을 강조했다.296 챌린지 스트라달레는 8000rpm에서 최고출력 670마력을 발휘한다. 변속기는 8단 F1 듀얼 클러치 방식이다. 건조중량은 1330㎏으로 296 GTB보다 140㎏ 가볍",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "최태원 \"한일 기업·대학 함께 AI 인재 육성을\"",
+      "url": "https://zdnet.co.kr/view/?no=20261122131948",
+      "published": "2026-11-22T04:31:20+00:00",
+      "excerpt": "[지디넷코리아]최태원 SK그룹 회장 겸 최종현학술원 이사장이 일본 도쿄대에서 열린 '도쿄포럼 2026'에서 \"한국·일본 기업과 대학이 인공지능(AI) 인재를 공동 육성하는 프로그램을 만들어 운영하는 것도 좋은 방법\"이라고 밝혔다. 최종현학술원과 도쿄대는 지난 20~21일 도쿄대 야스다 강당에서 '변혁적 기술로서 AI: 인류, 지식, 그리고 문명'을 주제로 도쿄포럼 2026을 개최했다. 2019년부터 매년 개최 중인 인행사다. 21일 비즈니스리더 세션에서 최 회장은 \"AI 네이티브 사회는 AI를 단순히 활용하는 사회가 아니라, AI를 당연히 주어진 환경으로 받아들이는 사회\"라며 \"지금 대학체계를 비롯해 사회 전반을 다르게 설계해야 하는 만큼 새로운 거버넌스와 체계가 필요하다\"고 밝혔다. 이어 \"AI 네이티브 사회에 어떻게 도달할지는 아직 누구도 정답을 갖고 있지 않다\"며 해법을 찾는 출발점으로 교육을 꼽았다.최 회장이 패널로 참석한 세션에선 후지이 데루오 도쿄대 총장이 사회를 맡았다.",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "데이터브릭스, 300조 몸값 투자 유치 추진…기업용 AI 열풍 지속",
+      "url": "https://zdnet.co.kr/view/?no=20261121090138",
+      "published": "2026-11-22T02:57:26+00:00",
+      "excerpt": "[지디넷코리아]미국 데이터·인공지능(AI) 기업 데이터브릭스가 기업가치 2250억 달러(약 300조원)를 인정받는 신규 투자 유치를 추진하고 있다. AI 기업에 대한 과잉 투자 우려가 커지는 가운데 기업용 AI 시장을 겨냥한 투자 수요는 이어지는 모습이다. 20일(현지시간) 월스트리트저널(WSJ)은 소식통을 인용해 데이터브릭스가 수십억 달러 규모 신규 자금 조달을 위한 초기 협상 중이라고 보도했다.협상에서 거론되는 기업가치는 2250억 달러(약 300조원)다. 지난 8월 투자 유치 당시 1900억 달러(약 255조원)보다 약 18.4% 높다. 당시 데이터브릭스는 50억 달러(약 6조원) 규모 투자를 유치했다.다만 이번 투자 협상은 초기 단계로 조달 규모와 최종 기업가치 등 구체적인 조건은 변경될 수 있다. 이번 협상은 AI 산업의 대규모 투자와 수익성에 대한 시장 우려가 커지는 상황에서 진행되고 있다. 최근 미국 증시에서 AI 관련 기업들의 주가가 약세를 보였지만 비상장 AI 기업을",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "LG전자, 협력회 워크숍 개최…공정 자동화·AI 기반 제조 혁신 논의",
+      "url": "https://zdnet.co.kr/view/?no=20261122112538",
+      "published": "2026-11-22T02:52:20+00:00",
+      "excerpt": "[지디넷코리아]LG전자 경영진과 협력사 대표들이 모여 공정 자동화와 신기술·신공법 도입 등 제조 경쟁력 강화 방안을 논의하고 상생 의지를 다졌다.LG전자는 지난 18일 경기도 평택 LG디지털파크에서 '2026 협력회 워크숍'을 열었다고 22일 밝혔다. 협력회는 LG전자 협력사들이 동반성장을 위해 구성한 자발적 협의체다. 행사에는 류재철 LG전자 최고경영자(CEO) 등 경영진과 협력사 대표 88명이 참석했다.류 CEO는 인사말에서 \"부품 경쟁력이 제품 경쟁력으로 직결되듯, 협력사 경쟁력이 곧 LG전자 경쟁력\"이라며 \"LG전자와 협력사가 함께 기존 한계를 뛰어넘는 제조 혁신을 지속하며 미래 성장 기회를 만들자\"고 말했다.이날 참석자들은 공정 자동화와 신기술·신공법 기반 혁신 방안을 논의하고 현장 노하우를 공유했다. 우수사례로 소개된 세탁기 부품 제조 협력사는 부품 투입과 사출, 절단, 배출 공정을 자동화해 제품 불량률을 90% 줄이고 생산성을 20% 높였다. 또 다른 에어컨 부품 제조사",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "\"월급 안 줘도 일 잘하네\"…가맹점주 돕는 AI 직원들",
+      "url": "https://zdnet.co.kr/view/?no=20261121151829",
+      "published": "2026-11-22T02:35:26+00:00",
+      "excerpt": "[지디넷코리아]#프랜차이즈 가맹점주 40대 김 모 씨는 매장 운영만으로도 하루가 빠듯하다. 직원 급여를 계산하고 고객 리뷰에 답글을 다는 것도 모자라 가맹본부와 체결한 계약서까지 살펴야 한다. 가맹점주 권익을 보호하기 위한 제도는 강화되고 있지만 매장에서 처리해야 할 업무는 여전히 점주 몫이다. 별도 관리 인력을 둘 여력도 없어 반복적인 실무가 부담이다. 계약서 검토부터 급여 정산, 고객 응대까지 인공지능(AI)이 가맹점주 일손을 덜어주고 있다. 반복 업무를 자동화해 소규모 매장 운영 부담을 줄이는 서비스가 등장하면서다.22일 업계에 따르면 BHSN과 뉴플로이, 르몽 등은 계약 관리와 인사·급여, 고객 리뷰 응대 등을 지원하는 AI 서비스를 제공하고 있다. 이들 서비스의 활용 가능성을 높이는 요인 중 하나는 인건비와 운영비 부담이다. 농림축산식품부와 한국농촌경제연구원이 올해 발표한 '2025년 외식업체 경영실태조사'에 따르면 프랜차이즈 외식업체 82.1%가 인건비 상승을 경영 어려움",
+      "category": "news"
+    },
+    {
+      "source": "Hacker News",
+      "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
+      "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
+      "published": "2026-11-22T08:57:34+00:00",
+      "excerpt": "HN 780점, 댓글 808개. 토론: https://news.ycombinator.com/item?id=50597612",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: I built a game where you are an LLM's subagent",
+      "url": "https://github.com/gulivan/worker755",
+      "published": "2026-11-22T13:56:58+00:00",
+      "excerpt": "HN 236점, 댓글 56개. 토론: https://news.ycombinator.com/item?id=50599762",
+      "category": "community"
+    },
+    {
+      "source": "Trendshift",
+      "title": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/371252",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/338946",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "bol-van/zapret",
+      "url": "https://github.com/bol-van/zapret",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/10967",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "baidu/Unlimited-OCR",
+      "url": "https://github.com/baidu/Unlimited-OCR",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/62053",
+      "category": "repo"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "published": null,
+      "excerpt": "likes 465, downloads 129693. image-text-to-text, base_model:thinkingmachines/Inkling-2-Mini, license:apache-2.0",
+      "category": "model"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "apple/DepthPro2",
+      "url": "https://huggingface.co/apple/DepthPro2",
+      "published": null,
+      "excerpt": "likes 274, downloads 0. depth-estimation, depth-pro-2, license:other",
+      "category": "model"
+    }
+  ]
+}
