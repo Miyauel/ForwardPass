@@ -394,5 +394,302 @@
         "reason": "이미 발행된 '디지털 직원' 시대 가맹점 AI 도입 트렌드와 겹치는 일반적인 홍보성 뉴스입니다."
       }
     ]
+  },
+  {
+    "by": "crawler/gemini/gemini-flash-lite-latest",
+    "partial": false,
+    "scored_count": 32,
+    "input_count": 32,
+    "at": "2026-11-23T11:00:05+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "오픈AI \"AI가 연구 작업 절반 스스로 완료\"…7개월 만에 성공률 2배",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217657",
+        "source": "AI타임스",
+        "reason": "오픈AI 에이전트의 AI 연구 작업 완료 성공률이 7개월 만에 2배로 증가했다는 실무적 시사점이 큰 공식 발표입니다."
+      },
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "싱킹머신즈, 노트북서 구동하는 264억 매개변수 '잉클링 2 미니' 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217656",
+        "source": "AI타임스",
+        "reason": "노트북에서 실행 가능하며 우수한 코딩 성능을 갖춘 소형 오픈웨이트 모델 공개 소식입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "퍼플렉시티와 AI 모델 능력 평가",
+        "url": "https://openai.com/index/perplexity-and-intelligence",
+        "source": "OpenAI News",
+        "reason": "오픈AI가 모델 개발 진전과 능력을 평가하기 위한 퍼플렉시티 지표 활용 방안을 소개한 기사입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "오픈AI 수석 과학자의 AI 개발 속도 제한 발언",
+        "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
+        "source": "TechCrunch AI",
+        "reason": "AI 개발 속도를 제한하고 측정하기 위한 방안에 대한 오픈AI 수석 과학자의 의견을 다룬 기사입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "Muru: 파이썬 웹 애플리케이션 서빙을 위한 AI 지원 Rust 서버 공개",
+        "url": "https://simonwillison.net/2026/Nov/21/muru/",
+        "source": "Simon Willison",
+        "reason": "20년 역사의 WSGI 개발자가 AI 지원을 받아 개발한 새로운 Rust 기반 파이썬 웹 서버 도구입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "퍼플렉시티와 지능: 오픈AI의 모델 평가 기준 제안",
+        "url": "https://news.hada.io/topic?id=37649&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "오픈AI의 퍼플렉시티 활용 제안 및 사전학습 평가 수치 공개를 다룬 국내 커뮤니티 요약 글입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "Show HN: 플레이어가 LLM의 하위 에이전트가 되는 게임 'Worker 755'",
+        "url": "https://news.hada.io/topic?id=37644&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "플레이어가 LLM의 하위 에이전트가 되어 지시를 수행하는 독창적인 쇼 HN 브라우저 게임 프로젝트입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "Show GN: Folkbench Pelican Database - 507개 AI 모델의 펠리컨 그림 데이터베이스",
+        "url": "https://news.hada.io/topic?id=37643&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "507개 AI 모델이 그린 펠리컨 그림을 모은 독창적인 오픈소스 데이터베이스 프로젝트입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "AI는 모두에게 같은 조언을 하고 있다",
+        "url": "https://news.hada.io/topic?id=37639&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "다수의 대규모 언어 모델이 사용자 데이터 없이 일상 조언에서 특정 응답으로 수렴하는 경향을 분석한 흥미로운 실험입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "유수연 네이션에이 대표 \"AI 영상 무제한 생성…비용 경쟁력으로 승부\"",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217427",
+        "source": "AI타임스",
+        "reason": "AI 영상 생성 플랫폼의 종량제 구조와 비용 부담 문제를 지적한 업계 현황 기사입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "게임 '바인딩 오브 아이작' 확장팩, AI 음악 사용 논란으로 리뷰 테러",
+        "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
+        "source": "The Verge AI",
+        "reason": "게임 내 AI 음악 사용으로 인한 스팀 리뷰 폭탄 사태를 다룬 일반 뉴스입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "메타 CAIO의 샘 알트먼 딥페이크 영상 게시 논란",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217664",
+        "source": "AI타임스",
+        "reason": "메타 임원이 오픈AI CEO를 등장시킨 딥페이크 영상을 게시한 가십성 소식입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "AI 인프라 시장 변화: 네오클라우드와 GPU 임대 시장의 동향",
+        "url": "https://zdnet.co.kr/view/?no=20261122175852",
+        "source": "ZDNet Korea",
+        "reason": "GPU 임대 클라우드 시장 동향과 엔비디아의 지원 정책 변화를 분석한 칼럼입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "2028년 앤트로픽 전력의 대부분은 가스와 석탄에서 올 것",
+        "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
+        "source": "Hacker News",
+        "reason": "앤트로픽의 미래 전력 수급 원천에 대한 해커뉴스 토론 글입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF 모델 공개",
+        "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+        "source": "HF Trending Models",
+        "reason": "허깅페이스 트렌딩에 오른 Inkling-2-Mini 언검소디드 GGUF 모델 공개 소식입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "데이터센터가 빅테크 반발의 중심에 선 이유",
+        "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
+        "source": "TechCrunch AI",
+        "reason": "빅테크 데이터센터 확장에 따른 반발을 다룬 인터뷰 기사입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "모든 기기로 확산되는 바이브 코딩 혁명",
+        "url": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
+        "source": "The Verge AI",
+        "reason": "모든 가젯에 확산되는 바이브 코딩 트렌드를 다룬 뉴스레터입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "[ZD브리핑] 삼성 임원인사 및 AI글래스 악용 방지 논의",
+        "url": "https://zdnet.co.kr/view/?no=20261122143759",
+        "source": "ZDNet Korea",
+        "reason": "삼성 임원인사 및 국회의 AI글래스 악용 방지 논의 등을 다룬 주간 브리핑 기사입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "[AI 이슈트렌드] 수능 AI 부정행위 논란 및 앤트로픽 상장 등 기술주 약세",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217662",
+        "source": "AI타임스",
+        "reason": "수능 AI 부정행위 논란 및 기술주 약세 등 11월 셋째 주 AI 이슈 트렌드를 분석한 기사입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "젠슨 황의 '악수 거래', 엔비디아 경영 위험으로…공급망 유지 시험대",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217663",
+        "source": "AI타임스",
+        "reason": "엔비디아 경영진 변동 및 공급망 관련 기업 거버넌스 소식입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "최태원 \"한일 기업·대학 함께 AI 인재 육성을\"",
+        "url": "https://zdnet.co.kr/view/?no=20261122131948",
+        "source": "ZDNet Korea",
+        "reason": "한일 기업 및 대학 간 AI 인재 육성 제안에 대한 일반 행사 소식입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "데이터브릭스, 300조 몸값 투자 유치 추진…기업용 AI 열풍 지속",
+        "url": "https://zdnet.co.kr/view/?no=20261121090138",
+        "source": "ZDNet Korea",
+        "reason": "데이터브릭스의 대규모 신규 투자 유치 추진 소식입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "오라클 \"오픈AI 데이터센터 계약 자금 확보 완료\"…추가 조달 우려 반박",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217661",
+        "source": "AI타임스",
+        "reason": "오라클의 오픈AI 인프라 계약 자금 조달 완료 발표입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "\"월급 안 줘도 일 잘하네\"…가맹점주 돕는 AI 직원들",
+        "url": "https://zdnet.co.kr/view/?no=20261121151829",
+        "source": "ZDNet Korea",
+        "reason": "가맹점주를 위한 AI 업무 보조 도입에 대한 일반 뉴스 기사입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "앨리스 황 칩 거래망 추적하니…중국 게임업체·캄보디아 범죄 조직 등장",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217658",
+        "source": "AI타임스",
+        "reason": "엔비디아 칩 밀수 의혹 및 거래망 추적 관련 시사 보도입니다."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "EL4CTEO/fast-anything",
+        "url": "https://github.com/EL4CTEO/fast-anything",
+        "source": "Trendshift",
+        "reason": "이미 발행된 소식(전체 재작성 대신 느린 5%만 Rust로 이식하는 도구 'Fast-Anything' 공개)의 트렌드시프트 링크 중복입니다."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Show HN: I built a game where you are an LLM's subagent",
+        "url": "https://github.com/gulivan/worker755",
+        "source": "Hacker News",
+        "reason": "13번 기사(Show HN: 플레이어가 LLM의 하위 에이전트가 되는 게임을 만들었습니다)와 동일한 소식의 해커뉴스 원문 중복입니다."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "shinyobjectz/raea",
+        "url": "https://github.com/shinyobjectz/raea",
+        "source": "Trendshift",
+        "reason": "트렌드시프트 단순 저장소 링크로 개발자에게 주는 정보가 부족합니다."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "페라리 '296 챌린지' 공도용 및 경주차 모델 공개",
+        "url": "https://zdnet.co.kr/view/?no=20261122133203",
+        "source": "ZDNet Korea",
+        "reason": "페라리 하이브리드 차량 신모델 공개 소식으로 AI와 거의 무관합니다."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "bol-van/zapret",
+        "url": "https://github.com/bol-van/zapret",
+        "source": "Trendshift",
+        "reason": "이미 발행한 소식과 중복이거나 좁은 범위의 리포지토리입니다."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "baidu/Unlimited-OCR",
+        "url": "https://github.com/baidu/Unlimited-OCR",
+        "source": "Trendshift",
+        "reason": "특정 트렌딩 리포지토리로 개발자 실무와 직접적인 연관성이 낮습니다."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "LG전자, 협력회 워크숍 개최…공정 자동화·AI 기반 제조 혁신 논의",
+        "url": "https://zdnet.co.kr/view/?no=20261122112538",
+        "source": "ZDNet Korea",
+        "reason": "기업 내부 협력사 워크숍 개최 소식으로 AI 기술과 직접 관련이 적습니다."
+      }
+    ]
   }
 ]
