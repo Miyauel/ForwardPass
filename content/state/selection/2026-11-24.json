@@ -664,5 +664,194 @@
         "reason": "정치인 발언 관련 가십성 뉴스임."
       }
     ]
+  },
+  {
+    "by": "crawler/gemini/gemini-flash-lite-latest",
+    "partial": true,
+    "scored_count": 20,
+    "input_count": 69,
+    "at": "2026-11-24T15:24:06+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "구글 딥마인드, 에이전트와 형식 검증으로 양자 알고리즘 가속화",
+        "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+        "source": "Google DeepMind",
+        "reason": "에이전트 팀과 형식 검증을 결합해 융합 및 화학 분야의 양자 알고리즘을 개선한 주목할 만한 연구 성과임."
+      },
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "Vercel AI Gateway, 추론 경로 외 프롬프트 유출 감지하는 ZDR 감사 도입",
+        "url": "https://vercel.com/changelog/ai-gateway-now-runs-canary-zdr-audits",
+        "source": "Vercel Blog",
+        "reason": "AI 게이트웨이 제공 업체의 제로 데이터 유출(ZDR) 보장을 위한 카나리 감사 기능 도입."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "유명 철학자, 앤트로픽의 AI 의식 주장에 의문 제기",
+        "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
+        "source": "MIT Technology Review AI",
+        "reason": "앤트로픽의 AI 의식 논쟁에 대한 철학자의 비판적 시각을 다룬 흥미로운 에세이."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Claude를 활용한 HTML select 스타일링 도구 제작기",
+        "url": "https://simonwillison.net/2026/Nov/22/select-styling/",
+        "source": "Simon Willison",
+        "reason": "개발자가 Claude를 이용해 HTML select 요소 스타일링 컴포넌트를 만든 소소한 개인 프로젝트 사례."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "로봇 실세계 조작을 위한 포인트 트래킹 모델 'RoboTrack' 공개",
+        "url": "https://huggingface.co/blog/allenai/robotrack",
+        "source": "Hugging Face Blog",
+        "reason": "로봇 조작을 위한 포인트 트래킹 모델 허깅페이스 공개 소식."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "NVIDIA, 엔지니어링 시뮬레이션을 위한 cuDSS 1.0 발표",
+        "url": "https://developer.nvidia.com/blog/accelerating-direct-sparse-solvers-for-computational-engineering-with-nvidia-cudss-1-0/",
+        "source": "NVIDIA Developer Blog",
+        "reason": "컴퓨팅 엔지니어링을 위한 NVIDIA cuDSS 1.0 라이브러리 출시 소식."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "기하학적 수축을 통한 하이퍼 커넥션 스트림 믹싱 균형 연구 'cmHC'",
+        "url": "https://huggingface.co/papers/2611.27193",
+        "source": "HF Daily Papers",
+        "reason": "하이퍼 커넥션의 스트림 믹싱 안정을 다룬 머신러닝 최신 연구 논문."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "AI 팀 규모와 형성이 인간-AI 협업 브레인스토밍에 미치는 영향 분석",
+        "url": "https://arxiv.org/abs/2611.26663",
+        "source": "arXiv cs.AI",
+        "reason": "인간과 AI 브레인스토밍 팀에서 AI 파트너의 수와 형성이 생산성에 미치는 영향 연구."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Connected intelligence for in-house legal",
+        "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+        "source": "OpenAI News",
+        "reason": "기업 내 법무 팀을 위한 AI 활용 웨비나 홍보성 행사 안내로 일반 개발자에게는 연관성이 낮음."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "A more tailored Google Search that’s uniquely yours",
+        "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+        "source": "Google AI Blog",
+        "reason": "이미 처리된 구글 검색 및 개인화 서비스 관련 내용의 단순 반복 소식."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a U.S. blacklist",
+        "url": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
+        "source": "TechCrunch AI",
+        "reason": "특정 기업의 지정학적 제재 및 무역 규제 관련 뉴스 소식."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "AI data centers throw another wrench into chaotic UN climate talks",
+        "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
+        "source": "The Verge AI",
+        "reason": "AI 데이터 센터의 전력 소비 문제에 대한 일반적인 환경 기후 회의 관련 보도."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
+        "url": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "인도 CERT-In의 일반적인 AI 활용 사이버 공격 경고 공지."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "얀 르쿤, “다리오 아모데이는 오픈 모델을 불법화하고 통제권을 유지하려 위험을 과장하고 있다”",
+        "url": "https://news.hada.io/topic?id=37729&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "얀 르쿤의 발언에 대한 커뮤니티 토론 및 의견 공유 내용."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "[기고] AI가 리만 가설을 풀었다면 수학은 끝난 것인가",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217706",
+        "source": "AI타임스",
+        "reason": "이미 널리 알려진 앤트로픽 수학자의 리만 가설 관련 기고문."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "[RE: 자사몰] ‘트라넥삼산 10%’ 모르는 고객은?…오가니시티가 자사몰에 AI를 넣은 이유",
+        "url": "https://byline.network/2026/11/23_291827734-2/",
+        "source": "바이라인네트워크",
+        "reason": "커머스 플랫폼의 AI 추천 및 리뷰 데이터 활용 사례 소개."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "AFK-surf/xnulinux",
+        "url": "https://github.com/AFK-surf/xnulinux",
+        "source": "Trendshift",
+        "reason": "트렌드시프트 플랫폼의 특정 오픈소스 저장소 트렌딩 소개."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "OpenRouter drops AI providers over leaked prompts and secrets",
+        "url": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/",
+        "source": "BleepingComputer (AI 보안)",
+        "reason": "이미 처음에 다뤄진 오픈라우터의 프롬프트 유출 공급사 퇴출 소식의 중복 기사."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "에기평, 현대차와 새만금 수전해 사업·청정수소 산업 육성 협약",
+        "url": "https://zdnet.co.kr/view/?no=20261123222246",
+        "source": "ZDNet Korea",
+        "reason": "수소 연구개발 및 새만금 사업 관련 일반 정부 산하기관 MOU 소식으로 AI와 무관."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
+        "url": "https://z.ai/blog/glm-5.4",
+        "source": "Hacker News",
+        "reason": "이미 already_covered에 수록된 GLM-5.4 공개 소식의 중복 기사."
+      }
+    ]
   }
 ]
