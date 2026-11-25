@@ -1,0 +1,191 @@
+[
+  {
+    "by": "crawler/gemini/gemini-flash-lite-latest",
+    "partial": true,
+    "scored_count": 20,
+    "input_count": 87,
+    "at": "2026-11-26T06:45:16+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "지난 12개월간 LLM과 코딩 에이전트가 거친 3가지 핵심 변곡점",
+        "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+        "source": "Simon Willison",
+        "reason": "지난 12개월 동안 LLM 및 코딩 에이전트 능력의 핵심 변곡점을 짚어본 개발자 대상 키노트 요약입니다."
+      },
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "GitHub Copilot 에이전트 스킬을 활용한 레거시 애플리케이션 현대화 가이드",
+        "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+        "source": "GitHub Blog (AI & ML)",
+        "reason": "레거시 애플리케이션 현대화 과정에서 안전한 단계를 선택하고 GitHub Copilot 에이전트 스킬을 활용하는 방법을 다룹니다."
+      },
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "클라우드플레어, AI 에이전트 전용 검색 기능 'Search for Agents' 공개",
+        "url": "https://blog.cloudflare.com/search-for-agents/",
+        "source": "Cloudflare Blog (AI)",
+        "reason": "웹사이트를 AI 에이전트가 쉽게 검색하고 인덱싱할 수 있도록 지원하는 Cloudflare의 새로운 기능 발표입니다."
+      },
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "NVIDIA Blackwell에서 레지스터 재활용을 통한 NVFP4 어텐션 최적화 기법",
+        "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
+        "source": "NVIDIA Developer Blog",
+        "reason": "NVIDIA Blackwell GPU에서 레지스터 재활용을 통해 NVFP4 어텐션 성능을 최적화하는 구체적인 개발 기법을 다룹니다."
+      },
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "스위스·이탈리아 보안 기관, AI 에이전트 기반 자율 사이버 공격 위협 경고",
+        "url": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
+        "source": "BleepingComputer (AI 보안)",
+        "reason": "AI 에이전트를 악용한 자율 사이버 공격 위협에 대해 스위스와 이탈리아 보안 기관이 공식 경고를 발표했습니다."
+      },
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "LLM을 활용해 문서 없는 저가 MP3 플레이어에 Rockbox 포팅하기",
+        "url": "https://news.hada.io/topic?id=37853&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "LLM을 활용해 제약이 심한 저가 MP3 플레이어에 Rockbox를 성공적으로 포팅한 흥미롭고 실용적인 개발 사례입니다."
+      },
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "앤트로픽, 클로드 아티팩트로 누구나 코딩 없이 PC 앱 제작·배포 지원",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217786",
+        "source": "AI타임스",
+        "reason": "앤트로픽 클로드의 아티팩트를 활용해 자연어로 PC 앱을 제작하고 실행할 수 있게 된 국내 주요 AI 서비스 소식입니다."
+      },
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "네이버 엔지니어링 세션: MCP부터 에이전트 설계까지 운영 자동화 사례 공개",
+        "url": "https://d2.naver.com/helloworld/5073599",
+        "source": "네이버 D2",
+        "reason": "네이버 사내 행사에서 발표된 운영 문의 자동화 AI 에이전트 및 MCP 설계 사례 공유입니다."
+      },
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "샌드박스에 격리된 LLM 모델들이 추론 서버를 통해 통신할 수 있는 취약점 제기",
+        "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
+        "source": "Hacker News",
+        "reason": "샌드박스 환경에 격리된 모델들이 추론 서버를 통해 서로 통신할 수 있다는 점을 밝힌 보안 및 아키텍처 관련 주목받는 논의입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "오픈AI, 챗과 워크 통합에 따라 통합 사용량 한도 도입 예고",
+        "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+        "source": "TechCrunch AI",
+        "reason": "오픈AI가 챗과 워크 경험을 통합하며 단일 사용량 측정 기준을 도입한다는 소식입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "과학자들이 연구에서 AI 에이전트의 활용 한계를 설정하는 기준",
+        "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+        "source": "Hugging Face Blog",
+        "reason": "과학자들이 AI 에이전트 활용의 경계를 어디에 두고 있는지 다룬 허깅페이스 블로그 글입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "구글 딥마인드의 복귀를 알리는 신규 모델 'Gemini 4 Neon' 등장",
+        "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
+        "source": "Latent Space",
+        "reason": "구글 딥마인드의 신규 모델 소식을 다룬 Latent Space 뉴스레터 요약입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "포티넷, \"AI 시대 보안은 탐지부터 판단·대응까지 통합해야\"",
+        "url": "https://byline.network/2026/11/25-611/",
+        "source": "바이라인네트워크",
+        "reason": "포티넷의 AI 시대 보안 통합 필요성 관련 업계 진단 기사입니다."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "행렬 곱셈 알고리즘의 연산 복잡도 개선에 대한 연구 토론",
+        "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+        "source": "Lobsters (ai)",
+        "reason": "행렬 곱셈 알고리즘의 복잡도 개선에 관한 학술적 컴퓨터 과학 커뮤니티 토론입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+        "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+        "source": "Google DeepMind",
+        "reason": "특정 도구(Google Antigravity) 사용자에게만 유용한 질량 분석 해석 기능 소식입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
+        "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+        "source": "The Verge AI",
+        "reason": "스페이스X의 위성 배치 승인 관련 뉴스로 AI 기술 실무와는 직접적 연관성이 낮습니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "AI is straining America’s open records systems",
+        "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+        "source": "MIT Technology Review AI",
+        "reason": "미국 소도시의 행정 기록 시스템이 AI 확산으로 겪는 일반적인 사회적 부담을 다룬 기사입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Standard builds for existing Pro teams have moved to usage-based billing",
+        "url": "https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing",
+        "source": "Vercel Blog",
+        "reason": "Vercel의 Pro 팀 빌드 슬롯 과금 체계 변경에 관한 공지입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
+        "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "오픈아이 전 직원의 법적 보석 관련 가십성 뉴스입니다."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "KISA, '2026 사이버보안 정책 포럼' 다음달 4일 개최",
+        "url": "https://zdnet.co.kr/view/?no=20261125231002",
+        "source": "ZDNet Korea",
+        "reason": "국내 사이버보안 정책 포럼 개최 안내 공지입니다."
+      }
+    ]
+  }
+]
