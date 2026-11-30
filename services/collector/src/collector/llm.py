@@ -57,6 +57,8 @@ class LLMError(Exception):
 
 
 RETRYABLE_STATUS = {500, 502, 503, 504}
+TRANSIENT_STATUS = RETRYABLE_STATUS | {429}  # 서버 과부하·한도 초과. 보통 몇 분 안에 풀린다
+COOLDOWN_SECONDS = 60
 GEMINI_REQUEST_INTERVAL = 13  # 동일 모델 요청을 분당 5회 이하로 분산
 
 
@@ -154,6 +156,7 @@ def run_with_fallback(
     unavailable: set[str] | None = None,
     validate_with_label: bool = False,
     last_request: dict[str, float] | None = None,
+    cooldown: dict[str, float] | None = None,
 ) -> tuple[dict, str]:
     """
     제공자·모델을 차례로 시도해 첫 성공 결과를 돌려준다.
@@ -163,6 +166,9 @@ def run_with_fallback(
     scoring=False (상세 작성 등): Gemini 우선, 다른 제공자는 날짜 + offset 에 따라 순환한다.
     retries: 일시적 실패(LLMError.retryable)면 retry_wait 초 쉬고 같은 모델로 최대 이만큼 더 시도한다.
       한도 초과(429)·시간 초과는 기다려도 잘 안 풀려 바로 다음 모델로 넘어간다.
+    unavailable: 실패한 모델을 모아 두는 집합. 여기 든 모델은 다음 호출에서 건너뛴다.
+    cooldown: 주면 5xx·429 로 실패한 모델은 unavailable 대신 여기에 넣어 COOLDOWN_SECONDS 동안만 쉬게 한다
+      (여러 번 부르는 상세 작성에서 일시적 과부하 한 번에 그날 남은 호출 전부를 잃지 않게).
     반환: (data, "provider/model")
     """
     providers = available_providers()
@@ -180,7 +186,7 @@ def run_with_fallback(
     for provider in order:
         for model in provider.models_for(scoring):
             label = f"{provider.name}/{model}"
-            if label in unavailable:
+            if label in unavailable or (cooldown and cooldown.get(label, 0) > time.monotonic()):
                 continue
             for attempt in range(retries + 1):
                 try:
@@ -205,7 +211,9 @@ def run_with_fallback(
                     print(f"  [fail] {label}: {msg}" + (f" → {retry_wait:.0f}초 뒤 다시 시도" if again else ""))
                     if not again:
                         status = getattr(e, "status", None)
-                        if status in RETRYABLE_STATUS | {401, 403, 404, 429} or isinstance(e, httpx.TransportError):
+                        if cooldown is not None and status in TRANSIENT_STATUS:
+                            cooldown[label] = time.monotonic() + COOLDOWN_SECONDS
+                        elif status in TRANSIENT_STATUS | {401, 403, 404} or isinstance(e, httpx.TransportError):
                             unavailable.add(label)
                         break
                     time.sleep(retry_wait)

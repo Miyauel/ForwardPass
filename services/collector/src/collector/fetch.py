@@ -253,22 +253,30 @@ def fetch_trendshift(client: httpx.Client, src: dict) -> list[Item]:
 
 
 def fetch_anthropic(client: httpx.Client, src: dict) -> list[Item]:
-    soup = _soup(client, "https://www.anthropic.com/news")
+    """
+    anthropic.com/news 의 카드(대표 기사·타일·목록 행)에서 제목·링크·날짜를 읽는다.
+    클래스 이름은 빌드마다 바뀌는 해시라 쓰지 않고, 제목(h1~h4)을 감싼 링크와 같은 카드의 <time> 으로 찾는다.
+    모델 출시 글은 /news/ 가 아닌 /claude-... 같은 주소라 링크 경로로 거르지 않는다.
+    """
+    base = "https://www.anthropic.com"
+    soup = _soup(client, f"{base}/news")
 
     items, seen = [], set()
-    for a in soup.select("a[href^='/news/']"):
-        href = a["href"]
-        title_el = a.select_one("[class*='title']")
-        if href in seen or not title_el:
+    for card in soup.select("article, li"):
+        time_el = card.find("time")
+        heading = card.find(["h1", "h2", "h3", "h4"])
+        link = heading.find_parent("a", href=True) if heading else None
+        if not time_el or not link:
             continue
-        seen.add(href)
-        time_el = a.find("time")
-        published = _parse_date(time_el.get_text(), "%b %d, %Y") if time_el else None
+        url = link["href"] if link["href"].startswith("http") else f"{base}{link['href']}"
+        if url in seen:
+            continue
+        seen.add(url)
+        published = _parse_date(time_el.get_text(), "%b %d, %Y")
         if published and published < _cutoff() - timedelta(days=1):  # 날짜만 있어 하루 여유
             continue
-        body = a.select_one("p")
-        items.append(_item(src, title_el.get_text(), f"https://www.anthropic.com{href}", published,
-                           body.get_text() if body else ""))
+        body = max((p.get_text(" ", strip=True) for p in card.find_all("p")), key=len, default="")
+        items.append(_item(src, heading.get_text(" ", strip=True), url, published, body))
     return items
 
 

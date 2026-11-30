@@ -114,9 +114,10 @@ sources:
     category: research
     limit: 2
 
+  # Substack 피드는 GitHub Actions 에서 403 으로 막혀 저자 블로그의 같은 글 피드를 쓴다
   - name: Import AI
     type: rss
-    url: https://importai.substack.com/feed
+    url: https://jack-clark.net/feed/
     category: research
     limit: 2
 
@@ -235,12 +236,14 @@ sources:
     keywords: [ai]
 
   # Reddit 은 연달아 요청하면 두 번째부터 429 로 막는다. 서브레딧을 + 로 묶어 한 번에 받는다
+  # 2026-11: 묶음 주소는 404, 단일 서브레딧도 429 로 막혀 꺼 둔다
   - name: Reddit
     type: rss
     url: https://www.reddit.com/r/LocalLLaMA+ClaudeAI/top/.rss?t=day
     category: community
     limit: 8
     source_from_tag: true  # 항목 출처를 r/LocalLLaMA, r/ClaudeAI 로 표시
+    enabled: false
 
   - name: Lobsters (ai)
     type: rss

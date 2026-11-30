@@ -115,7 +115,7 @@ npm run notify -- --dry-run   # 보낼 메시지 미리보기
 
 ## 소스 추가
 
-`services/collector/sources.yaml`에 추가한다. 현재 45개 소스를 수집한다.
+`services/collector/sources.yaml`에 추가한다. 현재 44개 소스를 수집한다 (Reddit 은 차단돼 꺼 둠).
 
 | 영역 | 소스 |
 |---|---|
@@ -125,7 +125,7 @@ npm run notify -- --dry-run   # 보낼 메시지 미리보기
 | 뉴스레터·분석 | Latent Space, Interconnects, Import AI, Ahead of AI, Simon Willison |
 | AI 보안 | The Hacker News, BleepingComputer, Trail of Bits, Google Security (AI 관련 글만), OWASP GenAI, Embrace The Red |
 | 국내 | GeekNews, AI타임스, ZDNet Korea, 바이라인네트워크, 네이버 D2·토스·당근·카카오 기술 블로그 (AI 글만) |
-| 커뮤니티 | Hacker News, Reddit (r/LocalLLaMA·r/ClaudeAI 한 번에), Lobsters |
+| 커뮤니티 | Hacker News, Lobsters |
 | 연구 | HF Daily Papers, arXiv cs.AI |
 | 오픈소스·모델 | GitHub Trending (일간·주간), Trendshift, HF 트렌딩 모델 |
 | 개발 도구 릴리스 | Claude Code, Codex CLI, Ollama, vLLM |

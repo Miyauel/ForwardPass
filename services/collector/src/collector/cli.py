@@ -168,6 +168,7 @@ def _write_details(day: str, entries) -> None:
 
     deadline = time.monotonic() + DETAIL_BUDGET_SECONDS
     unavailable: set[str] = set()
+    cooldown: dict[str, float] = {}  # 503·429 로 실패한 모델은 잠시만 쉬고 다음 항목에서 다시 쓴다
     last_request: dict[str, float] = {}
     for i, e in enumerate(entries):
         if time.monotonic() > deadline:
@@ -178,7 +179,8 @@ def _write_details(day: str, entries) -> None:
             print(f"  [detail skip] {e.title} — 원문 본문을 가져오지 못함")
             continue
         try:
-            detail, generator = write_detail(day, e, text, offset=i, unavailable=unavailable, last_request=last_request)
+            detail, generator = write_detail(day, e, text, offset=i, unavailable=unavailable,
+                                             last_request=last_request, cooldown=cooldown)
         except Exception as ex:
             print(f"  [detail fail] {e.title} — {str(ex)[:80]}")
             continue

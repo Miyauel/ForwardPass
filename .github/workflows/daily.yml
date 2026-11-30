@@ -25,12 +25,12 @@ jobs:
     env:
       PYTHONUNBUFFERED: "1"  # 진행 로그를 단계가 끝날 때가 아니라 실시간으로 보이게
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # 예약 시점이 아닌 지금의 최신 커밋. 앞 실행을 기다린 보조 실행이 그 결과를 보고 건너뛰게
           ref: ${{ github.ref }}
 
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v10.4.0  # v8 부터 주 버전 태그(@v10)가 없어 정확한 버전으로 고정
 
       - name: Collect
         run: uv run --package collector collector collect

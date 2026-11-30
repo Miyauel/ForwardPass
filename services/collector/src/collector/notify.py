@@ -99,6 +99,11 @@ def send_briefing(day: str, force: bool = False, wait: bool = True) -> bool:
     if day in state and not force:
         print(f"[notify] {day} 은 이미 보냈습니다 (--force 로 다시 보내기).")
         return False
+    digest = store.load_digest(day)
+    if not force and (not digest or not digest.entries):
+        # 채점이 실패한 날. 실패는 Summarize 단계가 알리므로 여기서는 에러를 겹쳐 내지 않는다
+        print(f"[notify] {day} 다이제스트가 아직 없어 보내지 않습니다.")
+        return False
 
     text = build_message(day)
     url = briefing_url(day)

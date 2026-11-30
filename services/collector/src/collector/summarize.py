@@ -1,4 +1,5 @@
 import json
+import time
 from dataclasses import dataclass
 
 from .llm import LLMError, run_with_fallback
@@ -11,6 +12,10 @@ SCORING_BATCH_SIZE = 20
 SCORING_TIMEOUT = 60
 SCORING_RETRIES = 1
 SCORING_RETRY_WAIT = 20
+# 한 회차에서 503(수요 폭주)·429 로 모든 모델이 빠지면 남은 묶음은 건너뛰고,
+# 채점 못 한 기사만 모아 잠시 쉰 뒤 다시 채점한다. 이런 실패는 보통 몇 분 안에 풀린다
+SCORING_ROUND_WAITS = (60, 120, 180)
+SCORING_BUDGET_SECONDS = 12 * 60  # 이 시간을 넘기면 재시도 회차를 더 시작하지 않는다
 MAX_INPUT_ITEMS = 120
 MAX_EXCERPT_CHARS = 220
 
@@ -209,26 +214,42 @@ def summarize(
     if len(items) > len(inputs):
         print(f"::warning::채점 입력 상한 {len(inputs)}건 적용 (수집 {len(items)}건)")
     covered_titles = list(covered or [])
-    unavailable: set[str] = set()
     last_request: dict[str, float] = {}
     candidates: list[Scored] = []
     headings: list[tuple[int, str, str]] = []
     generator = ""
-    for start in range(0, len(inputs), SCORING_BATCH_SIZE):
-        batch = inputs[start : start + SCORING_BATCH_SIZE]
-        print(f"  [score] {start + 1}~{start + len(batch)}/{len(inputs)}")
-        result = _score_batch(day, batch, covered_titles, min_importance, unavailable, last_request)
-        if result is None:
-            continue
-        rows, data, label = result
-        generator = generator or label
-        candidates.extend(rows.values())
-        qualified = [row for row in rows.values() if row.importance >= min_importance]
-        if qualified:
-            covered_titles.extend(row.entry.title for row in qualified)
-            headline, summary = _text(data.get("headline")), _text(data.get("summary"))
-            if _has_hangul(headline) and _has_hangul(summary):
-                headings.append((max(row.importance for row in qualified), headline, summary))
+    deadline = time.monotonic() + SCORING_BUDGET_SECONDS
+    pending = inputs
+    for round_no, wait in enumerate((0, *SCORING_ROUND_WAITS)):
+        if round_no:
+            if time.monotonic() + wait > deadline:
+                print(f"  [score] 채점 시간 한도({SCORING_BUDGET_SECONDS // 60}분)로 남은 {len(pending)}건은 다시 시도하지 않음")
+                break
+            print(f"  [score] 채점 못 한 {len(pending)}건을 {wait}초 뒤 다시 시도 ({round_no}/{len(SCORING_ROUND_WAITS)})")
+            time.sleep(wait)
+        # 실패한 모델은 이번 회차의 남은 묶음에서만 뺀다. 다음 회차에는 다시 시도한다
+        unavailable: set[str] = set()
+        for start in range(0, len(pending), SCORING_BATCH_SIZE):
+            if round_no and time.monotonic() > deadline:
+                break
+            batch = pending[start : start + SCORING_BATCH_SIZE]
+            print(f"  [score] {start + 1}~{start + len(batch)}/{len(pending)}")
+            result = _score_batch(day, batch, covered_titles, min_importance, unavailable, last_request)
+            if result is None:
+                continue
+            rows, data, label = result
+            generator = generator or label
+            candidates.extend(rows.values())
+            qualified = [row for row in rows.values() if row.importance >= min_importance]
+            if qualified:
+                covered_titles.extend(row.entry.title for row in qualified)
+                headline, summary = _text(data.get("headline")), _text(data.get("summary"))
+                if _has_hangul(headline) and _has_hangul(summary):
+                    headings.append((max(row.importance for row in qualified), headline, summary))
+        scored_urls = {row.entry.url for row in candidates}
+        pending = [item for item in pending if item.url not in scored_urls]
+        if not pending:
+            break
 
     candidates.sort(key=lambda row: -row.importance)
     partial = len(candidates) < len(inputs)
@@ -285,6 +306,7 @@ DETAIL_PROMPT = """너는 AI 기술 뉴스 에디터다.
 def write_detail(
     day: str, entry: DigestEntry, article_text: str, offset: int = 0,
     unavailable: set[str] | None = None, last_request: dict[str, float] | None = None,
+    cooldown: dict[str, float] | None = None,
 ) -> tuple[str, str]:
     """
     원문 본문으로 상세 Markdown 을 쓴다. 반환: (detail, "provider/model")
@@ -301,7 +323,7 @@ def write_detail(
             raise ValueError("상세 형식 불일치")
 
     data, generator = run_with_fallback(day, DETAIL_PROMPT, user, validate, offset=offset,
-                                        unavailable=unavailable, last_request=last_request)
+                                        unavailable=unavailable, last_request=last_request, cooldown=cooldown)
     detail = str(data["detail"]).strip()
     # 모델이 앞에 기사 제목 등을 덧붙이면 '## 핵심 내용' 앞부분을 잘라낸다
     detail = detail[detail.index("## 핵심 내용"):]
