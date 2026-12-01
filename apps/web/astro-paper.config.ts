@@ -5,7 +5,7 @@ export default defineAstroPaperConfig({
     // 배포 후 실제 도메인으로 교체
     url: "https://forward-pass-theta.vercel.app/",
     title: "ForwardPass",
-    description: "매일 아침, 개발자를 위한 AI 브리핑",
+    description: "매일 아침, AI 소식 브리핑",
     author: "ForwardPass",
     profile: "https://forward-pass-theta.vercel.app/",
     // public/ 에 이 파일이 없으면 자동 생성한 /og.png (pages/og.png.ts 의 ForwardPass 카드)를 쓴다

@@ -43,6 +43,18 @@ sources:
     category: news
     limit: 5
 
+  - name: Google Research
+    type: rss
+    url: https://research.google/blog/rss/
+    category: research
+    limit: 2
+
+  - name: Mistral AI
+    type: rss
+    url: https://mistral.ai/rss.xml
+    category: news
+    limit: 2
+
   # ── 해외 테크 미디어 ────────────────────────────────────
   - name: TechCrunch AI
     type: rss
@@ -62,6 +74,33 @@ sources:
     url: https://www.technologyreview.com/topic/artificial-intelligence/feed
     category: news
     limit: 5
+
+  - name: The Decoder
+    type: rss
+    url: https://the-decoder.com/feed/
+    category: news
+    limit: 3
+
+  # Ars·Wired 의 AI 피드에는 반도체·드론 같은 주변 기사도 섞여 AI 키워드로 한 번 더 거른다
+  - name: Ars Technica AI
+    type: rss
+    url: https://arstechnica.com/ai/feed/
+    category: news
+    limit: 3
+    keywords: [ai]
+
+  - name: Wired AI
+    type: rss
+    url: https://www.wired.com/feed/tag/ai/latest/rss
+    category: news
+    limit: 3
+    keywords: [ai]
+
+  - name: IEEE Spectrum AI
+    type: rss
+    url: https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss
+    category: news
+    limit: 2
 
   - name: Simon Willison
     type: rss
@@ -100,6 +139,30 @@ sources:
     category: news
     limit: 3
     keywords: [ai]
+
+  - name: AWS ML Blog
+    type: rss
+    url: https://aws.amazon.com/blogs/machine-learning/feed/
+    category: news
+    limit: 2
+
+  - name: GitHub Copilot Changelog
+    type: rss
+    url: https://github.blog/changelog/label/copilot/feed/
+    category: news
+    limit: 3
+
+  - name: JetBrains AI
+    type: rss
+    url: https://blog.jetbrains.com/ai/feed/
+    category: news
+    limit: 2
+
+  - name: Model Context Protocol Blog
+    type: rss
+    url: https://blog.modelcontextprotocol.io/index.xml
+    category: repo
+    limit: 2
 
   # ── 전문 뉴스레터·분석 ──────────────────────────────────
   - name: Latent Space
@@ -169,6 +232,20 @@ sources:
     limit: 2
     keywords: [ai-security]
 
+  - name: Wiz Blog (AI 보안)
+    type: rss
+    url: https://www.wiz.io/feed/rss.xml
+    category: security
+    limit: 2
+    keywords: [ai-security]
+
+  - name: Unit 42 (AI 보안)
+    type: rss
+    url: https://unit42.paloaltonetworks.com/feed/
+    category: security
+    limit: 2
+    keywords: [ai-security]
+
   # ── 국내 ───────────────────────────────────────────────
   - name: GeekNews
     type: rss
@@ -227,6 +304,13 @@ sources:
     limit: 2
     keywords: [ai]
 
+  - name: LY Corporation 테크 블로그
+    type: rss
+    url: https://techblog.lycorp.co.jp/ko/feed/index.xml
+    category: community
+    limit: 2
+    keywords: [ai]
+
   # ── 커뮤니티 ───────────────────────────────────────────
   - name: Hacker News
     type: hn
@@ -262,6 +346,31 @@ sources:
     url: https://rss.arxiv.org/rss/cs.AI
     category: research
     limit: 5
+
+  - name: Ai2 Blog
+    type: rss
+    url: https://allenai.org/rss.xml
+    category: research
+    limit: 2
+
+  - name: Apple Machine Learning Research
+    type: rss
+    url: https://machinelearning.apple.com/rss.xml
+    category: research
+    limit: 2
+
+  - name: Microsoft Research
+    type: rss
+    url: https://www.microsoft.com/en-us/research/feed/
+    category: research
+    limit: 2
+    keywords: [ai]
+
+  - name: CMU ML Blog
+    type: rss
+    url: https://blog.ml.cmu.edu/feed/
+    category: research
+    limit: 1
 
   # ── 오픈소스·모델 ──────────────────────────────────────
   - name: GitHub Trending
@@ -316,6 +425,13 @@ sources:
   - name: vLLM
     type: github_releases
     repo: vllm-project/vllm
+    category: repo
+    tag_prefix: v
+    limit: 1
+
+  - name: Hugging Face Transformers
+    type: github_releases
+    repo: huggingface/transformers
     category: repo
     tag_prefix: v
     limit: 1
