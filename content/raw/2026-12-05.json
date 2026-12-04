@@ -1,0 +1,845 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "source": "OpenAI News",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "published": "2026-12-04T16:00:00+00:00",
+      "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "category": "news"
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "published": "2026-12-03T17:00:00+00:00",
+      "excerpt": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+      "category": "news"
+    },
+    {
+      "source": "Google Research",
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "published": "2026-12-04T16:05:12+00:00",
+      "excerpt": "General Science",
+      "category": "research"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "published": "2026-12-04T21:02:42+00:00",
+      "excerpt": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "published": "2026-12-04T18:52:15+00:00",
+      "excerpt": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "published": "2026-12-04T13:00:00+00:00",
+      "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "published": "2026-12-04T00:35:52+00:00",
+      "excerpt": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "published": "2026-12-04T00:14:12+00:00",
+      "excerpt": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "published": "2026-12-03T22:22:38+00:00",
+      "excerpt": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "published": "2026-12-04T18:45:03+00:00",
+      "excerpt": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "published": "2026-12-04T13:57:34+00:00",
+      "excerpt": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "published": "2026-12-04T12:00:00+00:00",
+      "excerpt": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "published": "2026-12-03T23:15:00+00:00",
+      "excerpt": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "published": "2026-12-03T22:59:14+00:00",
+      "excerpt": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+      "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+      "published": "2026-12-04T19:11:44+00:00",
+      "excerpt": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and nearly three-quarters plan to put even more into risky future projects. The article World's wealthiest investors are putting AI at the center of their riskiest future bets appeared first on The Decoder .",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+      "published": "2026-12-04T17:56:52+00:00",
+      "excerpt": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images. The article Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015 appeared first on The Decoder .",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+      "published": "2026-12-04T17:12:56+00:00",
+      "excerpt": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics dataset uploads are running at 15 times last year's pace. The article Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model appeared first on The Decoder .",
+      "category": "news"
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "published": "2026-12-04T19:48:39+00:00",
+      "excerpt": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "category": "news"
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "published": "2026-12-03T21:38:30+00:00",
+      "excerpt": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "category": "news"
+    },
+    {
+      "source": "Wired AI",
+      "title": "AI Kids Toys Are Close to Extinction This Christmas",
+      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "published": "2026-12-04T11:00:00+00:00",
+      "excerpt": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+      "category": "news"
+    },
+    {
+      "source": "Wired AI",
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "published": "2026-12-04T10:30:00+00:00",
+      "excerpt": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+      "category": "news"
+    },
+    {
+      "source": "IEEE Spectrum AI",
+      "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "published": "2026-12-04T14:00:01+00:00",
+      "excerpt": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company. Yet in my professional experience, they’ve paid the same amount of attention to security issues with ",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "published": "2026-12-04T18:48:52+00:00",
+      "excerpt": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead o",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "published": "2026-12-03T23:59:21+00:00",
+      "excerpt": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "datasette-graphql 3.1a0",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "published": "2026-12-03T19:04:57+00:00",
+      "excerpt": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url , including in Datasette Lite . #106 Now requires D",
+      "category": "community"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "published": "2026-12-04T15:30:06+00:00",
+      "excerpt": "",
+      "category": "model"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "published": "2026-12-04T00:00:00+00:00",
+      "excerpt": "",
+      "category": "model"
+    },
+    {
+      "source": "NVIDIA Developer Blog",
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "published": "2026-12-04T17:49:23+00:00",
+      "excerpt": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
+      "category": "news"
+    },
+    {
+      "source": "NVIDIA Developer Blog",
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+      "published": "2026-12-04T16:00:00+00:00",
+      "excerpt": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...",
+      "category": "news"
+    },
+    {
+      "source": "AWS ML Blog",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "published": "2026-12-04T15:47:36+00:00",
+      "excerpt": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "GitHub Copilot in VS Code, November 2026 releases",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "published": "2026-12-04T20:53:47+00:00",
+      "excerpt": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "Repository code coverage view is now in public preview",
+      "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+      "published": "2026-12-04T18:06:45+00:00",
+      "excerpt": "GitHub Code Quality now has a Code coverage view for each repository, in public preview. Code coverage measures the percentage of reported source-code lines that your tests execute. In your repositor… The post Repository code coverage view is now in public preview appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+      "published": "2026-12-04T09:57:29+00:00",
+      "excerpt": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec… The post CodeQL 2.27.5/6 improves precision and updates bundled JDK appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "Latent Space",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "published": "2026-12-04T19:48:56+00:00",
+      "excerpt": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+      "category": "community"
+    },
+    {
+      "source": "Latent Space",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "published": "2026-12-04T18:24:42+00:00",
+      "excerpt": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+      "category": "community"
+    },
+    {
+      "source": "Latent Space",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "published": "2026-12-04T04:47:10+00:00",
+      "excerpt": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+      "category": "community"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "published": "2026-12-04T11:36:14+00:00",
+      "excerpt": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
+      "category": "security"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "published": "2026-12-04T11:01:47+00:00",
+      "excerpt": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+      "category": "security"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "published": "2026-12-03T17:45:35+00:00",
+      "excerpt": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
+      "category": "security"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "published": "2026-12-04T15:00:10+00:00",
+      "excerpt": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+      "category": "security"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "published": "2026-12-04T01:08:48+00:00",
+      "excerpt": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+      "category": "security"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "published": "2026-12-03T21:39:06+00:00",
+      "excerpt": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+      "category": "security"
+    },
+    {
+      "source": "GeekNews",
+      "title": "CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거",
+      "url": "https://news.hada.io/topic?id=38386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-04T20:36:14+00:00",
+      "excerpt": "CleanYourTV 는 Android TV와 Google TV의 광고 서비스와 불필요한 기본 앱을 비활성화하고, 가벼운 홈 화면 런처로 교체하는 오픈소스 프로젝트임 Claude Code 등 셸 접근이 가능한 코딩 어시스턴트 에 프롬프트를 전달하면, 어시스턴트가 ADB로 TV에 연결해 사용자 확인을 받으며 작업하고 스크린샷으로 결과를 검증함 루팅이나 시스템 앱 삭제 없이 비활성화하는 방식이며, 변경 전 백업과 복원 스크립트를 만들어 되돌릴 수 있도록 설계됨 기기와 펌웨어에 따른 제약 이 있어 런처 교체가 불가능할 수 있으며, 필수 패키지를 잘못 비활성 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "OpenAI 매출 목표 미달 우려에 기술주 매도세 확산",
+      "url": "https://news.hada.io/topic?id=38384&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-04T19:40:12+00:00",
+      "excerpt": "OpenAI 가 9월 이후 매출 확대에 어려움을 겪으며 내부 목표에 미달하고 있음. Wall Street Journal에 따르면 최신 모델 GPT-6.2의 부진한 출시 성과 가 주된 원인임 11월 말 연환산 매출은 500억 달러 로 두 달 전과 거의 같았으며, 내부 4분기 전망치보다 약 20% 낮았음 매출 둔화 소식에 기술주 매도세가 확산돼 한국 코스피는 5.2% , 일본 닛케이는 2.7% 하락함. AI 부문에 직접 노출된 종목이 적은 런던 FTSE 100은 매도세를 피함 잠재적 상장을 앞둔 OpenAI는 최근 투자 유치 규모를 축소 하고 목표 기업가치를 1조 2,500억 달러 로 낮춤 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "터미널 에뮬레이터에 힌두스탄어를 입력할 수 없어 너무 슬프다",
+      "url": "https://news.hada.io/topic?id=38377&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-04T17:02:33+00:00",
+      "excerpt": "터미널의 복잡 문자 체계 지원 부족 은 힌두스탄어 등 여러 언어를 읽고 쓰는 데 장애가 됨. 입력 중 커서가 어긋나거나 문자를 지울 수 없고, 세션이 사용 불능 상태에 빠지기도 함 문자 하나를 화면의 한 칸에 대응시키는 2차원 격자 모델 은 주변 문자에 따라 모양과 위치가 달라지는 문자 체계를 제대로 처리하기 어려움 셸과 터미널이 문자 폭 계산에 wcwidth 를 사용하기 때문에, 터미널만 자소 군집을 올바르게 처리해도 기존 프로그램과 커서 위치 계산이 어긋날 수 있음 mode 2027 은 프로그램과 터미널이 자소 군집 지원을 협의하 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "스레드 없는 OS: 액터 모델",
+      "url": "https://news.hada.io/topic?id=38376&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-04T16:46:37+00:00",
+      "excerpt": "Rust로 개발 중인 DbgOS 는 모든 기능을 독립적인 액터로 나누고 메시지로 소통하게 해, 스레드와 잠금 없이 동시성을 구현함 액터는 한 번에 메시지 하나만 처리하며, 핸들러는 블로킹 없이 제한 시간 안에 완료 해야 함. CPU 집약적 작업은 중간에 양보할 수 있도록 나눠야 함 유휴 액터는 저장할 스택이나 레지스터 문맥이 없어 메모리 부담이 작지만 , 협력적 멀티태스킹에 맞춰 코드를 작성해야 하는 비용이 있음 핵심 목표는 메모리 절약보다 상태를 유지하는 모듈 핫스왑 임. 실행 중인 핸들러가 끝나면 타입 메타데이터로 상태를 마이 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "나를 채권 추심 대상으로 넘긴 Google: 10시간 늦게 울린 GCP의 20분 AI 알림과 7만 6천 달러 청구서",
+      "url": "https://news.hada.io/topic?id=38373&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-04T15:31:15+00:00",
+      "excerpt": "나를 채권 추심 대상으로 넘긴 Google: 10시간 늦게 울린 GCP의 20분 AI 알림과 7만 6천 달러 청구서",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Personal Finance in Claude - 은행과 카드 계좌를 연결해 개인 재무를 묻는 기능",
+      "url": "https://news.hada.io/topic?id=38372&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-04T14:38:35+00:00",
+      "excerpt": "Personal Finance 는 연결한 은행과 카드 계좌의 잔액 및 거래 내역을 바탕으로, 일상적인 질문에 답하고 낯선 금융 용어를 설명하는 Claude 기능임 미국의 Pro, Max, Ultra 요금제에서 이번 주부터 베타를 순차적으로 제공함 계좌별 지출을 합산하고 분류 하며, 과거 지출과 비교하거나 중복 청구 및 예상치 못한 수수료를 찾아볼 수 있음 계좌 접근은 읽기 전용 이며 투자 조언용으로 설계되지 않음. 답변에 오류가 있을 수 있어 중요한 수치는 은행에서 확인해야 함 허브 내 대화는 모델 학습에 사용하지 않음 . 광고나 유료 추천이 없으며 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: RSeekLite – Rust로 만든 저메모리 파일 검색기, 문서 본문 검색 및 MCP 지원",
+      "url": "https://news.hada.io/topic?id=38366&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-04T11:44:08+00:00",
+      "excerpt": "Everything처럼 빠르게 파일을 검색하면서도, 사용하지 않을 때는 메모리를 최대한 적게 점유하는 Windows용 파일 검색기를 만들었습니다. Rust와 Slint 기반이며, 파일명뿐 아니라 다양한 문서의 본문 검색과 AI 에이전트 연동을 지원합니다. 주요 기능 실시간 인덱스 갱신 및 NTFS MFT·USN Journal 지원(선택적 서비스) 메모리 매핑(mmap) 기반 검색 캐시 및 SQLite 인덱스 트레이 대기 시 검색용 메모리 해제 및 GUI 프로세스 종료 TXT, 소스코드, DOC/DOCX, XLS/XLSX, PPT/PPTX, HWP/HWPX, ODF, RTF, PDF 본문 검색 구형 HWP 2.x/3.x …",
+      "category": "community"
+    },
+    {
+      "source": "AI타임스",
+      "title": "클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218102",
+      "published": "2026-12-04T17:49:43+00:00",
+      "excerpt": "앤트로픽이 '클로드'를 활용해 약 90년간 해결되지 않은 수학 난제에 반례를 제시했다. 한 AI가 생산한 새로운 지식이 다른 AI의 후속 연구에 활용되며 과학적 발견을 가속할 가능성을 보여준 사례다.앤트로픽은 2일(현지시간) 깃허브를 통해 'ℓ² 공간의 불변 부분공간 문제에 대한 반례'라는 논문을 공개했다.1930년대부터 연구된 불변 부분공간 문제는 함수해석학의 대표적인 난제 중 하나다. 쉽게 말해 무한 차원의 수학적 공간에 일정한 연산을 적용할 때, 그 연산을 반복해도 범위를 벗어나지 않는 부분공간이 반드시 존재하는지를 묻는 문제",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218106",
+      "published": "2026-12-04T17:25:37+00:00",
+      "excerpt": "네이버·쿠팡·무신사 등 국내 대형 플랫폼 기업들이 AI 에이전트 '피클'의 접근을 제한하는 사례가 잇따르고 있다. 오는 15일 대국민 AI 서비스 '모두의 AI' 출시를 앞둔 정부도 피클 접속 허용 여부를 놓고 고심 중인 것으로 알려졌다.피클은 이용자 대신 웹사이트나 앱에 접속해 식당 예약, 고객센터 문의 등을 처리하는 개인용 AI 에이전트로, 지난 10월 국내 베타 서비스 개시 후 한 달새 40만 명이 이용하는 등 빠른 성장세를 보이고 있다.가장 강도 높은 입장을 내놓은 쿠팡이다. 4일부터 개정 AI 이용 정책을 시행해 명시적인",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "미니맥스, 중국산 AI 칩에 최적화한 'M4' 공개...2조7400억 매개변수",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218100",
+      "published": "2026-12-04T17:21:05+00:00",
+      "excerpt": "미니맥스가 중국산 AI 반도체에 최적화한 2조7400억개 매개변수 규모의 초대형 모델을 선보였다. 미국의 반도체 수출 규제로 첨단 AI 칩 확보가 어려운 상황에서도 모델 아키텍처와 추론 기술 개선을 통해 엔비디아 GPU를 사용하는 경쟁 모델을 뛰어넘는 처리 효율을 구현했다고 밝혔다.미니맥스는 3일(현지시간) 공식 블로그를 통해 차세대 멀티모달 모델 'M4'를 공개했다.M4는 전체 매개변수 2조7400억개, 토큰당 활성 매개변수 660억개의 전문가 혼합(MoE) 모델로, 최대 100만 토큰의 컨텍스트 창을 지원한다. 장시간 코딩과 에",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "MS, 1시간 음성을 6초 만에 텍스트로...'MAI 트랜스크라이브 2.5' 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218121",
+      "published": "2026-12-04T17:08:13+00:00",
+      "excerpt": "마이크로소프트(MS)가 1시간 분량의 음성을 6초 이내에 텍스트로 변환하는 자체 AI 모델을 공개했다. 처리 속도는 경쟁 모델의 최대 8.7배에 달하며, 다국어 음성 인식 정확도 평가에서도 구글과 오픈AI 등의 모델을 앞섰다.MS는 3일(현지시간) 차세대 음성 인식 모델 'MAI 트랜스크라이브 2.5(MAI Transcribe 2.5)'를 출시했다고 밝혔다.기존 모델이 지원하던 60개 언어에서 단어 오류율(WER)을 23% 줄였으며, 지원 언어도 65개로 확대했다.여러 사람이 대화하는 복잡한 환경에서 발언자를 잘못 구분하는 비율도",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "구글, AI 협업 게임 제작 도구 '필로우포트' 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218120",
+      "published": "2026-12-04T16:58:57+00:00",
+      "excerpt": "구글이 AI를 활용해 2D·3D 게임을 제작하고 다른 이용자와 함께 발전시킬 수 있는 도구를 선보였다. 코딩 지식 없이 게임을 제작하는 것은 물론, 게임 화면에 직접 그림을 그려 수정 사항을 전달할 수 있는 것이 특징이다.구글은 3일(현지시간) 공식 블로그를 통해 실험용 AI 게임 제작 도구 '필로우포트(Pillowfort)'를 공개했다. '제미나이 4' 모델 제품군을 기반으로 개발했으며, 웹 브라우저에서 이용할 수 있다.이용자는 텍스트로 게임 아이디어를 설명하거나 직접 그린 스케치와 이미지를 업로드해 게임을 제작할 수 있다. AI",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "구글, 의료 업무 지원 모델 '메드젬마 2' 공개...스마트폰서도 구동",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218110",
+      "published": "2026-12-04T16:52:16+00:00",
+      "excerpt": "구글이 환자 기록 분석과 임상 지침 검색 등 의료진의 진료 업무를 지원하는 에이전트 기능을 강화한 의료 업무 지원 AI 모델을 공개했다. 특히 소형 모델은 인터넷 연결 없이 스마트폰에서도 구동할 수 있도록 설계했다.구글은 3일(현지시간) 공식 블로그를 통해 오픈 모델 '메드젬마 2(MedGemma 2)'를 공개했다.'젬마 4(Gemma 4)'를 기반으로 의료 지식을 추가 학습한 멀티모달 모델이다. 의료 텍스트와 영상 처리뿐 아니라 실제 진료 업무를 지원하기 위한 외부 도구 활용 능력을 강화한 것이 특징이다. 소형 모델인 E4B는 음",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "\"트랜스포머 대체 목표\"...400만 토큰 추론 모델 '서브Q 서번트' 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218109",
+      "published": "2026-12-04T16:45:00+00:00",
+      "excerpt": "AI 스타트업 서브쿼드래틱(Subquadratic)이 400만 토큰의 컨텍스트를 지원하는 저비용 추론 모델을 출시했다. 기존 트랜스포머의 구조적 한계로 꼽히는 장문 처리 연산량 문제에 대응한 것으로, 대규모 코드 저장소와 기업 문서를 처리하는 AI 에이전트의 비용 절감에 초점을 맞췄다.서브쿼드래틱은 2일(현지시간) 공식 블로그를 통해 독자적인 희소 어텐션 기술을 적용한 초장문 추론 모델 '서브Q 서번트(SubQ Savant)'를 공개했다.핵심은 자체 개발한 '서브쿼드래틱 희소 어텐션(SSA)' 기술이다. 기존 트랜스포머의 밀집 어텐",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "미스트랄, 자동차 충돌 예측 AI '크래스트랄' 공개...피지컬 AI로 영역 확대",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218113",
+      "published": "2026-12-04T16:20:52+00:00",
+      "excerpt": "미스트랄 AI가 자동차 충돌 시 차량의 구조적 변형을 수초 만에 예측하는 모델을 선보였다. 특히 대형언어모델(LLM)에서 확인된 스케일링 법칙이 물리 시뮬레이션에도 적용된다는 연구 결과를 바탕으로 피지컬 AI 시장으로 사업 영역을 넓히고 있다.미스트랄은 3일(현지시간) 공식 블로그를 통해 물리 시뮬레이션 특화 모델 '미스트랄 크래시 다이내믹스(Mistral Crash Dynamics)', 일명 '크래스트랄(Crashtral)'을 공개했다.산업용 AI 모델 제품군인 '포지드(Forged)'의 최신 모델이자 미스트랄의 첫 물리 기반 파",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "앤트로픽 \"삶의 만족도, AI 사용량 아닌 사용 목적과 관련\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218111",
+      "published": "2026-12-04T16:10:00+00:00",
+      "excerpt": "AI를 얼마나 많이 사용하는지보다는 어떤 목적을 가지고 사용하는지가 삶의 만족도와 관련이 있다는 연구 결과가 나왔다. 특히 18~24세 이용자는 6개월 사이 자신의 능력에 대한 자신감이 다른 연령대에 비해 크게 떨어진 것으로 나타났다.앤트로픽은 2일(현지시간) 클로드 이용자 2192명을 대상으로 실시한 'AI 사용과 삶의 질(Wellbeing and AI use)' 연구 결과를 공개했다. 연구진은 2026년 3월 설문과 인터뷰에 참여한 2192명 가운데 2026년 9월 624명을 대상으로 추적 조사를 진행했다.연구진은 삶의 만족도(",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "블랙프라이데이 AI 쇼핑 이용 급증...에이전트 결제는 0.5% 미만",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218125",
+      "published": "2026-12-04T16:06:08+00:00",
+      "excerpt": "블랙프라이데이 기간 AI를 활용한 상품 검색이 크게 늘었지만, AI 에이전트가 직접 결제한 거래의 비중은 1%에도 미치지 못한 것으로 나타났다. 빅테크가 차세대 수익원으로 주목하는 '에이전틱 커머스'가 아직 초기 단계에 머물러 있다는 것을 보여준다.CNBC는 3일(현지시간) 결제·유통업계의 집계 자료를 통해 소비자들이 AI를 활용한 상품 검색과 가격 비교에는 적극적이지만, 구매까지 맡기는 데는 소극적인 것으로 나타났다고 전했다.세일즈포스는 앞서 올해 사이버위크 전체 지출 3570억달러 중 758억달러에 AI가 영향을 미칠 것으로 전",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "EY 설문조사: 연결된 AI 에이전트 통제 체인을 갖춘 조직에서 비용 절감과 성장 재투자 보고 가능성 높아",
+      "url": "https://zdnet.co.kr/view/?no=20261204231003",
+      "published": "2026-12-04T14:10:03+00:00",
+      "excerpt": "[지디넷코리아] 조사 대상 조직 10곳 중 4곳 이상(41%)이 AI 에이전트에 중대한 비즈니스 의사결정 또는 승인 허용 거의 모든 조직(99%)이 지난 1년간 개입이나 시정 조치가 필요한 AI 에이전트 문제 또는 아차사고를 한 차례 이상 경험 에이전트의 작동을 모니터링하고 오류를 탐지 및 복구할 수 있다고 답한 조직은 6%로, 이러한 조직은 더 많은 권한을 위임하고 오류의 영향을 더 효과적으로 차단했으며 시간이나 비용 절감 성과도 더 크다고 보고 런던, 2026년 12월 3일 /PRNewswire/ -- EY가 오늘 제1회 에이전틱 AI 신뢰도 설문조사(Trust in Agentic AI survey) 결과를 발표했다. 에이전트 통제 기능을 연계한 조직은 시간이나 비용을 절감했다고 답한 비율이 높았고, 효율성 개선으로 확보한 리소스를 조직 혁신과 성장, 고객 경험 개선에 투입한다는 응답도 많았다. 이번 조사에서 에이전트 통제 체인이란 조직이 운용하는 AI 에이전트 대부분 또는 전부",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "신라면세점, 앤팀 홍보모델 발탁…글로벌 팬덤 공략",
+      "url": "https://zdnet.co.kr/view/?no=20261204193409",
+      "published": "2026-12-04T10:34:09+00:00",
+      "excerpt": "[지디넷코리아]신라면세점이 글로벌 그룹 앤팀(&TEAM)을 신규 홍보모델로 발탁하고 해외 고객과의 접점을 확대한다.신라면세점은 지난달 24일 서울 중구 장충동 신라면세점 서울점에서 앤팀과 홍보모델 위촉식을 진행하고 공식 협업을 시작했다고 4일 밝혔다.신라면세점은 글로벌 팬덤을 보유한 아티스트와의 협업을 통해 국내외 고객과의 소통을 강화하고 브랜드 경쟁력을 높인다는 전략이다.앤팀은 한국과 일본을 비롯한 아시아 지역에서 팬덤을 보유한 글로벌 그룹이다. 한국과 일본 모두에서 밀리언셀러를 기록했으며 미국 빌보드와 일본 오리콘 차트 등 글로벌 음악 시장에서도 성과를 거두고 있다. 대규모 아시아 투어와 일본 NHK의 대표 연말 음악 프로그램인 '홍백가합전' 출연 등을 통해 활동 영역을 넓히고 있다.신라면세점은 향후 앤팀과 함께 온·오프라인 마케팅 프로모션과 디지털 콘텐츠 제작, 소셜미디어(SNS) 이벤트 등 다양한 브랜드 캠페인을 전개할 예정이다.이를 통해 국내 고객뿐 아니라 해외 팬덤을 잠재",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "DomoAI 'InkoAI Agent', 노래로 뮤직비디오 만드는 스킬 출시",
+      "url": "https://zdnet.co.kr/view/?no=20261204191003",
+      "published": "2026-12-04T10:10:03+00:00",
+      "excerpt": "[지디넷코리아]싱가포르, 2026년 12월 4일 /PRNewswire/ -- 전 세계 600만 명 이상의 크리에이터가 사용하는 AI 영상 플랫폼 DomoAI가 크리에이티브 어시스턴트 'InkoAI Agent'에 뮤직비디오 스킬(Music Video Skill)을 정식 출시했다고 4일 밝혔다. 크리에이터가 자신의 음원을 업로드하면 기획부터 완성된 뮤직비디오까지 대화창 한곳에서 진행할 수 있으며, 모든 단계는 크리에이터가 직접 확인한다. 노래에 맞춰 완성하는 뮤직비디오 뮤직비디오를 만들려면 보통 스토리보드를 직접 짜고, 영상을 한 컷씩 생성한 뒤 음악에 맞춰 일일이 배치해야 한다. 뮤직비디오 스킬의 주요 기능은 다음과 같다. 힙합, 랩, K팝, 발라드 등 장르에 관계없이 어떤 노래든 뮤직비디오로 만들 수 있으며, 크리에이터가 직접 올린 음원으로 작업한다. 영상을 생성하기 전에 콘셉트, 캐릭터 및 장면을 먼저 정하고, 스토리보드를 직접 확인한 뒤 진행할 수 있다. 애니메이션부터 실사까지 ",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "인크로스 \"디지털 마케팅, AI가 추천하고 크리에이터가 확신 준다\"",
+      "url": "https://zdnet.co.kr/view/?no=20261204183831",
+      "published": "2026-12-04T09:53:47+00:00",
+      "excerpt": "[지디넷코리아]AI가 상품을 추천하고 크리에이터가 구매 확신을 더하는 디지털 마케팅 흐름이 확산할 것이라는 분석이 나왔다.인크로스는 디지털 마케팅 트렌드 2027 보고서를 발표했다고 4일 밝혔다.보고서는 2027년 디지털 마케팅 시장 주요 흐름으로 인공지능 업무 대행, 콘텐츠 독창성, 크리에이터를 통한 상품 검증, 온오프라인 융합을 꼽았다.AI 업무 대행은 일상적인 업무부터 데이터 분석과 광고 운영까지 인공지능에 맡기는 흐름이다. 소비자도 상품 검색과 추천, 예약 등을 AI에 위임하면서 브랜드 소비자 접점과 구매 과정이 달라질 것으로 예상된다.콘텐츠 독창성도 중요해진다. AI가 만든 저품질 콘텐츠가 늘어날수록 창작자 경험과 고유한 관점이 차별화 요소로 부상할 것이라는 전망이다. 이에 인스타그램은 자체 제작 콘텐츠 노출을 강화하고 있다. 네이버도 창작자의 전문성과 신뢰도를 평가해 우수 창작자를 선정하고 지원한다.소비자가 AI 상품 추천을 크리에이터 콘텐츠로 재확인하는 흐름도 확산하고 ",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "\"AIDC 세액공제, 반도체 수준으로 높여야\"",
+      "url": "https://zdnet.co.kr/view/?no=20261204172653",
+      "published": "2026-12-04T09:12:50+00:00",
+      "excerpt": "[지디넷코리아]AI 데이터센터(AIDC) 구축 경쟁이 본격화하는 가운데 한국이 투자를 유치하려면 세액공제율을 반도체 수준으로 높이고, 코로케이션 AIDC에도 지원을 확대해야 한다는 주장이 나왔다. 대규모 AIDC에 전력을 안정적으로 공급할 수 있도록 전력망 접속·운영 기준인 그리드코드를 마련해야 한다는 의견도 제기됐다.조영임 가천대 교수는 4일 국회에서 열린 ‘AIDC 투자 활성화를 위한 제도 개선과 정책지원 실효성 토론회’에서 “세계적으로 AIDC를 유치하려는 돈이 움직이고 있다”며 “한국이 AIDC 투자를 유치하기 위해 세액공제를 확대해야 한다”고 밝혔다.조 교수에 따르면 2030년까지 전 세계에 필요한 AIDC 용량은 156기가와트(GW)다. 한국도 2035년까지 18.4GW 규모의 AIDC를 구축한다는 목표를 세웠다. 세계적으로 AIDC 구축 경쟁이 본격화하고 있지만 국내 세제 지원은 반도체 등 다른 국가전략산업보다 낮은 수준이라고 지적이다.조 교수는 “한국은 AIDC가 국가",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "네이버 ‘애드부스트 쇼핑’, 전환 매출 125%↑",
+      "url": "https://zdnet.co.kr/view/?no=20261204171506",
+      "published": "2026-12-04T08:15:06+00:00",
+      "excerpt": "[지디넷코리아]네이버의 AI 기반 쇼핑 특화 광고 솔루션 '애드부스트 쇼핑'이 집행 초기 광고 전환 매출을 약 125% 높이는 등 쇼핑 사업자의 매출 성장과 비용 효율 개선에 실질적인 효과를 냈다.4일 회사에 따르면, 네이버는 이 같은 분석 결과를 담은 '네이버 애드부스트 쇼핑 효과성 리포트 2026'을 발간했다. 이번 리포트는 연세대학교 이승우 교수·건국대학교 이명구 교수 연구진이 네이버와 공동으로 수행한 연구다. 지난해 2월부터 올해 7월까지 애드부스트 쇼핑을 집행한 스마트스토어 광고주 약 2만7000개 계정의 광고 성과를 분석했다. 애드부스트 쇼핑은 상품 연동과 광고 예산 등 기본 사항만 설정하면 AI가 상품 정보와 이용자의 검색·쇼핑 맥락을 분석해 광고 소재 구성부터 노출 대상 선정, 입찰까지 최적화하는 솔루션이다.연구 결과 애드부스트 쇼핑 집행 광고주는 미집행 광고주 대비 집행 후 4주 평균 ▲광고 전환 매출 약 125% ▲구매 건수 약 29% ▲광고 노출수 약 53% ▲클",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "기술의 GAC, 세계를 잇다: 2026 글로벌 인공지능 제조전자 박람회서 세계적 수준의 GAC 스마트 제조 품질 선보여",
+      "url": "https://zdnet.co.kr/view/?no=20261204171002",
+      "published": "2026-12-04T08:10:02+00:00",
+      "excerpt": "[지디넷코리아]마카오 2026년 12월 4일 /PRNewswire/ -- 12월 3일 마카오 코타이 엑스포(Cotai Expo)에서 2026 글로벌 인공지능 제조전자 박람회(AIE 2026)가 개막했다. GAC 인터내셔널(GAC International)은 '장인정신과 기술이 만나는 곳(WHERE CRAFT MEETS TECHNOLOGY)'을 주제로 첨단 기술이 적용된 AION i60과 GAC All-New M8 PHEV L, AISTALAND GX7 이렇게 세 모델을 기술 및 에너지 생태계 전시물, GAC 브랜드 상품과 함께 선보였다. Tech GAC, Connecting the World: The 2026 Global Artificial Intelligence Manufacturing and Electronics Expo Showcases GAC's World-Class Smart Manufacturing Quality 마카오는 GAC의 핵심 거점으로 광둥-홍콩-마카오 대만구와 ",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "메타, 스마트워치 개발 재개…AI 에이전트 '뮤즈' 탑재",
+      "url": "https://zdnet.co.kr/view/?no=20261204090751",
+      "published": "2026-12-04T08:02:15+00:00",
+      "excerpt": "[지디넷코리아]메타가 스마트워치 개발 계획을 재개했다. 인공지능(AI) 에이전트 '뮤즈'를 중심으로 하드웨어 전략을 재편하면서 애플 아이폰과 유사한 형태의 기기 개발 가능성도 열어둬 주목된다.맥루머스 등 외신은 3일(현지시간) 앤드류 보스워스 메타 최고기술책임자(CTO)가 블룸버그의 팟캐스트 '파워온'에 출연해 스마트워치를 비롯해 스마트폰처럼 크고 직사각형 형태의 터치스크린을 갖춘 기기 개발을 검토할 수 있다고 밝혔다고 보도했다.보스워스 CTO는 사용자들이 더 큰 디스플레이를 원하는 이유 중 하나로 미디어 시청을 꼽으며 애플의 폴더블폰 '아이폰 듀오'를 사례로 들었다. 그는 스마트 안경이 메타의 핵심 사업 분야이지만, 휴대용 기기나 손목에 착용하는 제품을 선호하는 사용자들의 수요도 충족시키고 싶다고 설명했다.이 같은 전략은 AI 에이전트 뮤즈가 다양한 하드웨어에서 작동하도록 해 사용자들이 자신에게 적합한 방식으로 접근할 수 있도록 하는 데 초점을 맞추고 있다. 보스워스 CTO는 애플",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "정원엔시스, 김태권 대표 선임…AI·로봇 사업 강화",
+      "url": "https://byline.network/2026/12/zungwon-2/",
+      "published": "2026-12-04T09:09:39+00:00",
+      "excerpt": "정원엔시스가 김태권 이사회 의장을 대표이사로 선임했다고 4일 밝혔다. 정원엔시스는 김 대표 취임을 계기로 인공지능(AI)과 로봇 중심의 성장 전략을 강화할 방침이다. 이에 따라 정원엔시스는 각자 대표 체제로 운영된다. 김 대표는 AI 인프라·솔루션, 피지컬 AI 등 신규 사업과 전사 전략기획을 총괄한다. 한덕희 대표는 서버·스토리지 등 IT 인프라와 시스템 통합(SI), 유지보수 사업을 맡아 안정적인 실적 성장에 주력한다.",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "AI 비용이 몇 배로 늘었는데…CJ대한통운 “AI 더 쓰겠다”",
+      "url": "https://byline.network/2026/12/03_cjlogistics-2/",
+      "published": "2026-12-04T09:00:01+00:00",
+      "excerpt": "물류기업의 수익성을 개선하는 방법은 크게 두 가지입니다. 물류 서비스를 제공하고 받는 돈을 늘리거나, 서비스를 제공하는 데 드는 비용을 줄이는 것이지요. 그런데 인건비와 유류비는 계속 오르는 반면 이를 서비스 가격에 반영하기는 쉽지 않습니다. CJ대한통운의 주요 사업 중 하나인 택배도 마찬가지입니다. 이런 상황에서 CJ대한통운의 AI 비용은 계획보다 크게 불어났습니다. 내년에도 올해와 같거나 더 많은 돈을 쓸 것으로 보고 있는데요. 그래도 구 담당은 비용보다 효과가 더 크다고 판단합니다. 업무에 필요한 IT 시스템을 빠르게 개발해 쓸 수 있게 됐고, 사무·지원 업무에 필요한 자원도 크게 줄었다는 겁니다.",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "AI스페라, AI 기반 취약점 분석 솔루션 ‘크리미널 IP SBOM’ 개발 추진",
+      "url": "https://byline.network/2026/12/4-508/",
+      "published": "2026-12-04T03:18:37+00:00",
+      "excerpt": "AI스페라(대표 강병탁)가 인공지능(AI)을 활용해 소프트웨어 취약점이 실제 서비스에 미치는 영향을 분석하고 보안 패치 우선순위를 정하는 솔루션을 개발하고 있다. AI스페라(대표 강병탁)는 지난 3일 서울 종로구 KT 광화문빌딩에서 열린 ‘AI 데이터센터(AIDC) 사이버회복력 강화 기술 워크숍’에서 ‘크리미널 IP SBOM(Criminal IP SBOM)’의 개발 방향을 발표했다고 4일 밝혔다.",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "AI 시대, AWS 파트너의 변신",
+      "url": "https://byline.network/2026/12/3-498/",
+      "published": "2026-12-04T02:11:21+00:00",
+      "excerpt": "AI는 기업의 IT 시스템 구축과 운영 방식을 바꾼다. 이에 IT 서비스 산업의 사업 모델도 근본적인 변화를 맞고 있다. 투입 인력과 시간에 비례해 매출을 창출하던 사업 구조는 결과물과 비즈니스 성과에 기반한 형태로 이동하고 있다. IT 서비스 기업이 축적한 산업별 전문성과 업무 지식은 재사용 가능한 AI 에이전트와 소프트웨어 지식재산(IP)으로 발전하고 있다.",
+      "category": "news"
+    },
+    {
+      "source": "카카오 테크",
+      "title": "실시간 대화부터 긴 녹음 처리까지 지원하는 Kanana-2-audio-encoder 개발기",
+      "url": "https://tech.kakao.com/posts/851",
+      "published": "2026-12-03T15:00:00+00:00",
+      "excerpt": "안녕하세요. 카카오 Multimodal Model Training팀에서 옴니 언어모델 ‘Kanana-o’를 연구·개발하는 Jessie(이지혜)입니다. Kanana-o는 텍스트뿐 아니라 이미지와 음성을 함께 이해하고, 음성으로도 답할 수 있는 옴니 언어모델입니다. 저희 조직은 비전 인코더부터 오디오 인코더와 디코더, 언어모델까지 Kanana-o를 구성하는 모든 구성요소를 자체 기술력으로 연구개발하고 있습니다. 이번 글에서는 지난 자체 비전 인코더 개발기...",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "published": "2026-12-04T16:00:11+00:00",
+      "excerpt": "HN 598점, 댓글 408개. 토론: https://news.ycombinator.com/item?id=50762585",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "published": "2026-12-04T13:35:38+00:00",
+      "excerpt": "HN 523점, 댓글 303개. 토론: https://news.ycombinator.com/item?id=50760520",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "published": "2026-12-04T07:24:44+00:00",
+      "excerpt": "HN 389점, 댓글 301개. 토론: https://news.ycombinator.com/item?id=50757517",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "published": "2026-12-04T09:34:13+00:00",
+      "excerpt": "HN 264점, 댓글 139개. 토론: https://news.ycombinator.com/item?id=50758542",
+      "category": "community"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Agentic Geometric Perception",
+      "url": "https://huggingface.co/papers/2612.06322",
+      "published": "2026-12-02T19:00:00+00:00",
+      "excerpt": "upvotes 67. AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or thei",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "url": "https://huggingface.co/papers/2612.05524",
+      "published": "2026-12-02T19:00:00+00:00",
+      "excerpt": "upvotes 38. Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address these limitations, we introduce AnyFlow 2.0, a single-stage diffusion ",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "url": "https://huggingface.co/papers/2612.05163",
+      "published": "2026-12-02T19:00:00+00:00",
+      "excerpt": "upvotes 38. Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, c",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "url": "https://huggingface.co/papers/2612.06137",
+      "published": "2026-12-02T19:00:00+00:00",
+      "excerpt": "upvotes 28. Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts. A State Tracker incrementally summarizes confirmed history into two isola",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+      "url": "https://huggingface.co/papers/2612.06310",
+      "published": "2026-12-02T19:00:00+00:00",
+      "excerpt": "upvotes 22. Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between th",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+      "url": "https://huggingface.co/papers/2612.05986",
+      "published": "2026-12-02T19:00:00+00:00",
+      "excerpt": "upvotes 21. The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with interaction data and model capacity. Scaling from 150K to 1.2M samples ",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2611.40817",
+      "published": "2026-11-29T19:00:00+00:00",
+      "excerpt": "upvotes 19. Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding compositional representations that LLMs can directly inspect, reason over, and edit. Existing vision-to-code methods largely emphasize single-pass generation or inference-time refi",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+      "url": "https://huggingface.co/papers/2612.05233",
+      "published": "2026-12-02T19:00:00+00:00",
+      "excerpt": "upvotes 15. Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We introduce a new Continual Learning (CL) setting in which the base model is replaced mid-stream without past task data, and learning resumes. A successful upgrade achieves a compatible replacement: retaining acquired skills, improving general abilities over the old sys",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "url": "https://huggingface.co/papers/2612.02332",
+      "published": "2026-11-30T19:00:00+00:00",
+      "excerpt": "upvotes 12. We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. Together with a custom serving engine, our Sliding-And-Sawtooth Hybrid (SASH) inference maintains this two-timescale memory over arbitrarily long sessions while running in real time on a sin",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+      "url": "https://huggingface.co/papers/2612.05501",
+      "published": "2026-12-02T19:00:00+00:00",
+      "excerpt": "upvotes 12. Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a radar scenario can be specified only through that sensor. In poor visibility, the camera carries too little of the scene to specify a safety-critical event such as a truck braking 50 m ahead, and so does the radar derived from it. We",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+      "url": "https://arxiv.org/abs/2612.04372",
+      "published": "2026-12-04T05:00:00+00:00",
+      "excerpt": "Science is cumulative. The abundant results now generated by AI agents are therefore useful for the advancement of science only if they compress knowledge effectively enough to be reused in later work. Shared libraries of formal mathematics now allow us to measure the compression and reuse of mathematical results, since every theorem is built from a common set of primitives through named definitions and lemmas, and dependency among the theorems is recorded precisely through their calls to one an",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "url": "https://arxiv.org/abs/2612.04420",
+      "published": "2026-12-04T05:00:00+00:00",
+      "excerpt": "AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down when AI agents serve multiple stakeholders, interact with one another, and influence the preferences they are supposed to learn. We propose instead viewing alignment for general-purpose AI as an ongoing, resource-bounded, multi-stakeholder process of interaction, adaptation, and revision among humans and AI agents. We argue that no alignment process can sati",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "url": "https://arxiv.org/abs/2612.04441",
+      "published": "2026-12-04T05:00:00+00:00",
+      "excerpt": "At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform. Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production. Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides. In this paper, we present SkillTide, which manages th",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "url": "https://arxiv.org/abs/2612.04464",
+      "published": "2026-12-04T05:00:00+00:00",
+      "excerpt": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday buil",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+      "url": "https://arxiv.org/abs/2612.04470",
+      "published": "2026-12-04T05:00:00+00:00",
+      "excerpt": "AI agents often run in restricted sessions where some tools must stay off, like a temporary chat without memory or a read-only mode. Banning an attached tool in the prompt often causes models to refuse harmless requests or call it anyway. Silently hiding the tool leaves the model unaware of the limit, so it may confidently promise actions it cannot perform. We introduce TagOut, a training-free defense that enforces a single allowed-tool list at runtime while updating what the model sees. It drop",
+      "category": "research"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "published": null,
+      "excerpt": "(Shell, 743 stars today, total stars 339,450, forks 28,668) Skills for Real Engineers. Straight from my .agents directory.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "published": null,
+      "excerpt": "(TypeScript, 102 stars today, total stars 31,289, forks 2,550) Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "published": null,
+      "excerpt": "(TypeScript, 156 stars today, total stars 60,574, forks 4,891) Chrome DevTools for coding agents",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "published": null,
+      "excerpt": "(TypeScript, 212 stars today, total stars 125,039, forks 23,900) TradingAgents: Towards Agentic Finance Research",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending (Weekly)",
+      "title": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "published": null,
+      "excerpt": "(Python, 2,043 stars this week, total stars 45,464, forks 8,567) Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending (Weekly)",
+      "title": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "published": null,
+      "excerpt": "(Python, 4,778 stars this week, total stars 22,059, forks 3,069) AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/394017",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "qybaihe/bla",
+      "url": "https://github.com/qybaihe/bla",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/323569",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "tyr0nsur/Darner",
+      "url": "https://github.com/tyr0nsur/Darner",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/393147",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/371252",
+      "category": "repo"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "published": null,
+      "excerpt": "likes 4099, downloads 12. image-text-to-text, transformers, license:apache-2.0",
+      "category": "model"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "published": null,
+      "excerpt": "likes 1355, downloads 0. image-text-to-text, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0",
+      "category": "model"
+    },
+    {
+      "source": "Claude Code",
+      "title": "Claude Code v2.1.337 릴리스",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "published": "2026-12-04T19:25:32+00:00",
+      "excerpt": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugin install <git address> in the terminal: type or paste a git@ , https:// or owner/repo address to install a plugin and use it right away Added picture cards for mods: in the terminal, a Button can hold Box and Image elements as one control Added built_in to the MCP server details that hooks receive: Claude Desktop sets it",
+      "category": "repo"
+    },
+    {
+      "source": "Hugging Face Transformers",
+      "title": "Hugging Face Transformers v5.26.0 릴리스",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+      "published": "2026-12-04T12:19:57+00:00",
+      "excerpt": "New Model additions Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, Qwen4ForCausalLM handles text generation, and Qwen4ForConditionalGeneration handles image and video inputs. The documentation shows usage with the Qwen/Qwen4-27B checkpoint. Links: Documentation Add qwen4 ( #51678 ) by @vasqu in #51678 Qwen4 MoE Qwen4 MoE uses the mixture-of-experts and per-layer em",
+      "category": "repo"
+    }
+  ]
+}
