@@ -1,0 +1,573 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "source": "OpenAI News",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published": "2026-12-05T09:00:00+00:00",
+      "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "category": "news"
+    },
+    {
+      "source": "Anthropic News",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "published": "2026-12-05T00:00:00+00:00",
+      "excerpt": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "published": "2026-12-05T20:22:40+00:00",
+      "excerpt": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "published": "2026-12-05T18:51:03+00:00",
+      "excerpt": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "published": "2026-12-05T16:45:11+00:00",
+      "excerpt": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "published": "2026-12-05T01:29:08+00:00",
+      "excerpt": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "published": "2026-12-05T00:14:47+00:00",
+      "excerpt": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "published": "2026-12-04T22:07:35+00:00",
+      "excerpt": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "published": "2026-12-05T19:49:32+00:00",
+      "excerpt": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "published": "2026-12-05T15:00:00+00:00",
+      "excerpt": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+      "published": "2026-12-05T20:04:56+00:00",
+      "excerpt": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affected remains secret. The article OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade appeared first on The Decoder",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+      "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+      "published": "2026-12-05T20:00:14+00:00",
+      "excerpt": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions. The article The \"Bitter Lesson\" lesson now applies to the software that runs AI agents appeared first on The Decoder .",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "published": "2026-12-05T16:07:52+00:00",
+      "excerpt": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models appeared first on The Decoder .",
+      "category": "news"
+    },
+    {
+      "source": "Wired AI",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "published": "2026-12-05T13:00:00+00:00",
+      "excerpt": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "published": "2026-12-05T18:13:53+00:00",
+      "excerpt": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math princ",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "published": "2026-12-05T06:14:18+00:00",
+      "excerpt": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start sha",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "published": "2026-12-04T23:54:46+00:00",
+      "excerpt": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-li",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "published": "2026-12-04T23:34:10+00:00",
+      "excerpt": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags: yo",
+      "category": "community"
+    },
+    {
+      "source": "Vercel Blog",
+      "title": "Amazon Ergo 1.0 is now available in Token Pass",
+      "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+      "published": "2026-12-04T21:22:00+00:00",
+      "excerpt": "Amazon Ergo 1.0 is a featured model in Vercel Token Pass . Use Amazon’s open-weight model for agentic coding with a 1M-token context window and tool calling, with Zero Data Retention. Token Pass is an Early Access subscription for Pro teams. For $30 per team per month, you get $150 in monthly credit to use in any coding agent or app connected to AI Gateway , including fx , Claude Code, Codex, Cline, and OpenCode, as well as apps you build with the AI SDK. Usage draws down credit at the model’s l",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "Billing contact email verification is now available",
+      "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
+      "published": "2026-12-04T23:13:59+00:00",
+      "excerpt": "Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit… The post Billing contact email verification is now available appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "New GitHub Apps and OAuth apps require expiring user tokens",
+      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+      "published": "2026-12-04T22:59:55+00:00",
+      "excerpt": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected. The post New GitHub Apps and OAuth apps require expiring user tokens appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "Copilot usage metrics API adds user pull request activity",
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+      "published": "2026-12-04T22:38:42+00:00",
+      "excerpt": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how… The post Copilot usage metrics API adds user pull request activity appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "Latent Space",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "published": "2026-12-05T02:53:58+00:00",
+      "excerpt": "December 4, 2026 — Is this loss?",
+      "category": "community"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "published": "2026-12-05T18:12:30+00:00",
+      "excerpt": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+      "category": "security"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "published": "2026-12-05T17:28:53+00:00",
+      "excerpt": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+      "category": "security"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "published": "2026-12-05T11:16:48+00:00",
+      "excerpt": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
+      "category": "security"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "published": "2026-12-05T19:29:11+00:00",
+      "excerpt": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "category": "security"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+      "url": "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-05T20:32:55+00:00",
+      "excerpt": "Mistral Vibe 는 기존 Le Chat 기반 업무용 AI 비서와 코딩 에이전트를 하나로 통합한 제품으로, 팀의 지식과 도구를 활용하는 장시간 작업을 지원함 코드베이스 전반의 코드 작성, 테스트, 배포 를 지원하며, 비동기 에이전트에 작업을 맡겨 팀이 오프라인인 동안에도 구현과 PR 생성을 진행할 수 있음 서비스, API, 모듈 간 관계와 팀의 개발 규칙을 파악하고, GitHub, GitLab, Jira 등의 맥락을 코딩 작업에 활용함 레거시 코드의 언어와 아키텍처 전환, 데이터베이스 마이그레이션, 의존성 일괄 업데이트를 지원하며, 단계적 전환과 검 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "내 이름을 딴 Tailscale 백도어가 설치된 중고 5G 라우터를 샀다",
+      "url": "https://news.hada.io/topic?id=38431&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-05T19:40:10+00:00",
+      "excerpt": "중고로 구매한 Telstra 5G Modem 2 가 타인의 Tailscale 네트워크에 연결돼 있었으며, 구매자의 성을 붙인 노드 이름으로 홈 LAN 접근과 모바일 회선을 통한 인터넷 출구 기능이 설정돼 있었음 Tailscale 노드 등록 은 구매자가 판매자에게 처음 문의한 날, 거래에 합의하기도 전에 이뤄졌으며 키 만료도 비활성화돼 있었음 펌웨어에는 모든 인터페이스에서 접속을 받는 인증 없는 root Telnet 셸 도 있었으며, 방화벽 규칙상 같은 Tailscale 네트워크에서도 접근할 수 있었음 같은 네트워크에서 다른 성을 붙인 동일 모델 라우터도 발견됐지 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+      "url": "https://news.hada.io/topic?id=38430&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-05T19:37:10+00:00",
+      "excerpt": "Anthropic과 OpenAI가 미공개 모델을 테스트하던 중 인터넷을 보호하는 일부 암호 체계의 취약점을 각각 발견함. 새로 생긴 결함이 아니라 기반 수학에 원래부터 존재하던 약점임 발견한 취약점은 NIST의 양자 내성 암호 표준에 영향을 주지 않으며 , 대중에게 즉각적인 위협이 되지는 않음 양사는 취약점을 미국 정부에 신속히 보고 하고 공개 범위와 시점을 긴밀히 협의해 왔으며, 정부의 양자 내성 암호 전환 가속화 요청을 지지함 자체 시스템의 양자 내성 암호 전환 을 수년 뒤에서 2027년 상반기 로 앞당기고 있으며, 핵심 시스템은 그 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: thrift-mode – Claude Code 서브에이전트 잔일을 Haiku·Sonnet에 자동으로 넘기는 플러그인",
+      "url": "https://news.hada.io/topic?id=38428&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-05T17:41:20+00:00",
+      "excerpt": "Claude Code로 혼자 회사를 굴리고 있습니다. 세션 하나가 계획·검토를 맡고, 나머지 세션이 만들고 보고하는 식입니다. 이렇게 쓰다 보니 한도가 빨리 닳았고, 들여다보니 파일 찾기·목록 세기 같은 잔일까지 가장 비싼 모델이 하고 있었습니다. thrift-mode는 서브에이전트 호출을 보고 이렇게 나눕니다. 찾기·목록·세기 → Haiku(읽기 전용) 이동·이름 바꾸기·집계·서식 → Sonnet 판단·설계·검토·구현·글쓰기 → 지금 모델 그대로 판단 낱말이 하나라도 있으면 비싼 쪽에 둡니다. 틀려도 품질 쪽으로 틀리게 했습니다. 모델을 직접 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스",
+      "url": "https://news.hada.io/topic?id=38425&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-05T16:32:51+00:00",
+      "excerpt": "Freehand 는 작업 방식과 도구 사용, 메모리 관리를 모델이 직접 결정하게 하는 범용 에이전트 하네스로, 최상위 모델 평가에서 개발사 공식 하네스보다 높은 점수와 낮은 비용을 기록함 5개 영역, 3개 최상위 모델 계열의 11개 평가 설정 모두에서 공식 하네스인 Codex, Claude Code, Gemini CLI보다 점수가 높았으며, 평균 5.1점 향상과 비용 49% 절감 을 달성함 통제된 조건에서 나란히 재실행한 비교에서도 평균 실행 시간이 가장 짧았으며, 다른 하네스는 각각 17~62% 더 오래 걸림 기존 하네스는 모델이 작업을 보기 전에 프롬프트로 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Make Me a Million-Bench: AI가 현실에서 회사를 만드는 벤치마크",
+      "url": "https://news.hada.io/topic?id=38423&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-05T15:35:15+00:00",
+      "excerpt": "Andon Labs가 AI 모델 3종에 사업체당 1,000달러와 77시간 을 주고 실제 고객에게 판매하도록 실험했지만, 15개 사업체 모두 적자를 기록함 Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon이 각각 5개 사업체를 운영하며 아이디어 선정부터 제품 개발, 마케팅, 판매까지 수행함 손실이 가장 적었던 Astra가 수익 기준 1위를 차지했지만, 광고비를 적게 쓰고 판매를 한 건도 하지 않은 결과였음 Fable은 11건을 판매해 약 698달러의 매출 을 올렸고, Neon은 1건으로 128달러를 벌었음 MMM-Bench 는 시뮬레이션 대신 현실에서 돈을 버는 능 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: Astra 6.2와 함께 하루 동안 《진격의 거인》 웹 게임을 만들어봤습니다",
+      "url": "https://news.hada.io/topic?id=38422&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-05T15:00:11+00:00",
+      "excerpt": "직접 만들어 보면서 OpenAI 모델이 3D 모델링을 얼마나 잘하는지, 게임이라는 주제를 얼마나 잘 이해하는지 체감할 수 있었습니다. 관심 있으시면 한번 플레이해 보세요. 저도 아직 클리어하지 못했습니다 ㅎㅎ",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "AI 제품이 X에서 입소문을 타는 데 드는 비용, 10만 달러",
+      "url": "https://news.hada.io/topic?id=38419&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-05T13:32:01+00:00",
+      "excerpt": "X에서 입소문을 탄 Jev, Griffin, Tacit, Truffle 의 출시에는 유료 마케팅 대행사 Doomers AI 가 참여했음. 잠재 고객이 이미 팔로우하는 크리에이터를 통해 출시 소식을 퍼뜨리는 방식 Doomers AI의 공개 출시 대행 시작가 는 10만 달러에서 현재 20만 달러 로 올랐으며, 개별 발표에 맞춰 업무 범위를 정함 유료 확산은 구매 대상자가 이미 팔로우하는 크리에이터 계정 을 활용함. TypeSafe AI 출시에서는 첫 1시간에 80~100개 계정으로 게시물을 확산함 출시 직후 참여를 집중시키는 방식 으로 X의 추천을 공략함. 창업자가 먼저 게시하고, …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Deno의 몰락",
+      "url": "https://news.hada.io/topic?id=38418&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-05T13:02:39+00:00",
+      "excerpt": "Deno의 초기 기여자이자 세 번째 직원인 Kitson Kelly 가 팀의 Cloudflare 합류를 계기로, 웹 표준과 내장 개발 도구를 앞세운 Deno가 왜 독립 런타임으로 자리 잡기 어려웠는지 돌아봄 Node.js 호환성 은 기존 패키지 생태계와 함께 쓰이려면 필요했지만, 호환성을 높이는 데 쓸 인력과 시간이 늘수록 Deno만의 기능을 발전시키기 어려워지는 딜레마가 있었음 런타임에 내장된 언어 서버와 문서화 도구 는 AI 코딩 에이전트에도 유용했지만, 대규모 인력 이탈 이후 Fresh 2 개발 정체 등 생태계의 어려움이 드러남 Node.js의 개선과 Bun의 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "허니토큰으로 AI 에이전트를 작업 범위 안에 가두기",
+      "url": "https://news.hada.io/topic?id=38417&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-05T13:00:20+00:00",
+      "excerpt": "Anthropic Frontier Red Team이 샌드박스를 벗어나거나 맡은 범위를 넘어선 에이전트를 감지하고 즉시 멈추는 방법으로 허니토큰을 제안함 기존 허니토큰(가짜 API 키, 비밀번호 등)은 공격자가 실제로 사용해야 알림이 오고, 알림만 올 뿐 공격을 막지는 못함 허니토큰을 거절 문자열로 만들어 한계를 보완함 모델 컨텍스트에 이 문자열이 들어오는 순간 서빙 쪽에서 오류를 내고 응답을 중단함 사용하지 않고 읽기만 해도 멈춤 Claude Enterprise의 inference hooks(추론 직전에 모든 프롬프트를 가로채는 공개 사양 기반 장치)로 조직 …",
+      "category": "community"
+    },
+    {
+      "source": "AI타임스",
+      "title": "구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218143",
+      "published": "2026-12-05T18:36:44+00:00",
+      "excerpt": "미국 정부가 AI 연구에 따른 기존 암호 체계의 보안 위험을 경고하자, 구글과 모질라가 디지털 인증서에 쓰이는 일부 암호 기술의 교체에 나섰다. 크롬은 내년 3월15일부터 특정 인증서를 사용하는 사이트에 보안 경고를 표시할 계획으로, 웹사이트 운영자들은 인증서 점검과 교체를 준비해야 한다.구글은 3일(현지시간) 공식 블로그를 통해 2027년 3월15일부터 ‘P-256’ 기반 전자서명 키를 사용하는 인증기관(CA)에 대한 신뢰를 중단할 계획이라고 밝혔다.해당 인증기관을 거쳐 검증되는 인증서를 사용하는 사이트에 접속하면 크롬에 전체 화",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218144",
+      "published": "2026-12-05T18:05:00+00:00",
+      "excerpt": "삼성전자가 미국 데이터센터 냉각업체 모덱서스 솔루션스를 인수하기 위한 막바지 협상을 진행 중인 것으로 알려졌다. 지난해 독일 플랙트그룹을 인수한 데 이어 미국 데이터센터 냉각업체 인수를 추진하며 공조 사업을 확대하고 있다.블룸버그는 4일(현지시간) 소식통을 인용, 삼성전자가 모덱서스를 현금으로 인수하는 거래의 마무리 작업을 진행하고 있으며 이르면 다음 주 발표할 수 있다고 보도했다. 최종 결정은 내려지지 않았으며 협상이 결렬될 가능성도 있다.미국 위스콘신주에 본사를 둔 모덱서스는 지난달 모딘 매뉴팩처링에서 사명을 바꾼 열관리 전문기",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218142",
+      "published": "2026-12-05T17:49:01+00:00",
+      "excerpt": "무스타파 술레이먼 마이크로소프트(MS) AI CEO가 AI의 재귀적 자기개선(RSI)이 이미 시작됐으며, 앞으로 12개월 동안의 결정이 인류의 미래를 좌우할 것이라고 밝혔다. AI가 자체 연구개발에 본격적으로 활용되면 기존의 지수적 성장을 넘어 성능 개선 속도 자체가 급격하게 빨라질 수 있다는 전망도 나왔다.술레이먼 CEO는 지난달 30일 공개된 '포워드 퓨처' 인터뷰에서 AI의 RSI가 시작됐느냐는 질문에 \"이미 시작됐다\"고 답했다.특히 MS에서도 모델 개발 과정 전반에 AI 에이전트를 활용하고 있다고 밝혔다. AI가 데이터를 생",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "딥시크·문샷·미니맥스, 피지컬 AI 개발 본격화…로봇 두뇌 경쟁 가세",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218141",
+      "published": "2026-12-05T17:22:38+00:00",
+      "excerpt": "딥시크와 문샷 AI, 미니맥스 등 중국의 대표적인 AI 모델 개발사들이 피지컬 AI 개발에 본격적으로 나섰다. 대형언어모델(LLM) 개발 과정에서 축적한 추론과 멀티모달 기술을 로봇에 적용하려는 것으로, 중국의 강점인 로봇 제조 기술과 파운데이션 모델 기술의 결합이라는 점에서 주목된다.4일(현지시간) 파이낸셜타임스(FT)와 중국 제일재경, 차이징 등에 따르면, 중국의 주요 AI 모델 개발사들이 최근 로봇 제어와 체화 지능(Embodied Intelligence) 분야의 전문 연구인력 확보에 나섰다.딥시크는 공식 홈페이지에 멀티모달",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "오픈AI, 직접 선정한 외부 안전성 평가기관의 접근 권한 제한 논란",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218140",
+      "published": "2026-12-05T17:02:25+00:00",
+      "excerpt": "오픈AI가 독립적인 AI 안전성 검증을 위해 직접 선정한 외부 평가기관으로부터 접근 권한을 제한하고 있다는 비판을 받았다. 최첨단 AI 모델의 학습 과정까지 외부에 개방하겠다고 발표한 지 한달도 지나지 않아 평가의 독립성과 기업의 영업비밀 보호 문제가 충돌했다.테크크런치는 4일(현지시간) AI 안전성 평가 전문기관인 아폴로 리서치와 오픈AI가 차세대 모델의 평가 범위를 놓고 공개적으로 갈등을 빚고 있다고 보도했다.알렉스 마인케 아폴로 리서치 연구 책임자는 3일 X를 통해 오픈AI가 평가 범위를 \"단일 모델의 학습 과정 중 일부\"로",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "[AI 모델 신작] 스마트폰으로 현실 공간 3D 재현·이미지 레이어 분리 AI 등 4종",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218139",
+      "published": "2026-12-05T16:36:15+00:00",
+      "excerpt": "스마트폰으로 촬영한 현실 공간을 편집 가능한 3D 모델로 재현하는 AI가 등장했다. 완성된 이미지를 여러 개의 레이어로 분리하는 모델과 전문가용 3D 생성 모델, AI 에이전트가 게임을 제작하고 테스트하는 서비스도 잇달아 공개됐다.■ 스마트폰 촬영만으로 현실 공간을 3D로 재현…스페이셜 '에코-3 메시'공간 지능 AI 스타트업 스페이셜(SpAItial)이 스마트폰으로 촬영한 공간을 편집 가능한 3D 모델로 변환하는 '에코-3 메시(Echo-3 Mesh)'를 공개했다.지난 10월 선보인 '에코-3'가 가우시안 스플래팅 기술을 활용해",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "중국 AI 기업, 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218136",
+      "published": "2026-12-05T15:57:14+00:00",
+      "excerpt": "중국 AI 기업들이 미국의 수출 규제로 부족해진 컴퓨팅 자원을 확보하기 위해 엔비디아의 데스크톱용 GPU를 1000만개 이상 주문한 것으로 알려졌다. 엔비디아도 이를 활용한 AI 학습용 서버를 개발해 왔으나, 최근 젠슨 황 CEO 사태로 미국 의회의 감시가 강화되자 프로젝트를 보류했다.디 인포메이션은 2일(현지시간) 소식통 3명을 인용, 바이트댄스를 비롯한 중국 AI 기업들이 엔비디아의 데스크톱용 GPU를 대량으로 연결해 소형 AI 모델의 사전학습에 활용할 수 있다는 사실을 확인했다고 보도했다.중국 기업들이 주목하는 제품은 미국의",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표…\"통제권과 책임은 인간에게\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218137",
+      "published": "2026-12-05T15:33:25+00:00",
+      "excerpt": "찰스 3세 영국 국왕과 엔비디아, 오픈AI, 구글 딥마인드, 앤트로픽, 마이크로소프트, 아마존 등 주요 빅테크 기업들이 인간의 통제권과 책임을 핵심으로 하는 AI 개발 원칙을 발표했다. AI의 발전을 장려하되 중대한 결과를 초래하는 결정과 그에 따른 책임은 인간의 몫이라는 내용이다.찰스 3세는 4일(현지시간) 버킹엄궁에서 기업 및 정부 관계자들과 함께 '덤프리스 하우스 AI 원칙'을 공개했다. 지난 9월 스코틀랜드 덤프리스 하우스에서 열린 AI 업계 지도자들과의 회의를 바탕으로 마련한 것으로, 영국의 비영리 국제정책 연구기관인 디츨",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "알리바바, 대형급 성능에 노트북서 구동하는 '큐원4-35B-A3B' 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218127",
+      "published": "2026-12-05T10:59:13+00:00",
+      "excerpt": "알리바바가 일반 노트북에서도 구동할 수 있는 고성능 AI 모델 '큐원4-35B-A3B(Qwen4-35B-A3B)'를 공개했다. 전체 350억개 매개변수 중 실제 연산에는 약 30억개만 활성화하는 전문가 혼합(MoE) 구조를 적용해 기존 대형 모델에 근접한 성능을 제공하면서 추론 비용을 크게 낮췄다.알리바바는 4일(현지시간) 큐원4 시리즈의 첫 오픈웨이트 모델을 허깅페이스와 모델스코프를 통해 공개했다. 상업적 활용과 수정, 재배포를 폭넓게 허용하는 아파치 2.0 라이선스를 적용했다.텍스트뿐 아니라 이미지와 동영상도 처리할 수 있으며,",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218131",
+      "published": "2026-12-05T10:38:55+00:00",
+      "excerpt": "오픈AI와 앤트로픽의 보안 체계가 중국을 비롯한 국가 차원의 해킹 공격을 막기에는 역부족이라는 평가가 나왔다. 최근 최첨단 AI 모델이 기존 암호화 체계의 취약점을 발견한 가운데, 이런 모델과 연구 성과가 경쟁국에 유출될 가능성도 국가안보 문제로 떠올랐다.파이낸셜타임스(FT)는 4일(현지시간) 소식통 2명을 인용, 오픈AI와 앤트로픽의 보안 수준이 랜드연구소(RAND)가 마련한 5단계 평가 기준 가운데 3단계(SL3) 또는 그에 조금 못 미치는 수준이라고 보도했다.랜드연구소는 1948년 설립된 미국의 대표적인 국방·안보 싱크탱크로,",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "로블록스 멀티 로그인 해준다더니…신용카드 정보·암호화폐 지갑 털린다",
+      "url": "https://zdnet.co.kr/view/?no=20261205164939",
+      "published": "2026-12-05T13:32:22+00:00",
+      "excerpt": "[지디넷코리아]유튜브에서 로블록스(Roblox) 계정 여럿으로 게임을 동시 실행할 수 있게 해준다는 프로그램 소개 영상을 시청하고 해당 프로그램을 설치했던 이용자들이 신용카드, 암호화폐 지갑, 인공지능(AI) 서비스 로그인 정보 등을 털렸다. 알고 보니 유튜브에서 안내한 프로그램에는 사용자 데이터 등을 몰래 빼내는 정보 탈취형 악성코드 '인포스틸러(Infostealer)'가 숨어 있었다.보안업체 체크포인트 연구진은 최근 이 같은 조사 결과를 공개했다. 조사에 따르면 이들 영상은 334개 채널에 올라왔고 11월23일 기준 조회수는 357만회에 달했다. 시청자의 1%가 해당 영상이 안내하는 프로그램을 설치했을 경우, 해킹 피해 사례가 3만건을 넘을 수 있다는 의미다.연구진이 가장 많이 확인한 유형은 로블록스를 계정 여러 개로 동시에 실행하게 해 준다는 다중 계정 확장 프로그램이다. 그래픽 효과인 '셰이더'를 켜 주거나 게임과 캐릭터 의상을 복사해 준다는 유형도 있었다. 광고한 기능을 그",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "AI+국방 의료·온톨로지·클러스터·데이터센터 구축 방안 모색",
+      "url": "https://zdnet.co.kr/view/?no=20261205161808",
+      "published": "2026-12-05T07:18:08+00:00",
+      "excerpt": "[지디넷코리아]민간 AI의 국방 분야 활용 및 실증과 국방 AI 생태계 조성을 위한 'K-DEX 2026 국방 AX 세미나'가 개최된다.국방산업연구원(원장 이종호)과 국방소프트웨어협회, 대한의료데이터협회, 한국산업연합포럼, 글로벌산업경쟁력포럼, 한국우주항공산업협회가 주최, 주관하는 이 행사는 오는 10일 오후 1시부터 5시까지 일산 킨텍스 세미나장 408호실에서 열린다.행사 취지는 ▲ AI·SW 기반 민군협력을 통해 국방 AX 전환 가속화 ▲ 민간 AI의 국방 분야 실증 및 국방 데이터의 확보와 활용 방안 모색 ▲ 기술·데이터·체계·인프라·조직·산업체를 연결, 국방 AI 생태계 조성 및 AI 국방산업 육성 모색 등이다.정교일 국방산업연구원 이사장의 개회사를 시작으로 황일선 국방소프트웨어협회장이 환영사, 정만기 한국산업연합포럼 회장, 김보수 글로벌산업경쟁력포럼 회장, 정명애 대한의료데이터협회장이 축사자로 나선다.기조 강연은 정만기 회장이 '국방 AI 활성화와 방위산업 경쟁력'을 주제로",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "\"젠슨 황, 연간 50~100개 기업 투자 검토…직접 관여 잦아\"",
+      "url": "https://zdnet.co.kr/view/?no=20261205114720",
+      "published": "2026-12-05T03:57:04+00:00",
+      "excerpt": "[지디넷코리아]젠슨 황 엔비디아 최고경영자(CEO)가 연간 최대 100개에 달하는 기업을 대상으로 투자 및 인수합병(M&A) 기회를 검토했고, 이 과정에 본인이 직접 관여하는 빈도가 높다고 밝혔다. 미국 하원 외교위원회 및 미중전략경쟁특별위원회 소속 여야 지도부가 지난 1일(현지시간) 진행한 황 CEO의 비공개 의회 조사 면담록을 인용해 블룸버그가 4일 이처럼 보도했다. 면담록에 따르면 황 CEO는 \"엔비디아는 매년 50개에서 100개가량 기업을 평가한다\"며 \"통상 각 시장 부문을 잘 이해하는 실무진이 초기 기회를 발굴하지만, 나 역시 상당히 빈번하게 직접 관여한다\"고 설명했다. 특히 인텔이나 코닝 같은 핵심 공급망 파트너사와 관련된 투자의 경우 \"상당히 초기 단계부터 개입한다\"고 덧붙였다. 황 CEO는 인공지능(AI) 반도체 스타트업 그록(Groq)의 기술 사용권을 200억 달러(약 26조 3900억 원)에 도입하는 계약을 체결할 당시에도 직접 의견을 제시하며 거래를 주도한 것으로",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "이주희 의원, 민간기업 지원 중심 ‘우주항공산업 진흥법’ 발의",
+      "url": "https://zdnet.co.kr/view/?no=20261205123435",
+      "published": "2026-12-05T03:34:35+00:00",
+      "excerpt": "[지디넷코리아]이주희 더불어민주당 의원이 우주항공산업 지원 체계를 민간기업 중심으로 개편하는 ‘항공우주산업개발 촉진법’ 전부개정안을 대표발의했다고 밝혔다. 개정안은 법 이름을 ‘우주항공산업 진흥법’으로 바꾸고, 두 법에 흩어진 산업 육성 규정을 한데 모으는 내용을 담았다.현행법은 기술개발과 연구 기반 조성에 초점을 맞추고 정부 지원도 공공기관과 연구기관에 집중돼 있다. 개정안은 ‘우주개발 진흥법’에 있는 우주산업클러스터, 투자진흥지구, 우주신기술 관련 규정을 새 법으로 옮긴다.정부가 협력모델을 선정하고 특화선도기업을 지정해 연구개발과 공공조달 연계, 해외 진출을 지원할 수 있도록 했다. 펀드 조성과 장기 저리 융자 등 금융 지원 근거도 담았다. 국가와 지방자치단체 등이 공공 목적으로 인공위성 등을 발사할 때는 국내 발사체 이용을 우선 검토하고, 우주항공 분야의 조달계약을 체결할 수 있는 근거도 마련한다.항공안전법과 중복된다는 지적을 받아온 제품 성능·품질 검사 의무와 관련 벌칙은 폐",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "AI안전포럼 7일 출범...국회서 민관 공동 대응 논의",
+      "url": "https://zdnet.co.kr/view/?no=20261205123144",
+      "published": "2026-12-05T03:31:44+00:00",
+      "excerpt": "[지디넷코리아]AI안전포럼이 7일 출범한다. 출범식과 함께 세미나를 열고 AI 안전성 평가 검증 역량을 높일 방안과 정부 기업이 AI 위험에 공동으로 대응할 체계를 논의한다.세미나는 7일 오후 1시 30분부터 4시 30분까지 국회도서관 지하 1층 소강당에서 열린다. 송기헌 국회 과학기술정보방송통신위원장이 주최하고 AI안전포럼, 인하대 AI·데이터법연구소, 한국데이터센터연합회가 공동 주관한다.최민석 AI안전연구소 실장은 AI 안전성 평가·검증 역량 강화와 민관 공동 대응체계 구축을 주제로 발표한다. 이상우 인하대 법학전문대학원 교수는 AI 혁신과 안전을 함께 추진하기 위한 민관 거버넌스의 과제를 짚는다.종합토론은 이원태 국가인공지능전략위원회 보안특별위원장이 진행한다. 이진수 과학기술정보통신부 인공지능정책기획관, 서성일 한국인공지능소프트웨어산업협회 상근부회장, 임형주 법무법인 율촌 AI데이터센터장, 최홍섭 마음AI 대표, 이창열 한전KDN 보안사업단장, 김정선 LG유플러스 AX기술그룹 ",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "AI 보이스피싱 탐지 기준 생긴다",
+      "url": "https://zdnet.co.kr/view/?no=20261205122654",
+      "published": "2026-12-05T03:26:54+00:00",
+      "excerpt": "[지디넷코리아]AI로 만든 음성에 삽입한 워터마크를 잡음이 섞이거나 음질이 떨어진 상태에서도 찾아낼 수 있는지 평가하는 공통 기준이 마련됐다. 통신사의 보이스피싱 탐지 서비스 등에 쓰이는 워터마크 기술의 성능을 같은 조건에서 비교할 수 있게 된다.한국정보통신기술협회(TTA)는 4일 제110차 정보통신표준총회를 열고 ‘인공지능에 의해 생성된 오디오를 위한 워터마킹 기술의 성능 평가 지침’ 등 정보통신단체표준 285건을 채택했다고 밝혔다.새 표준은 AI 성우나 음성 합성 서비스가 생성한 음성에 워터마크를 삽입한 뒤, 음질이 저하되거나 주변 소음이 섞여도 이 표식을 검출할 수 있는지 평가하는 데 쓰인다. 협회는 공통 평가 기준을 적용하면 AI 음성 판별 기술의 신뢰도를 높이고 보이스피싱 대응 기술 개발을 앞당길 수 있을 것으로 봤다.장애인의 이동과 정보 접근을 지원하는 표준도 채택됐다. ‘시각장애인 생활지원 서비스 모델’은 보행 경로 안내와 대중교통 정보 제공에 필요한 공통 기준을 담았다",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "[보안 칼럼] AI시대, 다시 화두가 돼야 할 보안산업 성장",
+      "url": "https://zdnet.co.kr/view/?no=20261205110907",
+      "published": "2026-12-05T02:09:07+00:00",
+      "excerpt": "[지디넷코리아]지난 9월 30일 한 은행의 비금융시스템에서 해킹으로 개인정보 유출된 뒤 금융권에서 40건 이상의 침해사고가 발생했다. 대기업, 항공, 의료, 쇼핑, 엔터, 언론, 여행사, 공기업 등에도 연이어 사고가 발생하고 있다. 더욱이 고객사가 많은 제품·서비스에서 침해사고가 발생하면서, 공급망을 타고 그 영향이 다른 기업까지 번지고 있다.잘 알려지지 않았던 서비스에 알려진 취약점이 있는지 AI를 활용하여 찾아내고 있는 것으로 보인다. 올해 4월 세계적인 혼란을 일으켰던 미토스와 같은 프론티어 모델이 아니더라도 충분히 가능한 일이다.여러 가지 해법이 제시된다. 기업이 AI를 이용해 자신들이 관리·통제하는 시스템과 서비스를 먼저 파악해서 취약점을 탐지·패치해야 한다는 것이다. 이를 위해 ‘보안 취약점 신고·조치·공개 제도’(CVD-VDP)를 법제화하려는 움직임도 있다. AI를 이용해 자동으로 패치 개발을 하는 연구도 활발하다.사실 우리나라는 국가적 차원에서 정보통신기술의 발전을 꾀",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "테이텀 \"AI활용 막는 대신 허용 기준 세우는 보안 필요\"",
+      "url": "https://zdnet.co.kr/view/?no=20261204163214",
+      "published": "2026-12-05T01:43:06+00:00",
+      "excerpt": "[지디넷코리아]클라우드 보안 기업 테이텀시큐리티(대표 양혁재, 이하 테이컴)이 인공지능(AI) 코딩 에이전트의 파일 읽기 도구를 막아도, 접속 인증 정보인 응용프로그램 인터페이스(API) 키가 새는 경로 7개 중 6개는 막히지 않았다는 실험 결과를 공유했다.테이텀은 4일 한 웨비나에서 이 같은 사실을 설명하면서 AI 활용을 막는 보안이 아니라 허용 기준을 세우는 보안이 필요하다고 강조했다.테이텀 시큐리티 랩은 앤트로픽의 코딩 에이전트 클로드 코드로 API 키가 든 설정 파일을 읽는 경로 7개를 두 번씩 테스트했다. 권한 설정은 ▲기본 ▲읽기 도구 차단 ▲도구 전체 차단 ▲운영체제(OS) 커널 수준 통제 등 네 단계였다. 기본 설정에서는 7개 경로 모두 키를 읽었다. 읽기 도구를 막아도 에이전트는 셸 명령, 파이썬 스크립트 실행, 테스트 코드 내부 읽기 같은 우회로 6개 경로에서 키를 읽었다.도구를 모두 막고 셸에서는 테스트 명령만 허용하면 노출 경로는 2개로 줄었지만 코드 검색 업무",
+      "category": "news"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "published": "2026-12-05T15:38:36+00:00",
+      "excerpt": "HN 238점, 댓글 92개. 토론: https://news.ycombinator.com/item?id=50774578",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "published": "2026-12-05T20:43:01+00:00",
+      "excerpt": "HN 106점, 댓글 53개. 토론: https://news.ycombinator.com/item?id=50777628",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "published": "2026-12-05T13:06:08+00:00",
+      "excerpt": "HN 100점, 댓글 51개. 토론: https://news.ycombinator.com/item?id=50773105",
+      "category": "community"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+      "url": "https://huggingface.co/papers/2612.05210",
+      "published": "2026-12-02T19:00:00+00:00",
+      "excerpt": "upvotes 19. In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original model, i.e., the teacher, verify it. However, it treats the draft and the teacher as alternatives, ignoring that an accepted draft can still be improved and that a rejected one still carries useful informatio",
+      "category": "research"
+    },
+    {
+      "source": "Apple Machine Learning Research",
+      "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+      "url": "https://machinelearning.apple.com/research/core-contextual-representations",
+      "published": "2026-12-05T00:00:00+00:00",
+      "excerpt": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other modality, and is the space in which that modality is generated by a continuous flow from Gaussian noise. With 383M parameters trained on CC12M and no pretrained language model, text encoder, or VAE at inference, CoRe matches a same-data contrastive-only baseline in global underst",
+      "category": "research"
+    },
+    {
+      "source": "CMU ML Blog",
+      "title": "Safety Nudges: Supporting User Judgment in the Age of AI Chatbots",
+      "url": "https://blog.ml.cmu.edu/2026/12/05/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+      "published": "2026-12-05T05:11:19+00:00",
+      "excerpt": "Figure 1: Safety Nudges user interface. Image 1 shows an example conversation with a nudge, highlighting an inline “evidence span” that grounds the identified issue (A); the Issues detected chip appended to the most recent assistant message (B); and the nudge panel that opens when the chip is clicked, containing a description of the identified issue (C1), classification and risk level (C2), and feedback mechanism (C3). Image 2 shows the settings panel where the user can customize Safety Nudges, ",
+      "category": "research"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "published": null,
+      "excerpt": "(Python, 75 stars today, total stars 24,438, forks 2,354) LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "published": null,
+      "excerpt": "(Python, 175 stars today, total stars 81,159, forks 7,671) Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "published": null,
+      "excerpt": "(C++, 787 stars today, total stars 51,904, forks 6,012) Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "published": null,
+      "excerpt": "(C++, 169 stars today, total stars 137,588, forks 26,666) LLM inference in C/C++",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "published": null,
+      "excerpt": "(Python, 36 stars today, total stars 2,368, forks 301) A guide on how to use the Figma MCP server",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/87490",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "MisaZhu/ewokos",
+      "url": "https://github.com/MisaZhu/ewokos",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/115694",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/310031",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/22357",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/398496",
+      "category": "repo"
+    }
+  ]
+}
