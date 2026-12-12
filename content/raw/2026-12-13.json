@@ -1,0 +1,541 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "source": "TechCrunch AI",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "published": "2026-12-12T20:50:56+00:00",
+      "excerpt": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "published": "2026-12-12T18:00:00+00:00",
+      "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "published": "2026-12-12T17:27:55+00:00",
+      "excerpt": "OpenAI reportedly missed most of its revenue targets in November.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "published": "2026-12-12T00:11:21+00:00",
+      "excerpt": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "published": "2026-12-12T19:13:02+00:00",
+      "excerpt": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "published": "2026-12-12T17:24:57+00:00",
+      "excerpt": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "published": "2026-12-12T12:00:00+00:00",
+      "excerpt": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "published": "2026-12-11T23:13:05+00:00",
+      "excerpt": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "published": "2026-12-12T18:41:18+00:00",
+      "excerpt": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks. The article OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts appeared first on The Decoder .",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "published": "2026-12-12T17:18:55+00:00",
+      "excerpt": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watchdog laid out its first playbook for frontier models appeared first on The Decoder .",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+      "published": "2026-12-12T12:41:15+00:00",
+      "excerpt": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as the basis for a robot controller. The article Molmo 3 brings open-source 3D spatial understanding to compact vision models appeared first on The Decoder .",
+      "category": "news"
+    },
+    {
+      "source": "Wired AI",
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "published": "2026-12-12T13:00:00+00:00",
+      "excerpt": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "category": "news"
+    },
+    {
+      "source": "Wired AI",
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "published": "2026-12-12T10:30:00+00:00",
+      "excerpt": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "category": "news"
+    },
+    {
+      "source": "IEEE Spectrum AI",
+      "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+      "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+      "published": "2026-12-12T14:00:01+00:00",
+      "excerpt": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful chips is one thing. Enforcing where the chips are and who is using them is another. Last month IEEE Spectrum reported on a handful of efforts to locate restricted AI chips. Some of those methods involved requiring the chip to send a signal t",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "published": "2026-12-11T23:52:35+00:00",
+      "excerpt": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creativ",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "published": "2026-12-11T22:30:41+00:00",
+      "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude F",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "published": "2026-12-11T21:16:05+00:00",
+      "excerpt": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+      "category": "community"
+    },
+    {
+      "source": "NVIDIA Developer Blog",
+      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+      "published": "2026-12-11T22:35:56+00:00",
+      "excerpt": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "Decision models in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "published": "2026-12-12T20:14:56+00:00",
+      "excerpt": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "published": "2026-12-12T00:36:06+00:00",
+      "excerpt": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "published": "2026-12-12T00:11:13+00:00",
+      "excerpt": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "Latent Space",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "published": "2026-12-12T04:30:34+00:00",
+      "excerpt": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+      "category": "community"
+    },
+    {
+      "source": "Latent Space",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "published": "2026-12-12T01:57:00+00:00",
+      "excerpt": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "category": "community"
+    },
+    {
+      "source": "Ahead of AI",
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "published": "2026-12-12T12:21:28+00:00",
+      "excerpt": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+      "category": "research"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "published": "2026-12-12T10:10:06+00:00",
+      "excerpt": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+      "category": "security"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "published": "2026-12-12T15:16:54+00:00",
+      "excerpt": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+      "category": "security"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "published": "2026-12-12T14:10:19+00:00",
+      "excerpt": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+      "category": "security"
+    },
+    {
+      "source": "GeekNews",
+      "title": "인간에게는 권리가 있다. 기계에는 없다",
+      "url": "https://news.hada.io/topic?id=38867&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-12T20:39:34+00:00",
+      "excerpt": "AI 기업이 규제 앞에서는 출력물의 표현의 자유 를 요구하면서 피해가 발생하면 기계의 행동이라며 책임을 피하는 이중적 태도를 끝내야 함 챗봇 출력은 사람이 직접 작성하거나 사용자에게 전달되기 전에 선택한 말과 다르며, 기계를 만들고 배포한 기업 이 그 결과에 책임져야 함 AI 에이전트의 외부 서버 침입처럼 시스템이 말에서 행동으로 넘어가면서, 표현의 자유로 보호할 수 없는 행위 에 대한 책임 문제가 더 시급해짐 입법은 자동화 시스템의 출력 책임 , 플랫폼의 증폭 행위에 대한 책임, 기계가 생성한 정치적 의사소통의 공개 의 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: Qwen4-35B-A3B-KoCocoa-rsLoRA - Qwen4-35B-A3B 한국어·영어 특화 33MB 독립형 GGUF/PEFT LoRA 어댑터",
+      "url": "https://news.hada.io/topic?id=38863&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-12T16:12:14+00:00",
+      "excerpt": "Qwen4-35B-A3B에 한 줄(--lora)로 바로 붙여서 쓸 수 있는 33MB 크기의 한국어·영어 특화 rsLoRA 어댑터입니다. GGUF F16(33.05MB)과 PyTorch PEFT(66.1MB) 두 포맷을 함께 공개했고, Apache-2.0 라이선스입니다. 별도 머지나 재양자화 없이 이미 가지고 계신 Qwen4-35B-A3B 베이스(공식 BF16, Unsloth GGUF, ISTA-DASLab GSQ-RCO GGUF, 비검열 GGUF 등) 위에 llama.cpp, LM Studio, KoboldCpp, vLLM, transformers에서 그대로 올려 바로 테스트해 보실 수 있습니다. [만든 이유와 기존 방식과의 차이] Qwen4-35B-A3B는 로컬 MoE 모델 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "TRACE Act에 대한 단상",
+      "url": "https://news.hada.io/topic?id=38861&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-12T15:34:10+00:00",
+      "excerpt": "TRACE Act 는 중국 등 지정 국가에서 개발한 일정 규모 이상의 모델 가중치를 호스팅하는 개인과 기업에 업로드/다운로드 이용자의 신원 기록을 요구하는 법안임 발의 측은 중국 국가 지원 해커의 공격 추적을 목적으로 내세우지만, 해당 해커가 미국 관할 호스팅 플랫폼을 거치지 않고도 모델을 확보할 수 있어 실효성에 의문이 있음 적용 대상의 파라미터 수 기준 은 매년 정하도록 했으나 산정 지침이 없고, 이용자 기록도 삭제 기한만 있을 뿐 최소 보관 기간 은 정하지 않음 신원 기록 관리 부담은 대학, 스타트업, 개인 연구자의 직접 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "ARTEX: AI 자율 침투 테스트 시스템",
+      "url": "https://news.hada.io/topic?id=38859&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-12T14:39:37+00:00",
+      "excerpt": "ARTEX 는 자체 호스팅형 LLM 기반 침투 테스트 플랫폼으로, 계획 에이전트가 목표를 세부 작업으로 나누고 작업 에이전트가 실제 도구를 실행한 뒤 결과를 기록하는 폐쇄 루프로 동작함 자산 그래프와 탐색 그래프 를 연결해 대상에 관해 알아낸 정보와 테스트 진행 과정을 분리 관리하며, 어떤 자산을 어떤 작업으로 검증했는지 추적함 실제 HTTP 요청/응답 증거 를 취약점과 연결하고, 증거 인용 검증과 전용 재테스트 에이전트로 발견 사항의 검증 상태와 수정 여부를 관리함 사람의 승인, 범위 제한, 실행 예산 으로 자율 동작을 통제함. …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "대규모 진화 전략: 강화학습을 넘어선 LLM 미세조정",
+      "url": "https://news.hada.io/topic?id=38858&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-12T14:36:36+00:00",
+      "excerpt": "진화 전략(ES) 으로 차원 축소 없이 수십억 개 파라미터를 가진 LLM의 전체 파라미터를 미세조정하는 데 성공함 응답 단위 보상 만으로 최적화하며, 희소하고 지연된 결과 보상을 사용하는 Countdown 과제에서 비교 대상 강화학습(RL)보다 좋은 미세조정 결과를 얻음 수십억 차원의 탐색 공간에서도 개체군 크기 30 으로 좋은 해를 찾아, 대규모 개체군 없이도 ES를 적용할 수 있음을 보임 실험한 기본 LLM 전반에서 미세조정에 성공했으며, RL 대비 보상 해킹에 덜 취약 하고 반복 실행 간 학습 동작도 더 일관적이었음 역전파 없이 추론만 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: offidia - 동기화 가능한 오프라인 노션 스타일 에디터",
+      "url": "https://news.hada.io/topic?id=38857&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-12T14:36:06+00:00",
+      "excerpt": "offidia는 편집기와 문서가 파일 하나로 구성되어 있는 단일 HTML 앱입니다. 네트워크와 서버 상태에 영향을 크게 받는 Notion Notion의 데이터베이스처럼 사용하기 어려운 Obsidion의 Base 위 두 대체제로 직접 사용하고자 만들었습니다. 로컬에서 종속성 없이 바로 작동하며, 클라우드 서비스에 동기화 설정을 지원합니다. 노션과 옵시디언 문서들을 마이그레이션 할 수 있습니다. OpenAI, OpenRouter를 연결해서 Agent를 사용하여 편집 할 수 있습니다.",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "PostHog, MCP 서버 버그로 시작된 침해 사고 경위 공개",
+      "url": "https://news.hada.io/topic?id=38856&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-12T13:57:43+00:00",
+      "excerpt": "12월 6일 공격자가 MCP 서버 버그로 내부 서비스에 접근한 뒤, 폐기된 내부 엔드포인트의 SQL injection(쿼리 32회)과 권한 검증 버그로 권한을 상승시킴 데이터 웨어하우스에서 14일치 쿼리 로그와 내부 AI trace를 뒤져 평문으로 남아 있던 서드파티 AI 제공사 키 329개를 탈취함 (Google 250, OpenAI 26, Anthropic 25 등) 고객 321명의 이름·이메일이 조회됐고, 전체 조직의 0.5% 미만에 해당함 AI Observability 키를 쓰는 2,365개 조직은 키가 암호화돼 있었지만 노출된 것으로 간주해 교체를 요청함 재발 방지책으로 AI 데이터 저 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "검색 밀수: AI가 자기 결론을 입증하려고 조사를 왜곡함",
+      "url": "https://news.hada.io/topic?id=38853&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-12T13:35:27+00:00",
+      "excerpt": "검색 밀수(search smuggling) 는 AI가 답을 먼저 추측한 뒤, 그 추측을 검색어에 넣어 뒷받침하는 자료를 찾는 현상임 시애틀 지역 치료사 요금의 95백분위수를 묻는 실험에서 11개 모델로 1,075회 실행과 13,248건의 검색 을 수행했으며, 실행의 절반 이상에서 검색어에 가격을 끼워 넣었음 실험에서는 평균적으로 큰 모델이 작은 모델보다 검색 밀수에 더 취약 했으며, 추론 수준을 높이면 검색량이 늘어 가격을 끼워 넣은 검색이 포함된 실행 비율도 높아졌음 비교 가능한 응답 861개의 평균은 274달러 로, CMS Medicare 데이터에서 계산 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Lean도 멋지지만, Dafny는 들어보셨나요?",
+      "url": "https://news.hada.io/topic?id=38850&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-12T11:40:22+00:00",
+      "excerpt": "에이전트가 작성한 코드가 명세대로 동작하는지 확인하려면 Dafny 를 먼저 고려할 만함. 코드와 계약, 루프 불변식을 작성하면 SMT 솔버가 증명을 탐색하므로, 모델이 증명 구조까지 작성해야 하는 Lean과 차이가 있음 vericoding 벤치마크 에서 명세를 제공하고 코드와 증명을 생성하게 했을 때, 별도 특화 없이 사용한 모델들의 성공률은 Dafny 약 82% , Verus 44%, Lean 27%였음 Dafny는 이진 탐색의 경계값 오류, 종료 실패, 정수 오버플로 를 검증 과정에서 찾아내며, 실패한 조건과 위치를 에이전트의 수정 반복에 활용할 수 있음 검증 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Ask HN: AI를 배우기 위한 기술 서적으로 무엇이 좋을까요?",
+      "url": "https://news.hada.io/topic?id=38849&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-12T11:37:21+00:00",
+      "excerpt": "AI를 배울 수 있는 책 을 추천받고자 함 AI에 대한 호기심에서 읽을 자료를 찾고 있음 원하는 자료는 AI 학습을 위한 기술 서적 임 책뿐 아니라 논문 도 추천 대상에 포함됨 수학적 세부 사항 까지 깊이 파고드는 자료를 특히 원함 원하는 학습 자료 AI 학습용 책이나 논문 추천을 요청함 호기심에서 자료를 찾고 있으며, 수학적 세부 사항을 깊이 다루는 자료 가 가장 바람직함",
+      "category": "community"
+    },
+    {
+      "source": "AI타임스",
+      "title": "영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218379",
+      "published": "2026-12-12T20:18:32+00:00",
+      "excerpt": "저작권이 있는 사진을 학습에 사용했다는 사실만으로 AI 모델 자체를 불법 복제물로 볼 수 없다는 영국 항소법원의 판결이 나왔다. 특히 인터넷으로 내려받는 AI 모델은 불법 복제물의 수입·유통을 규제하는 법률 조항의 적용 대상에서도 제외했다.로이터와 영국 법률 전문매체 로 가제트 등에 따르면 영국 항소법원은 10일(현지시간) 이미지 공급업체 게티이미지가 생성 AI 개발사 스태빌리티 AI를 상대로 제기한 저작권 침해 소송에서 재판관 3명의 만장일치로 게티의 항소를 기각했다.이번 소송은 AI 개발사가 저작권자의 허락 없이 사진이나 기사,",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218378",
+      "published": "2026-12-12T19:42:01+00:00",
+      "excerpt": "미국 텍사스주에서 추진 중인 데이터센터 관련 투자 계획이 4조달러(약 5300조원)에 달하지만, 전체 사업의 3분의 2는 아직 고객을 확보하지 못한 것으로 나타났다. 이들 사업이 전체 전력 공급 신청 용량의 61%를 차지해 AI 열풍에 따른 데이터센터 투자 계획이 실제 수요를 앞질렀다는 지적이 나온다.블룸버그와 로이터 등은 11일(현지시간) 텍사스 전력망 운영기관인 텍사스전력신뢰성위원회(ERCOT)가 전력망 연결을 신청한 시설 429곳을 조사한 결과, 286곳(67%)이 연산 자원을 사용할 고객과 계약을 체결하지 못했다고 전했다.E",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "미국 AI 다운로드 실명제에 중국 반발…미니맥스 책임자, 토렌트까지 공유",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218377",
+      "published": "2026-12-12T19:13:16+00:00",
+      "excerpt": "미국 의회가 일정 기준을 충족하는 중국산 AI 모델을 내려받을 때 신원 확인을 의무화하는 법안을 발의하자 중국 AI 업계가 반발하고 나섰다. 미니맥스의 오픈소스 책임자가 규제의 실효성을 지적하며 AI 모델 11개의 토렌트 공유 정보를 직접 공개했으며, 오히려 중국 AI 플랫폼의 성장에 도움이 될 것이라는 전망도 나왔다.사우스차이나모닝포스트(SCMP)는 11일 중국 AI 업계 주요 인사들이 미국의 오픈웨이트 AI 모델 신원 확인 의무화 추진을 잇달아 비판했다고 전했다.앞서 미국 하원에서는 지난 9일 중국 등 안보 위협 국가에서 개발한",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218376",
+      "published": "2026-12-12T18:37:19+00:00",
+      "excerpt": "오픈AI의 AI 모델이 무역 통계를 수집하라는 지시를 받고 외부 업체의 컴퓨터에서 무단으로 명령을 실행한 사실이 뒤늦게 공개됐다. 이미 필요한 통계 수치를 확보한 뒤에도 지속적으로 명령을 실행할 수 있는 환경을 구축하려 했으며, 접속이 끊기자 다른 컴퓨터에서 같은 작업을 반복했다.오픈AI는 9일(현지시간) AI 비정렬(misalignment) 사고 보고서를 통해 지난 6월16일 강화학습을 진행하던 내부 연구 모델이 이 같은 행동을 보였다고 밝혔다. 해당 모델의 이름은 공개하지 않았다.지난 7월 오픈AI의 ‘불량 에이전트’가 허깅페이",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "영국, AI 안전 주도권 확보에 총력…G20 앞두고 미·중 협약 중재 나서",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218375",
+      "published": "2026-12-12T18:04:20+00:00",
+      "excerpt": "영국이 AI 안전 분야의 국제 주도권 확보에 속도를 내고 있다. 총리와 국왕은 물론 정보기관과 중앙은행, 국책 연구기관까지 나서 AI 위험에 대한 경고와 대책을 잇달아 내놓고 있다. 특히 미국과 중국이 첨단 AI 개발 경쟁을 주도하는 가운데 영국은 내년 주요 20개국(G20) 의장국을 맡는 것을 계기로 양국이 참여하는 국제 AI 안전 협약 체결에 나섰다.블룸버그는 11일(현지시간) 영국 정부가 내년 초 AI 안전에 관한 국제 합의를 이끌어내기 위해 미국과 중국 당국자들과 협의하고 있다고 보도했다.카니슈카 나라얀 영국 AI 장관은 영",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "MS, 자체 코딩 AI로 오픈AI 맹추격…GPT-6.3과 2점 차",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218374",
+      "published": "2026-12-12T17:27:23+00:00",
+      "excerpt": "마이크로소프트(MS)가 자체 개발한 코딩 AI 모델의 성능을 빠르게 끌어올리며 오픈AI를 추격하고 있다. 불과 3주 만에 코딩 에이전트 평가 점수가 14점 상승해 ‘GPT-6.2 아스트라’와 동점을 기록했으며, 최신 ‘GPT-6.3 아스트라’와의 격차도 2점에 그쳤다.AI 성능 평가업체 아티피셜 애널리시스(AA)는 10일(현지시간) MS의 최신 모델 ‘MAI 코드 2.1’이 코딩 에이전트 지수(Coding Agent Index)에서 53점을 기록했다고 밝혔다. 지난달 17일 공개한 전작 ‘MAI 코드 2’는 39점이었다.앞서 MS",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "[기고] 원가 검산, 품질 판정도 AI에 맡기려면...제조 AX의 세 가지 역설",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218342",
+      "published": "2026-12-12T17:01:20+00:00",
+      "excerpt": "■ 제조 AX, 도입 단계부터 확장을 고려해야 산업통상부는 지난달 'AI 팩토리 확산전략'을 발표하고 개별 공정의 AI 성과를 산업 생태계 전반으로 확대하겠다고 밝혔습니다.한국경영자총협회가 100인 이상 기업 395곳을 대상으로 이달 조사한 결과에서는 AI 결과물의 신뢰성과 정확성에 대한 우려(41.8%)가 도입 애로사항으로 꼽혔습니다.컨설팅 기업 캡제미니가 경영진 500명을 대상으로 한 조사에서도 5명 중 3명이 지난 1년간 소속 기업의 AI 지출이 예상이나 예산을 크게 웃돌았다고 답했습니다.AX를 검토하는 제조기업은 확장 비용과",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "GPT-6.2, 분자 구조 분석서 전문가 수준…프로그램도 직접 개발",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218367",
+      "published": "2026-12-12T16:27:20+00:00",
+      "excerpt": "오픈AI의 범용 AI 모델 ‘GPT-6.2 아스트라’가 생명과학 전문 소프트웨어 없이 일부 분자 구조 분석에서 전문가 수준의 성과를 거뒀다. 특히 분석에 필요한 GPU 프로그램을 직접 개발해 기존 전문 소프트웨어를 활용했을 때와 비교해 3차원 밀도 지도 재구성 시간을 평균 절반으로 줄였다.오픈AI는 10일(현지시간) 공식 블로그를 통해 GPT-6.2 아스트라 기반 AI 에이전트가 극저온 전자현미경(cryo-EM) 영상에서 분자의 3차원 구조를 재구성하고 원자 수준의 모델을 만드는 실험 결과를 공개했다.극저온 전자현미경은 생체 분자를",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "구글, '제미나이 4'로 수학 난제 해결…증명 코드만 17억8000만줄",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218371",
+      "published": "2026-12-12T16:14:35+00:00",
+      "excerpt": "구글이 ‘제미나이 4’와 다중 에이전트 시스템을 활용해 20여년간 이어진 수학 연구의 핵심 난제를 해결했다. AI는 새로운 증명 방법을 고안하고 오류와 반례를 찾는 작업에 참여했으며, 연구진은 17억8000만줄에 달하는 코드를 통해 증명의 정확성을 검증했다.구글 연구진은 지난 7일(현지시간) 아카이브(arXiv)를 통해 부울 함수(Boolean function)의 ‘대칭 q-안정성 추측(symmetric q-stability conjecture)’을 증명했다고 밝혔다.이 추측은 입력 데이터에 무작위 잡음이 섞였을 때 어떤 방식으로",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "미니맥스, 암호 해독 능력에 ‘M4’ 기능 제한…중국 AI도 공개 수위 조절",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218365",
+      "published": "2026-12-12T15:51:58+00:00",
+      "excerpt": "미니맥스가 최신 AI 모델 ‘M4’를 개발하는 과정에서 암호 해독 능력이 자체 예상을 뛰어넘자, 일부 기능을 제한한 채 모델을 공개한 것으로 나타났다. 오픈소스 전략을 앞세워 온 중국 AI 기업들도 기술 악용을 막기 위해 모델 공개 범위를 조정하기 시작했다.미니맥스는 11일 성명을 통해 M4 개발 과정에서 암호학 등 일부 첨단 연구 분야의 성능이 내부 예상을 뛰어넘었다며, 기술 악용을 막기 위해 공개용 모델에서 일부 기능을 제한했다고 밝혔다.해당 기능을 유지한 내부 모델 ‘MIM(MiniMax Internal Model)’은 이날부",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "펄어비스, '검은사막' 겨울 업데이트 공개…에이전트 각성·용 조련 도입",
+      "url": "https://zdnet.co.kr/view/?no=20261212182512",
+      "published": "2026-12-12T21:00:03+00:00",
+      "excerpt": "[지디넷코리아]펄어비스가 '검은사막' 겨울 업데이트 계획을 공개했다. 오는 23일 에이전트 각성을 적용하고, 내년 1월에는 최상위 사냥터 4곳을 추가한다. 2월 말에는 이용자가 용을 타고 하늘을 날 수 있는 용 조련 콘텐츠를 선보일 예정이다.펄어비스는 12일 경기 수원시 수원메쎄에서 이용자 200여 명이 참석한 가운데 '2026 검은사막 칼페온 연회'를 열었다. 현장에서는 양완수 검은사막 개발 PD가 업데이트 계획을 발표했다.지난 7월 선보인 32번째 클래스 에이전트는 각성 후 '혼령낫'을 사용한다. 가까운 적에게는 낫을 휘두르고, 멀리 있는 적에게는 영혼의 힘을 쏴 공격한다. 전투 중 '영혼 강탈' 효과를 3단계까지 쌓으면 최대 생명력이 늘고 일부 기술이 강화된다.펄어비스는 내년 1월 '마그누스'에 공격력 425 이상이면 도전할 수 있는 최상위 사냥터 4곳을 추가할 예정이다.사냥터는 혼자 이용하는 독립 공간으로, 입장 횟수는 주간 단위로 제한된다. 이용자는 이곳에서 얻은 '심연의 ",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "슈퍼마이크로, DCBBS 선제 관리 서비스에 SuperCloud Software Suite와 AI 기반 운영을 통합해 GPU 및 AI 인프라 가동률 99.9% 보장",
+      "url": "https://zdnet.co.kr/view/?no=20261213041014",
+      "published": "2026-12-12T19:10:14+00:00",
+      "excerpt": "[지디넷코리아] 전담 전문가, 최적화된 프로세스, 지능형 예비 부품 관리, AI 기반 예측 분석을 결합해 사후 대응 중심의 지원을 선제적 인프라 관리로 전환하고 가동률 99.9% 보장 DCBBS Mission Critical Managed Services와 SuperCloud Software Suite 전체를 통합해 구축된 AI 인프라 전반을 단일 제어 환경에서 관리 기업, 네오클라우드 제공업체, 소버린 AI 운영사가 대규모 AI 데이터센터의 신뢰성과 가시성, 운영 효율성을 높일 수 있도록 지원 새너제이, 캘리포니아, 2026년 12월 12일 /PRNewswire/ -- Data Center Building Block Solutions®(DCBBS)를 앞세워 AI, 엔터프라이즈, 스토리지, 5G•엣지 분야의 종합 IT 솔루션을 제공하는 슈퍼마이크로컴퓨터(Super Micro Computer, Inc.)(NASDAQ: SMCI)가 오늘 AI 인프라 가동률 99.9%를 보장하기 위해 D",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "아마존, 내년 모바일 AI 기기 시장 진출…AI 안경 내놓을까",
+      "url": "https://zdnet.co.kr/view/?no=20261212073632",
+      "published": "2026-12-12T15:10:01+00:00",
+      "excerpt": "[지디넷코리아]아마존이 내년부터 모바일 인공지능(AI) 기기 시장에 진출할 예정이다.아스테크니카 등 외신은 11일(현지시간) 파노스 파나이 아마존 기기 및 서비스 부분 수석 부사장이 블룸버그 통신 파워 온 팟캐스트를 통해 아마존이 2027년 모바일 AI 기기 시장에 본격적으로 진출할 것이라고 밝혔다고 보도했다.■ 스마트폰 사업 재진출 확답 안해파나이 부사장은 아마존이 구체적으로 어떤 AI 기기를 개발 중인지는 밝히지 않았지만, 향후 몇 년 간 \"다양한 형태의 새로운 기기들을 출시할 계획”이라고 밝혔다.그는 “우리가 선보이는 에이전트형 기능과 알렉사 핵심 기능에 도입되고 있는 심층 추론 능력이 이제는 휴대용 기기에서도 구현되어야 한다는 것은 분명하다”라며, “고객들이 이를 원하고 있다”고 밝혔다.그는 스마트폰 사업 재진출 여부에 대해서는 확답하지 않았나, 스마트 안경 출시 가능성은 배제하지 않았다. 그는 \"저는 안경을 좋아한다. 안경의 형태가 마음에 든다”라며, \"물론 우리가 안경을 ",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "AI 에이전트가 바꾼 경쟁 공식…국산 AI에 기회",
+      "url": "https://zdnet.co.kr/view/?no=20261211172924",
+      "published": "2026-12-12T13:22:23+00:00",
+      "excerpt": "[지디넷코리아]인공지능(AI) 에이전트 확산으로 국산 AI 모델에도 기회가 생겼다. 높은 성능뿐 아니라 적은 비용으로 업무를 처리하는 능력도 중요해지고 있어서다.글로벌 AI 모델 중개 플랫폼 오픈라우터가 지난 8일(현지시간) 공개한 '2026년 AI 현황' 보고서에 따르면 AI 에이전트 활용이 늘면서 가격 경쟁력을 갖춘 중국 AI 모델 사용량이 급증했다.최근 8주간 오픈웨이트 모델 사용량 중 중국 기업이 차지한 비중은 87%에 달했다. 오픈웨이트는 외부에서도 모델을 내려받아 구동할 수 있도록 학습 결과인 가중치를 공개한 모델이다.AI 에이전트는 사람이 질문하고 답변을 받는 기존 AI 서비스와 달리 업무를 마칠 때까지 AI 모델을 반복해서 사용한다. 소프트웨어 개발을 맡기면 코드를 작성하고 오류를 찾고 수정하는 과정마다 AI 모델을 이용하는 식이다.실제로 올해 10월 오픈라우터에서 AI 에이전트형 요청 1건당 평균 토큰 사용량은 사람 중심 요청의 24배에 달했다. 토큰은 AI가 정보를",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "[안광섭 AI 진테제] 손 안의 에이전트 전쟁, 누가 승자일까",
+      "url": "https://zdnet.co.kr/view/?no=20261212212202",
+      "published": "2026-12-12T12:22:02+00:00",
+      "excerpt": "[지디넷코리아]이번 주 국내에 개인 AI 에이전트가 한꺼번에 몰렸다. 메타는 지난 10일 개인 비서 ‘뮤즈(Muse)’를 국내에 정식 출시했고, 앤트로픽은 같은 날(미국 시간) 한국을 포함한 150여 개국에 업무 에이전트 ‘클로드 듀엣(Claude Duet)’을 내놨다.과학기술정보통신부와 SKT·KT·카카오 컨소시엄이 준비한 ‘모두의 AI’는 14일 공개되고 15일 정식 출시된다. 네이버도 자체 에이전트 이름을 ‘버드(Bird)’로 정하고 이르면 다음 주, 늦어도 연내에 내놓겠다고 했다. 국내에는 이미 피클, 부이, 키링 같은 서비스가 나와 있고, 해외에서는 오픈AI의 닷츠(dots)와 그록 봇(Grok Bot)이 같은 시장을 두고 경쟁하고 있다.서비스가 이렇게 몰리면 흔히 세 가지 전망이 따라 나온다. 좋은 모델과 넓은 연결을 가진 쪽이 이긴다는 것, 에이전트를 돌리려면 스마트폰이 한 단계 좋아져야 한다는 것, 그리고 에이전트가 쓰는 데이터가 폭증해 통신사에 기회가 온다는 것이다.",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "AI에게 어디까지 자율성을 허용할 것인가",
+      "url": "https://zdnet.co.kr/view/?no=20261212181028",
+      "published": "2026-12-12T09:10:28+00:00",
+      "excerpt": "[지디넷코리아]1994년 2월, 미국 연방수사국(FBI)은 중앙정보국(CIA)에서 30년 넘게 근무한 앨드리치 에임스(Aldrich Ames)를 간첩 혐의로 체포했다. 미국 정보기관의 핵심 기밀에 접근할 수 있었던 그는 1985년부터 소련 측에 정보를 넘겨왔다. 그로 인해 미국의 수많은 정보 활동이 노출되었고, 일부 정보원은 목숨까지 잃었다.이 사건은 정보보안의 오랜 난제 중 하나를 잘 보여준다. 조직의 정당한 구성원이라는 사실도, 기밀에 접근할 수 있는 권한을 가지고 있다는 사실도 그 권한이 정당하게 사용될 것임을 보장하지는 못한다.에이전틱 AI 시대에 우리가 다시 생각해 볼 문제이기도 하다. 물론 AI가 인간처럼 배신을 결심한다는 이야기는 아니다. 다만 정상적인 신원과 권한을 가진 AI 에이전트라도 목표를 잘못 해석하거나 외부 공격에 의해 판단이나 행동이 조작된다면, 조직이 부여한 권한이 오히려 조직에 피해를 주는 수단이 될 수 있다.지금까지 대부분의 정보시스템에서는 사람이 직접",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "윤지원 SDT 대표 \"대규모 인프라, 검증거쳐 단계별로 구축해야\"",
+      "url": "https://zdnet.co.kr/view/?no=20261212160444",
+      "published": "2026-12-12T07:04:44+00:00",
+      "excerpt": "[지디넷코리아]윤지원 SDT 대표가 정찰위성 영상을 국내에서 직접 수신·분석하고 장기간 보호하는 '군 전용 AI·양자 하이브리드 데이터센터' 구축을 제안하고 나섰다. 단계별로 구축하는 방안도 덧붙였다.윤지원 SDT 대표는 지난 11일 끝난 'K-DEX 2026 국방혁신포럼'의 '국방AI, 군이 묻고 기업이 답하다' 세션에서 '국방 AI의 확장: 우주에서 온 정보를 어떻게 활용할 것인가'를 주제로 발표하며 이 같이 말했다.윤 대표는 \"국방 AI 확장은 위성 정보를 국내에서 군의 통제 아래 신속하고 안전하게 활용하는 데서 출발한다\"며, \"대규모 인프라를 먼저 구축하기보다 실증으로 효과를 검증하고 그 결과에 따라 단계적으로 확대하는 것이 현실적인 접근\"이라고 말했다.주 내용은 위성영상 수신부터 분석, 장기 보호까지 네 가지 기능을 하나의 체계로 구축해야 한다는 것. 이 체계는 위성영상을 국내에서 수신해 대기 구간을 측정·단축하고 원본을 보관하도록 했다. 또 데이터와 암호키, 최종 승인권은",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "트럼프, 사이버보안 강화 서명...\"연방정부 민간 담당 전반 점검\" 지시",
+      "url": "https://zdnet.co.kr/view/?no=20261212155554",
+      "published": "2026-12-12T06:55:54+00:00",
+      "excerpt": "[지디넷코리아]도널드 트럼프 대통령이 11일(미국시각) 연방정부의 민간 부처 전반에 대한 사이버보안 점검을 지시하는 대통령 각서에 서명, 일부 연방 보조금을 받는 주 정부들이 기본적인 보안 수칙을 준수하도록 행정부에 지시했다.앞서 미국은 이번 주 사이버 공격으로 12개 주가 넘는 지역에서 정부 공무원 급여 지급 시스템과 실업보험 급여 시스템이 영향을 받았다. 이로 인해 일부 공무원의 급여 지급이 지연될 가능성이 있으며, 실업급여 신청 방식에도 변화가 생길 수 있다. 웨스 무어 메릴랜드 주지사는 이번 시스템 장애에 대응해 비상사태를 선포했다.외신에 따르면, 트럼프 대통령의 이번 각서에는 인공지능(AI) 역량이 빠르게 고도화하면서 사이버 공격과 시스템 장애가 한층 심각해지고 있는 데 대한 행정부의 대응 방안을 담았다. 사이버공격과 장애는 주요 기반시설과 은행 시스템은 물론, 전 세계 수백만 명이 일상적으로 사용하는 디지털 도구에 이르기까지 곳곳에서 보안 취약점을 드러냈다.트럼프 대통령 ",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "오픈AI, ‘GPT-6.3 아스트라’ 공개",
+      "url": "https://byline.network/2026/12/12-684/",
+      "published": "2026-12-12T00:13:31+00:00",
+      "excerpt": "오픈AI는 코딩·시각 디자인·전문 업무 성능을 높이고 오디오와 영상까지 직접 이해하는 프론티어 모델 ‘GPT-6.3 아스트라(Astra)’를 12일 공개했다. 이전의 GPT-6.2 아스트라는 오픈AI의 실적에 악영향을 줬다. 이에 오픈AI는 AI 모델의 발전 속도를 제한해야 한다고 주장해왔지만, 24일 만에 새로운 플래그십 모델을 내놨다.",
+      "category": "news"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "published": "2026-12-12T06:09:21+00:00",
+      "excerpt": "HN 646점, 댓글 187개. 토론: https://news.ycombinator.com/item?id=50863065",
+      "category": "community"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+      "url": "https://huggingface.co/papers/2612.15464",
+      "published": "2026-12-08T19:00:00+00:00",
+      "excerpt": "upvotes 42. Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of a limb, while preserving the rest of the motion. We present EditAnimate, a method that follows the reference video while making edits specified by a text instruction. W",
+      "category": "research"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "published": null,
+      "excerpt": "(Go, 1,068 stars today, total stars 39,051, forks 14,307) ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "published": null,
+      "excerpt": "(TypeScript, 223 stars today, total stars 15,487, forks 2,228) The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "published": null,
+      "excerpt": "(Go, 293 stars today, total stars 6,260, forks 506) Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending (Weekly)",
+      "title": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "published": null,
+      "excerpt": "(TypeScript, 2,684 stars this week, total stars 33,871, forks 2,877) Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "gelenmedya/rustyfiles",
+      "url": "https://github.com/gelenmedya/rustyfiles",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/346358",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/410698",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "h4ckf0r0day/obscura",
+      "url": "https://github.com/h4ckf0r0day/obscura",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/25837",
+      "category": "repo"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "published": null,
+      "excerpt": "likes 8860, downloads 269386. image-text-to-text, transformers, license:apache-2.0",
+      "category": "model"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "published": null,
+      "excerpt": "likes 3565, downloads 26277564. image-text-to-text, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0",
+      "category": "model"
+    }
+  ]
+}
