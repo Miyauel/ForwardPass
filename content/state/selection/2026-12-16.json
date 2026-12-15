@@ -187,5 +187,194 @@
         "reason": "AI와 직접적인 관련이 없는 일반 고용 동향 카드뉴스 기사입니다."
       }
     ]
+  },
+  {
+    "by": "crawler/gemini/gemini-flash-lite-latest",
+    "partial": true,
+    "scored_count": 20,
+    "input_count": 88,
+    "at": "2026-12-16T01:24:15+09:00",
+    "candidates": [
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "오픈AI, 초지능 시대의 인류 이해력 보존 및 연구 방향성 발표",
+        "url": "https://openai.com/index/preserving-human-understanding",
+        "source": "OpenAI News",
+        "reason": "오픈AI가 초지능 시대 인류의 이해력 보존과 연구 방향성에 대한 계획을 발표함."
+      },
+      {
+        "importance": 4,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "selected",
+        "title": "AI 에이전트 위협 행위자, 시트릭스 넷스케일러 치명적 취약점 악용해 설정 탈취",
+        "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+        "source": "The Hacker News (AI 보안)",
+        "reason": "AI 에이전트를 악용한 시트릭스 제로데이 취약점 공격 발생."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "클로드 엔터프라이즈, 대화별 최적 모델 자동 선택하는 라우터 도입",
+        "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+        "source": "The Decoder",
+        "reason": "클로드 엔터프라이즈에 Haiku, Sonnet, Opus 간의 자동 모델 라우터 기능이 추가됨."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "구글 '나노 바나나 3', 이미지 편집 과정에서의 안전성 및 검열 논란",
+        "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+        "source": "Wired AI",
+        "reason": "구글 이미지 생성 모델의 검열 및 보안 관련 논란을 다룬 외신 보도."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "중국 스타트업, 2G 폰과 소형 로봇을 위한 AI 마이크로 모델 개발",
+        "url": "https://spectrum.ieee.org/tiny-ai-models-china-startup",
+        "source": "IEEE Spectrum AI",
+        "reason": "저사양 환경을 겨냥한 중국 스타트업의 초소형 AI 모델 개발 소식."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "AI 자율 작업 설계를 위한 '루프 엔지니어링' 원칙 제안",
+        "url": "https://news.hada.io/topic?id=39053&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "source": "GeekNews",
+        "reason": "AI 자율 에이전트 설계 및 운영을 위한 '루프 엔지니어링' 원칙 소개."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "앤트로픽, 자연어로 스마트폰 맞춤형 위젯 제작하는 클로드 기능 공개",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218463",
+        "source": "AI타임스",
+        "reason": "앤트로픽이 자연어로 맞춤형 위젯을 만드는 모바일 클로드 기능을 공개함."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "로그프레소, 오픈 XDR에 AI 관제 결합해 2027년 '자율 방어' 추진",
+        "url": "https://byline.network/2026/12/15-691/",
+        "source": "바이라인네트워크",
+        "reason": "국내 보안 기업의 AI 관제 결합 및 자율 방어 추진 계획 발표."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "네이버, 양자내성암호(PQC) 전환 위한 3년간의 선제 대응 과정 공개",
+        "url": "https://d2.naver.com/helloworld/8385956",
+        "source": "네이버 D2",
+        "reason": "양자내성암호(PQC) 전환을 위한 국내 기업의 선제적 대응 사례."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "토스증권, 폭발하는 수요 감당 위한 LLM 게이트웨이 구축기 공개",
+        "url": "https://toss.tech/article/securities-llm-gateway",
+        "source": "토스 테크",
+        "reason": "토스증권의 대규모 LLM 게이트웨이 구축 및 안정성 확보 사례."
+      },
+      {
+        "importance": 3,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "카카오, AI Native 조직 전환 위한 Knowledge Base 구축 과정 공유",
+        "url": "https://tech.kakao.com/posts/855",
+        "source": "카카오 테크",
+        "reason": "카카오의 AI Native 조직 전환을 위한 문서화 및 Knowledge Base 구축 사례."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "How scientists really use AI, according to new data",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+        "source": "Google AI Blog",
+        "reason": "과학 분야에서의 AI 활용 초기 인사이트를 다룬 일반적인 통계 데이터 발표."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+        "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+        "source": "TechCrunch AI",
+        "reason": "스타트업의 광고 기반 무료 AI 도구 비즈니스 모델에 대한 소규모 소식."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "In 2026, AI entertainment was still too sloppy for its own good",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+        "source": "The Verge AI",
+        "reason": "2026년 생성형 AI 엔터테인먼트 시장에 대한 회고 및 분석 글."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+        "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+        "source": "Hugging Face Blog",
+        "reason": "허깅페이스의 테이블 형식 파운데이션 모델 관련 블로그 포스트."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Trigger Dependabot version updates with the REST API",
+        "url": "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/",
+        "source": "GitHub Copilot Changelog",
+        "reason": "깃허브 코파일럿 및 디펜던봇의 마이너 기능 업데이트."
+      },
+      {
+        "importance": 2,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Can you trust Hugging Face downloads as a metric of success?",
+        "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+        "source": "Interconnects",
+        "reason": "오픈소스 모델 다운로드 지표의 신뢰성에 대한 분석 글."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+        "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+        "source": "Simon Willison",
+        "reason": "개인 블로그의 개발 도구 알파 기능 소개."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+        "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+        "source": "Latent Space",
+        "reason": "이미 발행된 오픈AI Skydive 관련 소식의 중복."
+      },
+      {
+        "importance": 1,
+        "by": "crawler/gemini/gemini-flash-lite-latest",
+        "status": "below",
+        "title": "[카드뉴스] 청년 고용보험 가입자가 51개월째 줄었어요",
+        "url": "https://zdnet.co.kr/view/?no=20261215093809",
+        "source": "ZDNet Korea",
+        "reason": "AI와 직접 관련이 없는 청년 고용 동향 뉴스."
+      }
+    ]
   }
 ]
