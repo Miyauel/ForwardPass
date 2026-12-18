@@ -1,0 +1,925 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "source": "OpenAI News",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published": "2026-12-18T11:30:00+00:00",
+      "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "category": "news"
+    },
+    {
+      "source": "OpenAI News",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published": "2026-12-18T08:00:00+00:00",
+      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "category": "news"
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published": "2026-12-18T08:00:00+00:00",
+      "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "category": "news"
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "category": "news"
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "published": "2026-12-18T16:00:00+00:00",
+      "excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "category": "news"
+    },
+    {
+      "source": "Meta AI Blog",
+      "title": "Introducing Muse Spark 1.1",
+      "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+      "published": null,
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "Meta AI Blog",
+      "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
+      "url": "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+      "published": null,
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "Meta AI Blog",
+      "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects",
+      "url": "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+      "published": null,
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "Meta AI Blog",
+      "title": "Introducing Muse Image and Muse Video",
+      "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+      "published": null,
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "Meta AI Blog",
+      "title": "From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery",
+      "url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+      "published": null,
+      "excerpt": "",
+      "category": "news"
+    },
+    {
+      "source": "Google Research",
+      "title": "Mathematical proof discovery with Gemini",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "published": "2026-12-18T19:40:00+00:00",
+      "excerpt": "Algorithms & Theory",
+      "category": "research"
+    },
+    {
+      "source": "Google Research",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "published": "2026-12-18T16:53:57+00:00",
+      "excerpt": "Health & Bioscience",
+      "category": "research"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "published": "2026-12-18T20:48:26+00:00",
+      "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "published": "2026-12-18T16:00:00+00:00",
+      "excerpt": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "published": "2026-12-18T01:32:25+00:00",
+      "excerpt": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "published": "2026-12-18T01:02:00+00:00",
+      "excerpt": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "published": "2026-12-17T22:16:36+00:00",
+      "excerpt": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "published": "2026-12-18T13:00:03+00:00",
+      "excerpt": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "published": "2026-12-18T02:01:55+00:00",
+      "excerpt": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "published": "2026-12-17T21:56:23+00:00",
+      "excerpt": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+      "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+      "published": "2026-12-18T19:14:55+00:00",
+      "excerpt": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The company is also joining the Post-Quantum Cryptography Alliance. The article Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks appeared first on The Decoder .",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "published": "2026-12-18T18:34:29+00:00",
+      "excerpt": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches Gemini Helium, a fast new AI model for everyday work and AI agents appeared first on The Decoder .",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+      "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+      "published": "2026-12-18T17:43:37+00:00",
+      "excerpt": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices. Developers can now access full-duplex video through the API, too. The article GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time appeared first on The Decoder .",
+      "category": "news"
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "published": "2026-12-18T17:00:22+00:00",
+      "excerpt": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "category": "news"
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "published": "2026-12-18T16:33:45+00:00",
+      "excerpt": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "category": "news"
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "published": "2026-12-17T21:45:45+00:00",
+      "excerpt": "OpenAI canceled plans to unveil the gadget this year.",
+      "category": "news"
+    },
+    {
+      "source": "Wired AI",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "published": "2026-12-18T16:00:00+00:00",
+      "excerpt": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "category": "news"
+    },
+    {
+      "source": "Wired AI",
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "published": "2026-12-18T12:00:00+00:00",
+      "excerpt": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+      "category": "news"
+    },
+    {
+      "source": "Wired AI",
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+      "published": "2026-12-18T11:00:00+00:00",
+      "excerpt": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "published": "2026-12-18T21:31:00+00:00",
+      "excerpt": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form t kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "published": "2026-12-18T08:03:51+00:00",
+      "excerpt": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , ge",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "published": "2026-12-18T07:10:13+00:00",
+      "excerpt": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "published": "2026-12-18T00:27:27+00:00",
+      "excerpt": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publ",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "published": "2026-12-17T22:32:19+00:00",
+      "excerpt": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first. Download the video (MP4) Tags: gpt , vibe-coding , tools , geospatial , ai , llms",
+      "category": "community"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "published": "2026-12-18T05:00:13+00:00",
+      "excerpt": "",
+      "category": "model"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "",
+      "category": "model"
+    },
+    {
+      "source": "GitHub Blog (AI & ML)",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "published": "2026-12-18T16:00:00+00:00",
+      "excerpt": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Blog (AI & ML)",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "published": "2026-12-17T23:34:10+00:00",
+      "excerpt": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "NVIDIA Developer Blog",
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "published": "2026-12-18T17:00:00+00:00",
+      "excerpt": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+      "category": "news"
+    },
+    {
+      "source": "Vercel Blog",
+      "title": "Seedance 2.6 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "Seedance 2.6 from ByteDance ( bytedance/seedance-2.6 ) is now available on AI Gateway. Building on Seedance 2.5's capabilities, it brings quality improvements across prompt following, fast-motion stability, visual consistency, video editing, and clip extension. Quality upgrades over Seedance 2.5: Follows sequences of actions, camera moves, and dialogue more closely, keeps fast motion steadier, preserves faces, clothing, and props across angles, and handles edits and extensions more reliably. Mul",
+      "category": "news"
+    },
+    {
+      "source": "Vercel Blog",
+      "title": "Timelines and audit logs for Vercel Alerts",
+      "url": "https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "You can now follow an issue from start to resolution in Vercel Alerts . Each alert has a timeline, so you can see when an issue started, how long it took us to detect it, and when we published the alert. If Vercel Agent investigated the issue, you can also see when it finished. Expand Alert Published or Critical Alert Published to see your monitor’s current notification destinations. On Enterprise, Audit Logs now record which destinations we targeted when we published the alert. For example, if ",
+      "category": "news"
+    },
+    {
+      "source": "Vercel Blog",
+      "title": "Gemini Helium now available on AI Gateway",
+      "url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "Gemini Helium from Google ( google/gemini-helium ) is now available on AI Gateway. It is the successor to Gemini Hydrogen, built for high-volume workflows, parallel subagents, and fast everyday coding with lower latency and cost. Coding and parallel subagents: Handles scoped edits, bug fixes, backend PRs, UI iteration, and parallel subagent execution (research, lookups, implementation) alongside a larger planner like Gemini Neon. Targeted, disciplined edits: Makes focused changes in existing cod",
+      "category": "news"
+    },
+    {
+      "source": "AWS ML Blog",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "published": "2026-12-18T19:10:24+00:00",
+      "excerpt": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+      "category": "news"
+    },
+    {
+      "source": "AWS ML Blog",
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "published": "2026-12-18T18:44:55+00:00",
+      "excerpt": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "published": "2026-12-18T19:18:01+00:00",
+      "excerpt": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "published": "2026-12-18T19:13:01+00:00",
+      "excerpt": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions workflows as credentials appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "Gemini Helium in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "published": "2026-12-18T18:58:43+00:00",
+      "excerpt": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "Latent Space",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "published": "2026-12-18T17:59:00+00:00",
+      "excerpt": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "category": "community"
+    },
+    {
+      "source": "Latent Space",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://latent.space/p/atlassian/",
+      "published": "2026-12-18T15:00:00+00:00",
+      "excerpt": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+      "category": "community"
+    },
+    {
+      "source": "Latent Space",
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "url": "https://latent.space/p/ainews-claude-conjectures/",
+      "published": "2026-12-18T03:39:31+00:00",
+      "excerpt": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+      "category": "community"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "published": "2026-12-18T12:02:23+00:00",
+      "excerpt": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+      "category": "security"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "published": "2026-12-18T11:25:19+00:00",
+      "excerpt": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
+      "category": "security"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "published": "2026-12-18T05:21:43+00:00",
+      "excerpt": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
+      "category": "security"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "published": "2026-12-18T15:00:10+00:00",
+      "excerpt": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
+      "category": "security"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Ask HN: HN에도 자체 /meet 페이지가 있어야 할까요?",
+      "url": "https://news.hada.io/topic?id=39256&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-18T19:45:52+00:00",
+      "excerpt": "meet.hn 이 다시 주목받으면서 제작자가 HN 자체에 /meet 페이지를 추가하는 방안을 다시 논의하길 원함 2024년 9월에 dang 에게 문의했을 당시 장기적으로는 이 아이디어에 열려 있다는 답변을 받음 AI 붐 으로 아이디어가 그 어느 때보다 중요해졌고, 좋은 아이디어를 찾으려면 다른 사람과 교류하며 받는 자극이 핵심이라고 봄 새롭고 흥미로운 사람들을 만나는 것도 그 과정의 일부이며, HN에 /meet 이 없다는 이유만으로 세상이 많은 기회를 놓치고 있다고 생각함 Zapier 공동 창업자들은 meet.hn과 비슷한 웹사이트를 통해 서로 만났다 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Contabo가 털렸다. 피해가 얼마나 크냐고? Contabo도 그게 궁금하다",
+      "url": "https://news.hada.io/topic?id=39255&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-18T19:42:52+00:00",
+      "excerpt": "호스팅 업체 Contabo가 시스템 침입을 탐지한 지 33일 만에 한 고객에게 공격자가 고객의 서버 2대에 접근했을 가능성을 배제할 수 없다고 통보함 포렌식 조사 완료 를 선언한 지 3주 뒤 공격자가 이용했을 수 있는 추가 접근 경로를 발견했다고 알렸지만, 공개 사고 페이지는 여전히 [Resolved] 상태임 해당 고객의 Object Storage 접근 키 는 침입이 시작된 무렵부터 작동하지 않아 35일 연속 백업에 실패했으며, 침입과의 연관성은 확인되지 않음 관리 화면에는 기존 버킷 6개 가 보이지 않는데도 고객 지원 챗봇 ContaBro는 증상이 다른 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "전이중 비디오를 지원하는 GPT-Live-1.2",
+      "url": "https://news.hada.io/topic?id=39253&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-18T18:50:44+00:00",
+      "excerpt": "GPT-Live-1.2 는 사용자의 말을 듣고 응답하는 동시에 카메라 영상이나 공유 중인 휴대폰 화면을 실시간으로 처리할 수 있음 화면과 주변 상황의 변화를 파악해 사용자가 요청하기 전에도 단계별 안내와 피드백 을 제공하며, 기기 문제 해결이나 실시간 번역 등에 활용할 수 있음 Plus, Pro, Business, Enterprise 사용자의 ChatGPT와 Codex 기본 음성 모델 로 제공되며, iOS와 Android용 ChatGPT에서 실시간 비디오와 화면 공유를 지원함 개발자는 OpenAI API 로 사용자의 작업을 실시간으로 파악하는 시청각 에이전트를 구축하고, speech_e …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Anna’s Archive 폐쇄의 아이러니",
+      "url": "https://news.hada.io/topic?id=39252&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-18T18:47:44+00:00",
+      "excerpt": "Anna’s Archive 운영진의 서버 접근이 차단되면서 사이트가 문을 닫음. 법 집행 조치로 추정되지만 누가 차단했는지는 밝혀지지 않음 학술 논문을 누구나 무료로 볼 수 있게 하려던 Aaron Swartz 는 최대 징역 35년에 처할 위기에 놓였고, 재판이 시작되기 전 스스로 목숨을 끊음 Meta 는 Llama 학습을 위해 Anna’s Archive에서만 81TB가 넘는 자료를 내려받았으며, 법원은 해당 소송에서 원고 측 논거의 한계를 들어 공정 이용 을 인정함 Anthropic 은 LibGen 자료 이용과 관련해 15억 달러 에 합의했지만, 해당 데이터로 학습한 모델은 여 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Gemini Helium - 대량 작업을 빠르게 처리하는 Google의 AI 모델",
+      "url": "https://news.hada.io/topic?id=39250&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-18T18:41:43+00:00",
+      "excerpt": "Google이 병렬 하위 에이전트 실행 과 복잡한 다단계 작업에 최적화한 Gemini Helium을 Gemini API, Gemini 앱 등에 순차 출시함 기본 추론 설정에서 Gemini Hydrogen의 최고 지능 평가 점수와 동률을 기록하면서 출력 토큰을 40% 넘게 절감 함 Google 내부 실사용 코딩 테스트에서 Hydrogen 대비 medium 설정의 추정 비용은 20~30% 감소 했고, xhigh 에서는 코딩 턴 처리 속도가 최대 2배 빨라짐 다단계 업무 자동화 성능을 측정하는 Zapier의 AutomationBench v1.5 에서 52.0%로 동급 모델 중 1위를 기록해 일부 대형 최첨단 모델도 앞섬 10 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Dive Makeup - Go로 만든 OpenAI Skydive 오픈소스 대안, 메모리 약 30MB",
+      "url": "https://news.hada.io/topic?id=39246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-18T17:47:27+00:00",
+      "excerpt": "Dive Makeup 은 AI가 데스크톱 화면을 보면서 클릭할 위치를 표시하고 음성으로 사용법을 안내하는 오픈소스 앱 기본은 읽기 전용 이며, 사용자가 제어 모드를 따로 켜면 AI가 마우스와 키보드로 직접 작업할 수 있음 Go와 MyGo로 네이티브 UI를 구현해 Electron이나 WebView를 쓰지 않으며, 프로젝트 측이 밝힌 상주 메모리(RSS)는 약 30MB 임 사용자가 보유한 API 키로 실시간 대화, 화면 요소 식별, 작업 계획에 서로 다른 모델을 연결할 수 있고, 내장 연습 공간에서는 API 키 없이 화면 안내를 시험할 수 있음 macOS, Windows, Linux 에 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "선전에서 AI와 함께 15일 만에 만든 첫 하드웨어, 공기질 측정기 Piaf",
+      "url": "https://news.hada.io/topic?id=39245&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-18T17:44:27+00:00",
+      "excerpt": "PCB 설계와 CAD가 모두 처음인 개발자가 중국 선전에서 15일 만에 공기질 측정기 Piaf 를 만든 경험담 브레드보드로 시험하는 단계를 건너뛰고 Gemini에 회로 설계와 검토를 맡겨 사흘 반 만에 기판 제작과 조립을 발주 함 AI와 대화할 때마다 회로도와 기판 배치, 구매할 부품이 서로 어긋나자 모든 에이전트가 Git으로 관리하는 같은 설계 파일 을 참조하도록 함 디스플레이 케이블과 기판 커넥터의 접점 방향이 맞지 않았지만 선전 화창베이에서 3시간 만에 23달러로 기판 5장을 모두 수리 함 조립 기판 5장과 CNC로 가공한 알루미늄 케이 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "AI 평가 기준을 정할 때 디자이너가 필요한 이유",
+      "url": "https://news.hada.io/topic?id=39243&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-18T17:23:56+00:00",
+      "excerpt": "AI가 써 준 인사 평가서에 뚜렷한 오류가 없어 보여도, 근거가 빈약한 성과를 확신에 찬 어조로 단정 하면 사용자가 그대로 믿을 수 있음 이런 문제를 평가 항목에 넣으려면 사용자의 행동과 작업 맥락을 아는 디자이너가 무엇을 좋은 답변으로 볼지 정하는 단계부터 참여해야 함 Figma는 Make 를 평가할 때 결과물이 실제로 작동하는지와 사람들이 쓰고 싶어 할 만한지를 각각 1~4점으로 채점함 사용자가 문장을 쓰다 말거나 마감에 쫓겨 요청하는 상황도 테스트에 포함하고, 정보가 부족할 때 AI가 무엇이 빠졌는지 밝히는지 확인해야 함 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "AI가 제품 개발보다 빨리 변할 때, GitHub Next가 미래를 설계하는 법",
+      "url": "https://news.hada.io/topic?id=39241&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-18T17:20:42+00:00",
+      "excerpt": "AI가 제품 설계 주기보다 빠르게 발전하면 지금 AI가 못 하는 일 을 전제로 만든 제품은 출시할 때쯤 이미 쓸모가 줄어들 수 있음 GitHub Next의 Maggie Appleton은 작은 변화의 여파를 추적해 가능한 미래를 시제품으로 시험하는 사변적 디자인 방법과 개발 도구에 관한 세 가지 가설을 소개함 복잡한 문제를 풀려면 채팅창 이상의 도구가 필요하다는 가설에서 출발한 Chopin 은 팀과 에이전트의 대화를 편집 가능한 계획 문서와 결정 카드로 바꿔 줌 Hive 는 여러 에이전트와 나눈 대화를 일일이 따라가지 않아도 사람이 결정할 사항과 작 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "타원곡선 암호",
+      "url": "https://news.hada.io/topic?id=39239&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-18T17:11:01+00:00",
+      "excerpt": "타원곡선 암호 를 이용하면 두 사람이 공개된 인터넷에서 비밀키를 직접 주고받지 않고도 동일한 공유 비밀을 생성할 수 있음 X25519 의 보안은 타원곡선 위의 점에 큰 수를 곱하는 연산은 빠르지만, 결과에서 원래 수를 역산하기는 극도로 어렵다는 데 기반함 키 교환만으로는 상대방의 신원을 확인할 수 없어 Ed25519 같은 전자서명으로 메시지의 발신자를 검증해야 함 공유 비밀을 생성하고 상대방의 신원을 확인한 뒤에는 처리 효율이 높은 AES 같은 대칭키 암호로 통신을 이어감 AI 기업들이 일부 암호 체계가 예상보다 취약하다는 발 …",
+      "category": "community"
+    },
+    {
+      "source": "AI타임스",
+      "title": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+      "published": "2026-12-19T06:07:52+00:00",
+      "excerpt": "구글이 종합 지능 평가에서 앤트로픽의 '클로드 오퍼스 5.5'와 동점을 기록하면서도 작업 비용은 3분의 1에 불과한 중급 AI 모델을 출시했다. 여러 AI 에이전트를 동시에 가동하는 데 최적화한 것으로, 최근 국내에 무료로 출시한 '제미나이 에이전트'의 기본 모델로도 채택했다.구글 딥마인드는 18일(현지시간) 공식 블로그를 통해 대규모 업무 처리와 코딩, AI 에이전트 실행에 특화한 최신 모델 '제미나이 헬륨(Gemini Helium)'을 출시했다고 밝혔다.지난달 출시한 경량 모델 '제미나이 4 하이드로젠'을 불과 한 달여 만에 대",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "클로드, 433년 전 셰익스피어 소송 기록 발굴...기존 역사 기록도 수정",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218593",
+      "published": "2026-12-18T16:56:50+00:00",
+      "excerpt": "AI가 433년 전 영국의 법률 문서에서 지금까지 알려지지 않았던 윌리엄 셰익스피어의 소송 기록을 찾아냈다. 셰익스피어의 초기 활동 시기를 재조명할 수 있는 발견으로, AI가 수학과 과학뿐 아니라 역사학에서도 새로운 연구 성과를 내고 있다.벤저민 브린 미국 캘리포니아대학교 샌타크루즈 역사학 교수는 16일(현지시간) 개인 블로그를 통해 앤트로픽의 '클로드 페이블 5.2'를 활용해 1593년 작성된 셰익스피어의 소송 기록을 발견했다고 밝혔다.브린 교수는 13~18세기 영국 법률 기록을 검색할 수 있는 디지털 데이터베이스 '글리프 마키나",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "미스트랄, 오픈 모델 글로벌 3위로 도약...딥시크와 1점 차",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218599",
+      "published": "2026-12-18T16:47:10+00:00",
+      "excerpt": "미스트랄 AI가 중국 이외 지역에서 개발한 오픈웨이트 AI 모델 가운데 가장 높은 지능 지수를 기록했다. 엔비디아와 공동 개발한 신형 모델 2종을 나란히 글로벌 5위 안에 올리며 중국 기업들이 주도하는 오픈 모델 시장에서 경쟁력을 과시했다.미스트랄은 17일(현지시간) 공식 블로그를 통해 100만 토큰의 컨텍스트를 지원하는 '미스트랄 5 플래시(Flash)'와 '미스트랄 5 나노(Nano)'의 프리뷰 버전을 공개했다.아티피셜 애널리시스(AA)의 평가에 따르면 플래시는 지능 지수에서 40점을 기록, 문샷AI의 '키미 K3.1 프로(47",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측...수주 분석 수분 만에",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218603",
+      "published": "2026-12-18T16:38:31+00:00",
+      "excerpt": "구글의 AI가 콩고민주공화국에서 에볼라 감염자가 새로 발생한 지역 18곳 중 15곳을 사전에 고위험 지역으로 분류하는 데 성공했다. 세계보건기구(WHO)는 구글 AI를 활용해 전문가들이 수주간 작업해야 했던 감염 위험 지역 분석을 수분 만에 마쳤다.구글은 16일(현지시간) 공식 블로그를 통해 지리공간 AI 기술 '구글 어스 AI(Google Earth AI)'를 감염병 대응에 활용하는 '아웃브레이크 레질리언스(Outbreak Resilience)' 프로그램을 발표했다.이에 따르면 구글은 콩고민주공화국 국립생명의학연구소(INRB)와",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "싱킹머신즈, 대화하며 여러 작업 동시에 처리하는 AI '잉클링 인터랙션' 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218626",
+      "published": "2026-12-18T16:31:32+00:00",
+      "excerpt": "미라 무라티가 이끄는 싱킹머신즈가 사용자와 실시간으로 대화하면서 여러 작업을 동시에 처리하는 AI 모델을 공개했다. 사용자의 말과 행동을 파악해 언제 대화에 끼어들고 언제 기다려야 할지도 스스로 판단한다.싱킹머신즈는 17일(현지시간) 공식 블로그를 통해 지난 5월 연구용으로 선보인 실시간 상호작용 모델을 발전시킨 '잉클링 인터랙션(Inkling Interaction)'을 공개했다.잉클링 인터랙션은 사용자와 대화를 이어가면서 웹 검색이나 도구 호출, 콘텐츠 제작 등을 별도로 수행하고 결과를 다시 대화에 반영한다.An ideal col",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "오픈AI, 첫 AI 스피커 출시 내년 3~4월로 연기...기업용 기능도 추진",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218614",
+      "published": "2026-12-18T16:22:43+00:00",
+      "excerpt": "오픈AI의 첫 AI 하드웨어 기기 출시가 당초 내년 2월에서 빨라야 3~4월로 늦춰진 것으로 알려졌다. 개인용으로 기획한 제품에 기업 고객을 위한 기능도 추가하기로 했다.디 인포메이션은 17일(현지시간) 소식통을 인용, 오픈AI가 당초 내년 2월로 예정했던 첫 하드웨어 기기 출시를 빨라야 3~4월로 늦췄다고 전했다.오픈AI는 한때 올해 안에 제품을 공개하는 방안까지 검토했다. 정확한 출시 지연 이유는 알려지지 않았으나, 소식통 중 한명은 공급망 문제를 꼽았다.이에 샘 알트먼 CEO와 그렉 브록먼 사장은 소비자 반응을 하루빨리 확인하",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "엔비디아, GPU 판매 대신 임대료 배분 추진...시간당 5달러 우선 확보",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218620",
+      "published": "2026-12-18T15:59:49+00:00",
+      "excerpt": "엔비디아가 해외 클라우드 업체에 AI 서버를 판매하는 대신 소유권을 유지하고 GPU 임대료를 나눠 갖는 사업 모델의 구체적인 조건을 제시했다. GPU 한개당 시간당 임대료에서 5달러(약 6700원)를 우선 확보하는 방식이다.블룸버그는 17일(현지시간) 사안에 정통한 소식통을 인용, 엔비디아가 차세대 AI 반도체 '베라 루빈 200'을 사용할 해외 클라우드 업체들과 이같은 조건으로 다년 계약을 추진하고 있다고 전했다.이에 따르면 클라우드 업체가 고객에게 GPU를 임대해 받는 시간당 요금 가운데 처음 5달러는 엔비디아가, 5~8달러 구",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "앤트로픽 다니엘라 아모데이, 미국 자수성가 여성 부호 1위...재산 43조원",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218624",
+      "published": "2026-12-18T15:54:25+00:00",
+      "excerpt": "앤트로픽 공동 창업자이자 사장인 다니엘라 아모데이가 상속이 아닌 자신의 힘으로 재산을 일군 미국 여성 가운데 가장 부유한 인물로 꼽혔다. 지난달 앤트로픽의 기업공개(IPO) 이후 한 달 만에 재산이 3분의 1가량 늘었다.CNBC는 17일(현지시간) 올해 39세인 아모데이 사장의 재산이 약 320억달러(약 43조원)에 달한다고 전했다.이에 따라 9년 연속 미국 자수성가 여성 부호 1위를 지켜온 건축자재 유통업체 ABC서플라이의 공동 창업자 다이앤 헨드릭스를 제쳤다.앤트로픽 지분 약 1.4%를 보유한 아모데이 사장은 핀테크 기업 스트라",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "과기정통부, 2027년 안심 쇼핑·결제 위한 AI 에이전트 실증 추진",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218625",
+      "published": "2026-12-18T15:50:15+00:00",
+      "excerpt": "정부가 AI 에이전트를 안심하고 사용할 수 있도록 국민 생활과 밀접한 쇼핑(커머스)·결제 분야 실증 사업을 추진한다. AI 에이전트가 이용자를 대신해 상품 탐색부터 구매·결제까지 수행하는 서비스를 실제 환경에서 검증한다는 구상이다.과학기술정보통신부와 한국지능정보사회진흥원(NIA)은 18일 코엑스 마곡에서 '에이전틱 AI 커넥트 2026'을 열고 이 같은 내년도 정책 방향을 밝혔다.실증에는 금융회사와 AI 에이전트 안전·신뢰 기술 기업, 커머스 기업 등이 함께 참여한다. 과기정통부는 AI 에이전트의 신원 확인, 이용자의 권한 위임과",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "캐릭터닷AI, 200억 더 제시한 중국계 업체에 매각 거부...개인정보 유출 차단",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218623",
+      "published": "2026-12-18T15:49:49+00:00",
+      "excerpt": "미국 파산법원이 AI 챗봇 스타트업 캐릭터닷AI의 사업을 2470만달러(약 330억원)에 매각하는 거래를 승인했다. 홍콩 사업가의 지원을 받는 업체가 200억원 이상 더 높은 가격을 제시했지만, 미국 이용자들의 민감한 개인정보가 중국으로 넘어갈 가능성 때문에 배제됐다.로이터는 16일(현지시간) 미국 델라웨어 파산법원이 캐릭터닷AI의 앱과 챗봇 사업을 벤처캐피털 옥타브가 지원하는 신설 기업 스머크스 앤 팽스(Smirks and Pangs)에 매각하는 거래를 승인했다고 전했다.홍콩 사업가 저스틴 선이 지원하는 블랙랜드(Blackrand",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "[카드뉴스] 더 좋은 AI가 나올때까지 기다려도 될까",
+      "url": "https://zdnet.co.kr/view/?no=20261218102114",
+      "published": "2026-12-18T14:39:29+00:00",
+      "excerpt": "[지디넷코리아]안녕하세요, AMEET 기자입니다. \"더 좋은 AI가 나올 때까지 기다려도 될까?\"라는 질문, 한 번쯤 해보셨죠? 전문가 토론에서는 오히려 지금 쓰기 시작해야 하는 이유가 있다고 짚었어요. 실제로 AI는 이미 우리 곁의 일터에서 일하고 있는데요. 한국수력원자력이 경북 울진 신한울 3·4호기 건설 현장에서 AI 로봇으로 사고가 났을 때의 대응 훈련을 진행 중이에요. 2026년 현재도 계속되고 있는 이야기랍니다.그렇다면 우리는 얼마나 준비되어 있을까요? 2025년 기준 한국의 인터넷 이용률은 96.09%에 달하지만, 스마트폰이 있다고 모두가 AI를 잘 시키는 건 아니에요. 세대와 직업에 따라 활용 실력이 들쭉날쭉하거든요. 전문가들은 AI를 TV 스위치가 아니라 자전거 타기에 비유했어요. 켜기만 하면 되는 기계가 아니라, 타 본 만큼 요령이 몸에 쌓이고 새 자전거가 나와도 타는 법은 따로 배워야 한다는 뜻이에요. 결국 미래의 AI도 능숙하게 부리는 사람은 지금 연습해 둔 사",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "AI 힘 싣고 오너 3·5세 키우고…올해 재계 인사 뜯어보니",
+      "url": "https://zdnet.co.kr/view/?no=20261218191749",
+      "published": "2026-12-18T10:25:34+00:00",
+      "excerpt": "[지디넷코리아]국내 주요 그룹의 올해 연말 인사 키워드는 경영 안정과 미래사업 경쟁력 강화, 오너 일가의 세대교체로 압축된다. 글로벌 경영 환경 불확실성이 지속되는 가운데 검증된 최고경영자(CEO)를 유임하는 한편 인공지능(AI)을 비롯한 미래 성장사업에 핵심 인재를 배치했다. 오너 3세의 경영 역할이 확대되고 1990년대생 오너 5세까지 경영 일선에 나서면서 차세대 리더십 구축에도 속도가 붙는 모습이다.18일 재계에 따르면 전날 현대자동차그룹이 정기 임원인사를 단행하면서 삼성·SK·현대차·LG 등 국내 4대 그룹 연말 인사가 마무리됐다.올해 인사에서는 AI 관련 인재 중용 기조가 전자·정보기술(IT) 기업을 넘어 자동차·조선·에너지 등 전통 제조업으로 확산했다는 점이 눈에 띈다. AI가 기업들의 사업 포트폴리오뿐 아니라 경영진 구성에도 영향을 미치고 있다는 분석이다.올해 주요 그룹은 대대적인 경영진 교체보다 기존 리더십을 유지하며 사업별 전문성을 강화하는 데 집중했다.삼성전자는 전",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "인젠트, 오라클 대체부터 AI 활용까지…기업용 포스트그레SQL 운영 전략 공개",
+      "url": "https://zdnet.co.kr/view/?no=20261218191900",
+      "published": "2026-12-18T10:19:00+00:00",
+      "excerpt": "[지디넷코리아]인젠트가 오픈소스 데이터베이스(DB) 포스트그레SQL(PostgreSQL)을 기업 핵심 업무 시스템에 적용하기 위한 운영 전략과 인공지능(AI) 활용 방안을 제시했다.인젠트는 웨비나를 통해 기업용 포스트그레SQL 운영 및 기술지원 전략을 소개했다고 18일 밝혔다.이번 웨비나는 포스트그레SQL 도입이 비용 절감을 넘어 핵심 업무 시스템으로 확대되면서 중요해진 안정성과 보안, 운영 효율 확보 방안을 공유하기 위해 마련됐다.남재욱 인젠트 부사장은 기업용 DB 플랫폼 '엑스퍼DB 엔터프라이즈 플러스(eXperDB Enterprise Plus)'를 소개했다. 기존 통합 운영 기능에 오라클 호환성과 보안을 강화해 기업 핵심 시스템도 포스트그레SQL 기반으로 전환할 수 있도록 지원한다.포스트그레SQL 핵심 엔진을 직접 다루는 전문 인력을 확보해 장애 발생 시 근본적인 원인 분석과 기술적 문제 해결이 가능한 것도 특징이다.무하마드 우마르 하야트 인젠트 DB 코어 엔진팀장은 대규모 D",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "삼성전기, 엔비디아 '루빈 GPU'용 FC-BGA 샘플 투입",
+      "url": "https://zdnet.co.kr/view/?no=20261218181943",
+      "published": "2026-12-18T09:32:03+00:00",
+      "excerpt": "[지디넷코리아]삼성전기는 18일 세종사업장에서 엔비디아 루빈 그래픽처리장치(GPU)용 반도체 기판 플립칩(FC)-볼그리드어레이(BGA) 샘플 투입식을 개최했다고 밝혔다. 엔비디아 관계자는 세종사업장 신규 공장 공사 현장을 둘러보며 증축 상황과 향후 생산 인프라 구축 계획을 확인했다. 삼성전기는 \"이번 증설은 지난 10월 발표한 장기협력에 기반을 두고 있다\"며 \"첨단 GPU부터 고속 네트워킹 스위치까지 컴퓨팅·네트워킹 분야 엔비디아 공급망에서 역할을 확대하겠다\"고 밝혔다. 이날 샘플 투입식으로 2027년 양산 예정인 엔비디아 루빈 GPU용 FC-BGA 샘플 발주를 공식화했다. 삼성전기와 엔비디아는 FC-BGA 생산 인프라 확충을 위한 추가 협력도 논의 중이다. 전 세계적으로 인공지능(AI) 데이터센터 시장이 커지면서, 차세대 AI 반도체 반도체 기판 수요가 증가하고 있다. 삼성전기는 \"엔비디아 파트너십을 바탕으로 루빈용 FC-BGA 샘플 검증부터 2027년 본격 양산, 대규모 물량 공",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "씨이랩, 한전기술지주 ‘직류 전력 기반 AI 데이터센터 협의체’ 참여…\"GPU 공급\"",
+      "url": "https://zdnet.co.kr/view/?no=20261218181443",
+      "published": "2026-12-18T09:14:43+00:00",
+      "excerpt": "[지디넷코리아]AI 인프라 소프트웨어 전문기업 씨이랩(대표 윤세혁·채정환)은 한전기술지주가 17일 전남 나주에서 개최한 ‘직류기반 AI 데이터센터 기술사업화 워크숍’에 참여, 한전기술지주가 구성을 추진하는 ‘직류 전력 기반 AI 데이터센터 협의체’에서 GPU 인프라 분야를 맡는다.직류 배전은 AI 데이터센터의 전력 효율을 높일 방안으로 주목받고 있다. 교류(AC)로 들어온 전기가 서버에서 쓰는 직류(DC)가 되기까지 여러 차례 변환을 거치는데, 직류 배전은 이 변환 단계를 줄여 전력 손실과 발열을 낮출 수 있다.글로벌 AI 반도체·서버 업계도 800V 등 고전압 직류 전력 구조로의 전환을 추진하고 있다. GPU 서버가 대규모로 들어서는 AI 데이터센터는 전력 소비가 빠르게 늘어나는 만큼, 전력을 효율적으로 공급하는 것 못지않게 GPU 자원을 효율적으로 운영하는 것이 중요해졌다.이번 워크숍에는 한국전력공사, LS일렉트릭, 호반건설, GS홀딩스 등 에너지·건설·AI·투자 분야 14개 기",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "직장인 10명 중 7명 \"새해엔 AI 활용법 배우겠다\"",
+      "url": "https://zdnet.co.kr/view/?no=20261218174953",
+      "published": "2026-12-18T08:49:53+00:00",
+      "excerpt": "[지디넷코리아]직장인들은 내년 자기계발·관리에 연간 약 345만원(월평균 약 28만 8000원)을 쓸 계획인 것으로 나타났다.스페이스애드는 직장인 950명을 대상으로 진행한 '2027 직장인 자기계발·관리 트렌드' 조사 결과를 18일 공개했다. 이번 조사는 학습·운동·건강관리(건강기능식품) 등 세 가지 분야에서 올해 실천한 내용과 내년 계획을 비교했다.회사에 따르면, 내년 월평균 예산은 ▲학습 약 9만 9000원 ▲운동 약 10만 7000원 ▲건강기능식품 약 8만 2000원으로 집계됐다. 학습 분야는 올해와 내년 모두 직무 역량 강화(53.6%, 46.7%)가 1위, 외국어 학습(19.2%, 30.8%)이 2위를 차지했다. 직무 역량 강화를 계획한 응답자 10명 중 7명은 AI 활용법을 꼽아 올해 학습 비율(54.2%)보다 15.8%p 높았고, 엑셀·기획·보고서·PPT(14.2%)가 뒤를 이었다. 학습 방식(복수응답)은 올해 ▲유튜브 등 무료 콘텐츠(54.5%) ▲온라인 강의(47.",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "SK하이닉스·기획예산처, 탄소제거 산업 육성 MOU",
+      "url": "https://zdnet.co.kr/view/?no=20261218134655",
+      "published": "2026-12-18T08:22:07+00:00",
+      "excerpt": "[지디넷코리아]SK하이닉스는 18일 경기도 이천캠퍼스 SUPEX센터에서 기획예산처와 '탄소제거 산업 육성을 위한 업무협약(MOU)'을 체결했다고 밝혔다. 이번 협약은 인공지능(AI) 기반 기후테크 기업을 키우고, 자발적 탄소시장 신뢰도를 높여 국가 탄소중립 달성과 녹색성장에 기여한다는 취지다. 이 시장에서 거래되는 '탄소크레딧'은 온실가스를 줄이거나 없앤 성과를 검증해 발행한 인증서다.환경성과 크레딧(EPC)은 탄소감축·제거 성과가 나오기 전에 기술 가치를 미리 평가해 보상하는 방식이다. 기업은 선구매 등을 통해 사업화에 필요한 초기 자금과 판로를 확보할 수 있다. SK하이닉스는 \"이번 협약은 최태원 SK그룹 회장이 제안해 온 EPC를 정부와 기업이 함께 실행에 옮기는 것\"이라며 \"기후테크 기업은 기술력이 있어도 성과가 나오기까지 오래 걸려 자금 확보에 어려움을 겪는 경우가 있다\"고 밝혔다. 이어 \"정부와 기업이 첫 수요자로 나서 미래 성과를 먼저 평가하고 구매하면 유망 기업의 초기",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "AI 기본법 개정 놓고 산업계·시민사회 이견…규제 범위 쟁점",
+      "url": "https://zdnet.co.kr/view/?no=20261218171729",
+      "published": "2026-12-18T08:20:06+00:00",
+      "excerpt": "[지디넷코리아]인공지능(AI) 기본법 제도개선 방향을 놓고 산업계와 시민사회가 규제 범위와 국민 보호 수준을 두고 입장 차이를 드러냈다.과학기술정보통신부는 18일 서울 포스트타워에서 'AI 기본법 제도개선 방안 공청회'를 열고 학계·산업계·시민사회 전문가들과 함께 고영향 AI 규제 범위와 딥페이크 표시 의무, 고성능 AI 안전관리 등을 논의했다.이날 산업계는 과도한 규제가 스타트업의 기술 개발과 사업화를 위축시킬 수 있다고 우려한 반면, 시민사회는 AI로 인한 기본권 침해를 막기 위한 보호 장치를 확대해야 한다고 주장했다.정부는 기업들의 규제 부담과 해외 입법 동향 등을 종합적으로 검토해 AI 기본법 규제 유예기간 연장 여부를 조속히 결정하겠다는 입장을 밝혔다.산업계는 AI 기본법이 기술 혁신을 지원하면서 실제 위험이 발생하는 영역에 규제를 집중해야 한다고 강조했다. 특히 고영향 AI 적용 범위를 지나치게 넓힐 경우 기업들이 규제 대응에 상당한 비용을 투입해야 한다는 지적이다.정지은",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "[커머스BN] 카카오 비즈니스는 왜 AI에 공을 들이나",
+      "url": "https://byline.network/2026/12/18_29182773-2/",
+      "published": "2026-12-18T09:31:42+00:00",
+      "excerpt": "카카오는 이러한 변화 속에서도 소비자와 사업자가 만나는 공간이 카카오톡이 되도록 양측의 AI 에이전트를 연결하는 데 공을 들이고 있습니다. 지난 14일 카카오 비즈니스 페어와 ‘모두의 AI’ 발표, 16일 카나나 비즈니스 커넥트 출범식까지 일련의 행사를 관통하는 카카오의 비즈니스 전략입니다.",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "나뿐 아니라 내 친구까지 아는 AI…해시드 ‘부이’의 도전",
+      "url": "https://byline.network/2026/12/16_2918273-4/",
+      "published": "2026-12-18T07:17:34+00:00",
+      "excerpt": "오픈AI의 닷츠, 메타의 뮤즈, 피클에 이어 네이버도 지난 16일 버드를 출시하는 등 국내 개인용 AI 에이전트 시장의 경쟁이 치열해지고 있는데요. 같은 날 열린 ‘부이 커넥트(Vooy Connect)’에서 부이는 소셜을 중심으로 한 제품 및 사업 전략을 공개했습니다. 부이는 일반적인 AI 에이전트를 넘어 AI 에이전트의 소셜 플랫폼을 꿈꿉니다.",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "피클 박채근 “AI에 일을 맡기는 능력이 국가 경쟁력 된다”",
+      "url": "https://byline.network/2026/12/18_pickle/",
+      "published": "2026-12-18T06:50:07+00:00",
+      "excerpt": "인공지능(AI) 에이전트 서비스 피클의 박채근 대표가 국민 개개인의 AI 에이전트 활용 능력이 국가 경쟁력으로 이어질 것이라고 강조했다. AI에 얼마나 많은 일을 맡겨봤느냐에 따라 개인의 문제 해결 능력과 생산성 격차가 빠르게 벌어질 수 있다는 이유에서다. 이를 위해 국가 차원의 AI 인프라 구축과 독자 AI 모델 확보, 개방형 표준 프로토콜 마련을 서둘러야 한다고 제언했다.",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "연쇄 AI 해킹 피해에…국가 사이버보안 체계, ‘상시 예방·능동 방어’ 중심 전환",
+      "url": "https://byline.network/2026/12/18-657/",
+      "published": "2026-12-18T02:39:32+00:00",
+      "excerpt": "정부가 AI 시대 전방위로 확산·고도화되는 사이버위협에 맞서 상시 예방과 능동 방어 중심으로 국가 보호 체계를 전환한다. 기존의 정기점검·사후제재 중심 대책에서 탈피해 선제적이고 능동적인 국가 보호역량을 확보한다는 목표로 ‘사이버보안·개인정보보호 종합대책’을 내놨다. 과학기술정보통신부와 개인정보보호위원회는 관계부처와 함께 논의, 의결한 ‘선제적·회복력 중심 사이버보안·개인정보보호 종합대책’을 18일 발표했다.",
+      "category": "news"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "published": "2026-12-18T16:33:12+00:00",
+      "excerpt": "HN 487점, 댓글 417개. 토론: https://news.ycombinator.com/item?id=50953587",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "published": "2026-12-18T16:15:01+00:00",
+      "excerpt": "HN 457점, 댓글 318개. 토론: https://news.ycombinator.com/item?id=50953345",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "published": "2026-12-18T08:44:07+00:00",
+      "excerpt": "HN 427점, 댓글 162개. 토론: https://news.ycombinator.com/item?id=50948647",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "published": "2026-12-18T05:30:04+00:00",
+      "excerpt": "HN 266점, 댓글 115개. 토론: https://news.ycombinator.com/item?id=50947359",
+      "category": "community"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "url": "https://huggingface.co/papers/2612.23279",
+      "published": "2026-12-13T19:00:00+00:00",
+      "excerpt": "upvotes 332. Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "published": "2026-12-17T09:40:56+00:00",
+      "excerpt": "upvotes 69. How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control ax",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "url": "https://huggingface.co/papers/2612.29160",
+      "published": "2026-12-17T12:08:15+00:00",
+      "excerpt": "upvotes 61. Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-op",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "url": "https://huggingface.co/papers/2612.29238",
+      "published": "2026-12-17T12:43:42+00:00",
+      "excerpt": "upvotes 56. World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with ",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "url": "https://huggingface.co/papers/2612.29132",
+      "published": "2026-12-17T11:56:37+00:00",
+      "excerpt": "upvotes 46. Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "url": "https://huggingface.co/papers/2612.29072",
+      "published": "2026-12-17T11:26:37+00:00",
+      "excerpt": "upvotes 40. Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "url": "https://huggingface.co/papers/2612.29005",
+      "published": "2026-12-17T10:58:28+00:00",
+      "excerpt": "upvotes 38. In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engin",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "url": "https://huggingface.co/papers/2612.29408",
+      "published": "2026-12-17T13:54:49+00:00",
+      "excerpt": "upvotes 38. Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. ",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+      "url": "https://huggingface.co/papers/2612.28590",
+      "published": "2026-12-17T08:00:36+00:00",
+      "excerpt": "upvotes 21. Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose Robo",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+      "url": "https://huggingface.co/papers/2612.29130",
+      "published": "2026-12-17T11:53:57+00:00",
+      "excerpt": "upvotes 19. Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key observation is that depth estimated from intermediate video predictions stabilizes early in sampling, before fine appearance details emerge. This enables us to branch a right view from the left view's ongoing ",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "url": "https://arxiv.org/abs/2612.27260",
+      "published": "2026-12-18T05:00:00+00:00",
+      "excerpt": "Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Objective: To evaluate whether probability-anchored, context-sensitive adjudication improves precision after duplicate screening and assess its effects on recall. Methods: vigiTwin uses structured report data, contextual database frequencies and optional",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Reliable Activation Steering under Sampling",
+      "url": "https://arxiv.org/abs/2612.27282",
+      "published": "2026-12-18T05:00:00+00:00",
+      "excerpt": "Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a single response per prompt. Such evaluations can conceal tail risks, as even rare failures can affect many users at deployment scale. In this work, we evaluate six steering methods and find that they are unreliable under repeated samp",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "url": "https://arxiv.org/abs/2612.27320",
+      "published": "2026-12-18T05:00:00+00:00",
+      "excerpt": "AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent ",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "url": "https://arxiv.org/abs/2612.27331",
+      "published": "2026-12-18T05:00:00+00:00",
+      "excerpt": "How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI agents. To answer them, we follow gold-standard practices in experimental science and conduct a large-scale, longitudinal randomized controlled trial of AI agents in the course of real work. We conducted the trial on Agent Arena, a",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "url": "https://arxiv.org/abs/2612.27408",
+      "published": "2026-12-18T05:00:00+00:00",
+      "excerpt": "Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnosti",
+      "category": "research"
+    },
+    {
+      "source": "Apple Machine Learning Research",
+      "title": "Scaling Laws for Speech-Only Language Models",
+      "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only language models (spoken LMs) to model not only what is said but also how it is spoken, without text supervision. Yet when one next-token objective must jointly model multiple scales of abstraction, from local acoustics to global linguistic structure, it remains unclear how spoken LMs scale with compute or compare with text LMs. Following an IsoFLOP approach",
+      "category": "research"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "published": null,
+      "excerpt": "(TypeScript, 768 stars today, total stars 3,893, forks 265) Cinematic launch films and motion design from code, directed by your coding agent.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "published": null,
+      "excerpt": "(Java, 112 stars today, total stars 3,953, forks 752) Open, Multi-modal Catalog for Data & AI",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "published": null,
+      "excerpt": "(Rust, 16 stars today, total stars 10,503, forks 882) Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "published": null,
+      "excerpt": "(Python, 37 stars today, total stars 3,789, forks 890) PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/420590",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "51bodila/101-percent-of-astra-6.3",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/421838",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "anomalyco/rune",
+      "url": "https://github.com/anomalyco/rune",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/318363",
+      "category": "repo"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "published": null,
+      "excerpt": "likes 513, downloads 1840. image-text-to-text, license:other",
+      "category": "model"
+    },
+    {
+      "source": "Claude Code",
+      "title": "Claude Code v2.1.353 릴리스",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "published": "2026-12-18T20:34:55+00:00",
+      "excerpt": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set CLAUDE_CODE_IMAGE_THUMBNAILS=0 to turn them off Added tooltips that show a link's address on h",
+      "category": "repo"
+    }
+  ]
+}
