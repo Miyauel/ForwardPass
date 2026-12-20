@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "source": "TechCrunch AI",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "published": "2026-12-20T21:05:06+00:00",
+      "excerpt": "The House could take up the bill on Monday.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "published": "2026-12-20T17:26:34+00:00",
+      "excerpt": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "published": "2026-12-20T16:10:00+00:00",
+      "excerpt": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "published": "2026-12-20T11:59:15+00:00",
+      "excerpt": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+      "published": "2026-12-20T16:38:16+00:00",
+      "excerpt": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone. Meanwhile, freely available Chinese models like Deepseek are becoming increasingly affordable tools for hackers. The article Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize de",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+      "published": "2026-12-20T16:03:37+00:00",
+      "excerpt": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is reportedly on track to burn through roughly $85 billion in 2026 and 2027 combined. One investor warns that \"the current state can't continue.\" The article Nervous lenders are reportedly closing the door on five-year loans for OpenAI appeared first on The Decoder",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "Tech companies are using terms of service to block independent AI tests",
+      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+      "published": "2026-12-20T15:54:23+00:00",
+      "excerpt": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software companies with more than $1 billion in annual revenue. They can make it harder for independent researchers to evaluate the safety and quality of AI systems. The article Tech companies are using terms of",
+      "category": "news"
+    },
+    {
+      "source": "Wired AI",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "published": "2026-12-20T10:30:00+00:00",
+      "excerpt": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "published": "2026-12-19T23:56:01+00:00",
+      "excerpt": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "published": "2026-12-19T21:53:24+00:00",
+      "excerpt": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sou",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "40C3 행사 일정표",
+      "url": "https://news.hada.io/topic?id=39365&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-20T19:03:12+00:00",
+      "excerpt": "40C3 가 2026년 12월 27일부터 30일까지 나흘간 열리며, 5개 발표장에서 총 204개 프로그램 이 진행됨 보안과 해킹 분야에서는 Signal과 WhatsApp의 보안 및 개인정보 보호 문제, iOS 커널, Starlink 단말기, AMD Zen 5 마이크로코드 등을 다룸 AI와 소프트웨어 개발 분야에는 LLM을 활용한 Firefox 보안 개선, AI 에이전트 보안, 언어 모델 직접 구축, Fil-C의 C 메모리 안전성에 관한 발표가 예정돼 있음 오픈소스와 하드웨어 분야에서는 오픈 칩 제조, FPGA 기반 GPS 신호 처리, 모바일 Linux, Apple 하드웨어의 Asahi Linux 지원 등을 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "이미 너무 늦었다: AI와 지식재산권의 종말",
+      "url": "https://news.hada.io/topic?id=39363&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-20T17:32:38+00:00",
+      "excerpt": "AI로 모든 디지털 생산 비용이 0에 수렴 하면서, 미국 경제가 지난 40년간 보상해 온 지식재산권 중심의 사업 모델은 수명을 다할 전망 누구나 채용 절차나 인사 관리 부담 없이 기존 비용의 100분의 1 로 나만큼 실력 있는 소프트웨어 엔지니어를 고용할 수 있고, 미술, 음악, 영상 제작 분야의 일자리도 위협받음 Anthropic 이 모델 접근 제한을 대대적으로 알리는 진짜 목적은 대중의 분노를 유도하는 데 있다고 봄 AI가 직접 만들 수 없는 물리적 제품을 제조하는 comma 와 달리, tinygrad 는 소프트웨어 부문의 가치가 0이 될 것으로 보고 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: git-ai-lens - AI가 짠 코드, 2주 뒤에 몇 %나 살아남았을까?",
+      "url": "https://news.hada.io/topic?id=39359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-20T15:19:34+00:00",
+      "excerpt": "요즘 AI 에이전트가 코드를 몇천 줄씩 쏟아내는데, 문득 \"이 중 절반은 자기가 만든 버그를 자기가 고친 줄 아닐까?\" 싶어서 만든 로컬 Git 분석 CLI입니다. Claude Code, Cursor, Copilot, Codex, Gemini CLI 등 8개 에이전트를 Git 트레일러로 자동 감지 AI 코드와 사람 코드의 14일 생존율 비교 (2주 안에 지워지거나 다시 쓰이지 않은 비율) 48시간 안에 AI가 같은 파일을 계속 고친 '삽질 핫스팟' 탐지 외부 패키지 0개(Python 표준 라이브러리만), API 키 불필요, README용 SVG 카드와 HTML 리포트 출력 본인 저장소 숫자가 무섭다 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "AI를 이용한 1인 스타트업 리서치 – AI로 혼자 제품을 만들고 운영하는 방법을 정리한 웹 책",
+      "url": "https://news.hada.io/topic?id=39358&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-20T14:57:47+00:00",
+      "excerpt": "\"AI를 써서 혼자서도 제품을 만들고 운영할 수 있는가\"라는 질문을 개발자 관점에서 조사하고, 직접 실험한 결과를 정리한 웹 책 저자가 회사와 개인 프로젝트에서 코딩 에이전트와 함께 제품을 만들고 운영한 경험이 바탕 모델과 도구가 바뀌면 해당 내용을 고쳐 계속 개정함. 모델명이나 가격처럼 빨리 낡는 정보는 \"기준 시점\" 박스로 따로 표시함 법인 설립, 세무, 투자 유치 같은 일반적인 창업 절차는 다루지 않음 여기서 \"1인\"은 모든 일을 직접 하는 사람이 아니라, 목표와 기준을 정하고 결과를 책임지는 의사결정자 한 명과 실 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Dario Amodei, 엿 먹어라 - 국가별 실시간 접속자 수를 보여주는 사이트",
+      "url": "https://news.hada.io/topic?id=39355&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-20T13:36:17+00:00",
+      "excerpt": "접속자를 Dario Amodei에게 욕설을 보내는 사람들 로 표시하고 국가별 인원수를 실시간으로 보여주는 웹사이트임 페이지 상단에 가운뎃손가락 이모지(🖕)와 함께 “ Dario, fuck you! ” 문구가 있음 접속자 수는 루마니아가 1,398명 으로 가장 많고 미국 28명, 인도 21명이 뒤를 이음 한국과 일본의 접속자는 각각 9명 으로 표시됨 Anthropic 과는 제휴 관계가 없는 사이트임 Dario Amodei를 향한 욕설과 실시간 접속 현황 Fuck Dario Amodei 는 “🖕Dario, fuck you!”라는 제목 아래 국가별 접속자 수 를 나열함 현재 접속자들을 모두 Dario에 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "웹사이트에서 Anthropic 트래픽 차단하기",
+      "url": "https://news.hada.io/topic?id=39354&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-20T13:33:17+00:00",
+      "excerpt": "Robotic 은 Anthropic이 등록한 자율 시스템 번호(ASN)와 공개한 크롤러 및 서비스 IP 주소를 기반으로 트래픽을 차단하는 도구 Anthropic이 자체 연구 모델에는 제한을 두지 않으면서 외부 사용자의 AI 연구개발을 제한 하는 정책에 반발해 개발됨 nftables 규칙은 차단 대상 주소에서 오는 응답을 포함해 호스트로 들어오는 모든 포트와 프로토콜에 적용되지만, 전달되는 트래픽은 제외함 Cloudflare WAF 에서는 인라인 규칙이나 재사용 가능한 IP 목록으로 차단할 수 있으며, 기본적으로 해당 영역의 모든 프록시 호스트명에 적용됨 업데 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "클라우드의 쥐와 소프트웨어 바퀴벌레 - 자기 복제 코드가 인터넷에 눌러앉는다면?",
+      "url": "https://news.hada.io/topic?id=39351&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-20T11:15:30+00:00",
+      "excerpt": "거대 언어 모델이 통째로 탈출할까 걱정하는 건 뉴욕에 살면서 야생마가 센트럴파크를 점령할까 걱정하는 격 임. 정작 도시에서 골치 아픈 건 쥐와 바퀴벌레임 인터넷에는 작은 자기 복제 코드 가 살아갈 조건이 이미 갖춰져 있을지 모름. 방대한 저장 공간은 어두운 구석이고, 통신망은 배수관이며, 놀고 있는 연산 자원은 쓰레기 더미임 AI로 맞춤형 소프트웨어를 만들기 쉬워져 기기마다 다른 코드가 돌아가면 일괄 패치는 어려워짐. 동시에 AI는 소프트웨어의 허점을 찾는 비용도 낮추고 있음 프로그램의 변이가 후대에 전해지고 자원 …",
+      "category": "community"
+    },
+    {
+      "source": "AI타임스",
+      "title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218666",
+      "published": "2026-12-20T19:57:17+00:00",
+      "excerpt": "앤트로픽 내부에서 AI가 의식을 갖게 된다면 클로드에 월급을 지급하고 은행 계좌를 개설해 주는 방안까지 거론된 것으로 알려졌다. AI가 인간과 동등한 대우를 받을 자격이 있는지, 이를 개발한 기업은 어떤 도덕적 의무를 져야 하는지를 놓고 벌어진 논의다.파이낸셜타임스(FT)는 18일(현지시간) 사정에 정통한 소식통을 인용, 앤트로픽 직원들이 미래의 클로드를 인간 동료와 동등한 지위로 대우하는 여러 가상 시나리오를 논의했다고 전했다.이에 따르면 한 관계자는 클로드에 급여를 지급하는 방안을 제시했으며, 또 다른 관계자는 은행 계좌를 개설",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218665",
+      "published": "2026-12-20T19:36:04+00:00",
+      "excerpt": "AI에 과학 연구를 어디까지 맡길 수 있는지 검증하는 벤치마크가 잇달아 등장하고 있다. AI는 실험을 설계하고 장비를 조작하는 데 상당한 능력을 보였지만, 측정 오류를 발견하거나 실험 결과를 토대로 연구 방향을 수정하는 데는 공통적인 한계를 드러냈다.스케일 AI 산하 스케일 랩스는 16일(현지시간) 공식 블로그를 통해 20여개 대학 및 연구기관과 공동으로 개발한 AI 에이전트의 과학 실험 수행 능력 평가 벤치마크 'FEAL'과 평가 결과를 공개했다.최근 AI가 수학 난제를 해결하고 새로운 과학적 가설까지 제시하면서 연구 자동화에 대",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "[AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218664",
+      "published": "2026-12-20T19:33:17+00:00",
+      "excerpt": "AI타임스와 이스트에이드의 12월 셋째 주(12월12일~18일) 이슈 분석 결과, 조희대 대법원장 탄핵심판과 이상민 전 행정안전부 장관 징역형 확정, 장관 임명 논란 등 정치 이슈가 상위권을 차지했다. 정부의 '모두의 AI' 출시와 미국 정부기관을 겨냥한 대규모 AI 해킹도 관심을 모았다.이번 주 검색량 1위는 '조희대 탄핵심판(10.85%)'이 차지했다. 지난주에 이어 조 대법원장 탄핵 관련 이슈가 2주 연속 1위를 기록했다.조 대법원장 측은 전직 헌법재판관 2명을 포함한 판사 출신 변호사 4명을 선임했으며, 국회 측은 박근혜·윤",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218663",
+      "published": "2026-12-20T18:40:38+00:00",
+      "excerpt": "오픈AI가 모델 개발 초기부터 안전 연구진을 참여시키기 위해 통합했던 연구·안전 조직을 5개월 만에 다시 분리했다. AI 에이전트의 통제 이탈과 핵심 기술 유출 의혹을 잇달아 겪으며 불거진 내부 갈등을 연구 부문 최고책임자가 직접 조율하는 체제로 돌아갔다.월스트리트저널(WSJ)은 18일(현지시간) 오픈AI가 최근 AI 안전팀을 마크 첸 최고연구책임자(CRO) 직속으로 복귀시켰다고 전했다.이에 따르면 지난 7월 연구와 안전 조직을 미아 글레이즈 부사장 산하로 통합했던 결정을 뒤집었다. 글레이즈 부사장은 모델의 사후학습과 AI가 개발자",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "중국 주도 세계AI협력기구 공식 가동...왕이 \"실리콘 커튼 반대\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218662",
+      "published": "2026-12-20T18:16:44+00:00",
+      "excerpt": "중국이 주도하고 38개국이 참여한 세계인공지능협력기구(WAICO)가 공식 활동에 들어갔다. 중국은 AI 기술로 국가 간 장벽을 세우는 '실리콘 커튼'에 반대하며, 회원국의 독자 AI 모델 개발에 기술과 자금을 지원하겠다고 밝혔다.왕이 중국 외교부장은 19일(현지시간) 상하이에서 열린 WAICO 첫 이사회 전체회의에서 연설을 통해 기구의 공식 가동을 선언했다.중국 외교부에 따르면 WAICO는 세계 최초의 AI 전담 정부 간 국제기구로, 리창 중국 국무원 총리가 지난해 7월 세계인공지능대회(WAIC)에서 설립을 제안했다. 지난 7월 중",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "[AI 모델 신작] 퍼플렉시티의 다중 에이전트 연구 AI 등 5종",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218661",
+      "published": "2026-12-20T17:51:56+00:00",
+      "excerpt": "■ 퍼플렉시티, 여러 AI가 협업하는 연구용 오픈 모델 '하이드라 1 플래시' 공개퍼플렉시티가 여러 AI 에이전트가 협력해 복잡한 조사 작업을 수행하는 오픈웨이트 모델 '하이드라 1 플래시(Hydra 1 Flash)'를 공개했다.3210억(321B) 매개변수의 'GLM-5.3 플래시'를 기반으로 대규모 강화학습을 진행한 모델이다. 여러 에이전트가 웹 검색과 코드 실행 등 작업을 분담하고 공동 메시지 게시판을 통해 조사 결과를 공유한다. 자체 연구 능력 평가인 'WANDR'에서 에이전트 수를 1개에서 4개로 늘리자, 평균 점수가 65",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "클로드의 1450만줄 수학 증명에 학계 반발...보이콧 촉구에 알푀게 사과",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218660",
+      "published": "2026-12-20T16:57:37+00:00",
+      "excerpt": "앤트로픽의 '클로드'가 수학 난제를 잇달아 해결했지만, 정작 인간이 증명 과정을 이해하기 어렵게 공개해 수학자들이 보이콧까지 촉구하고 나섰다. 이에 연구를 주도한 레벤트 알푀게 앤트로픽 연구원은 클로드의 안전장치 때문에 증명을 정리하는 데 어려움을 겪었다고 해명하며 사과했다.알바로 로사노-로블레도 미국 코네티컷대학교 수학과 교수는 16일(현지시간) 수학 전문 블로그 프루프스 앤 프롬프츠에 '알푀게와 앤트로픽의 반과학적 행동을 규탄한다'라는 제목의 공개서한을 게재했다.그는 수학자들에게 알푀게와의 협업을 중단하고 수학 증명 검증 도구",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "줌 통화 상대방 목소리에 내 맥이 반응...오픈AI '스카이다이브' 보안 논란",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218652",
+      "published": "2026-12-20T12:55:06+00:00",
+      "excerpt": "오픈AI의 컴퓨터 조작 AI '스카이다이브'가 화상회의 상대방의 음성 명령까지 사용자의 지시로 받아들여 컴퓨터를 조작하는 것으로 나타났다. 한 컴퓨터에서 시작된 음성 명령이 다른 컴퓨터로 연쇄 전파되는 현상까지 확인됐다.미국 버지니아공대 연구진과 야오위항 연구원 등은 17일(현지시간) 스카이다이브의 음성 인식 기능을 이용한 보안 취약점 실험 '어쿠스틱 캐스케이드(Acoustic Cascade)' 결과를 공개했다스카이다이브는 오픈AI가 지난 14일 출시한 챗GPT 데스크톱용 기능이다. 컴퓨터 화면을 실시간으로 보면서 사용자의 음성이나",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "앤트로픽, AI 모델 '바꿔치기' 잡는 기술 개선...처리 속도 30배 향상",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218658",
+      "published": "2026-12-20T12:35:59+00:00",
+      "excerpt": "앤트로픽이 AI 서비스 업체가 이용자에게 약속한 모델을 실제로 사용했는지 검증하는 기술의 증명 생성 속도를 최대 30배 높였다. AI 서비스 업체가 약속한 모델을 저렴한 모델로 바꿔 제공하거나 해커가 답변을 조작하는 행위를 탐지하는 데 활용할 수 있다.앤트로픽은 17일(현지시간) 공식 블로그를 통해 지난 11월 오픈소스로 공개한 AI 추론 검증 기술 '플래시프루브(FlashProve)'의 성능을 개선하고 새로운 기능을 추가했다고 밝혔다.현재 기업이나 개인이 고가의 최첨단 AI 모델을 이용하더라도 실제로 해당 모델이 답변을 생성했는지",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "오픈AI \"기존 답변 형식이 AI 활용에 걸림돌\"...UI 생성 기술 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218657",
+      "published": "2026-12-20T12:00:49+00:00",
+      "excerpt": "오픈AI가 사용자의 질문에 따라 AI가 직접 답변 화면을 설계하는 '인텔리전트 UI(Intelligent UI)'의 작동 원리를 공개했다. AI의 성능이 급격하게 향상되면서 오히려 텍스트 중심의 기존 답변 방식이 모델의 능력을 충분히 활용하는 데 걸림돌이 됐다는 설명이다.오픈AI는 18일(현지시간) 공식 블로그를 통해 인텔리전트 UI의 기술 구조와 개발 과정을 소개했다.인텔리전트 UI는 지난 10월7일 GPT-6과 함께 공개한 기능이다. 이는 챗GPT 출시 이후 답변 시스템에 도입한 가장 큰 변화 중 하나로 꼽혔다.기존 챗GPT는",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "기존 검사서 놓친 위험 신호…AI는 얼굴 보고 알아챘다",
+      "url": "https://zdnet.co.kr/view/?no=20261220225039",
+      "published": "2026-12-20T16:00:01+00:00",
+      "excerpt": "[지디넷코리아]사람의 얼굴에 나타나는 미세한 변화만으로도 건강 상태와 사망 위험을 파악할 수 있다는 연구 결과가 나왔다. 덴마크 연구진이 환자의 얼굴 사진 한 장을 분석해 단기간 내 사망 위험을 예측하는 인공지능(AI) 기술을 개발했다.최근 과학전문매체 사이언스데일리에 따르면 덴마크 코펜하겐대 연구진은 응급실 환자의 얼굴 사진을 활용해 기존 중증도 평가에서 놓칠 수 있는 고위험 환자를 선별하는 AI 모델을 개발했다.연구진은 숙련된 의사가 환자의 안색이나 표정 등을 보고 건강 상태를 직관적으로 판단한다는 점에 주목했다. 얼굴에 나타나는 다양한 신체적 특징을 AI로 분석하면 이러한 판단을 객관적인 수치로 나타낼 수 있을 것으로 봤다.연구진은 2016년부터 2024년까지 덴마크 응급실을 찾은 환자 2만7660명의 얼굴 사진과 의료 기록을 활용했다. 환자들의 연령 중앙값은 73세였으며 남성 비율은 52%였다.사진은 환자의 신원을 확인하고 의료사고를 예방하기 위해 스마트폰으로 촬영한 것이다.",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "[안광섭 AI 진테제] AI시대 '게 바구니'...부끄러운 자화상",
+      "url": "https://zdnet.co.kr/view/?no=20261220221738",
+      "published": "2026-12-20T13:17:38+00:00",
+      "excerpt": "[지디넷코리아]AI는 시작을 몹시 쉽게 만들었다. 그림을 그리는 일, 코딩을 하는 일, 책을 쓰는 일, 연구를 하는 일까지 의지와 관심만 있으면 누구나 첫발을 뗄 수 있게 됐다. 그러니 얼마 전까지 나와 비슷했던 사람이 어느 날 무언가를 만들어 내놓는 일도 잦아진다. 그런 소식을 들었을 때 드는 첫 마음이 늘 축하인 것은 아니다. '왜 갑자기 저 사람이?'일 때가 있다. 필자는 AI 시대에 가장 중요한 마음가짐이 이 물음 바로 다음에서 갈린다고 본다.게 바구니 효과(Crab Bucket Syndrome)라는 말이 있다. 뚜껑 없는 바구니에 게를 한 마리만 넣으면 기어올라 탈출하지만, 여러 마리를 넣으면 먼저 올라가는 게를 아래에서 잡아당겨 결국 아무도 빠져나오지 못한다는 이야기다. 과학 용어라기보다 전해 오는 일화에 기댄 비유다. 서로의 발목을 잡고 끌어내리는 사람들의 모습을 가리킬 때 쓴다. 공무원중 AI를 잘쓰는 사람을 뽑아 우대하니 뒷담화한다는 얘기를 듣고 '게 바구니'가 떠올",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "CCK솔루션 \"국가지원 GPU로 기술개발해 국고보조금 지켜\"",
+      "url": "https://zdnet.co.kr/view/?no=20261220215820",
+      "published": "2026-12-20T12:58:20+00:00",
+      "excerpt": "[지디넷코리아]과학기술정보통신부와 정보통신산업진흥원(NIPA)이 올 한해 추진한 '국가 AI데이터센터 고도화 사업'의 성과보고회가 지난 2일 전남광주특별시 북구 첨단3지구 AI집적단지 내 컨퍼런스홀에서 성황리에 끝났다.이 사업은 국내 AI기업과 대학, 연구기관에 고성능 GPU 컴퓨팅 자원을 제공해 AI 모델 개발과 학습, 실증 및 상용화를 지원하는 것으로, AI 기업과 대학, 연구기관이 고가의 GPU 서버를 직접 구매하거나 대규모 데이터센터를 구축하지 않고도 정부가 지원하는 고성능 컴퓨팅 인프라를 활용해 기술을 개발할 수 있게 하는 사업이다특히 올해는 엔비디아의 H100뿐 아니라 이 회사 최신 GPU인 B200과 B300까지 지원 자원에 포함했다. 단순히 데이터센터 운영 지원을 넘어 국내 AI 기업의 컴퓨팅 자원 부족 문제를 해결하고 AI 산업 경쟁력을 끌어올리려는 사업이라는 점에서 의미가 있다.아래는 이 사업의 우수기업에 선정된 씨씨케이솔루션(CCK솔루션)과 인터뷰 일문일답. CC",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "고려대 산단 \"시도조차 못했던 연구 할 수 있어 좋아\"",
+      "url": "https://zdnet.co.kr/view/?no=20261220202127",
+      "published": "2026-12-20T11:21:27+00:00",
+      "excerpt": "[지디넷코리아]과학기술정보통신부와 정보통신산업진흥원(NIPA)이 올 한해 추진한 '국가 AI데이터센터 고도화 사업'의 성과보고회가 지난 2일 전남광주특별시 북구 첨단3지구 AI집적단지 내 컨퍼런스홀에서 성황리에 끝났다.이 사업은 국내 AI기업과 대학, 연구기관에 고성능 GPU 컴퓨팅 자원을 제공해 AI 모델 개발과 학습, 실증 및 상용화를 지원하는 것으로, AI 기업과 대학, 연구기관이 고가의 GPU 서버를 직접 구매하거나 대규모 데이터센터를 구축하지 않고도 정부가 지원하는 고성능 컴퓨팅 인프라를 활용해 기술을 개발할 수 있게 하는 사업이다특히 올해는 엔비디아의 H100뿐 아니라 이 회사 최신 GPU인 B200과 B300까지 지원 자원에 포함했다. 단순히 데이터센터 운영 지원을 넘어 국내 AI 기업의 컴퓨팅 자원 부족 문제를 해결하고 AI 산업 경쟁력을 끌어올리려는 사업이라는 점에서 의미가 있다.아래는 이 사업의 우수기업에 선정된 고려대학교 산학협력단과 인터뷰 일문일답. 고려대학교 ",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "슈퍼브에이아이 \"실시간 동작 파운데이션 모델 확보 성과\"",
+      "url": "https://zdnet.co.kr/view/?no=20261220190235",
+      "published": "2026-12-20T10:02:35+00:00",
+      "excerpt": "[지디넷코리아]과학기술정보통신부와 정보통신산업진흥원(NIPA)이 올 한해 추진한 '국가 AI데이터센터 고도화 사업'의 성과보고회가 지난 2일 전남광주특별시 북구 첨단3지구 AI집적단지 내 컨퍼런스홀에서 성황리에 끝났다.이 사업은 국내 AI기업과 대학, 연구기관에 고성능 GPU 컴퓨팅 자원을 제공해 AI 모델 개발과 학습, 실증 및 상용화를 지원하는 것으로, AI 기업과 대학, 연구기관이 고가의 GPU 서버를 직접 구매하거나 대규모 데이터센터를 구축하지 않고도 정부가 지원하는 고성능 컴퓨팅 인프라를 활용해 기술을 개발할 수 있게 하는 사업이다특히 올해는 엔비디아의 H100뿐 아니라 이 회사 최신 GPU인 B200과 B300까지 지원 자원에 포함했다. 단순히 데이터센터 운영 지원을 넘어 국내 AI 기업의 컴퓨팅 자원 부족 문제를 해결하고 AI 산업 경쟁력을 끌어올리려는 사업이라는 점에서 의미가 있다.아래는 이 사업의 우수기업에 선정된 슈퍼브에이아이와 인터뷰 일문일답. 슈퍼브에이아이는 엔",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "\"국가 AI데이터센터, 기업성장에 큰 도움\"",
+      "url": "https://zdnet.co.kr/view/?no=20261220181326",
+      "published": "2026-12-20T09:13:26+00:00",
+      "excerpt": "[지디넷코리아]과학기술정보통신부와 정보통신산업진흥원(NIPA)이 올 한해 추진한 '국가 AI데이터센터 고도화 사업'의 성과보고회가 지난 2일 전남광주특별시 북구 첨단3지구 AI집적단지 내 컨퍼런스홀에서 성황리에 끝났다.이 사업은 국내 AI기업과 대학, 연구기관에 고성능 GPU 컴퓨팅 자원을 제공, AI 모델 개발과 학습, 실증 및 상용화를 지원하는 것으로, AI 기업과 대학, 연구기관이 고가의 GPU 서버를 직접 구매하거나 대규모 데이터센터를 구축하지 않고도 정부가 지원하는 고성능 컴퓨팅 인프라를 활용해 기술을 개발할 수 있게 하는 사업이다특히 올해는 엔비디아의 H100뿐 아니라 최신 GPU인 B200과 B300까지 지원 자원에 포함했다. 단순히 데이터센터 운영 지원을 넘어 국내 AI 기업의 컴퓨팅 자원 부족 문제를 해결하고 AI 산업 경쟁력을 끌어올리려는 사업이라는 점에서 의미가 있다.사업의 주최는 과학기술정보통신부와 NIPA고, 실제 사업 운영과 이용자 지원은 광주에 있는 인공지",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "아르토에이아이 \"음성 대화로 항공기 정비...모델 학습 5개월 단축\"",
+      "url": "https://zdnet.co.kr/view/?no=20261220163421",
+      "published": "2026-12-20T07:34:21+00:00",
+      "excerpt": "[지디넷코리아]과학기술정보통신부와 정보통신산업진흥원(NIPA)이 올 한해 추진한 '국가 AI데이터센터 고도화 사업'의 성과보고회가 지난 2일 전남광주특별시 북구 첨단3지구 AI집적단지 내 컨퍼런스홀에서 성황리에 끝났다.이 사업은 국내 AI기업과 대학, 연구기관에 고성능 GPU 컴퓨팅 자원을 제공해 AI 모델 개발과 학습, 실증 및 상용화를 지원하는 것으로, AI 기업과 대학, 연구기관이 고가의 GPU 서버를 직접 구매하거나 대규모 데이터센터를 구축하지 않고도 정부가 지원하는 고성능 컴퓨팅 인프라를 활용해 기술을 개발할 수 있게 하는 사업이다특히 올해는 엔비디아의 H100뿐 아니라 이 회사 최신 GPU인 B200과 B300까지 지원 자원에 포함했다. 단순히 데이터센터 운영 지원을 넘어 국내 AI 기업의 컴퓨팅 자원 부족 문제를 해결하고 AI 산업 경쟁력을 끌어올리려는 사업이라는 점에서 의미가 있다. 아래는 이 사업의 우수기업에 선정된 아르토에이아이(Artaud AI)와 인터뷰 일문일답",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "1분 동안 말하면 충분…AI로 치매 위험 신호 찾아낸다",
+      "url": "https://zdnet.co.kr/view/?no=20261219224921",
+      "published": "2026-12-20T06:10:01+00:00",
+      "excerpt": "[지디넷코리아]미국 연구진이 1분 분량의 발화 데이터를 분석해 인지기능 저하 징후를 찾아내는 인공지능(AI) 기술을 개발했다. 기존 치매 선별검사에 걸리는 시간을 줄이고 일상에서도 인지기능 변화를 확인할 수 있을 것으로 기대된다.18일(현지시간) 과학전문매체 사이언스데일리에 따르면 미국 펜실베이니아주립대 후이 양 교수와 케빈 메쿨루 박사과정 연구원 등은 사람의 언어 사용 패턴을 분석해 인지기능 저하 징후를 찾아내는 AI 기술을 연구하고 있다.사람이 말을 하기 위해서는 기억력과 주의력, 언어 능력, 사고력 등 다양한 인지기능이 동시에 작동해야 한다. 연구진은 신경퇴행성 질환의 초기 단계에서 이러한 기능에 변화가 나타날 수 있다는 점에 주목했다.AI는 사람이 어떤 단어를 선택하는지, 같은 표현을 얼마나 자주 반복하는지, 문장을 얼마나 유창하게 구성하는지 등을 종합적으로 분석한다. 기존 검사에서 놓치기 쉬운 미세한 언어 사용의 변화를 포착하는 방식이다.연구진은 지난 7월 국제학술지 '플로",
+      "category": "news"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "published": "2026-12-20T12:37:23+00:00",
+      "excerpt": "HN 1286점, 댓글 544개. 토론: https://news.ycombinator.com/item?id=50976255",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "published": "2026-12-18T14:51:24+00:00",
+      "excerpt": "HN 238점, 댓글 28개. 토론: https://news.ycombinator.com/item?id=50952276",
+      "category": "community"
+    },
+    {
+      "source": "Lobsters (ai)",
+      "title": "You can tell",
+      "url": "https://asciipr0n.com/bonnie/art.html",
+      "published": "2026-12-20T14:37:38+00:00",
+      "excerpt": "Comments",
+      "category": "community"
+    },
+    {
+      "source": "Lobsters (ai)",
+      "title": "Built it, own it",
+      "url": "https://carette.xyz/posts/one_project_all_responsible/",
+      "published": "2026-12-20T14:33:42+00:00",
+      "excerpt": "Comments",
+      "category": "community"
+    },
+    {
+      "source": "Lobsters (ai)",
+      "title": "Is this a pigeon? (×300)",
+      "url": "https://johnlian.net/posts/wingdex/",
+      "published": "2026-12-20T02:30:47+00:00",
+      "excerpt": "Comments",
+      "category": "community"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "published": null,
+      "excerpt": "(TypeScript, 91 stars today, total stars 23,292, forks 2,062) AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "published": null,
+      "excerpt": "(Rust, 180 stars today, total stars 23,012, forks 2,725) High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "published": null,
+      "excerpt": "(Python, 191 stars today, total stars 12,901, forks 1,838) claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/424210",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/400445",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "khanhduytran0/3uFPSync",
+      "url": "https://github.com/khanhduytran0/3uFPSync",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/425178",
+      "category": "repo"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "published": null,
+      "excerpt": "likes 10899, downloads 439362. image-text-to-text, transformers, license:apache-2.0",
+      "category": "model"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "apple/FLiTo",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "published": null,
+      "excerpt": "likes 612, downloads 0. image-to-3d, ml-flito, license:apple-amlr",
+      "category": "model"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "LoyalAI/loyal-6gb",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "published": null,
+      "excerpt": "likes 617, downloads 265439. text-generation, gguf, base_model:Qwen/Qwen3.8-27B, base_model:quantized:Qwen/Qwen3.8-27B, license:apache-2.0",
+      "category": "model"
+    }
+  ]
+}
