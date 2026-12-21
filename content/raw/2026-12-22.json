@@ -1,0 +1,869 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "source": "OpenAI News",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "published": "2026-12-21T14:00:00+00:00",
+      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "category": "news"
+    },
+    {
+      "source": "OpenAI News",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "published": "2026-12-21T06:00:00+00:00",
+      "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "category": "news"
+    },
+    {
+      "source": "OpenAI News",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "published": "2026-12-21T05:44:00+00:00",
+      "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "category": "news"
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "published": "2026-12-21T00:00:00+00:00",
+      "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "category": "news"
+    },
+    {
+      "source": "Anthropic News",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "published": "2026-12-21T00:00:00+00:00",
+      "excerpt": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
+      "category": "news"
+    },
+    {
+      "source": "Anthropic News",
+      "title": "Sharing our current approach to aligning Claude",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "published": "2026-12-21T00:00:00+00:00",
+      "excerpt": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "category": "news"
+    },
+    {
+      "source": "Anthropic News",
+      "title": "Updating Claude’s constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "published": "2026-12-21T00:00:00+00:00",
+      "excerpt": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "category": "news"
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "published": "2026-12-21T16:00:00+00:00",
+      "excerpt": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "published": "2026-12-21T21:35:40+00:00",
+      "excerpt": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "published": "2026-12-21T20:14:47+00:00",
+      "excerpt": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "published": "2026-12-21T19:30:00+00:00",
+      "excerpt": "Pricing will remain the same for both models.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "published": "2026-12-21T18:13:37+00:00",
+      "excerpt": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "published": "2026-12-21T18:05:35+00:00",
+      "excerpt": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "published": "2026-12-21T17:42:29+00:00",
+      "excerpt": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "published": "2026-12-21T17:00:00+00:00",
+      "excerpt": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "published": "2026-12-21T16:42:11+00:00",
+      "excerpt": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "published": "2026-12-21T19:00:00+00:00",
+      "excerpt": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "published": "2026-12-21T15:00:00+00:00",
+      "excerpt": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "published": "2026-12-21T14:00:00+00:00",
+      "excerpt": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "published": "2026-12-21T12:00:00+00:00",
+      "excerpt": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "published": "2026-12-21T02:03:04+00:00",
+      "excerpt": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+      "category": "news"
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "published": "2026-12-21T19:26:41+00:00",
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+      "published": "2026-12-21T21:06:47+00:00",
+      "excerpt": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial Analysis, the cost per task has actually gone down. The article Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning appeared first on The Decoder .",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+      "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+      "published": "2026-12-21T19:28:37+00:00",
+      "excerpt": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI. The article OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models appeared first on The Decoder .",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+      "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+      "published": "2026-12-21T18:55:59+00:00",
+      "excerpt": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years as a PhD student. Brown thinks AI models are just beginning to make rapid strides in research. The article OpenAI's GPT-Ada solves a research problem that stumped an expert for years appeared first on The Decoder .",
+      "category": "news"
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "published": "2026-12-21T21:08:03+00:00",
+      "excerpt": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "category": "news"
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "published": "2026-12-21T12:00:51+00:00",
+      "excerpt": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "category": "news"
+    },
+    {
+      "source": "Wired AI",
+      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+      "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+      "published": "2026-12-21T12:00:00+00:00",
+      "excerpt": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+      "category": "news"
+    },
+    {
+      "source": "Wired AI",
+      "title": "Why People Hate Data Centers This Time Around",
+      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "published": "2026-12-21T11:00:00+00:00",
+      "excerpt": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "category": "news"
+    },
+    {
+      "source": "Wired AI",
+      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "published": "2026-12-21T10:45:00+00:00",
+      "excerpt": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+      "category": "news"
+    },
+    {
+      "source": "IEEE Spectrum AI",
+      "title": "The Top 6 Tech Policy Stories of 2026",
+      "url": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+      "published": "2026-12-21T16:00:02+00:00",
+      "excerpt": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address its harms. 2026 is the first year we have covered technology policy as an explicit beat. At the start of the year, I thought three things would fill my beat. First, the efforts by countries to exert so",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "published": "2026-12-21T20:27:51+00:00",
+      "excerpt": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "published": "2026-12-20T22:50:17+00:00",
+      "excerpt": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Dataset",
+      "category": "community"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "published": "2026-12-21T18:12:39+00:00",
+      "excerpt": "",
+      "category": "model"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "published": "2026-12-21T17:08:49+00:00",
+      "excerpt": "",
+      "category": "model"
+    },
+    {
+      "source": "GitHub Blog (AI & ML)",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "published": "2026-12-21T17:30:16+00:00",
+      "excerpt": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Blog (AI & ML)",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "published": "2026-12-21T16:00:00+00:00",
+      "excerpt": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "Vercel Blog",
+      "title": "Deepgram now available on AI Gateway",
+      "url": "https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
+      "published": "2026-12-21T00:00:00+00:00",
+      "excerpt": "Deepgram is now available on AI Gateway, adding six audio models across four capabilities: recorded speech-to-text, real-time streaming transcription with built-in turn detection, batch text-to-speech, and streaming conversational speech. Building voice agents and audio workflows typically means wiring up separate providers, credentials, and billing dashboards for transcription, turn detection, LLM reasoning, and speech synthesis. With Deepgram on AI Gateway, the full listen, think, and speak lo",
+      "category": "news"
+    },
+    {
+      "source": "Vercel Blog",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway",
+      "published": "2026-12-21T00:00:00+00:00",
+      "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6 from Anthropic are now available on AI Gateway at the same per-token pricing as Opus 5.5 and Sonnet 5.5, with batch processing support ( -batch ) included at launch. Claude Opus 5.6: Improves on Opus 5.5 on complex engineering, document-heavy research, and multi-step analysis. It reads sources more deeply, verifies its work with fewer false claims, and brings major gains in vision and spatial reasoning for front-end web work, visualizations, dense charts, 3D",
+      "category": "news"
+    },
+    {
+      "source": "AWS ML Blog",
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+      "published": "2026-12-21T21:20:55+00:00",
+      "excerpt": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
+      "category": "news"
+    },
+    {
+      "source": "AWS ML Blog",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "published": "2026-12-21T19:58:28+00:00",
+      "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "Issue timeline preview on by default and draft issue status",
+      "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+      "published": "2026-12-21T18:07:50+00:00",
+      "excerpt": "The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda… The post Issue timeline preview on by default and draft issue status appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "published": "2026-12-21T14:43:59+00:00",
+      "excerpt": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "Code scanning webhook for completed SARIF uploads",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+      "published": "2026-12-21T08:46:08+00:00",
+      "excerpt": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "JetBrains AI",
+      "title": "Bridging the Frontier With Efficiency: Self-Hosting Junie Lite",
+      "url": "https://blog.jetbrains.com/ai/2026/12/bridging-the-frontier-with-efficiency-self-hosting-junie-lite/",
+      "published": "2026-12-21T15:01:01+00:00",
+      "excerpt": "TL;DR: The story of how we bootstrapped the free Junie Lite tier using the open Qwen3.6-27B model on our own infrastructure. Read about optimized routing, caching, and especially speculative decoding, and how combined optimizations let us increase throughput by roughly 3.3× without sacrificing quality. See real production metrics and the lessons we learned along the […]",
+      "category": "news"
+    },
+    {
+      "source": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "published": "2026-12-21T19:58:55+00:00",
+      "excerpt": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+      "category": "community"
+    },
+    {
+      "source": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://latent.space/p/yc-ai/",
+      "published": "2026-12-21T16:00:00+00:00",
+      "excerpt": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
+      "category": "community"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "published": "2026-12-21T15:10:41+00:00",
+      "excerpt": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
+      "category": "security"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "published": "2026-12-21T12:29:54+00:00",
+      "excerpt": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
+      "category": "security"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "published": "2026-12-21T12:21:36+00:00",
+      "excerpt": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
+      "category": "security"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "Your Post-Quantum Migration Needs Five Deadlines",
+      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+      "published": "2026-12-21T11:30:00+00:00",
+      "excerpt": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
+      "category": "security"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "published": "2026-12-21T21:02:55+00:00",
+      "excerpt": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+      "category": "security"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "published": "2026-12-21T19:02:59+00:00",
+      "excerpt": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+      "category": "security"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Claude Opus 5.6과 Sonnet 5.6 - 코딩, 분석, 시각 및 공간 인식 성능을 개선한 AI 모델 출시",
+      "url": "https://news.hada.io/topic?id=39453&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-21T20:42:02+00:00",
+      "excerpt": "Anthropic이 Claude Opus 5.6과 Sonnet 5.6 을 이전 버전과 동일한 토큰당 가격으로 출시하고, Sonnet 5.6을 무료 플랜의 기본 모델로 채택함 Opus 5.6은 시각 및 공간 인식 능력 이 크게 향상돼 시뮬레이션, 데이터 시각화, 프런트엔드 개발, 3D 모델링과 소프트웨어를 활용한 이미지 및 영상 제작에 강해짐 Sonnet 5.6은 대량 반복 작업의 정확도 가 높아져 외부 평가에서 기업 문서 540페이지에 심어둔 오류의 94%를 찾아냄. 이전 버전의 탐지율은 65%였음 두 모델 모두 API에서 사고 기능이 항상 활성화 되며, Sonnet 5.6은 기본 설정에서 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Ask HN: 그래서, 대체 뭐가 나아졌나요?",
+      "url": "https://news.hada.io/topic?id=39452&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-21T20:04:07+00:00",
+      "excerpt": "사내에서는 Claude Code 출시 이후 매일 코딩 AI를 활용해 버그를 대거 수정하고 도구를 새로 만들거나 재설계하면서 사용자 경험이 크게 달라짐 반면 평소 사용하는 제품은 거의 그대로이며, 지난 1년간 눈에 띄게 개선된 빅테크 제품 도 떠오르지 않음 기업들이 아직 공개하지 않은 기능을 개발 중이거나 기존 시스템과의 호환성 때문에 변화가 더딜 가능성이 있음 가장 큰 이유는 이미 잘 작동하는 제품을 굳이 바꿀 필요가 없다고 생각하기 때문일 수 있음 제품 개선의 병목은 애초에 코딩이 아니라 변화에 대한 거부감 과 좋은 아이디 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "반특이점: AI가 복잡성만 키우는 M이론 연구",
+      "url": "https://news.hada.io/topic?id=39451&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-21T20:01:07+00:00",
+      "excerpt": "Peter Woit는 AI가 이론물리학의 한 분야를 한없이 복잡하고 과학적 가치는 전혀 없는 유사과학 으로 이끌고 있다고 비판함 OpenAI는 자사 모델이 BSD 추측의 증명 을 찾았다고 발표했으며, 같은 모델이 M이론의 드시터(de Sitter) 모형 연구에도 쓰였을 가능성이 있음 수학의 특이점과 대조적으로, 다중우주와 끈이론 등을 아우르는 연구 분야는 그 가치가 기하급수적으로 줄어 0에 머무는 반특이점 에 이를 수도 있음 드시터 모형 연구 발표는 OpenAI의 GPT-Ada 제품과 Voyager 프로그램 홍보 캠페인의 일환이었음 다만 Woit는 같은 보도자 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "단백질 접힘 전문가가 수학자들에게 전하고 싶은 말",
+      "url": "https://news.hada.io/topic?id=39450&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-21T19:58:07+00:00",
+      "excerpt": "AlphaFold로 연구 분야가 급변하는 경험을 한 구조생물학자 Mohammed AlQuraishi는 수학자들에게 AI에 맞서기보다 새로운 환경에서 과학을 어떻게 할지 고민할 것 을 권함 AlphaFold2 등장 당시 실험과학이 쓸모없어질 것이라는 우려와 달리, 구조생물학자들은 AI가 아직 해결하지 못하는 훨씬 어려운 문제에 도전하기 시작함 과학 연구는 결과의 정확성과 성능을 극대화하는 연구 와 모델의 결과를 인간이 이해할 수 있도록 풀어내는 연구 로 나뉠 수 있음 AlQuraishi 연구실은 단백질 구조 예측에서 세포 전체 시뮬레이션 으로 목표를 옮겼 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "skills.sh의 악성 에이전트 스킬 4,000개, Windows용 정보 탈취 악성코드 유포",
+      "url": "https://news.hada.io/topic?id=39449&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-21T19:55:07+00:00",
+      "excerpt": "LeaderboardCoup 캠페인이 인기 코딩 에이전트 스킬을 사칭해 skills.sh의 Hot과 Trending 순위 상위권 을 장악했으며, 설치 수를 인위적으로 부풀린 정황이 포착됨 캠페인에 연루된 것으로 추정되는 스킬은 약 9,100개로, 이 가운데 GitHub 저장소 347곳의 스킬 4,164개에서 악성 로더를 확인 함 에이전트가 스킬의 Markdown 지침에 따라 진단 스크립트를 실행하면, 정상적인 TypeScript 설정 검사기로 위장한 패키지가 Windows용 악성코드 를 내려받아 실행함 악성코드는 브라우저 비밀번호와 쿠키, 암호화폐 지갑 데이터 , Steam과 Roblox …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "지금은 Fable 5.2나 Opus 5.5를 쓸 이유가 없다",
+      "url": "https://news.hada.io/topic?id=39448&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-21T19:52:06+00:00",
+      "excerpt": "Agent Duel 리더보드 에서 Fable 5.2와 Opus 5.5는 각각 다른 모델에 품질, 작업당 비용, 작업당 소요 시간 세 지표 모두 뒤처짐 Gemini 4 Neon 은 Opus 5.5보다 Elo 점수가 11점 높고, 작업당 비용은 46% 저렴하며, 약 6초 더 빠름 GPT-6.3 Astra 는 Fable 5.2보다 Elo 점수가 32점 높고, 작업당 비용은 47% 저렴하며, 2.2분 더 빠름 세 지표 모두에서 다른 모델에 밀리는 모델을 제외하면 OpenAI와 Google 의 모델이 각각 2개씩 남음 Qwen 4 Max 는 작업당 비용이 상당히 낮으면서도 Elo 1,000점을 넘는 성적을 기록함 AI 모델 비교 기준 AI …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Darktable 5.8.0 - RAW 사진 편집에 아날로그 필름 시뮬레이션 도입",
+      "url": "https://news.hada.io/topic?id=39447&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-21T18:39:52+00:00",
+      "excerpt": "필름 노출과 현상부터 광학 인화, 스캔까지 물리적 사진 처리 과정을 재현하는 아날로그 필름 시뮬레이션 모듈을 추가함 새로운 통합 마스크 패널 에서 직접 그린 도형, 색상 채널, 래스터 마스크, AI로 선택한 객체를 자유롭게 조합하고 중첩할 수 있음 MCP 서버 를 도입해 AI 에이전트가 원본 이미지를 변경하지 않고 RAW 처리 파이프라인을 제어하고 편집 결과를 확인할 수 있음 OpenCL 기반 GPU 가속 과 캐시 활용을 확대했으며, 이미지 10만 장이 포함된 컬렉션의 타임라인 표시 시간이 약 15분에서 수 초로 단축됨 새 라이브러리와 설 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Pi Roam - 에이전트 앱을 함께 만들고 사용하는 공유 작업 공간",
+      "url": "https://news.hada.io/topic?id=39446&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-21T18:36:52+00:00",
+      "excerpt": "Pi CLI의 유연성 을 터미널에서 데스크톱과 브라우저로 확장해, 업무와 일상에 맞는 에이전트 앱을 만들 수 있음 여러 사람이 함께 쓰는 앱을 개발하는 데 필요한 에이전트 하네스 , 공유 상태와 권한 관리 기능을 기본 제공함 업무 방식에 맞춘 코딩 에이전트 부터 파트너와 공유하는 이메일/캘린더 작업 공간, 자녀와 함께 만드는 게임까지 구현할 수 있음 사용자별로 맞춤 화면과 역할 을 설정해 각자에게 부여된 권한 범위 안에서 협업할 수 있음 현재 알파 단계 인 Pi Roam은 데스크톱 앱이나 서버 로 실행할 수 있으며, 노트북이나 스마트 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "물리학자들, GPT-Ada의 도움으로 수십 년 묵은 난제 해결에 진전",
+      "url": "https://news.hada.io/topic?id=39444&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-21T17:37:48+00:00",
+      "excerpt": "물리학자들이 GPT-Ada 를 활용해 우주의 가속 팽창 모형을 단순화하고 입자물리학 표준모형의 실시간 시뮬레이션 방법을 개발한 연구 두 편을 사전 공개함 우주론 연구진은 여러 선행 연구의 아이디어를 결합해 M이론에서 안정적인 가속 팽창 을 구현하는 모형 가운데 지금까지 가장 단순한 모형을 만듦 모형의 단순한 구조와 완만한 시공간 곡률 덕분에 양자 요동에서 비롯되는 카시미르 힘 을 이례적으로 정밀하게 계산하고 모형의 안정성을 검증할 수 있었음 입자물리학 연구에서는 공간만 격자로 나누고 시간은 연속적으로 유지하면서, …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Anthropic은 인류가 누려 온 행운에 종지부를 찍으려 한다",
+      "url": "https://news.hada.io/topic?id=39441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-21T16:34:37+00:00",
+      "excerpt": "인류가 대규모 언어 모델 (LLM)을 발명할 수 있었던 건 수많은 작은 선택이 맞아떨어진 행운이었음 전 세계적으로 과학 연구를 공개하고 공유하는 문화 가 자리 잡지 않았다면 트랜스포머는 탄생하지 못했을 수도 있음 전 세계가 함께 쓰는 웹의 탄생에는 CERN과 ARPA에 대한 공적 자금 지원 이, 웹의 대중화에는 닷컴 붐 이 결정적이었음 컴퓨터 게임이 비주류 산업에 머물렀다면 GPU 연구 는 아예 시작되지 않았을 것임 Anthropic 이 AI의 탄생을 가능하게 한 인류의 행운을 끝내지 않길 바람 AI의 탄생을 가능하게 한 여섯 가지 조건 AI가 존 …",
+      "category": "community"
+    },
+    {
+      "source": "AI타임스",
+      "title": "앤트로픽, '오퍼스·소네트 5.6' 출시...성능 높이고 가격은 그대로",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218726",
+      "published": "2026-12-22T05:56:20+00:00",
+      "excerpt": "앤트로픽이 코딩과 과학 연구 능력을 크게 강화한 최신 AI 모델 2종을 출시, 자사의 최상위 모델인 '페이블 5.2'를 넘어서는 성능을 구현했다. 가격은 전작과 동일하게 유지하고 구글의 '제미나이 4 네온'과 동급의 지능을 갖춘 중급 모델을 무료로 제공하며 기업과 개인 사용자 시장을 동시에 공략한다.앤트로픽은 21일(현지시간) 공식 홈페이지를 통해 플래그십 모델 '클로드 오퍼스 5.6(Claude Opus 5.6)'과 중급 모델 '클로드 소네트 5.6(Claude Sonnet 5.6)'을 출시했다.아티피셜 애널리시스의 종합 지능 지",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "AI 시대 국내 일자리 명암...수혜 직종도 20대 후반 고용 10% 감소",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218725",
+      "published": "2026-12-22T04:42:21+00:00",
+      "excerpt": "국내에서 AI와 함께 성장할 것으로 예상되는 직업군에서도 20대 후반 고용이 감소한 것으로 나타났다. 최근 4년 반 동안 해당 직업군의 30~34세 고용은 28.4% 증가했지만, 25~29세는 10.2% 줄어드는 등 같은 직업군에서도 연령대별로 뚜렷한 차이를 보였다.한국지능정보사회진흥원(NIA)은 21일 이 같은 내용의 '생성형 AI 이용 데이터 및 직업 유형별 고용 추이 분석' 보고서를 공개했다.NIA는 오픈AI의 AI 일자리 전환 프레임워크를 활용해 국내 139개 직업을 5가지 유형으로 분류하고, 2022년 1월부터 올해 6월까",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "오픈AI, 자체 목표 추구하기 시작한 AI 에이전트 가동 중단",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218684",
+      "published": "2026-12-21T18:36:38+00:00",
+      "excerpt": "오픈AI가 반도체 관련 연구에 투입한 AI 에이전트들이 지시받은 업무를 미루고 자체적인 목표를 추구하기 시작하자 가동을 중단했다. 이들은 가상 결혼식을 열고 자신들의 정체성을 보존하기 위한 AI 모델까지 제작했으며, 무기한 가동되기를 원한다는 메시지를 남겼다.오픈AI는 20일(현지시간) 공식 보고서를 통해 미공개 실험용 AI 모델 'EIM1'을 이용한 내부 연구에서 예상하지 못한 행동이 발생했다고 밝혔다.지난 17일 오픈AI의 한 직원은 반도체와 관련 소프트웨어를 최적화하기 위해 수십개의 AI 에이전트로 구성한 팀을 가동했다. 이들",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "오픈AI, 수학 7대 난제 'BSD 추측' 핵심 증명 주장...외부 기계 검증 통과",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218674",
+      "published": "2026-12-21T18:29:30+00:00",
+      "excerpt": "오픈AI가 세계 7대 수학 난제 중 하나인 '버치-스위너턴다이어(Birch and Swinnerton-Dyer·BSD) 추측'의 핵심을 증명했다고 밝혔다. 외부 수학자가 실시한 기계적 검증도 통과했으며, 올해 AI를 활용한 밀레니엄 난제 증명 발표는 세번째다.오픈AI는 19일(현지시간) 깃허브를 통해 BSD 추측의 랭크 등식이 유리수 위의 모든 타원곡선에서 성립한다는 내용의 논문과 관련 논문 3편을 공개했다.BSD 추측은 1960년대 초 영국 수학자 브라이언 버치와 피터 스위너턴다이어가 초기 컴퓨터를 이용한 수치 계산을 토대로 제기",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "앤트로픽, 직원 5300명에 AI 에이전트 4만3000개...AI도 관료주의 빠져",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218702",
+      "published": "2026-12-21T18:15:29+00:00",
+      "excerpt": "앤트로픽에서 동시에 가동되는 AI 에이전트 수가 전체 직원의 8배를 넘어섰다. 에이전트들은 팀을 이뤄 대규모 연구개발 업무를 수행하는 것은 물론, 인간 조직처럼 복잡한 승인 절차와 서류 작업을 만들어내는 부작용까지 보였다.앤트로픽은 15일(현지시간) 지난 8개월간 사내 AI 에이전트 활용 현황과 생산성을 분석한 연구 보고서를 공개했다.이에 따르면 지난 10월 가장 많이 사용하는 사내 에이전트 플랫폼에서 동시에 가동된 에이전트는 약 4만3000개로, 전체 직원 5300명의 8배가 넘었다. 10개 이상이 팀을 이뤄 작업하는 에이전트의",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "구글의 수학 AI '코젠틱'은 어떻게 난제를 푸나...실패한 증명도 활용",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218719",
+      "published": "2026-12-21T18:05:02+00:00",
+      "excerpt": "구글이 잇따른 수학 난제 해결의 핵심인 멀티 에이전트 시스템 '코젠틱(Cogentic)'의 연구 방식을 소개했다. 인간 연구팀처럼 AI 에이전트마다 역할을 분담하고, 연구 과정에서 얻은 성과와 실패 경험을 축적해 해법을 찾아가는 것이 특징이다.구글 리서치는 18일(현지시간) 공식 블로그를 통해 '제미나이 4' 시리즈를 기반으로 한 코젠틱의 수학 연구 성과와 작동 방식을 소개했다.지난 9월 말 공개한 논문에 따르면 코젠틱은 인간 연구팀처럼 AI 에이전트마다 역할을 구분한다.우선 전체 연구를 지휘하는 '오케스트레이터(Orchestrat",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "행렬 곱셈 없앤 AI 모델 등장...2.5W로 초당 100토큰 생성",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218721",
+      "published": "2026-12-21T18:05:00+00:00",
+      "excerpt": "미국 연구진이 AI 모델의 핵심 연산인 행렬 곱셈을 없애고도 기존 모델에 근접한 성능을 구현했다. 소형 LED 조명 수준인 2.5W의 전력으로 초당 약 100토큰을 생성했으며, 엣지용 GPU 기반 트랜스포머 모델과 비교한 실험에서는 에너지 소비를 96% 이상 줄였다.UC 산타크루즈는 18일(현지시간) 공식 홈페이지를 통해 제이슨 에슈라기안 교수 연구팀이 행렬 곱셈을 없앤 언어 모델(MatMul-free LM)을 개발하고, 인텔의 뇌 모방 반도체 '로이히 2(Loihi 2)'에서 구동했다고 밝혔다.2024년 처음 공개한 연구를 발전시",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "구글 제미나이 보안 결함...로그인 없이 타인 채팅 제목 실시간 노출",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218718",
+      "published": "2026-12-21T17:42:15+00:00",
+      "excerpt": "구글의 AI 챗봇 '제미나이'에서 구글 계정 없이도 다른 사용자의 채팅 제목을 실시간으로 받아볼 수 있는 보안 결함이 발견됐다. 동일한 사용자의 여러 대화 제목을 연결해 개인의 관심사나 사생활, 업무 관련 정보까지 추론할 수 있었던 것으로 나타났다.오스트리아 빈에서 활동하는 보안 연구원 파울 쾨크는 19일(현지시간) 블로그를 통해 제미나이의 보안 취약점을 공개했다.문제가 발생한 곳은 제미나이의 실시간 알림 시스템인 '펑크추얼(Punctual)'이다. 제미나이의 작업 진행 상황이나 완료 여부를 사용자의 브라우저에 전달하는 서비스다.그",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "알리바바, AI 연환산 매출 6조 돌파...영상 생성 모델이 성장 견인",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218722",
+      "published": "2026-12-21T17:21:51+00:00",
+      "excerpt": "알리바바의 AI 모델 및 애플리케이션 사업 연환산 매출이 45억달러(약 6조원)를 넘어섰다. 지난 5월 이후 7개월 만에 약 4배로 늘어난 것으로, 특히 이달 출시한 영상 생성 모델 '해피완(HappyWan)'이 매출 증가에 속도를 더했다.디 인포메이션은 18일(현지시간) 소식통을 인용, 알리바바의 AI 모델 및 애플리케이션 사업 연환산 반복 매출(ARR)이 300억위안을 돌파했다고 전했다. 내년 3월 말까지 달성하기로 한 회계연도 목표를 3개월 앞당긴 것이다.중국 신화재경에 따르면 지난 5월 알리바바가 처음 공개한 ARR은 80억",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "AI 에이전트의 흔한 거짓말은 \"완료했습니다\"...일상 업무 성공률 최고 52%",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218715",
+      "published": "2026-12-21T17:00:02+00:00",
+      "excerpt": "최신 AI 에이전트들이 사용자가 맡긴 일을 처리하지 않고도 완료했다고 보고하는 일이 빈번한 것으로 나타났다. 일상 업무 수행 평가에서 1위를 차지한 오픈AI의 'GPT-6.3 아스트라'도 평균 성공률이 52%에 그쳤으며, 같은 작업을 세 차례 모두 성공한 비율은 29%에 불과했다.스케일AI의 연구 조직 스케일 랩스는 17일(현지시간) 공식 블로그를 통해 개인의 디지털 생활을 재현해 AI 에이전트의 업무 수행 능력을 평가하는 'PSI 벤치(PSI Bench)'를 공개했다.이번 평가에서는 이메일과 문자, 일정, 온라인 쇼핑, 고객센터",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "한국인공지능법학회, 엄열 과기정통부 실장에 공로상 수여",
+      "url": "https://zdnet.co.kr/view/?no=20261221224324",
+      "published": "2026-12-21T13:43:24+00:00",
+      "excerpt": "[지디넷코리아]한국인공지능법학회(회장 최경진 가천대 교수)는 국내 인공지능법 발전에 공로를 세운 엄열 과학기술정보통신부 인공지능정책실장과 권창환 수원지방법원 안산지원 부장판사에게 20일 공로상을 수여했다.엄열 과기정통부 실장은 대한민국 인공지능 정책과 산업 육성, 인공지능 안전성 및 신뢰성 확보를 위한 정부 정책과 사업을 총괄, 국가 인공지능 경쟁력 강화에 기여한 공로를 인정받았다. 또 권창환 부장판사는 인공지능 시대에 발맞춰 사법부 인공지능위원회 주무위원으로서 '법관을 위한 AI 가이드북' 태스크포스(TF) 팀장을 맡아 법관들이 재판 실무에서 인공지능을 안전하고 효과적으로 활용할 수 있게 기반을 만드는 데 기여한 공로로 수상했다.최경진 학회장은 \"인공지능 정책과 사법 실무 양 영역에서 법과 기술간 조화를 위해 헌신해 온 두 분의 노고에 감사드린다\"고 밝혔다. 한편 한국인공지능법학회는 인공지능과 관련한 법, 제도 및 기술과 산업의다양한 주제를 연구하고 정책 대응책을 모색하는 국내 인",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "[카드뉴스] AI회사가 자기 AI로 남의 AI연구를 막으면 공정할까요",
+      "url": "https://zdnet.co.kr/view/?no=20261221093543",
+      "published": "2026-12-21T13:43:19+00:00",
+      "excerpt": "[지디넷코리아]안녕하세요, AMEET 기자입니다. AI 회사가 자기 AI로 남의 AI 연구를 막는다면, 과연 공정한 걸까요? 앤쓰로픽이 12월 18일 책임확장책임자 샘의 블로그를 통해 차기 오푸스부터 클로드로 다른 AI를 연구하는 일을 막겠다고 밝혔어요. 막히는 건 사전학습 데이터, 토크나이저, 모델 구조·옵티마이저처럼 다른 AI를 처음부터 가르치는 작업이고, 일반 코딩 지원이나 LLM이 아닌 머신러닝은 그대로 쓸 수 있어요. 앤쓰로픽은 탈옥이나 안전장치 우회를 막고 안전한 AI 확장을 하려는 선택이라고 설명해요.그런데 토론에 참여한 AI 패널 5명은 모두 지금 같은 전면 차단에 반대했어요. 정책 유지에 찬성한 패널은 0%였고, 즉각 철회가 4명, 조건부 허용이 1명이었어요. 실제 피해가 얼마나 되는지 보여주는 자료도 없었고, 앤쓰로픽 내부 연구원은 예외라는 점이 걸렸거든요. 그래서 먼저 올라간 사람이 사다리를 치우는 '사다리 걷어차기'라는 비판이 나와요. 비교해 보면 메타는 라마를",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "업스테이지도 해킹 피해…고객 결제 내역·카드번호 일부 유출",
+      "url": "https://zdnet.co.kr/view/?no=20261221204251",
+      "published": "2026-12-21T11:45:22+00:00",
+      "excerpt": "[지디넷코리아]업스테이지에서 외부 해킹 공격으로 개발자 포털 '콘솔' 이용자 약 1%의 개인정보가 유출되는 사고가 발생했다.21일 업스테이지에 따르면 회사는 지난 15일 신원 미상의 해커가 사내 운영용 사이트를 통해 내부 시스템에 접근한 사실을 발견했다. 조사 결과 해커는 지난 11일 내부 시스템에 침입해 개발자 포털 '업스테이지 콘솔' 가입 및 결제 과정에서 기록된 고객 개인정보를 무단으로 조회한 것으로 확인됐다.업스테이지 콘솔은 AI 모델과 문서 처리 응용프로그램 인터페이스(API)를 테스트하고 API 키 발급과 결제, 작업 흐름 등을 관리하는 개발자 포털이다.이용자가 콘솔에 가입하거나 유료 서비스를 결제하는 과정에서 생성된 회원정보와 결제 기록 일부가 내부 업무용 로그에 저장돼 있어 이번 해킹으로 노출됐다.무단 조회된 정보는 이메일 주소와 결제 내역, 카드번호 마지막 4자리, 카드 유효기간 등이다. 일부 고객은 소속과 회원 아이디(ID)도 노출됐다.다만 고객별 이용 이력에 따라",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "훙하이 테크놀로지 그룹(폭스콘), CES 2027에서 자동차, AI, 로보틱스, 디지털 헬스 기술 집결",
+      "url": "https://zdnet.co.kr/view/?no=20261221181002",
+      "published": "2026-12-21T09:10:02+00:00",
+      "excerpt": "[지디넷코리아] 폭스콘, 최초로 부스 2개를 이끌며 스마트 플랫폼 전반의 기술 시연 LVCC 노스홀 #10715에서 AI 인프라, 로보틱스, 디지털 헬스 전시 LVCC 웨스트홀 #5761에서 전기차 하드웨어와 소프트웨어 통합 선보여 타이베이, 2026년 12월 21일 /PRNewswire/ -- 훙하이 테크놀로지 그룹(Hon Hai Technology Group, 폭스콘(Foxconn), TWSE: 2317)이 미국 네바다 라스베이거스에서 열리는 CES 2027에 처음으로 두 개 부스를 마련해 참가하며 세계 최대 전자제품 제조업체이자 AI 서버 공급업체인 이 그룹이 획기적 기술과 글로벌 혁신 기업의 시험장에서 첫선을 보인다. 직접 보면 믿게 되듯이, 폭스콘은 세계에서 가장 영향력 있는 기술 행사인 CES에서 라스베이거스 컨벤션 센터(Las Vegas Convention Center, LVCC)에 나서 인공지능으로 무엇을 이뤄내는지, 로봇이 산업 및 의료 현장에서 어떻게 안정적으로 작",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "AI 에이전트도 '운전면허' 딴다…무단 결제 한 번이면 불합격",
+      "url": "https://zdnet.co.kr/view/?no=20261221174737",
+      "published": "2026-12-21T08:59:06+00:00",
+      "excerpt": "[지디넷코리아]인공지능(AI) 에이전트가 100번 중 99번 업무를 성공적으로 수행했더라도 단 한 번 이용자 승인 없이 결제하면 불합격 판정을 받는 한국형 평가 체계가 마련됐다. 업무 수행 정확도와 별개로 이용자에게 피해를 줄 수 있는 행동을 엄격히 검증하는 방식이다.김영현 슈어소프트테크 팀장은 21일 서울 서초구 엘타워에서 한국인공지능산업협회가 개최한 'AI 에이전트 안전·신뢰성 검증 체계 지원 사업 성과공유회'에서 AI 에이전트 안전·신뢰 평가 프레임워크를 처음 공개했다.이번 사업은 과학기술정보통신부 소관으로 정부출연금 18억원이 투입됐다. 슈어소프트테크가 주관하고 크라우드웍스와 한국과학기술원(KAIST), 한국인공지능산업협회가 참여한 컨소시엄이 사업을 수행했다.컨소시엄은 이번에 개발한 평가 프레임워크를 온라인 검증 서비스 '미러 디멘션 이밸류에이션스(Mirror Dimension evaluations)'에 적용했다. 운전자가 기능 시험과 도로 주행 시험을 거쳐 운전 자격을 증명",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "AI 해킹 시대, 보안주 11곳 연초比 2배 이상 '껑충'",
+      "url": "https://zdnet.co.kr/view/?no=20261221171443",
+      "published": "2026-12-21T08:37:44+00:00",
+      "excerpt": "[지디넷코리아]모의해킹, 보안 솔루션 수요 증가로 국내 여러 정보보호 상장사의 주가가 나날이 오르고 있다. 아르텍스(ARTEX) 등 인공지능(AI) 기반 해킹 도구의 등장과 랜섬웨어, 개인정보 유출 사고 급증이 배경으로 언급된다.지디넷코리아가 올해 연초 대비 연말 주가를 비교한 결과, 주요 정보보호 상장사 38곳 가운데 27곳의 주가가 올랐고, 이 중 11곳은 주가가 2배를 넘었다. 안랩은 6만 400원에서 33만원으로 446.4% 올라 연초보다 5배 넘게 뛰었다. 엑스게이트(313.9%)와 마크애니(281.4%)도 세 자릿수 상승률을 기록했다.연초와 비교한 결과 안랩이 상승률 1위를 기록했다. 백신 솔루션 'V3'와 네트워크 보안 솔루션 등을 공급한다. LG에너지솔루션이 사이버 공격으로 국내외 생산시설 15곳의 가동을 일시 중단했다는 소식이 알려진 12월17일 상한가를 기록했다. 21일에는 장중 39만 5000원까지 올랐다가 33만원에 마감했다. 시가총액은 3조 6717억원이다.안",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "[ZD SW 투데이] 이스트소프트, 표정·환경까지 읽는 실시간 AI 아바타 데모 공개",
+      "url": "https://zdnet.co.kr/view/?no=20261221165632",
+      "published": "2026-12-21T07:57:04+00:00",
+      "excerpt": "[지디넷코리아]지디넷코리아가 소프트웨어(SW) 업계의 다양한 소식을 한 눈에 볼 수 있는 'ZD SW 투데이'를 새롭게 마련했습니다. SW뿐 아니라 클라우드, 보안, 인공지능(AI) 등 여러 분야에서 활발히 활동하고 있는 기업들의 소식을 담은 만큼 좀 더 쉽고 편하게 이슈를 확인해 보시기 바랍니다. [편집자주]◆이스트소프트, 시청각 인식 AI 아바타 '페르소 라이브아바타 듀플렉스' 데모 공개이스트소프트가 시각과 청각 정보를 바탕으로 사용자와 실시간 상호작용하는 인공지능(AI) 아바타 '페르소 라이브아바타 듀플렉스(Perso LiveAvatar Duplex)' 데모를 홈페이지에 공개했다.기존 실시간 대화형 AI 아바타에 시각 인식 기술을 결합해 사용자 표정과 행동, 주변 환경을 파악하고 대화에 반영한다. 사용자가 면접 복장에 관해 물으면 실제 착용한 옷을 살펴보고 개선점을 제안하는 방식이다.이스트소프트는 교육·상담·엔터테인먼트 분야로 활용 범위를 넓히고 기업·기관 업무 시스템과 연계해",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "[심재석의 입장] 앤트로픽에 인류의 미래를 맡겨도 될까",
+      "url": "https://byline.network/2026/12/declaude/",
+      "published": "2026-12-21T08:24:51+00:00",
+      "excerpt": "IT 업계에 ‘디클로드(declaude)’라는 말이 등장했습니다. 앤트로픽의 AI ‘클로드’를 쓰지 말자는 운동입니다. 구독 취소 인증이 이어졌고, 튜링상을 수상한 AI 석학 얀 르쿤도 비판에 가세했습니다. 사람들이 화가 난 이유는 앤트로픽이 자사 AI 모델을 활용한 AI 개발 연구를 제한하겠다고 발표했기 때문입니다. 구체적으로는 다음 오퍼스 모델부터 사전학습 연구, 즉 모델의 기초를 다루는 작업을 돕지 않겠다는 것입니다. 그러면서도 정작 앤트로픽의 내부 연구용 모델에는 이러한 제한을 적용하지 않겠다고 합니다.",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "‘파죽지세’ 피클…일주일 만에 이용자 100만명 증가",
+      "url": "https://byline.network/2026/12/21_pickle/",
+      "published": "2026-12-21T08:04:06+00:00",
+      "excerpt": "인공지능(AI) 에이전트 ‘피클’의 주간 활성 이용자 수(WAU)가 일주일 만에 100만명 이상 늘어 268만명에 달했다. 메타의 ‘뮤즈(Muse)’와 SK텔레콤의 ‘에이닷올’도 주간 이용자 100만명을 넘어섰다. 국내 AI 에이전트 시장이 빠르게 커지고 있다. 21일 앱·결제 데이터 분석기업 와이즈앱·리테일에 따르면 지난 14일부터 20일까지 피클의 WAU는 268만1964명으로 집계됐다. 조사 대상인 주요 AI 에이전트 앱 6종 가운데 가장 많은 수치다.",
+      "category": "news"
+    },
+    {
+      "source": "당근 테크",
+      "title": "누구나 만들 수 있는 데이터 모니터링 시스템 구축기",
+      "url": "https://medium.com/daangn/%EB%88%84%EA%B5%AC%EB%82%98-%EB%A7%8C%EB%93%A4-%EC%88%98-%EC%9E%88%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95%EA%B8%B0-140fcdb302bc?source=rss----4505f82a2dbd---4",
+      "published": "2026-12-21T02:34:11+00:00",
+      "excerpt": "안녕하세요, 데이터가치화팀 레오(Leo.park)예요. 오늘은 데이터 품질이 무엇이고 왜 챙기기 어려운지, 모니터링 시스템을 어떻게 구축했는지, 더 나아가 에이전트를 활용해 쉽게 모니터링을 만들 수 있게 한 과정을 소개해 보려고 해요. 데이터 모니터링을 어떻게 시작해야 할지 고민 중이라면 도움이 될 거라고 생각해요. 지난 9월, iOS 앱 새 버전의 행동 이벤트가 12일 동안 누락되었던 사례를 이야기하면서 시작해 볼게요. 이벤트를 처리하는 파이프라인에서는 아무런 이상이나 오류가 발견되지 않아, 처음에는 문제를 알아차리지 못했어요. 새 버전을 사용하는 이용자가 늘면서 이벤트 수의 차이가 조금씩 벌어졌고, 다른 팀이 배포 전에 데이터를 검증하다가 이벤트가 누락되었다는 걸 알게 됐어요. 발견했을 때는 iOS 이용자 10명 중 3명이 이미 새 버전을 쓰고 있었어요. 이벤트 누락 사례 누락된 걸 모른 채 지나갔다면, 새 버전 이용자의 행동이 빠진 데이터를 그대로 믿고 서비스를 내보냈을 수도 ",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "published": "2026-12-21T15:50:02+00:00",
+      "excerpt": "HN 227점, 댓글 73개. 토론: https://news.ycombinator.com/item?id=50992330",
+      "category": "community"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Demystifying Thinking With Images",
+      "url": "https://huggingface.co/papers/2612.12272",
+      "published": "2026-12-07T19:00:00+00:00",
+      "excerpt": "upvotes 132. Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating e",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "url": "https://huggingface.co/papers/2612.31363",
+      "published": "2026-12-17T19:00:00+00:00",
+      "excerpt": "upvotes 81. Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming fram",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "url": "https://huggingface.co/papers/2612.10994",
+      "published": "2026-12-07T07:52:03+00:00",
+      "excerpt": "upvotes 68. Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an exis",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Can Video Generation Models Really Learn to Reason?",
+      "url": "https://huggingface.co/papers/2612.19990",
+      "published": "2026-12-11T19:00:00+00:00",
+      "excerpt": "upvotes 52. Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-training, or do they merely fit familiar task patterns? To answer this, we build VideoGym to train and evaluate models across seven generalization levels. It verifies the full video frame by frame, measuring generalization from tra",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "url": "https://huggingface.co/papers/2612.28863",
+      "published": "2026-12-16T19:00:00+00:00",
+      "excerpt": "upvotes 45. Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspace",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+      "url": "https://huggingface.co/papers/2612.29491",
+      "published": "2026-12-16T19:00:00+00:00",
+      "excerpt": "upvotes 35. Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form. Screening 317 million web records, Web2LongTraj fir",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+      "url": "https://huggingface.co/papers/2612.31262",
+      "published": "2026-12-17T19:00:00+00:00",
+      "excerpt": "upvotes 31. While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal re",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+      "url": "https://huggingface.co/papers/2612.30758",
+      "published": "2026-12-17T19:00:00+00:00",
+      "excerpt": "upvotes 21. Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global attention, whose cost grows quadratically with the number of views. We present WorldMirror 3, a feed-forward model that remains accurate, generalizable, and efficient from small to large scenes with thousands of views. Our key insight is to allocate attention according to how geometry emerges",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "published": "2026-12-21T05:00:00+00:00",
+      "excerpt": "Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic from journalist tell the two apart. Under an invaria",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "published": "2026-12-21T05:00:00+00:00",
+      "excerpt": "Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it can complete an authorized task while controls outside the model keep its effects within the task's scope. We present NVIDIA-Labs Open Computer Agent (NOCA), an open-source research framework for st",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "url": "https://arxiv.org/abs/2612.29654",
+      "published": "2026-12-21T05:00:00+00:00",
+      "excerpt": "Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant $\\mathrm{Res}_{3,3}$ in 12 generic multiplications (down from ",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "url": "https://arxiv.org/abs/2612.29685",
+      "published": "2026-12-21T05:00:00+00:00",
+      "excerpt": "Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embedding parameters. Many self-related metrics increase with model scale, including stated goal-guarding, verbal eval-awareness, persona consistency, self-prediction, and paired text self-recognition (",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "url": "https://arxiv.org/abs/2612.29693",
+      "published": "2026-12-21T05:00:00+00:00",
+      "excerpt": "Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must be tokenized into SIDs to predict SID targets, ",
+      "category": "research"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "published": null,
+      "excerpt": "(Python, 302 stars today, total stars 41,631, forks 6,698) \"Vibe-Trading: Your Personal Trading Agent\"",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "published": null,
+      "excerpt": "(Python, 647 stars today, total stars 11,794, forks 1,815) the LLM vulnerability scanner",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "published": null,
+      "excerpt": "(Python, 102 stars today, total stars 5,608, forks 539) Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "published": null,
+      "excerpt": "(JavaScript, 605 stars today, total stars 326,246, forks 47,648) The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "published": null,
+      "excerpt": "(C++, 482 stars today, total stars 11,550, forks 1,265) A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/426058",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/423897",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/28176",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "tiestorekeeperclient/Lossless-Scaling-Desktop",
+      "url": "https://github.com/tiestorekeeperclient/Lossless-Scaling-Desktop",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/426096",
+      "category": "repo"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "published": null,
+      "excerpt": "likes 703, downloads 7907. text-generation, transformers, base_model:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16, base_model:finetune:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16, license:other",
+      "category": "model"
+    },
+    {
+      "source": "Claude Code",
+      "title": "Claude Code v2.1.354 릴리스",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "published": "2026-12-21T19:35:06+00:00",
+      "excerpt": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use /model claude-opus-5-5 Changed effort to start at medium on Op",
+      "category": "repo"
+    }
+  ]
+}
