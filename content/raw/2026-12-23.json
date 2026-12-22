@@ -1,0 +1,933 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "source": "OpenAI News",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published": "2026-12-22T19:00:00+00:00",
+      "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "category": "news"
+    },
+    {
+      "source": "OpenAI News",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published": "2026-12-22T12:00:00+00:00",
+      "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "category": "news"
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "published": "2026-12-22T00:00:00+00:00",
+      "excerpt": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "category": "news"
+    },
+    {
+      "source": "Anthropic News",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "published": "2026-12-21T00:00:00+00:00",
+      "excerpt": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+      "category": "news"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "published": "2026-12-22T14:02:46+00:00",
+      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "category": "news"
+    },
+    {
+      "source": "Google Research",
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "published": "2026-12-22T15:57:40+00:00",
+      "excerpt": "Machine Intelligence",
+      "category": "research"
+    },
+    {
+      "source": "Mistral AI",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "published": "2026-12-22T12:00:42+00:00",
+      "excerpt": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "published": "2026-12-22T21:13:30+00:00",
+      "excerpt": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "published": "2026-12-22T20:43:51+00:00",
+      "excerpt": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "published": "2026-12-22T16:41:50+00:00",
+      "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "published": "2026-12-22T15:45:15+00:00",
+      "excerpt": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "published": "2026-12-22T15:00:00+00:00",
+      "excerpt": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "published": "2026-12-22T13:33:18+00:00",
+      "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "category": "news"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "published": "2026-12-21T21:55:48+00:00",
+      "excerpt": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "published": "2026-12-22T19:43:10+00:00",
+      "excerpt": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "published": "2026-12-22T13:27:18+00:00",
+      "excerpt": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Meta Muses can now talk to each other",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "published": "2026-12-22T10:41:22+00:00",
+      "excerpt": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]",
+      "category": "news"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "published": "2026-12-21T23:05:26+00:00",
+      "excerpt": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+      "category": "news"
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "published": "2026-12-22T10:00:00+00:00",
+      "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+      "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+      "published": "2026-12-22T19:33:21+00:00",
+      "excerpt": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April. The article European banks are getting hit with twice as many cyber incidents in 2026, ECB reports appeared first on The Decoder .",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "published": "2026-12-22T19:28:55+00:00",
+      "excerpt": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article Anthropic says AI agents now handle roughly half of its AI research work appeared first on The Decoder .",
+      "category": "news"
+    },
+    {
+      "source": "The Decoder",
+      "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+      "published": "2026-12-22T19:11:10+00:00",
+      "excerpt": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through OpenAI's expanded Daybreak security program. The article \"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help appeared first on The Decoder .",
+      "category": "news"
+    },
+    {
+      "source": "Wired AI",
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "published": "2026-12-22T18:00:43+00:00",
+      "excerpt": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+      "category": "news"
+    },
+    {
+      "source": "Wired AI",
+      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "published": "2026-12-22T11:00:00+00:00",
+      "excerpt": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+      "category": "news"
+    },
+    {
+      "source": "Wired AI",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "published": "2026-12-21T21:52:38+00:00",
+      "excerpt": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "category": "news"
+    },
+    {
+      "source": "IEEE Spectrum AI",
+      "title": "AI’s Next New Thing Could Be an Old Idea",
+      "url": "https://spectrum.ieee.org/recurrent-neural-network",
+      "published": "2026-12-22T14:00:01+00:00",
+      "excerpt": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method called recurrence. According to that 2017 paper, transformers allowed for “dispensing with recurrence…entirely.” But recently, something surprising has happened. Recurrence has made a recurrence. In a recurrent neural networ",
+      "category": "news"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "published": "2026-12-21T23:59:32+00:00",
+      "excerpt": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analys",
+      "category": "community"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "published": "2026-12-21T23:47:39+00:00",
+      "excerpt": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthro",
+      "category": "community"
+    },
+    {
+      "source": "GitHub Blog (AI & ML)",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "published": "2026-12-22T16:00:00+00:00",
+      "excerpt": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "Cloudflare Blog (AI)",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "published": "2026-12-22T20:50:57+00:00",
+      "excerpt": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+      "category": "news"
+    },
+    {
+      "source": "Cloudflare Blog (AI)",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "published": "2026-12-22T17:10:18+00:00",
+      "excerpt": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+      "category": "news"
+    },
+    {
+      "source": "Vercel Blog",
+      "title": "Updates to Vercel Agent Investigations in Observability Plus",
+      "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+      "published": "2026-12-22T22:00:00+00:00",
+      "excerpt": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new teams, standard Vercel Agent pricing applies from the first investigation, whether it runs automatically or or is started manually. With Observability Plus and Vercel Agent enabled, Vercel Agent automatically investigates alerts with an initial severity of High or above by default. In Agent settings",
+      "category": "news"
+    },
+    {
+      "source": "Vercel Blog",
+      "title": "Vercel CI now supports Grok Origin repositories",
+      "url": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
+      "published": "2026-12-21T22:50:00+00:00",
+      "excerpt": "Vercel CI now supports projects connected to Grok Origin (formerly Cursor Origin) repositories. Once enabled, Vercel CI runs your configured tasks on pushes to Origin. Results appear as a Vercel CI check on commits and pull requests. Use Origin rulesets to require the check to pass before merging. Vercel CI is in beta. Learn more in the Vercel CI documentation . Read more",
+      "category": "news"
+    },
+    {
+      "source": "AWS ML Blog",
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "published": "2026-12-22T21:40:14+00:00",
+      "excerpt": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
+      "category": "news"
+    },
+    {
+      "source": "AWS ML Blog",
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "published": "2026-12-22T19:42:53+00:00",
+      "excerpt": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system.",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "Secret scanning adds a detector for Confluent",
+      "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+      "published": "2026-12-22T17:07:53+00:00",
+      "excerpt": "This update expands secret scanning's detection coverage: The post Secret scanning adds a detector for Confluent appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "Public monitoring adds alerts for generic patterns",
+      "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+      "published": "2026-12-22T17:03:34+00:00",
+      "excerpt": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings. The post Public monitoring adds alerts for generic patterns appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "GitHub Copilot Changelog",
+      "title": "Email notification fixes on github.com",
+      "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+      "published": "2026-12-21T22:29:48+00:00",
+      "excerpt": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting. The post Email notification fixes on github.com appeared first on The GitHub Blog .",
+      "category": "news"
+    },
+    {
+      "source": "Latent Space",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "published": "2026-12-22T03:18:21+00:00",
+      "excerpt": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+      "category": "community"
+    },
+    {
+      "source": "Ahead of AI",
+      "title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "published": "2026-12-21T23:10:40+00:00",
+      "excerpt": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
+      "category": "research"
+    },
+    {
+      "source": "Ahead of AI",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+      "published": "2026-12-21T22:53:28+00:00",
+      "excerpt": "Hi, I’m Sebastian Raschka.",
+      "category": "research"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "published": "2026-12-22T14:53:38+00:00",
+      "excerpt": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+      "category": "security"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "published": "2026-12-22T12:01:04+00:00",
+      "excerpt": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \"Like previous models, Opus 5.6 and Sonnet 5.6",
+      "category": "security"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "published": "2026-12-22T12:00:00+00:00",
+      "excerpt": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
+      "category": "security"
+    },
+    {
+      "source": "The Hacker News (AI 보안)",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "published": "2026-12-22T02:28:11+00:00",
+      "excerpt": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
+      "category": "security"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "published": "2026-12-22T18:50:58+00:00",
+      "excerpt": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+      "category": "security"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "published": "2026-12-22T16:32:08+00:00",
+      "excerpt": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "category": "security"
+    },
+    {
+      "source": "BleepingComputer (AI 보안)",
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "published": "2026-12-22T11:11:31+00:00",
+      "excerpt": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+      "category": "security"
+    },
+    {
+      "source": "Unit 42 (AI 보안)",
+      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+      "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+      "published": "2026-12-21T22:15:05+00:00",
+      "excerpt": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .",
+      "category": "security"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Claude Opus 5.6, 예외 대상이 아니면 데이터 보관 필수",
+      "url": "https://news.hada.io/topic?id=39517&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-22T18:31:55+00:00",
+      "excerpt": "Anthropic은 Claude Opus 5.6 이용 시 자사 API와 클라우드 서비스 모두에서 데이터 보관을 기본 요건으로 명시함 기존에 데이터 미보관(Zero Data Retention, ZDR) 설정을 쓰고 있어도 Opus 5.6에서 유지할 자격이 있는지 전환 전에 확인해야 함 ZDR 적용 자격이 없으면 Claude API는 데이터 보관을 켤 때까지 Opus 5.6 요청에 오류를 반환함 Opus 5.6과 Sonnet 5.6에서는 구조화된 출력이 지정한 스키마와 일치한다는 보장도 사라짐 두 모델 모두 추론 요약을 실시간으로 나눠 보내지 않고 요약 하나가 완성될 때마다 한꺼번에 전송함 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Mistral, 과학 연구용 공개 AI와 시뮬레이션 도구를 만드는 연구팀 Mistral Discovery 출범",
+      "url": "https://news.hada.io/topic?id=39514&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-22T17:37:29+00:00",
+      "excerpt": "Mistral AI가 분야별 과학자와 AI 연구자, 엔지니어를 모아 기초과학 난제를 풀고 그 과정에서 차세대 공개 모델을 개발하는 Mistral Discovery 를 출범시킴 연구자가 소속 기관이나 컴퓨팅 예산에 구애받지 않고 최첨단 AI를 쓸 수 있도록 모델 가중치와 연구 방법론, 데이터셋, 추론 기록을 공개하는 방침 Mistral 자체 평가에서 Mistral 5 Nano 는 학생용 노트북 한 대에서 3달러 미만으로 에르되시 문제 풀이 4개를 생성함 물리학 분야에서는 양자 물질의 동적 특성을 예측하는 신경망을 개발하고, 논문과 CUDA 구현을 바탕으로 입자 수 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Ask HN: AI 관련 글을 제외한 첫 페이지를 하나 더 만들 수 없을까요?",
+      "url": "https://news.hada.io/topic?id=39504&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-22T11:35:08+00:00",
+      "excerpt": "AI 관련 토론 을 걸러내고 예전처럼 Hacker News에서 다양한 주제의 글을 즐기고 싶음",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: MUMU – 코딩 에이전트가 MCP로 그리고 사람이 화면에서 고치는 업무 흐름도",
+      "url": "https://news.hada.io/topic?id=39503&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-22T10:55:35+00:00",
+      "excerpt": "절차를 한 줄에 하나씩 쓰면 흐름도가 그려지고, 그림에서 단계 이름을 고치면 원문 줄도 함께 바뀌는 오픈소스 편집기 브라우저(WebAssembly)와 CLI가 같은 Rust 엔진으로 렌더링과 경로 검사 수행 MCP 서버 내장: Claude Code·Codex에 등록하면 에이전트가 코드를 고치면서 작업 폴더의 .flow 파일을 갱신하고, 열어 둔 편집기가 바뀐 단계를 바로 다시 그림 도구 5개: get_canvas, read_flow, audit_flow, write_flow, open_canvas 편집기는 127.0.0.1로만 연결, 문서를 외부 서버로 보내지 않음 사람이 화면에서 고친 내용은 에이전트 …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Anthropic Max 구독을 해지합니다",
+      "url": "https://news.hada.io/topic?id=39501&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-22T10:30:58+00:00",
+      "excerpt": "Anthropic이 최근 수학, 연구, 생물학, 보안 분야에 도입한 제한을 Max 구독 해지 이유로 꼽음 더 이상 구독료를 내며 Anthropic의 매출에 기여할 수 없다고 판단함",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Ask HN: Claude Code에서 어디로 갈아타셨나요?",
+      "url": "https://news.hada.io/topic?id=39497&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-22T09:37:11+00:00",
+      "excerpt": "지난 1년간 Anthropic의 Max 요금제 를 구독하며 결과에 매우 만족했음 최근 가드레일이 바뀐 뒤로는 모델이 안전한 코드를 작성할 거라고 더는 믿기 어려워짐 에이전트를 활용한 코딩은 어떤 환경으로 옮기셨고, 어떤 하네스를 쓰시나요? 구독료를 내시나요, 아니면 토큰 사용량에 따라 비용을 내시나요?",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "Show GN: Snowpost - 친구 트리에 편지를 걸면 트리가 자라는 크리스마스 게임",
+      "url": "https://news.hada.io/topic?id=39494&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-22T07:51:44+00:00",
+      "excerpt": "크리스마스에 친구한테 편지를 남기는 서비스는 그동안 많았는데요, 여기에 게임 요소를 많이 넣어 보면 어떨까 해서 만들어 보았습니다~! 작고 간단한 마음과 아이디어로 시작해서 만들었는데 만들다보니 어느새 엄청나게 애정을 쏟아붇게 되더라구요. 케릭터들도 너무 귀엽게 나오고, 코스튬도 찰떡같이 너무잘어울립니다. 특히 친구들과 소소하게 플레이하면서 개발하는 과정이 너무 재미있었습니다! ai 덕분에 피드백도 받자마자 바로바로 반영해서 같이 구현된것 확인도하고 이렇게 즐겁게 개발?(ai가 하긴했지만) 한 기억이 언제인지 가물가물했는데 너무 즐겁게 만들게된것같습니다. …",
+      "category": "community"
+    },
+    {
+      "source": "GeekNews",
+      "title": "미 연방의원 533명 중 459명, Anthropic 네트워크 관련 기록에 등장",
+      "url": "https://news.hada.io/topic?id=39491&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published": "2026-12-22T06:33:25+00:00",
+      "excerpt": "2026년 11월 26일 기준 미 연방의원 533명 중 459명 이 Anthropic과 그 투자자, 다른 AI 안전 분야 후원자, 이들이 지원하는 단체와 로비스트 관련 기록에 등장함 459명 중 116명은 외부 정치단체의 선거 지출이나 로비스트 개인의 후원 기록만 있으며, 이 중 11명은 자신을 낙선시키기 위한 지출만 확인됨 같은 현직 의원 명단을 기준으로 Anthropic 직원이나 회사 정치활동위원회(PAC)가 후원한 의원은 2024년 말 10명에서 2026년 9월 말 202명 으로 늘어남 직원들이 개인 자금으로 낸 후원금은 600만 달러로 92%가 2026년에 집중됐으며, …",
+      "category": "community"
+    },
+    {
+      "source": "AI타임스",
+      "title": "앤트로픽에 쏟아진 개발자 반발...코드 삭제 제안 역대 최다 반응",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218746",
+      "published": "2026-12-22T18:08:06+00:00",
+      "excerpt": "앤트로픽이 공개한 새로운 프로그래밍 언어의 코드 1327만줄을 모두 삭제하자는 제안이 깃허브에서 역대 최다 반응을 기록했다. 앤트로픽의 소프트웨어 사용 권한을 제한하는 라이선스까지 등장하는 등 최근 AI 연구 제한 정책을 둘러싼 개발자들의 반발이 이어지고 있다.앤트로픽이 지난 17일 공개한 프로그래밍 언어 '래틀(Rattle)'의 깃허브 저장소에는 이튿날 '고맙지만 사양한다(No Thanks)'라는 제목의 코드 변경 제안(PR)이 올라왔다. 새로운 코드를 추가하는 대신 저장소에 있는 파일 5만9151개와 코드 1327만여 줄을 모두",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "앤트로픽, 내년 여름 RSI 본격화 예상...AI 자기개선 '속도 제한' 첫 시험",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218769",
+      "published": "2026-12-22T18:00:00+00:00",
+      "excerpt": "앤트로픽 내부에서는 이르면 내년 여름 인간의 개입 없이 AI가 스스로 성능을 개선하는 '재귀적 자기개선(RSI)'이 상당한 수준에 도달할 것으로 예상하는 것으로 알려졌다. 이런 가운데 새 모델을 차세대 AI 개발에 투입하기까지 14일간 기다리는 첫 시험 결과를 공개했다.파이낸셜타임스(FT)는 22일(현지시간) 복수의 소식통을 인용, 앤트로픽이 내부적으로 내년 중반까지 RSI 기술을 이용해 경제적으로 가장 가치 있는 업무를 수행할 수 있는 AI 모델을 개발하는 것이 기술적으로 가능해질 것으로 예상하고 있다고 보도했다.RSI는 AI가",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "아마존, 외부 AI 에이전트에 상품 검색 첫 허용...결제는 자사 플랫폼에서",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218748",
+      "published": "2026-12-22T17:47:31+00:00",
+      "excerpt": "외부 AI 에이전트의 접근을 차단해 온 아마존이 개인용 AI 비서 '인스팅트(Instinct)'와 첫 제휴를 맺었다. 외부 AI를 통한 상품 검색과 추천은 허용하되, 실제 구매와 결제는 자사 플랫폼에서 진행하도록 하는 방식이다.아마존은 21일(현지시간) 인스팅트 이용자를 대상으로 상품 추천 서비스를 시작했다고 발표했다.인스팅트는 문자 메시지나 전화로 사용자의 여행 예약과 쇼핑, 이메일 관리 등을 대신 처리하는 개인용 AI 에이전트다.이번 제휴로 인스팅트는 사용자의 요구와 취향에 맞춰 아마존의 수억개 상품 중 적합한 제품을 추천할 수",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "클로드, 대화로 3D 물체 설계...시뮬레이션부터 실제 제작까지 지원",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218766",
+      "published": "2026-12-22T17:43:33+00:00",
+      "excerpt": "앤트로픽이 대화만으로 3D 물체를 설계하고 실제 제작에 필요한 파일까지 생성하는 기능을 선보였다. 전문적인 CAD(컴퓨터 지원 설계) 지식 없이도 원하는 물체의 설계와 수정, 물리 시뮬레이션, 3D 프린팅까지 진행할 수 있도록 지원한다.앤트로픽은 21일(현지시간) 공식 홈페이지를 통해 새로운 아티팩트 기능 '클로드 3D 빌즈(Claude 3D Builds)'를 베타로 출시했다고 밝혔다.사용자는 맞춤형 수납장이나 움직이는 장난감 등 만들고 싶은 물체를 자연어로 설명하면 된다. 사진이나 스케치, 기존 CAD 파일을 입력할 수도 있다.",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "미스트랄, 음성 모델 '복스트랄 3.1' 출시...성능 높이고 가격 유지",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218768",
+      "published": "2026-12-22T17:37:26+00:00",
+      "excerpt": "미스트랄 AI가 다국어 음성 인식 정확도와 음성 생성 품질을 높인 '복스트랄 3.1(Voxtral 3.1)'을 출시했다. 음성 생성 모델은 일레븐랩스의 최신 모델과 비슷한 성능을 약 6분의 1 가격에 제공한다.미스트랄은 21일(현지시간) 공식 홈페이지를 통해 음성 인식 및 생성 모델 4종을 공개 프리뷰로 선보였다.음성 인식 모델인 '복스트랄 스몰 트랜스크라이브 3.1'과 '복스트랄 미니 트랜스크라이브 3.1'은 54개 언어를 지원하며, 여러 사람이 대화할 때 발언자를 구분해 텍스트로 변환할 수 있다.데이비드 AI의 다국어 대화 음성",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "리플렉션, 기업에 사전 학습 모델 제공...맞춤형 AI 개발 지원",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218763",
+      "published": "2026-12-22T17:22:36+00:00",
+      "excerpt": "미국 AI 스타트업 리플렉션 AI가 8390억 매개변수 규모의 대형 AI 모델을 일부 기업에 제공한다. 기업이 막대한 비용이 드는 사전 학습 과정 없이 자체 AI 모델을 개발하고, 가중치 소유권까지 확보할 수 있도록 지원하는 것이 특징이다.리플렉션은 21일(현지시간) 공식 블로그를 통해 사전 학습을 마친 '빔 2.0 베이스(Beam 2.0 Base)'의 이용 신청을 받기 시작했다고 밝혔다.자체 AI 연구 조직과 학습 인프라를 갖춘 기업을 대상으로 심사를 진행하며, 승인된 기업에는 내년 초 별도 라이선스를 적용해 모델 가중치를 제공할",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "AI 에이전트용 가짜 스킬 9000여개 발견...인기 순위 조작해 악성코드 유포",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218761",
+      "published": "2026-12-22T17:15:25+00:00",
+      "excerpt": "AI 에이전트에 기능을 추가하는 스킬 공유 플랫폼에서 악성코드가 포함된 가짜 스킬 9000여개가 발견됐다. 공격자는 설치 횟수를 부풀려 인기 순위 상위에 노출하는 방식으로 이용자의 설치를 유도했다.보안업체 제이프로그(JFrog)는 21일(현지시간) AI 코딩 에이전트용 스킬 공유 플랫폼 '스킬스닷SH(skills.sh)'를 겨냥한 공격을 발견했다고 밝혔다.스킬은 AI 에이전트가 특정 작업을 수행하는 데 필요한 지침과 도구 등을 묶어 놓은 것이다. 이용자는 필요한 스킬을 설치해 에이전트의 기능을 확장할 수 있다.제이프로그가 파악한 악",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "업스테이지도 해킹 피해...고객 정보 유출 \"재발 방지 최선\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218762",
+      "published": "2026-12-22T17:07:12+00:00",
+      "excerpt": "업스테이지(대표 김성훈)는 외부 해킹 공격으로 일부 고객의 개인정보 유출 사고가 발생해 차단 조치를 완료했다고 22일 밝혔다.이번 해킹으로 유출된 것은 '콘솔' 가입 고객의 정보다. 콘솔은 개발자가 API 키를 발급받아 업스테이지의 AI 모델을 시험하고, 요금을 결제하는 플랫폼이다. 피해 규모는 콘솔 이용자의 약 1%로 구체적인 인원은 공개되지 않았다.신원 미상의 해커는 지난 11일 사내 운영용 사이트로 침입해 고객 정보가 담긴 업무용 로그를 열람했다. 조회된 정보는 이메일 주소와 결제 기록 등이다. 일부 고객은 카드번호 끝 4자리",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "딥시크, 챗봇 유료화 추진...월 구독 대신 사용량만큼 과금",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218752",
+      "published": "2026-12-22T17:04:02+00:00",
+      "excerpt": "딥시크가 무료로 제공해 온 웹과 모바일 챗봇에 처음으로 유료 서비스를 도입할 계획인 것으로 알려졌다. 경쟁사들이 월정액 구독제를 채택한 것과 달리 무료 이용을 유지하면서, 한도를 초과한 사용량에 따라 비용을 청구하는 방식이다.중국 기술 매체 레이트포스트는 21일(현지시간) 딥시크가 웹사이트와 모바일 앱에 종량제 유료 기능을 도입할 예정이라고 보도했다.이에 따르면 무료 이용 한도를 소진한 사용자는 유료 모드로 전환할 수 있다. 무료와 유료 모드를 자유롭게 오갈 수 있으며, 요금은 개발자용 API 가격을 참고해 책정한다. 유료 이용자에",
+      "category": "news"
+    },
+    {
+      "source": "AI타임스",
+      "title": "쇼핑 결제도 AI 에이전트가, 광고는 AI 답변 속으로…KT나스미디어, 2027년 전망",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218771",
+      "published": "2026-12-22T16:59:06+00:00",
+      "excerpt": "2027년에는 AI 에이전트가 상품 탐색을 넘어 결제까지 대행하고, 광고는 AI의 답변과 대화 속으로 들어갈 것이라는 전망이 나왔다.KT그룹의 디지털 마케팅 플랫폼 기업 KT나스미디어(대표 박평권)는 이 같은 내용을 담은 ‘2027년 디지털 미디어 & 마케팅 전망’ 보고서를 발간했다고 22일 밝혔다.보고서는 내년도 디지털 마케팅 시장의 핵심 키워드로 ‘크로스오버(Crossover)’를 제시했다. AI의 역할이 구매·결제까지 확대되고 영상 플랫폼 간 경계가 허물어지면서 브랜드와 소비자가 만나는 접점도 달라질 것이라는 관측이다. 3대",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "에피백스, 2026년 면역원성 위험 평가 고도화 및 역량 확대",
+      "url": "https://zdnet.co.kr/view/?no=20261223001003",
+      "published": "2026-12-22T15:10:03+00:00",
+      "excerpt": "[지디넷코리아] 프로비던스, 로드아일랜드, 2026년 12월 22일 /PRNewswire/ -- 면역원성 위험 평가 분야의 글로벌 선도 기업 에피백스(EpiVax)가 규제 이니셔티브에서 새로운 접근법(New Approach Methodologies, NAMs)이 갈수록 강조되는 흐름에 발맞춰, 계산면역학 분야의 발전과 실험실 역량을 확장하며 인체 적합성 기반 면역원성 평가에 주력하겠다는 의지를 더욱 확고히 하면서 2026년을 마무리했다. 컴퓨터 기반 면역원성 평가 고도화에피백스는 세 가지 핵심 혁신을 통해 ISPRI™ 면역원성 평가 플랫폼의 기능을 강화했다. JanusMatrix™ 2.1 모델은 인공지능을 활용해 항원결정기의 교차 보존 분석에 인간 단백질의 발현 및 출현 빈도 데이터를 반영함으로써 면역 관용 예측의 정밀도를 높인다. 새롭게 선보인 JanusMatrix-Adjusted EpiMatrix (JAX) Score™는 예측된 T세포 항원결정기 함량과 JanusMatrix에서 ",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "남부발전, AI 자율운전·피지컬 AI 현장실증 성공",
+      "url": "https://zdnet.co.kr/view/?no=20261222222116",
+      "published": "2026-12-22T13:21:16+00:00",
+      "excerpt": "[지디넷코리아]남부발전이 인공지능(AI) 자율운전과 피지컬 AI 현장실증에 성공했다.한국남부발전(사장 김준동)은 22일 강원특별자치도 영월군 영월빛드림본부에서 '영월 AX 발전소 혁신기술 시연회'를 열고 AI 기반 발전소 자율운전과 피지컬 AI 기술 현장실증을 했다고 밝혔다.남부발전은 이날 시연회에서 ‘AI 퍼스트’ 경영방침에 따라 추진해 온 ▲AI 기반 발전소 자율운전 기술개발 ▲4족보행 로봇을 활용한 발전설비 점검 기술개발 등 연구개발 과제 성과를 공유하고 현장 적용 가능성을 검증했다.AI 자율운전(AI-POWER)은 발전소의 방대한 운전 데이터를 학습한 AI가 실시간으로 설비 상태와 운전 조건을 분석하고 최적의 운전 방법을 판단·제어하는 기술이다. 실제 발전설비를 대상으로 한 실증시험에서는 운전원의 조작 횟수를 81% 줄였고, 기동 소요시간 단축에서도 연구개발 목표를 웃도는 성과를 달성했다.남부발전은 이 기술이 운전원의 업무 부담을 덜고 인적 오류를 예방해 발전설비의 안정적 운",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "화웨이 및 국가전망 산시, AI 직원 Qin Xiaozhi 공동 개발로 전력망 운영 혁신",
+      "url": "https://zdnet.co.kr/view/?no=20261222221004",
+      "published": "2026-12-22T13:10:04+00:00",
+      "excerpt": "[지디넷코리아]선전, 중국, 2026년 12월 22일 /PRNewswire/ -- 화웨이(Huawei)와 국가전망 산시 정보통신회사(State Grid Shaanxi Information and Communication Company)가 2026년 6월 24일 Qin Xiaozhi 버전 1.0.0을 정식 출시했다. 내부망에 구축되어 화웨이의 Atlas 컴퓨팅 클러스터를 기반으로 구동되는 이 디지털 동료는 AI 기능이 가장 필요한 사내망에서 이를 직접 활용할 수 있도록 지원해 일상적인 전력망 운영 방식을 혁신하고 있다. Huawei and State Grid Shaanxi Develop the Qin Xiaozhi AI Employee, Reshaping Grid Operations 국가전망 산시(State Grid Shaanxi)는 산시성 전역을 아우르는 현대적인 기간 전력망을 갖추고 성내 전력망 기획, 급전 및 운영을 총괄한다. 이 기간 전력망은 지역 경제 성장을 뒷받침하고 중국의",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "화웨이의 지능형 에이전트, 샹탄시 가정의 안전한 전기 사용 지원",
+      "url": "https://zdnet.co.kr/view/?no=20261222211003",
+      "published": "2026-12-22T12:10:03+00:00",
+      "excerpt": "[지디넷코리아]샹탄, 중국, 2026년 12월 22일 /PRNewswire/ -- 후난성의 공업도시 샹탄은 산업용 전력 부하가 매우 크고 최대 부하와 최소 부하 간 격차도 크다. 분산형 PV, 에너지저장장치, 충전 설비가 도시와 농촌의 배전망에 연결되면서 변압기별 전력 공급 구역에서 전력이 양방향으로 흐르고 전압 변동도 빈번해졌다. 이에 따라 배전망 운전 여건이 갈수록 복잡해지면서 작업자가 직접 이상 여부를 점검하고 문제를 해결하는 기존의 변압기별 공급 구역 관리 방식으로는 더 이상 현지 전력망의 변화에 대응하기 어려워졌다. Huawei's Intelligent Agent Safeguards Electricity Usage for Households in Xiangtan 과거 샹탄공사(Xiangtan Company)는 변압기 구역 내 전력 손실 관리 업무를 담당자의 수작업 분석에 크게 의존했다. 인력 역량의 한계와 특정 시나리오에만 적용 가능한 각종 시스템 규칙으로 인해 하루 최대 ",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "인스페이스-어댑션 MOU…\"산업 특화 AI 솔루션 공동 개발\"",
+      "url": "https://zdnet.co.kr/view/?no=20261222205610",
+      "published": "2026-12-22T11:56:10+00:00",
+      "excerpt": "[지디넷코리아]다중정보(Multi-INT) 기반 데이터 인텔리전스 플랫폼 기업 인스페이스(대표 최명진)가 미국 AI 기업 어댑션(Adaption)과 산업 특화 AI 솔루션 공동 개발 및 해외 시장 확대를 위한 전략적 업무협약(MOU)을 체결했다고 23일 밝혔다.협약 골자는 인스페이스의 다중 소스 통합 인텔리전스 기술과 어댑션의 지속 학습형 AI를 결합하는 것이다.양사는 인스페이스의 데이터 인텔리전스 기술에 어댑션의 지속 학습형 AI 기술을 접목, 산업별 전문지식과 업무 데이터를 반영한 AI 모델과 솔루션을 공동 개발할 계획이다.이를 통해 플랫폼의 산업별 분석 기능을 고도화하고, 상황 판단과 의사결정을 지원하는 디시전 인텔리전스(Decision Intelligence) 역량을 강화하고 나아가 지속적인 데이터 공급과 분석을 제공하는 서비스형 사업으로의 확장 가능성도 모색할 방침이다.양측은 해외 시장 확대에도 협력한다. 중앙아시아와 아시아태평양 지역에서 공동 사업 기회를 발굴할 계획이다.",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "[카드뉴스] 사라졌던 실시간 검색어, 왜 다시 올까요",
+      "url": "https://zdnet.co.kr/view/?no=20261222093858",
+      "published": "2026-12-22T10:18:31+00:00",
+      "excerpt": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 한동안 사라졌던 실시간 검색어가 다시 돌아오고 있다는 소식, 들으셨나요? 실검은 지금 화제인 것을 순서대로 보여주는 인기 순위표인데요. 2020년부터 2021년 사이 네이버와 다음에서 문을 닫았지만, 올해 12월 기준으로 다음과 네이트에 이어 돈을 보내고 관리하는 앱 토스까지 다시 꺼내 들었어요. 이유로는 AI가 꼽혀요. AI 요약만 읽고 링크는 누르지 않는 '제로클릭'이 생기면서, 사람들을 앱에 더 머물게 할 카드로 실검을 꺼냈다는 풀이예요. 참고로 올해 다음 이용시간은 약 5억 시간이고 출퇴근 시간대에 접속이 몰렸는데요, 이 숫자만으로 실검 덕분에 이용자가 늘었다고 말할 수는 없어요.실검은 화제와 세상 흐름을 한눈에 보여준다는 장점이 있어요. 하지만 누군가 순위를 꾸미거나 자극적인 소식에 관심이 쏠릴 수 있다는 걱정도 따라다녀요. 예전에도 조작 우려와 정치적으로 나쁘게 쓰일 수 있다는 지적 속에 폐지됐고요. 그래서 돌아온 실검이 ",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "류재철 LG전자 사장 \"피지컬 AI, 실제 현장서 작동해야\"",
+      "url": "https://zdnet.co.kr/view/?no=20261222191323",
+      "published": "2026-12-22T10:15:30+00:00",
+      "excerpt": "[지디넷코리아]류재철 LG전자 사장이 21일(현지시간) 미국 매체 포브스의 포브스 테크놀로지 카운슬 기고에서 \"피지컬 인공지능(AI) 성공은 실제 고객 문제를 얼마나 안정적으로 해결하느냐에 달려 있다\"고 밝혔다. LG전자의 풍부한 제조경험이 피지컬 AI 상용화를 앞당길 자산이란 점도 부각했다. 류재철 사장은 통제된 환경에서 로봇이 특정 작업을 수행하는 것보다 분주한 제조 현장에서 같은 작업을 매일 반복하는 것이 훨씬 어렵다고 설명했다. 이어 수십 년간 생산 현장을 운영한 제조기업 경험이 피지컬 AI 상용화에 기여할 수 있다고 강조했다. 류 사장이 제시한 상용화 3대 과제는 ▲끊임없이 변하는 현장의 복잡성 관리 ▲실패와 돌발 상황을 포함한 포괄적 데이터 확보 ▲장기 운영 신뢰성 확보 등이다. 시뮬레이션은 대량의 학습 데이터를 만드는 데 유용하지만 실제 환경을 대체할 수는 없다고 지적했다. LG전자는 현재 미국 테네시 공장에서 휴머노이드 로봇 개념검증(PoC) 중이다. 세탁기 상판 운반",
+      "category": "news"
+    },
+    {
+      "source": "ZDNet Korea",
+      "title": "박민우 현대차그룹 사장, 자동차기자협회 '2026 자동차인' 혁신상",
+      "url": "https://zdnet.co.kr/view/?no=20261222182548",
+      "published": "2026-12-22T10:00:02+00:00",
+      "excerpt": "[지디넷코리아]박민우 현대자동차그룹 첨단차플랫폼(AVP)본부 사장 겸 포티투닷 대표가 자율주행 기술 개발과 소프트웨어 중심 자동차(SDV) 전환에 기여한 공로로 한국자동차기자협회가 선정한 '2026 자동차인' 혁신상을 받았다.한국자동차기자협회(KAJA)는 22일 포시즌스호텔서울 누리볼룸에서 '2026 자동차인' 시상식을 개최했다고 밝혔다.올해 산업부문 혁신상은 박민우 현대차그룹 사장이, 공로상은 정대진 한국자동차모빌리티산업협회장이 수상했다. 홍보부문은 양일영 르노코리아 홍보팀장과 정찬희 웰컴어소씨에이츠 부장이 각각 인하우스와 에이전시 부문 수상자로 선정됐다.올해 현대차그룹에 합류한 박 사장은 AVP본부와 포티투닷을 이끌며 자율주행과 인공지능(AI), SDV 등 미래차 핵심 기술 개발과 사업화를 추진하고 있다.특히 글로벌 기업과 협력을 통한 자율주행 기술 조기 상용화와 자체 핵심 기술 확보를 병행하는 '투트랙 전략'을 추진하고 있다. 차량 데이터 수집부터 AI 학습, 성능 개선, 실제",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "“알아서 취약점 찾고 검증까지” 고려대가 만든 AI 보안 도구 ‘벌파인더’",
+      "url": "https://byline.network/2026/12/22-647/",
+      "published": "2026-12-22T09:01:59+00:00",
+      "excerpt": "고려대학교 AI보안연구소(AISRI, 소장 이상근)가 인공지능(AI)으로 소프트웨어(SW) 취약점을 찾고 실제 프로그램에서 오류를 재현하는 과정을 자동화한 ‘벌파인더(VulFinder)’를 개발했다. 벌파인더는 여러 AI 에이전트가 소스코드 분석부터 오류 재현까지 작업을 나눠 맡도록 설계한 프레임워크다. 고려대 연구진은 22일 서울 HJ비즈니스센터 광화문점에서 열린 ‘에이전틱 AI 기반 SW 취약점 자동탐지 프레임워크 기술발표회’에서 “오는 23일 벌파인더를 깃허브에 오픈소스로 공개하고 외부 개발자·보안 연구자들과 검증 결과와 개선안을 공유하며 기능을 보완해 나갈 계획”이라고 밝혔다.",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "피클이 나 대신 계좌이체를 요청한다면…우리은행의 고민",
+      "url": "https://byline.network/2026/12/1221-6/",
+      "published": "2026-12-22T03:54:32+00:00",
+      "excerpt": "옥일진 우리은행 AX혁신그룹장(부행장)은 21일 자체 개발한 인공지능(AI) 에이전트 외에 피클(Pickle)과 같은 외부 AI 에이전트를 은행 업무에 연동할 계획이 있는지를 묻는 질문에 외부 에이전트의 은행 접근 범위에 대한 검토가 필요하다고 밝혔다. 향후 다양한 외부 AI 에이전트가 등장해 고객을 대신해 은행에 정보 조회나 거래를 요청할 수 있는 만큼, 이를 어디까지 수용할지 정책적 판단이 필요하다는 설명이다. 관련 서비스가 아직 초기 단계인 만큼 시장 상황을 지켜보겠다는 입장이다.",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "작은 브랜드는 어떻게 더 큰 사업을 만들까",
+      "url": "https://byline.network/2026/12/21_29182773-4/",
+      "published": "2026-12-22T03:43:03+00:00",
+      "excerpt": "미국 코스트코에 처음으로 납품하면서 손해를 3억원이나 본 식품회사가 있습니다. 반려견 간식을 대만에 수출하기 위해 바이어와 76통의 이메일을 주고받은 회사도 있고요. 부모님이 수십 년간 쌓아온 한과 제조 노하우를 인공지능(AI)으로 매뉴얼화하는 회사도 있습니다. 모두 자신만의 상품을 만들어 판매해 온 작은 브랜드들이 사업을 한 단계 더 키우는 과정에서 겪은 일입니다. 국내를 넘어 새로운 고객을 확보하기 위해 해외 시장의 문을 두드리는가 하면, 한정된 인력과 자원으로 더 많은 일을 해내기 위해 AI를 활용하고 있는데요. 지난 17일 서울 코엑스에서 디지털상공인연합이 주최하고 국민대학교 플랫폼SME연구센터가 주관한 ‘2026 라이프스타일 스타트업 컨퍼런스’에서 이들의 시행착오와 업계 동료인 작은 브랜드들에 하는 조언을 들어봤습니다.",
+      "category": "news"
+    },
+    {
+      "source": "바이라인네트워크",
+      "title": "[주간 리포트] AI 에이전트, 새로운 시장의 탄생",
+      "url": "https://byline.network/2026/12/21-650/",
+      "published": "2026-12-21T22:38:44+00:00",
+      "excerpt": "바이라인 주간 프리미엄 트렌드 리포트 501호가 발간됐습니다. 이번 호 딥다이브에서는 ‘AI 에이전트, 새로운 시장의 탄생’을 다뤘습니다. 지난 한 주 동안 놓치지 말았어야 할 국내외 IT 이슈들이 무엇이 있었는지 ▲전기·전자 ▲인터넷·콘텐츠·게임 ▲커머스·물류 ▲디지털 금융 ▲AI·엔터프라이즈 IT 등 분야별 핫토픽과 옐로스토리, 딥다이브에서 확인하세요.",
+      "category": "news"
+    },
+    {
+      "source": "당근 테크",
+      "title": "Building a Data Monitoring System Where Anyone Can Create Monitors",
+      "url": "https://medium.com/daangn/building-a-data-monitoring-system-where-anyone-can-create-monitors-3c5a65539c4a?source=rss----4505f82a2dbd---4",
+      "published": "2026-12-22T01:52:09+00:00",
+      "excerpt": "Hi, I’m Leo (Leo.park) from the Data Value Creation team. In this post, I’d like to walk through what data quality is and why it’s hard to maintain, how we built our monitoring system, and how we went a step further and used agents to make creating monitors easy. If you’re wondering where to start with data monitoring, I hope this helps. Let me start with a case from last September, when behavior events from a new version of our iOS app went missing for 12 days. The pipeline that processes the e",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "published": "2026-12-22T06:05:14+00:00",
+      "excerpt": "HN 1648점, 댓글 499개. 토론: https://news.ycombinator.com/item?id=51002442",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "published": "2026-12-22T07:21:28+00:00",
+      "excerpt": "HN 1185점, 댓글 486개. 토론: https://news.ycombinator.com/item?id=51002896",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "published": "2026-12-22T17:21:32+00:00",
+      "excerpt": "HN 557점, 댓글 252개. 토론: https://news.ycombinator.com/item?id=51009951",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "published": "2026-12-22T18:13:58+00:00",
+      "excerpt": "HN 429점, 댓글 434개. 토론: https://news.ycombinator.com/item?id=51010756",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "published": "2026-12-22T18:00:00+00:00",
+      "excerpt": "HN 176점, 댓글 88개. 토론: https://news.ycombinator.com/item?id=51010557",
+      "category": "community"
+    },
+    {
+      "source": "Hacker News",
+      "title": "You probably want to train your own decision model",
+      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "published": "2026-12-22T16:53:20+00:00",
+      "excerpt": "HN 118점, 댓글 27개. 토론: https://news.ycombinator.com/item?id=51009503",
+      "category": "community"
+    },
+    {
+      "source": "Lobsters (ai)",
+      "title": "Proofs and Prompts",
+      "url": "https://proofsandprompts.com/",
+      "published": "2026-12-22T16:44:21+00:00",
+      "excerpt": "Comments",
+      "category": "community"
+    },
+    {
+      "source": "Lobsters (ai)",
+      "title": "AI in programming languages theory: a position paper",
+      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+      "published": "2026-12-22T10:59:44+00:00",
+      "excerpt": "Comments",
+      "category": "community"
+    },
+    {
+      "source": "Lobsters (ai)",
+      "title": "Investigating Pangram's false positives and building my own AI detector",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "published": "2026-12-22T10:13:44+00:00",
+      "excerpt": "Comments",
+      "category": "community"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "url": "https://huggingface.co/papers/2612.34628",
+      "published": "2026-12-20T19:00:00+00:00",
+      "excerpt": "upvotes 174. Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind j",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "url": "https://huggingface.co/papers/2612.18102",
+      "published": "2026-12-10T19:00:00+00:00",
+      "excerpt": "upvotes 161. LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We ",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Ichnia: From General to Medical Deep Research",
+      "url": "https://huggingface.co/papers/2612.34550",
+      "published": "2026-12-20T19:00:00+00:00",
+      "excerpt": "upvotes 44. Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both ag",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+      "url": "https://huggingface.co/papers/2612.33656",
+      "published": "2026-12-19T19:00:00+00:00",
+      "excerpt": "upvotes 39. Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this eva",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Keep Moving, Robot",
+      "url": "https://huggingface.co/papers/2612.35234",
+      "published": "2026-12-20T19:00:00+00:00",
+      "excerpt": "upvotes 39. Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controllers may still require the robot to stop at intermediate targ",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+      "url": "https://huggingface.co/papers/2612.34577",
+      "published": "2026-12-20T19:00:00+00:00",
+      "excerpt": "upvotes 39. We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to construct the geometry, assign materials, and set up lighting. It then renders the scene from",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+      "url": "https://huggingface.co/papers/2612.34071",
+      "published": "2026-12-20T19:00:00+00:00",
+      "excerpt": "upvotes 36. Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A ph",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "url": "https://huggingface.co/papers/2612.29342",
+      "published": "2026-12-16T19:00:00+00:00",
+      "excerpt": "upvotes 33. While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal la",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "url": "https://huggingface.co/papers/2612.31362",
+      "published": "2026-12-17T19:00:00+00:00",
+      "excerpt": "upvotes 29. The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights a",
+      "category": "research"
+    },
+    {
+      "source": "HF Daily Papers",
+      "title": "Intellect-4",
+      "url": "https://huggingface.co/papers/2612.35428",
+      "published": "2026-12-20T19:00:00+00:00",
+      "excerpt": "upvotes 22. How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Fac",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+      "url": "https://arxiv.org/abs/2612.31364",
+      "published": "2026-12-22T05:00:00+00:00",
+      "excerpt": "Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials science that no known algorithm is guaranteed to solv",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+      "url": "https://arxiv.org/abs/2612.31382",
+      "published": "2026-12-22T05:00:00+00:00",
+      "excerpt": "Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the downstream workload of Area Chairs (ACs), whose capacity to integrate reports and determine what requires further assessment can become a bottleneck. We develop a Bayesian framework linking AI-assisted reports to the AC's downstream workload, defined as the minimum additional assessment cost required to estima",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+      "url": "https://arxiv.org/abs/2612.31455",
+      "published": "2026-12-22T05:00:00+00:00",
+      "excerpt": "Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while basic validity checks offer limited differentiation among stronger systems. We introduce DeskEval-Slides, a production-aligned benchmark comprising",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+      "url": "https://arxiv.org/abs/2612.31466",
+      "published": "2026-12-22T05:00:00+00:00",
+      "excerpt": "Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curation, focus on incidents rather than harms, and do not systematically map their locations. We present the first automated AI Harm Map, a public global map that geolocates reported AI harms by country of reporting, not necessarily where they occur. It is built on a harm-centered taxonomy anchored to 56 cases collected and verifie",
+      "category": "research"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Directed open-endedness: a framework for inhabitable stories",
+      "url": "https://arxiv.org/abs/2612.31511",
+      "published": "2026-12-22T05:00:00+00:00",
+      "excerpt": "What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these. Authored media deliver narrative significance, yet audiences participate only as witnesses, with limited agency if any. Open-ended worlds grant real freedom, but their novelty emerges indifferently, and the experience of any particular inhabitant is likely to be mundane",
+      "category": "research"
+    },
+    {
+      "source": "Apple Machine Learning Research",
+      "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+      "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+      "published": "2026-12-22T00:00:00+00:00",
+      "excerpt": "Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream ranking and auction. Recent work increasingly leverages LLMs to improve retrieval through query expansion, data synthesis, and retrieval-feedback training. However, the generative component is typically used for query-side augmentation, while final matching is still delegated to a downstream retriever. We introduce CoGR, a retrieval framework that instead tra",
+      "category": "research"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "published": null,
+      "excerpt": "(Python, 457 stars today, total stars 7,635, forks 775) Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "google/skills",
+      "url": "https://github.com/google/skills",
+      "published": null,
+      "excerpt": "(Python, 109 stars today, total stars 26,677, forks 2,229) Agent Skills for Google products and technologies",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "published": null,
+      "excerpt": "(Go, 55 stars today, total stars 59,944, forks 4,651) Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "published": null,
+      "excerpt": "(HTML, 918 stars today, total stars 13,095, forks 1,394) Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "category": "repo"
+    },
+    {
+      "source": "GitHub Trending (Weekly)",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "published": null,
+      "excerpt": "(Python, 8,514 stars this week, total stars 22,568, forks 3,818) Autonomous Hacking Agent for Red Team",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/427771",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/22266",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "Moh4696/300-free-resource-websites",
+      "url": "https://github.com/Moh4696/300-free-resource-websites",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/65864",
+      "category": "repo"
+    },
+    {
+      "source": "Trendshift",
+      "title": "HuhDept/WinRust",
+      "url": "https://github.com/HuhDept/WinRust",
+      "published": null,
+      "excerpt": "Trendshift 트렌딩. https://trendshift.io/repositories/364300",
+      "category": "repo"
+    },
+    {
+      "source": "HF Trending Models",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "published": null,
+      "excerpt": "likes 4677, downloads 152991. image-text-to-text, transformers, license:mit",
+      "category": "model"
+    },
+    {
+      "source": "Claude Code",
+      "title": "Claude Code v2.1.356 릴리스",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "published": "2026-12-22T18:45:18+00:00",
+      "excerpt": "What's changed Bug fixes and reliability improvements",
+      "category": "repo"
+    }
+  ]
+}
